@@ -1,6 +1,20 @@
 """Voix en UNE SEULE prise (aucun raccord). usage : tts.py story.json nom"""
 import sys,json,asyncio,edge_tts,subprocess,numpy as np,soundfile as sf,os,re
-st=json.load(open(sys.argv[1]));name=sys.argv[2];SR=44100;FF=os.environ.get('FF','.venv/bin/ffmpeg');os.makedirs('out/tts',exist_ok=True)
+st=json.load(open(sys.argv[1]));
+if len(sys.argv)<4 and st.get('min'):   # ralentit un peu si la vidéo est trop courte pour la durée minimale
+    import subprocess as sp
+    for r,pi,pr in(('+6%',.10,.26),('+3%',.14,.32),('+0%',.18,.40),('-4%',.24,.5)):
+        for t in range(5):
+            if sp.run([sys.executable]+sys.argv+[f'{r},{pi},{pr}']).returncode==0:break
+            import time;time.sleep(25*(t+1))
+        else:sys.exit(1)
+        d=json.load(open(f'out/tts/{sys.argv[2]}.json'))[-1]['end']
+        print('DUREE',d,r)
+        if d>=st['min']:break
+    sys.exit(0)
+if len(sys.argv)>3:
+    r_,pi_,pr_=sys.argv[3].split(',');st['rate']=r_;st['pause_item']=float(pi_);st['pause_region']=float(pr_)
+name=sys.argv[2];SR=44100;FF=os.environ.get('FF','.venv/bin/ffmpeg');os.makedirs('out/tts',exist_ok=True)
 async def say(t,p):
     W=[];f=open(p,'wb')
     async for c in edge_tts.Communicate(t,st['voice'],rate=st['rate'],boundary='WordBoundary').stream():

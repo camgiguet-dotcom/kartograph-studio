@@ -3,11 +3,14 @@ on:
   workflow_dispatch:
     inputs:
       story: {description: "Nom dans stories/ (vide = toute la file)", default: ""}
+  push:
+    branches: [main]
+    paths: ['stories/queue/**']
   schedule:
     - cron: '17 2 * * *'
     - cron: '37 3 * * *'
     - cron: '7 5 * * *'
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 concurrency: {group: render, cancel-in-progress: false}
 jobs:
   voix:
@@ -30,7 +33,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
           gh release download assets-v1 -p tiles.tar && tar xf tiles.tar && rm tiles.tar
           for i in 1 2 3 4 5; do python scripts/tts.py "$S" "$N" && break || sleep $((i*30)); done
-          test -s "out/tts/$N.json"
+          if [ ! -s "out/tts/$N.json" ]; then echo "voix impossible"; exit 1; fi
           python scripts/render.py "$S" "$N" out/x.mp4 --events
           python scripts/mix.py "$N"
       - if: steps.q.outputs.story != ''
@@ -79,6 +82,8 @@ jobs:
           python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption') or d['title'])"
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration -of csv "out/$N.mp4"
           gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" --title "$N" --notes "Vidéo prête à poster."
-      - name: Retirer de la file
+      - name: Retirer de la file et lancer la suivante
         run: |
-          case "$S" in stories/queue/*) mkdir -p stories/done; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com; git mv "$S" stories/done/; git commit -m "Vidéo fabriquée"; git pull --rebase origin main; git push;; esac
+          git pull -q --rebase origin main
+          case "$S" in stories/queue/*) mkdir -p stories/done; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com; git mv "$S" stories/done/; git commit -m "Vidéo fabriquée"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep 5; done;; esac
+          if ls stories/queue/*.json >/dev/null 2>&1; then gh workflow run render.yml --ref main; fi

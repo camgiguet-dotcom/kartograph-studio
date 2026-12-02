@@ -28,6 +28,7 @@ def layer(n):
         for y in range(0,h,512):
             sl=slice(y,y+512);im=raw[sl].astype(np.float32);mk=(mask[sl].astype(np.float32)/255)[...,None]
             land=255*np.power(np.clip(im*np.array([.88,1.12,1.22],np.float32)/255,0,1),.74);g=land.mean(2,keepdims=True);land=g+(land-g)*1.15
+            if n=='z5':land=np.where(land>165,165+(land-165)*.4,land)
             sea=np.array([155,143,67],np.float32)+(lm[sl].astype(np.float32)[...,None]-ref)*.5
             out[sl]=np.clip(land*mk+np.clip(sea,[110,95,35],[170,160,90])*(1-mk)*(1-.25*edge[sl].astype(np.float32)[...,None]/255),0,255).astype(np.uint8)
         i=0
@@ -139,7 +140,7 @@ for i,(s,d) in enumerate(zip(SC,st['scenes'])):
     ts=s['start'];tv=s['steps'][1][0];cw=(c[0],c[1],out)
     its=[x for x in s['steps'] if isinstance(x[2],int)]
     tin=max(ts+.45,tv-.1)
-    t0=ts-.45 if i else .1;t1=ts+.2 if i else .45
+    t0=ts-.32 if i else .1;t1=ts+.25 if i else .45
     if i:keys.append((t0,keys[-1][1]))
     keys.append((t1,cw));keys.append((max(tin,t1+.12),cw))
     P=[(c[0]+PAN[k][0]*K/sc,c[1]+PAN[k][1]*K/sc,sc) for k in range(len(its))]
@@ -149,7 +150,7 @@ for i,(s,d) in enumerate(zip(SC,st['scenes'])):
     S.append(dict(c=c,sc=sc,fill=t1-.12,items=[(max(x[0],zt-.18) if k==0 else x[0]+.05,itemimg(d['items'][k][1]),(c[0]+OFF[k][0]*K/sc,c[1]+OFF[k][1]*K/sc)) for k,x in enumerate(its)],lab=labimg(d['land']),out=out,ti=zt,col=hexc(d['color']),rs=DE[GEO(d)],main=main))
 BYE=OUT['start']-.45 if OUT else SC[-1]['end']+.25
 keys+=[(BYE,keys[-1][1]),(BYE+.75,WIDE)];END=OUT['end'] if OUT else BYE;DUR=END+(.75 if OUT else .95)
-for i in range(len(S)):S[i]['bye']=(SC[i+1]['start']-.45) if i+1<len(S) else BYE
+for i in range(len(S)):S[i]['bye']=(SC[i+1]['start']-.32) if i+1<len(S) else BYE
 subs=sorted((x[0],x[1],str(x[2])) for s in SC+([OUT] if OUT else []) for x in s['steps']);subs=[(a,subimg(b)) for a,b,_ in subs];subT=[a for a,_ in subs]
 ez=lambda u:u*u*u*(u*(u*6-15)+10)
 def camera(t):

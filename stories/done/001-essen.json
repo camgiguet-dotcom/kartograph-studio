@@ -1,0 +1,131 @@
+{
+ "title": "Das Essen jedes Bundeslandes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "scenes": [
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Fischbrötchen",
+     "fischbroetchen"
+    ],
+    [
+     "das Franzbrötchen",
+     "franzbroetchen"
+    ],
+    [
+     "das Labskaus",
+     "labskaus"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Currywurst",
+     "currywurst"
+    ],
+    [
+     "den Döner",
+     "doener"
+    ],
+    [
+     "den Berliner",
+     "berliner"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Stollen",
+     "stollen"
+    ],
+    [
+     "die Eierschecke",
+     "eierschecke"
+    ],
+    [
+     "die Quarkkeulchen",
+     "quarkkeulchen"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Grüne Soße",
+     "gruenesosse"
+    ],
+    [
+     "den Handkäse",
+     "handkaese"
+    ],
+    [
+     "die Frankfurter Würstchen",
+     "frankfurter"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Maultaschen",
+     "maultaschen"
+    ],
+    [
+     "die Käsespätzle",
+     "spaetzle"
+    ],
+    [
+     "die Schwarzwälder Kirschtorte",
+     "kirschtorte"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Weißwurst",
+     "weisswurst"
+    ],
+    [
+     "die Brezel",
+     "brezel"
+    ],
+    [
+     "die Schweinshaxe",
+     "haxe"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ],
+ "pause": 0,
+ "outro": [
+  "Dein Bundesland fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "lead": "",
+ "caption": "Das Essen jedes Bundeslandes 🇩🇪🥨 Fehlt deins? Schreib es in die Kommentare 👇 #deutschland #bundesländer #essen #heimat #geographie"
+}
