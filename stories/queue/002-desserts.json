@@ -1,0 +1,241 @@
+{
+ "title": "Die Desserts jedes Bundeslandes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "-4%",
+ "lead": "",
+ "outro": [
+  "Dein Lieblingsdessert fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die Desserts jedes Bundeslandes 🇩🇪🍰 Welches fehlt? Schreib es in die Kommentare 👇 #deutschland #bundesländer #dessert #kuchen #geographie",
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Rote Grütze",
+     "rotegruetze"
+    ],
+    [
+     "die Friesentorte",
+     "friesentorte"
+    ],
+    [
+     "die Marzipantorte",
+     "marzipantorte"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Franzbrötchen",
+     "franzbroetchen"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Sanddorntorte",
+     "sanddorntorte"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Spritzkuchen",
+     "spritzkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Berliner",
+     "berliner"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Baumkuchen",
+     "baumkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Stollen",
+     "stollen"
+    ],
+    [
+     "die Eierschecke",
+     "eierschecke"
+    ],
+    [
+     "die Leipziger Lerche",
+     "lerche"
+    ],
+    [
+     "die Quarkkeulchen",
+     "quarkkeulchen"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Mohnkuchen",
+     "mohnkuchen"
+    ],
+    [
+     "den Streuselkuchen",
+     "streusel"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Bethmännchen",
+     "bethmaennchen"
+    ],
+    [
+     "den Frankfurter Kranz",
+     "kranz"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Buchweizentorte",
+     "buchweizentorte"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Butterkuchen",
+     "butterkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Aachener Printen",
+     "printen"
+    ],
+    [
+     "den Spekulatius",
+     "spekulatius"
+    ],
+    [
+     "die Herrencreme",
+     "herrencreme"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Dampfnudeln",
+     "dampfnudeln"
+    ],
+    [
+     "den Bienenstich",
+     "bienenstich"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Schwarzwälder Kirschtorte",
+     "kirschtorte"
+    ],
+    [
+     "die Apfelküchle",
+     "apfelkuechle"
+    ],
+    [
+     "die Springerle",
+     "springerle"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Nürnberger Lebkuchen",
+     "lebkuchen"
+    ],
+    [
+     "den Kaiserschmarrn",
+     "kaiserschmarrn"
+    ],
+    [
+     "die Prinzregententorte",
+     "prinzregent"
+    ],
+    [
+     "den Zwetschgendatschi",
+     "datschi"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

@@ -11,8 +11,8 @@ parts=[];txt=[]
 lead=st.get('lead','')       # phrase d'échauffement prononcée puis retirée (le 1er mot sinon avalé)
 for s in st['scenes']:
     it=[x[0] for x in s['items']]
-    parts.append([(s['land'],'land'),(s['verb'],'verb')]+[y for k,x in enumerate(it) for y in (([('und','und')] if k==len(it)-1 else [])+[(x,k)])])
-    txt.append(f"{s.get('say',s['land'])} {s['verb']} "+', '.join(it[:-1])+' und '+it[-1]+'.')
+    parts.append([(s['land'],'land'),(s['verb'],'verb')]+[y for k,x in enumerate(it) for y in (([('und','und')] if k==len(it)-1 and k else [])+[(x,k)])])
+    txt.append(f"{s.get('say',s['land'])} {s['verb']} "+(', '.join(it[:-1])+' und ' if len(it)>1 else '')+it[-1]+'.')
 if st.get('outro'):parts.append([(x,'outro') for x in st['outro']]);txt.append(' '.join(st['outro']))
 p=f'out/tts/{name}_raw';W=asyncio.run(say((lead+' '+' '.join(txt)).strip(),p+'.mp3'))
 subprocess.run([FF,'-v','error','-y','-i',p+'.mp3','-ar',str(SR),'-ac','1',p+'.wav']);a,_=sf.read(p+'.wav')

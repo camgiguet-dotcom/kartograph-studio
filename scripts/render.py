@@ -34,7 +34,7 @@ def layer(n):
         open(c+'_ok','w').write(str(i))
     pyr=[np.load(f'{c}_{i}.npy',mmap_mode='r') for i in range(int(open(c+'_ok').read()))]
     return dict(pyr=pyr,k=k,ox=m['ox'],oy=m['oy'],z=m['z'])
-L=[layer(n) for n in('z7','z9','z10','z11_hamburg','z11_berlin')]
+L=[layer(n) for n in('z7','z9','z10','z11_hamburg','z11_berlin','z11_bremen')]
 def view(cam):           # cam = (x,y,échelle px écran par px monde) -> affine monde->écran
     x,y,s=cam;return s,W/2-x*s,FY-y*s
 def base(cam):
@@ -125,7 +125,7 @@ OFF=[(-215,-150),(120,120),(290,-190),(-30,330)]   # zigzag des plats (px écran
 PAN=[(-60,0),(20,0),(150,-20),(90,80)]
 keys=[(0,WIDE),(.1,WIDE)];S=[]
 for i,(s,d) in enumerate(zip(SC,st['scenes'])):
-    main=max(DE[d['land']],key=len) if d['land'] in('Hamburg','Berlin') else np.vstack(DE[d['land']])
+    main=max(DE[d['land']],key=len) if d['land'] in('Hamburg','Berlin','Bremen') else np.vstack(DE[d['land']])
     if d['land']=='Hamburg':main=main if True else main
     a,b=main.min(0),main.max(0);c=(a+b)/2;
     sc=max(W*1.1/(b[0]-a[0]),0);sc=min(sc,H*.62/(b[1]-a[1]));sc=max(sc,W*.8/(b[0]-a[0]))
