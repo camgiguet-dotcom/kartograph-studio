@@ -76,7 +76,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
           gh release download assets-v1 -p tiles.tar && tar xf tiles.tar && rm tiles.tar
           python scripts/render.py "$S" "$N" "out/$N.mp4" --concat
-          python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption',''))"
+          python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption') or d['title'])"
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration -of csv "out/$N.mp4"
           gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" --title "$N" --notes "Vidéo prête à poster."
       - name: Retirer de la file
