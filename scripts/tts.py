@@ -11,8 +11,8 @@ parts=[];txt=[]
 lead=st.get('lead','')       # phrase d'échauffement prononcée puis retirée (le 1er mot sinon avalé)
 for s in st['scenes']:
     it=[x[0] for x in s['items']]
-    parts.append([(s['land'],'land'),(s['verb'],'verb')]+[y for k,x in enumerate(it) for y in (([('und','und')] if k==len(it)-1 and k else [])+[(x,k)])])
-    txt.append(f"{s.get('say',s['land'])} {s['verb']} "+(', '.join(it[:-1])+' und ' if len(it)>1 else '')+it[-1]+'.')
+    parts.append([(s.get('text',s['land']),'land'),(s['verb'],'verb')]+[y for k,x in enumerate(it) for y in (([('und','und')] if k==len(it)-1 and k else [])+[(x,k)])])
+    txt.append(f"{s.get('say',s.get('text',s['land']))} {s['verb']} "+(', '.join(it[:-1])+' und ' if len(it)>1 else '')+it[-1]+'.')
 if st.get('outro'):parts.append([(x,'outro') for x in st['outro']]);txt.append(' '.join(st['outro']))
 p=f'out/tts/{name}_raw';W=asyncio.run(say((lead+' '+' '.join(txt)).strip(),p+'.mp3'))
 subprocess.run([FF,'-v','error','-y','-i',p+'.mp3','-ar',str(SR),'-ac','1',p+'.wav']);a,_=sf.read(p+'.wav')
@@ -30,6 +30,26 @@ if lead:   # coupe dans le silence, juste avant le 1er mot
     quiet=[i for i,v in enumerate(en) if v<.004];cut=j-int(.3*SR)+(quiet[-1] if quiet else int(np.argmin(en)))*h;print('coupe',cut/SR,'mot',sc[0][0][0],'niveau',min(en))
 else:cut=max(0,np.where(np.abs(a)>.003)[0][0]-int(.04*SR))
 e=np.where(np.abs(a)>.003)[0][-1]+int(.15*SR);a=a[cut:e];f=int(.01*SR);a[:f]*=np.linspace(0,1,f);a[-f:]*=np.linspace(1,0,f);a/=np.abs(a).max()/.85;o=cut/SR
+# rythme serré : on raccourcit UNIQUEMENT les vrais silences (jamais un mot), avec un fondu
+h=int(.005*SR);en=np.array([np.sqrt((a[j*h:(j+1)*h]**2).mean()) for j in range(len(a)//h)]);q_=en<.006
+land=[S[0][0]-o for S in sc];seg=[];i=0;rem=[]
+MAXI=st.get('pause_item',.10);MAXR=st.get('pause_region',.26)
+while i<len(q_):
+    if q_[i]:
+        j=i
+        while j<len(q_) and q_[j]:j+=1
+        a0,a1=i*h/SR,j*h/SR
+        lim=MAXR if any(abs(x-a1)<.16 for x in land) else MAXI
+        if a1-a0>lim+.03 and i>0 and j<len(q_):
+            mid=(a0+a1)/2;c=(a1-a0-lim)/2;rem.append((mid-c,mid+c))
+        i=j
+    else:i+=1
+X=int(.012*SR);b=[];pos=0
+for r0,r1 in rem:
+    i0,i1=int(r0*SR),int(r1*SR);x=a[pos:i0].copy();x[-X:]=x[-X:]*np.linspace(1,0,X)+a[i1-X:i1]*np.linspace(0,1,X);b.append(x);pos=i1
+a=np.concatenate(b+[a[pos:]])
+def sh(t):return t-sum(min(t,r1)-r0 for r0,r1 in rem if t>r0)
+sc=[[(sh(x-o)+o,w,k) for x,w,k in S] for S in sc];print('silences raccourcis',len(rem),'gain',round(sum(y-x for x,y in rem),2))
 out=[];starts=[max(0,S[0][0]-o) for S in sc]
 for i,S in enumerate(sc):
     out.append(dict(start=starts[i],end=(starts[i+1]-.4 if i+1<len(sc) else len(a)/SR),steps=[(max(0,x-o),w,k) for x,w,k in S],**({'outro':True} if i==len(sc)-1 and st.get('outro') else {})))

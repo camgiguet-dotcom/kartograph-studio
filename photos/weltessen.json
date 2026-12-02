@@ -1,0 +1,174 @@
+{
+ "w_hamburger": {
+  "wiki": "Hamburger",
+  "q": "Hamburger"
+ },
+ "w_applepie": {
+  "wiki": "Apple Pie",
+  "q": "apple pie"
+ },
+ "w_ribs": {
+  "wiki": "Spareribs",
+  "q": "barbecue ribs plate"
+ },
+ "w_tacos": {
+  "wiki": "Taco",
+  "q": "tacos plate"
+ },
+ "w_guacamole": {
+  "wiki": "Guacamole",
+  "q": "Guacamole"
+ },
+ "w_burrito": {
+  "wiki": "Burrito",
+  "q": "Burrito"
+ },
+ "w_pizza": {
+  "wiki": "Pizza",
+  "q": "pizza margherita"
+ },
+ "w_lasagne": {
+  "wiki": "Lasagne",
+  "q": "Lasagne"
+ },
+ "w_tiramisu": {
+  "wiki": "Tiramisu",
+  "q": "Tiramisu"
+ },
+ "w_croissant": {
+  "wiki": "Croissant",
+  "q": "Croissant"
+ },
+ "w_baguette": {
+  "wiki": "Baguette",
+  "q": "Baguette"
+ },
+ "w_crepe": {
+  "wiki": "Crêpe",
+  "q": "crepe nutella"
+ },
+ "w_paella": {
+  "wiki": "Paella",
+  "q": "Paella"
+ },
+ "w_churros": {
+  "wiki": "Churros",
+  "q": "Churros"
+ },
+ "w_gyros": {
+  "wiki": "Gyros",
+  "q": "gyros plate"
+ },
+ "w_moussaka": {
+  "wiki": "Moussaka",
+  "q": "Moussaka"
+ },
+ "w_baklava": {
+  "wiki": "Baklava",
+  "q": "Baklava"
+ },
+ "w_lahmacun": {
+  "wiki": "Lahmacun",
+  "q": "Lahmacun"
+ },
+ "w_schnitzel": {
+  "wiki": "Wiener Schnitzel",
+  "q": "Wiener Schnitzel"
+ },
+ "w_sachertorte": {
+  "wiki": "Sachertorte",
+  "q": "Sachertorte"
+ },
+ "w_fondue": {
+  "wiki": "Käsefondue",
+  "q": "cheese fondue"
+ },
+ "w_roesti": {
+  "wiki": "Rösti",
+  "q": "Rösti"
+ },
+ "w_pierogi": {
+  "wiki": "Pirogge",
+  "q": "pierogi"
+ },
+ "w_gulasch": {
+  "wiki": "Gulasch",
+  "q": "goulash bowl"
+ },
+ "w_koettbullar": {
+  "wiki": "Köttbullar",
+  "q": "Köttbullar"
+ },
+ "w_zimtschnecke": {
+  "wiki": "Zimtschnecke",
+  "q": "kanelbulle"
+ },
+ "w_fish": {
+  "wiki": "Fish and Chips",
+  "q": "Fish and Chips"
+ },
+ "w_sushi": {
+  "wiki": "Sushi",
+  "q": "Sushi"
+ },
+ "w_ramen": {
+  "wiki": "Ramen",
+  "q": "Ramen"
+ },
+ "w_pekingente": {
+  "wiki": "Pekingente",
+  "q": "peking duck"
+ },
+ "w_dimsum": {
+  "wiki": "Dim Sum",
+  "q": "dim sum basket"
+ },
+ "w_butterchicken": {
+  "wiki": "Butter Chicken",
+  "q": "Butter Chicken"
+ },
+ "w_naan": {
+  "wiki": "Naan",
+  "q": "Naan"
+ },
+ "w_padthai": {
+  "wiki": "Pad Thai",
+  "q": "Pad Thai"
+ },
+ "w_pho": {
+  "wiki": "Phở",
+  "q": "pho bo bowl"
+ },
+ "w_feijoada": {
+  "wiki": "Feijoada",
+  "q": "Feijoada"
+ },
+ "w_couscous": {
+  "wiki": "Couscous",
+  "q": "couscous plate"
+ },
+ "w_kimchi": {
+  "wiki": "Kimchi",
+  "q": "Kimchi"
+ },
+ "w_stroopwafel": {
+  "wiki": "Stroopwafel",
+  "q": "Stroopwafel"
+ },
+ "w_pommes": {
+  "wiki": "Pommes frites",
+  "q": "belgian fries"
+ },
+ "w_borschtsch": {
+  "wiki": "Borschtsch",
+  "q": "Borschtsch"
+ },
+ "w_poutine": {
+  "wiki": "Poutine",
+  "q": "Poutine"
+ },
+ "w_pastel": {
+  "wiki": "Pastel de Nata",
+  "q": "Pastel de Nata"
+ }
+}

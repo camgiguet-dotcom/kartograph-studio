@@ -1,0 +1,28 @@
+name: photos
+on:
+  push:
+    branches: [main]
+    paths: ['photos/*.json']
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: photos, cancel-in-progress: false}
+jobs:
+  photos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/cache@v4
+        with: {path: ~/.rembg, key: rembg-v1}
+      - run: |
+          pip install -q -r requirements.txt rembg onnxruntime requests
+          for f in photos/*.json; do case "$f" in *.meta.json|*.picks.json) continue;; esac
+            n="${f%.json}"; if [ ! -f "${n}_0.jpg" ]; then python scripts/photos.py search "$f" || echo "$f" >> photos_erreur.txt; fi
+            if [ -f "$n.picks.json" ] && { [ ! -f "${n}_final.jpg" ] || [ "$(cat "$n.done" 2>/dev/null)" != "$(sha1sum < "$n.picks.json")" ]; }; then python scripts/photos.py pick "$n.picks.json" && sha1sum < "$n.picks.json" > "$n.done"; fi
+          done
+          git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
+          git add photos assets/food; git diff --cached --quiet || git commit -q -m "Photos [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done; exit 1

@@ -11,7 +11,11 @@ def load(f):
 def rings(g):
     P=g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']];return [np.array([merc(x[0],max(-80,min(80,x[1]))) for x in r]) for p in P for r in p]
 DE={f['properties']['name']:rings(f['geometry']) for f in load('assets/geo/de.json')}
-world=[(f['properties'].get('ADMIN'),rings(f['geometry'])) for f in load('assets/geo/world.json') if f['properties'].get('ADMIN') in('Germany','Poland','Denmark','Netherlands','Belgium','Luxembourg','France','Switzerland','Austria','Czechia','Italy','Slovenia','Hungary','Slovakia','Sweden','Norway','United Kingdom')]
+WORLD=st.get('mode')=='world'
+world=[(f['properties'].get('ADMIN'),rings(f['geometry'])) for f in load('assets/geo/world.json') if WORLD or f['properties'].get('ADMIN') in('Germany','Poland','Denmark','Netherlands','Belgium','Luxembourg','France','Switzerland','Austria','Czechia','Italy','Slovenia','Hungary','Slovakia','Sweden','Norway','United Kingdom')]
+if WORLD:
+    DE={}
+    for n,rs in world:DE.setdefault(n,[]).extend(rs)
 LAND=[r for f in load('assets/geo/land.json') for r in rings(f['geometry'])]
 # ---- fonds de carte
 def layer(n):
@@ -34,7 +38,7 @@ def layer(n):
         open(c+'_ok','w').write(str(i))
     pyr=[np.load(f'{c}_{i}.npy',mmap_mode='r') for i in range(int(open(c+'_ok').read()))]
     return dict(pyr=pyr,k=k,ox=m['ox'],oy=m['oy'],z=m['z'])
-L=[layer(n) for n in('z7','z9','z10','z11_hamburg','z11_berlin','z11_bremen')]
+L=[layer(n) for n in((('z5',) if WORLD else ())+('z7','z9','z10','z11_hamburg','z11_berlin','z11_bremen'))]
 def view(cam):           # cam = (x,y,échelle px écran par px monde) -> affine monde->écran
     x,y,s=cam;return s,W/2-x*s,FY-y*s
 def base(cam):
@@ -120,16 +124,17 @@ def paste(fr,im,cx,cy,sc=1,a=1):
     fr[y0:y1,x0:x1]=np.clip(fr[y0:y1,x0:x1]*(1-al)+o[...,2::-1]*a,0,255).astype(np.uint8);return fr
 # ---- scénario caméra
 def bb(rs):a=np.vstack(rs);return a.min(0),a.max(0)
-DEb=bb(sum(DE.values(),[]));WIDE=((DEb[0][0]+DEb[1][0])/2,(DEb[0][1]+DEb[1][1])/2,W/((DEb[1][0]-DEb[0][0])*1.25))
+GEO=lambda d:d.get('geo',d['land'])
+DEb=bb(DE['Germany'] if WORLD else sum(DE.values(),[]));WIDE=((DEb[0][0]+DEb[1][0])/2,(DEb[0][1]+DEb[1][1])/2,W/((DEb[1][0]-DEb[0][0])*1.25))
 OFF=[(-215,-150),(120,120),(290,-190),(-30,330)]   # zigzag des plats (px écran au plan serré)
 PAN=[(-60,0),(20,0),(150,-20),(90,80)]
 keys=[(0,WIDE),(.1,WIDE)];S=[]
 for i,(s,d) in enumerate(zip(SC,st['scenes'])):
-    main=max(DE[d['land']],key=len) if d['land'] in('Hamburg','Berlin','Bremen') else np.vstack(DE[d['land']])
+    main=max(DE[GEO(d)],key=lambda r:np.prod(r.max(0)-r.min(0)) if WORLD else len(r)) if WORLD or d['land'] in('Hamburg','Berlin','Bremen') else np.vstack(DE[GEO(d)])
     if d['land']=='Hamburg':main=main if True else main
     a,b=main.min(0),main.max(0);c=(a+b)/2;
     sc=max(W*1.1/(b[0]-a[0]),0);sc=min(sc,H*.62/(b[1]-a[1]));sc=max(sc,W*.8/(b[0]-a[0]))
-    sc=min(sc,4.2*K)
+    sc=min(sc,(.9 if WORLD else 4.2)*K)
     out=sc/2.18 if sc<2.2*K else sc/3.2
     ts=s['start'];tv=s['steps'][1][0];cw=(c[0],c[1],out)
     its=[x for x in s['steps'] if isinstance(x[2],int)]
@@ -141,7 +146,7 @@ for i,(s,d) in enumerate(zip(SC,st['scenes'])):
     zt=max(tin,t1+.12)+(.42 if i else .3);keys.append((zt,P[0]))
     for k in range(1,len(its)):
         q=its[k][0]-.1;q=max(q,keys[-1][0]+.05);keys.append((q,P[k-1]));keys.append((q+.2,P[k]))
-    S.append(dict(c=c,sc=sc,fill=t1-.12,items=[(max(x[0],zt-.18) if k==0 else x[0]+.05,itemimg(d['items'][k][1]),(c[0]+OFF[k][0]*K/sc,c[1]+OFF[k][1]*K/sc)) for k,x in enumerate(its)],lab=labimg(d['land']),out=out,ti=zt,col=hexc(d['color']),rs=DE[d['land']],main=main))
+    S.append(dict(c=c,sc=sc,fill=t1-.12,items=[(max(x[0],zt-.18) if k==0 else x[0]+.05,itemimg(d['items'][k][1]),(c[0]+OFF[k][0]*K/sc,c[1]+OFF[k][1]*K/sc)) for k,x in enumerate(its)],lab=labimg(d['land']),out=out,ti=zt,col=hexc(d['color']),rs=DE[GEO(d)],main=main))
 BYE=OUT['start']-.45 if OUT else SC[-1]['end']+.25
 keys+=[(BYE,keys[-1][1]),(BYE+.75,WIDE)];END=OUT['end'] if OUT else BYE;DUR=END+(.75 if OUT else .95)
 for i in range(len(S)):S[i]['bye']=(SC[i+1]['start']-.45) if i+1<len(S) else BYE
@@ -156,16 +161,19 @@ def camera(t):
             # déplacement lié au zoom (1/échelle) pour garder la cible stable
             v=u if abs(math.log(A[2]/B[2]))<.02 else (1/s-1/A[2])/(1/B[2]-1/A[2])
             v=v*.6+u*.4
+            if WORLD:
+                ds=math.hypot(A[0]-B[0],A[1]-B[1]);need=W*.9/max(ds,1)
+                if need<min(A[2],B[2]):s=math.exp(math.log(s)+(math.log(need)-math.log(min(A[2],B[2])))*math.sin(math.pi*u)**2)
             return (A[0]+(B[0]-A[0])*v,A[1]+(B[1]-A[1])*v,s)
     return keys[-1][1]
 QM=labimg('?');REST=[]
 for n,rs in DE.items():
-    if n not in [x['land'] for x in st['scenes']]:
+    if not WORLD and n not in [x['land'] for x in st['scenes']]:
         r=max(rs,key=lambda r:np.prod(r.max(0)-r.min(0)));p=cv2.moments(r.astype(np.float32).reshape(-1,1,2));o={'Brandenburg':(45*K,75*K),'Niedersachsen':(20*K,45*K)}.get(n,(0,0));REST.append(((p['m10']/p['m00']+o[0]/WIDE[2],p['m01']/p['m00']+o[1]/WIDE[2]),.8 if n not in('Bremen','Saarland') else .45))
-DEall=sum(DE.values(),[]);GER=[r for n,rs in world if n=='Germany' for r in rs];OTH=[r for n,rs in world if n!='Germany' for r in rs]
+DEall=[] if WORLD else sum(DE.values(),[]);GER=[r for n,rs in world if n=='Germany' and not WORLD for r in rs];OTH=[r for n,rs in world if WORLD or n!='Germany' for r in rs]
 def frame(t):
     cam=camera(t);fr=base(cam);s,tx,ty=view(cam)
-    fr=lines(fr,OTH,cam,2,.35);fr=lines(fr,DEall,cam,2,.6)
+    fr=lines(fr,OTH,cam,2,.6 if WORLD else .35);fr=lines(fr,DEall,cam,2,.6)
     endfade=1-min(1,max(0,(t-END-.25)/.4))
     for i,x in enumerate(S):
         if t<x['fill']:continue

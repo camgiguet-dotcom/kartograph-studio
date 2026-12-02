@@ -1,0 +1,62 @@
+{
+ "x_waffel": {
+  "wiki": "Waffel",
+  "q": "Waffel Kirschen Sahne"
+ },
+ "x_kalterhund": {
+  "wiki": "Kalter Hund (Gebäck)",
+  "q": "Kalter Hund Keks"
+ },
+ "x_windbeutel": {
+  "wiki": "Windbeutel",
+  "q": "Windbeutel"
+ },
+ "x_germknoedel": {
+  "wiki": "Germknödel",
+  "q": "Germknödel"
+ },
+ "x_apfelstrudel": {
+  "wiki": "Apfelstrudel",
+  "q": "Apfelstrudel"
+ },
+ "x_kaesekuchen": {
+  "wiki": "Käsekuchen",
+  "q": "Käsekuchen Stück"
+ },
+ "x_welfenspeise": {
+  "wiki": "Welfenspeise",
+  "q": "Welfenspeise"
+ },
+ "x_pfannkuchen": {
+  "wiki": "Plinse",
+  "q": "Plinse"
+ },
+ "x_donauwelle": {
+  "wiki": "Donauwelle",
+  "q": "Donauwelle Kuchen"
+ },
+ "x_heisswecken": {
+  "wiki": "Heißwecken",
+  "q": "Semla"
+ },
+ "x_schneeball": {
+  "wiki": "Schneeball (Gebäck)",
+  "q": "Schneeballen Rothenburg"
+ },
+ "x_kluten": {
+  "wiki": "Gewürzspekulatius",
+  "q": "Zuckerkuchen"
+ },
+ "x_baumstriezel": {
+  "wiki": "Pfeffernuss",
+  "q": "Pfeffernüsse"
+ },
+ "x_ofenschlupfer": {
+  "wiki": "Scheiterhaufen (Gericht)",
+  "q": "Scheiterhaufen (Gericht)"
+ },
+ "x_mirabelle": {
+  "wiki": "Mirabellenkuchen",
+  "q": "mirabelle tart"
+ }
+}
