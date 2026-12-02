@@ -1,0 +1,17 @@
+.venv/
+out/
+research/
+reference/
+voices/
+public/
+src/
+CLAUDE.md
+README.md
+assets/tiles/
+assets/food_raw/
+scripts/*_v1.py
+scripts/food_search*.py
+scripts/contact.py
+scripts/hires.py
+__pycache__/
+.DS_Store

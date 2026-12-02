@@ -1,0 +1,81 @@
+name: fabriquer-videos
+on:
+  workflow_dispatch:
+    inputs:
+      story: {description: "Nom dans stories/ (vide = toute la file)", default: ""}
+  schedule:
+    - cron: '17 2 * * *'
+permissions: {contents: write}
+concurrency: {group: render, cancel-in-progress: false}
+jobs:
+  voix:
+    runs-on: ubuntu-24.04
+    outputs: {story: "${{ steps.q.outputs.story }}", name: "${{ steps.q.outputs.name }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: q
+        env: {IN: "${{ inputs.story }}"}
+        run: |
+          if [ -n "$IN" ]; then S="stories/$IN.json"; else S=$(ls stories/queue/*.json 2>/dev/null | head -1 || true); fi
+          echo "story=$S" >> "$GITHUB_OUTPUT"; echo "name=$(basename "$S" .json)" >> "$GITHUB_OUTPUT"
+      - if: steps.q.outputs.story != ''
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - if: steps.q.outputs.story != ''
+        env: {FF: ffmpeg, S: "${{ steps.q.outputs.story }}", N: "${{ steps.q.outputs.name }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+          gh release download assets-v1 -p tiles.tar && tar xf tiles.tar && rm tiles.tar
+          for i in 1 2 3 4 5; do python scripts/tts.py "$S" "$N" && break || sleep $((i*30)); done
+          test -s "out/tts/$N.json"
+          python scripts/render.py "$S" "$N" out/x.mp4 --events
+          python scripts/mix.py "$N"
+      - if: steps.q.outputs.story != ''
+        uses: actions/upload-artifact@v4
+        with: {name: tts, path: out/tts, retention-days: 3}
+  images:
+    needs: voix
+    if: needs.voix.outputs.story != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy: {matrix: {m: [0,1,2,3,4,5,6,7]}}
+    env: {FF: ffmpeg, K: '2', FPS: '60', NW: '32', S: "${{ needs.voix.outputs.story }}", N: "${{ needs.voix.outputs.name }}", GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/download-artifact@v4
+        with: {name: tts, path: out/tts}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+          gh release download assets-v1 -p tiles.tar && tar xf tiles.tar && rm tiles.tar
+          python scripts/render.py "$S" "$N" out/x.mp4 --events
+          pids=""; for j in 0 1 2 3; do python scripts/render.py "$S" "$N" out/x.mp4 --part $(( ${{ matrix.m }} * 4 + j )) & pids="$pids $!"; done
+          for p in $pids; do wait $p; done
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ matrix.m }}", path: out/parts/*.mp4, retention-days: 2}
+  assembler:
+    needs: [voix, images]
+    runs-on: ubuntu-24.04
+    env: {FF: ffmpeg, K: '2', FPS: '60', NW: '32', S: "${{ needs.voix.outputs.story }}", N: "${{ needs.voix.outputs.name }}", GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/download-artifact@v4
+        with: {name: tts, path: out/tts}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'part-*', path: out/parts, merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+          gh release download assets-v1 -p tiles.tar && tar xf tiles.tar && rm tiles.tar
+          python scripts/render.py "$S" "$N" "out/$N.mp4" --concat
+          python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption',''))"
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration -of csv "out/$N.mp4"
+          gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" --title "$N" --notes "Vidéo prête à poster."
+      - name: Retirer de la file
+        run: |
+          case "$S" in stories/queue/*) mkdir -p stories/done; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com; git mv "$S" stories/done/; git commit -m "Vidéo fabriquée"; git pull --rebase origin main; git push;; esac

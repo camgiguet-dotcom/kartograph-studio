@@ -1,0 +1,1 @@
+.venv/bin/ffmpeg -v error -y -i out/tts/$1.wav -stream_loop -1 -i ../astro-video-studio/public/music/lofi.mp3 -filter_complex "[1]loudnorm=I=-29[m];[0]loudnorm=I=-15,apad=pad_dur=2[v];[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=.95" -ar 44100 out/tts/$1_mix.wav
