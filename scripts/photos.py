@@ -37,7 +37,7 @@ def cands(v):
         T+=[x['title'] for x in (r.json()['query']['search'] if r else [])]
     T=list(dict.fromkeys(t.replace('_',' ') for t in T))[:8]
     if not T:return []
-    d={p['title']:ok(p) for p in info(T)};return [d[t] for t in T if d.get(t)][:5]
+    d={p['title']:ok(p) for p in info(T)};return [d[t] for t in T if d.get(t)][:3]
 def img(c):
     b=get(c['src']);return Image.open(io.BytesIO(b.content)).convert('RGB') if b else None
 _s={}
@@ -45,7 +45,7 @@ def cut(im,mod):
     from rembg import remove,new_session
     n={'A':'isnet-general-use','B':'u2net'}[mod]
     if n not in _s:_s[n]=new_session(n)
-    im=im.copy();im.thumbnail((1200,1200));o=remove(im,session=_s[n]);a=o.getchannel('A').point(lambda x:0 if x<40 else min(255,int((x-40)*1.25)));o.putalpha(a);b=a.getbbox()
+    im=im.copy();im.thumbnail((900,900));o=remove(im,session=_s[n]);a=o.getchannel('A').point(lambda x:0 if x<40 else min(255,int((x-40)*1.25)));o.putalpha(a);b=a.getbbox()
     return finish(o.crop(b)) if b else o
 def finish(o):
     r=ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(o.convert('RGB')).enhance(1.07)).enhance(1.06)).enhance(1.15);r.putalpha(o.getchannel('A'));r.thumbnail((900,900));return r
