@@ -1,0 +1,162 @@
+{
+ "w_hamburger": [
+  0,
+  "A"
+ ],
+ "w_applepie": [
+  0,
+  "A"
+ ],
+ "w_ribs": [
+  1,
+  "A"
+ ],
+ "w_tacos": [
+  2,
+  "A"
+ ],
+ "w_guacamole": [
+  2,
+  "A"
+ ],
+ "w_burrito": [
+  0,
+  "A"
+ ],
+ "w_pizza": [
+  0,
+  "A"
+ ],
+ "w_lasagne": [
+  1,
+  "A"
+ ],
+ "w_tiramisu": [
+  1,
+  "A"
+ ],
+ "w_croissant": [
+  1,
+  "A"
+ ],
+ "w_baguette": [
+  4,
+  "A"
+ ],
+ "w_crepe": [
+  0,
+  "A"
+ ],
+ "w_paella": [
+  1,
+  "A"
+ ],
+ "w_churros": [
+  0,
+  "A"
+ ],
+ "w_gyros": [
+  1,
+  "A"
+ ],
+ "w_moussaka": [
+  0,
+  "A"
+ ],
+ "w_baklava": [
+  0,
+  "A"
+ ],
+ "w_lahmacun": [
+  0,
+  "A"
+ ],
+ "w_schnitzel": [
+  1,
+  "A"
+ ],
+ "w_sachertorte": [
+  0,
+  "B"
+ ],
+ "w_roesti": [
+  3,
+  "A"
+ ],
+ "w_gulasch": [
+  0,
+  "A"
+ ],
+ "w_koettbullar": [
+  4,
+  "A"
+ ],
+ "w_zimtschnecke": [
+  4,
+  "A"
+ ],
+ "w_fish": [
+  0,
+  "A"
+ ],
+ "w_sushi": [
+  1,
+  "A"
+ ],
+ "w_ramen": [
+  1,
+  "A"
+ ],
+ "w_dimsum": [
+  3,
+  "A"
+ ],
+ "w_butterchicken": [
+  1,
+  "A"
+ ],
+ "w_naan": [
+  0,
+  "A"
+ ],
+ "w_padthai": [
+  4,
+  "A"
+ ],
+ "w_pho": [
+  0,
+  "A"
+ ],
+ "w_feijoada": [
+  1,
+  "A"
+ ],
+ "w_couscous": [
+  1,
+  "A"
+ ],
+ "w_kimchi": [
+  1,
+  "A"
+ ],
+ "w_stroopwafel": [
+  0,
+  "A"
+ ],
+ "w_pommes": [
+  0,
+  "A"
+ ],
+ "w_borschtsch": [
+  0,
+  "B"
+ ],
+ "w_poutine": [
+  1,
+  "A"
+ ],
+ "w_pastel": [
+  4,
+  "A"
+ ]
+}
