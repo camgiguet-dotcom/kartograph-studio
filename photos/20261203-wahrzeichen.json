@@ -1,0 +1,367 @@
+{
+ "m_holstentor": {
+  "wiki": "Holstentor",
+  "q": "Holstentor",
+  "card": "Holstentor"
+ },
+ "m_schlossgottorf": {
+  "wiki": "Schloss Gottorf",
+  "q": "Schloss Gottorf",
+  "card": "Schloss Gottorf"
+ },
+ "m_rendsburgerhochbruecke": {
+  "wiki": "Rendsburger Hochbrücke",
+  "q": "Rendsburger Hochbrücke",
+  "card": "Rendsburger Hochbrücke"
+ },
+ "m_nordostseekanal": {
+  "wiki": "Nord-Ostsee-Kanal",
+  "q": "Nord-Ostsee-Kanal",
+  "card": "Nord-Ostsee-Kanal"
+ },
+ "m_elbphilharmonie": {
+  "wiki": "Elbphilharmonie",
+  "q": "Elbphilharmonie",
+  "card": "Elbphilharmonie"
+ },
+ "m_michel": {
+  "wiki": "Hauptkirche St. Michaelis (Hamburg)",
+  "q": "Michel",
+  "card": "Michel"
+ },
+ "m_speicherstadt": {
+  "wiki": "Speicherstadt",
+  "q": "Speicherstadt",
+  "card": "Speicherstadt"
+ },
+ "m_rathaushamburg": {
+  "wiki": "Hamburger Rathaus",
+  "q": "Rathaus Hamburg",
+  "card": "Rathaus Hamburg"
+ },
+ "m_schwerinerschloss": {
+  "wiki": "Schweriner Schloss",
+  "q": "Schweriner Schloss",
+  "card": "Schweriner Schloss"
+ },
+ "m_koenigsstuhl": {
+  "wiki": "Königsstuhl (Rügen)",
+  "q": "Königsstuhl",
+  "card": "Königsstuhl"
+ },
+ "m_ozeaneum": {
+  "wiki": "Ozeaneum",
+  "q": "Ozeaneum",
+  "card": "Ozeaneum"
+ },
+ "m_kaparkona": {
+  "wiki": "Kap Arkona",
+  "q": "Kap Arkona",
+  "card": "Kap Arkona"
+ },
+ "m_sanssouci": {
+  "wiki": "Schloss Sanssouci",
+  "q": "Sanssouci",
+  "card": "Sanssouci"
+ },
+ "m_cecilienhof": {
+  "wiki": "Schloss Cecilienhof",
+  "q": "Cecilienhof",
+  "card": "Cecilienhof"
+ },
+ "m_klosterchorin": {
+  "wiki": "Kloster Chorin",
+  "q": "Kloster Chorin",
+  "card": "Kloster Chorin"
+ },
+ "m_schlossbranitz": {
+  "wiki": "Schloss Branitz",
+  "q": "Schloss Branitz",
+  "card": "Schloss Branitz"
+ },
+ "m_brandenburgertor": {
+  "wiki": "Brandenburger Tor",
+  "q": "Brandenburger Tor",
+  "card": "Brandenburger Tor"
+ },
+ "m_reichstag": {
+  "wiki": "Reichstagsgebäude",
+  "q": "Reichstag",
+  "card": "Reichstag"
+ },
+ "m_fernsehturm": {
+  "wiki": "Berliner Fernsehturm",
+  "q": "Fernsehturm",
+  "card": "Fernsehturm"
+ },
+ "m_berlinerdom": {
+  "wiki": "Berliner Dom",
+  "q": "Berliner Dom",
+  "card": "Berliner Dom"
+ },
+ "m_siegessaeule": {
+  "wiki": "Siegessäule (Berlin)",
+  "q": "Siegessäule",
+  "card": "Siegessäule"
+ },
+ "m_naumburgerdom": {
+  "wiki": "Naumburger Dom",
+  "q": "Naumburger Dom",
+  "card": "Naumburger Dom"
+ },
+ "m_bauhausdessau": {
+  "wiki": "Bauhausgebäude Dessau",
+  "q": "Bauhaus Dessau",
+  "card": "Bauhaus Dessau"
+ },
+ "m_magdeburgerdom": {
+  "wiki": "Magdeburger Dom",
+  "q": "Magdeburger Dom",
+  "card": "Magdeburger Dom"
+ },
+ "m_burgfalkenstein": {
+  "wiki": "Burg Falkenstein (Harz)",
+  "q": "Burg Falkenstein",
+  "card": "Burg Falkenstein"
+ },
+ "m_frauenkirche": {
+  "wiki": "Frauenkirche (Dresden)",
+  "q": "Frauenkirche",
+  "card": "Frauenkirche"
+ },
+ "m_zwinger": {
+  "wiki": "Dresdner Zwinger",
+  "q": "Zwinger",
+  "card": "Zwinger"
+ },
+ "m_voelkerschlachtdenkmal": {
+  "wiki": "Völkerschlachtdenkmal",
+  "q": "Völkerschlachtdenkmal",
+  "card": "Völkerschlachtdenkmal"
+ },
+ "m_schlossmoritzburg": {
+  "wiki": "Schloss Moritzburg (Sachsen)",
+  "q": "Schloss Moritzburg",
+  "card": "Schloss Moritzburg"
+ },
+ "m_wartburg": {
+  "wiki": "Wartburg",
+  "q": "Wartburg",
+  "card": "Wartburg"
+ },
+ "m_kraemerbruecke": {
+  "wiki": "Krämerbrücke",
+  "q": "Krämerbrücke",
+  "card": "Krämerbrücke"
+ },
+ "m_schlossfriedenstein": {
+  "wiki": "Schloss Friedenstein",
+  "q": "Schloss Friedenstein",
+  "card": "Schloss Friedenstein"
+ },
+ "m_erfurterdom": {
+  "wiki": "Erfurter Dom",
+  "q": "Erfurter Dom",
+  "card": "Erfurter Dom"
+ },
+ "m_roemer": {
+  "wiki": "Römer (Frankfurt am Main)",
+  "q": "Römer",
+  "card": "Römer"
+ },
+ "m_herkules": {
+  "wiki": "Herkules (Kassel)",
+  "q": "Herkules",
+  "card": "Herkules"
+ },
+ "m_frankfurterdom": {
+  "wiki": "Frankfurter Dom",
+  "q": "Frankfurter Dom",
+  "card": "Frankfurter Dom"
+ },
+ "m_messeturm": {
+  "wiki": "Messeturm (Frankfurt am Main)",
+  "q": "Messeturm",
+  "card": "Messeturm"
+ },
+ "m_schlossbiebrich": {
+  "wiki": "Schloss Biebrich",
+  "q": "Schloss Biebrich",
+  "card": "Schloss Biebrich"
+ },
+ "m_herrenhaeusergaerten": {
+  "wiki": "Herrenhäuser Gärten",
+  "q": "Herrenhäuser Gärten",
+  "card": "Herrenhäuser Gärten"
+ },
+ "m_kaiserpfalzgoslar": {
+  "wiki": "Kaiserpfalz Goslar",
+  "q": "Kaiserpfalz Goslar",
+  "card": "Kaiserpfalz Goslar"
+ },
+ "m_schlosscelle": {
+  "wiki": "Schloss Celle",
+  "q": "Schloss Celle",
+  "card": "Schloss Celle"
+ },
+ "m_rattenfaengerhaus": {
+  "wiki": "Rattenfängerhaus (Hameln)",
+  "q": "Rattenfängerhaus",
+  "card": "Rattenfängerhaus"
+ },
+ "m_schlossmarienburg": {
+  "wiki": "Schloss Marienburg (Pattensen)",
+  "q": "Schloss Marienburg",
+  "card": "Schloss Marienburg"
+ },
+ "m_bremerrathaus": {
+  "wiki": "Bremer Rathaus",
+  "q": "Bremer Rathaus",
+  "card": "Bremer Rathaus"
+ },
+ "m_roland": {
+  "wiki": "Bremer Roland",
+  "q": "Roland",
+  "card": "Roland"
+ },
+ "m_stadtmusikanten": {
+  "wiki": "Bremer Stadtmusikanten",
+  "q": "Stadtmusikanten",
+  "card": "Stadtmusikanten"
+ },
+ "m_schnoor": {
+  "wiki": "Schnoor (Bremen)",
+  "q": "Schnoor",
+  "card": "Schnoor"
+ },
+ "m_bremerdom": {
+  "wiki": "St. Petri Dom (Bremen)",
+  "q": "Bremer Dom",
+  "card": "Bremer Dom"
+ },
+ "m_koelnerdom": {
+  "wiki": "Kölner Dom",
+  "q": "Kölner Dom",
+  "card": "Kölner Dom"
+ },
+ "m_zechezollverein": {
+  "wiki": "Zeche Zollverein",
+  "q": "Zeche Zollverein",
+  "card": "Zeche Zollverein"
+ },
+ "m_aachenerdom": {
+  "wiki": "Aachener Dom",
+  "q": "Aachener Dom",
+  "card": "Aachener Dom"
+ },
+ "m_externsteine": {
+  "wiki": "Externsteine",
+  "q": "Externsteine",
+  "card": "Externsteine"
+ },
+ "m_schlossaugustusburg": {
+  "wiki": "Schloss Augustusburg (Brühl)",
+  "q": "Schloss Augustusburg",
+  "card": "Schloss Augustusburg"
+ },
+ "m_portanigra": {
+  "wiki": "Porta Nigra",
+  "q": "Porta Nigra",
+  "card": "Porta Nigra"
+ },
+ "m_burgeltz": {
+  "wiki": "Burg Eltz",
+  "q": "Burg Eltz",
+  "card": "Burg Eltz"
+ },
+ "m_speyererdom": {
+  "wiki": "Speyerer Dom",
+  "q": "Speyerer Dom",
+  "card": "Speyerer Dom"
+ },
+ "m_loreley": {
+  "wiki": "Loreley",
+  "q": "Loreley",
+  "card": "Loreley"
+ },
+ "m_deutscheseck": {
+  "wiki": "Deutsches Eck",
+  "q": "Deutsches Eck",
+  "card": "Deutsches Eck"
+ },
+ "m_mainzerdom": {
+  "wiki": "Mainzer Dom",
+  "q": "Mainzer Dom",
+  "card": "Mainzer Dom"
+ },
+ "m_saarschleife": {
+  "wiki": "Saarschleife",
+  "q": "Saarschleife",
+  "card": "Saarschleife"
+ },
+ "m_voelklingerhuette": {
+  "wiki": "Völklinger Hütte",
+  "q": "Völklinger Hütte",
+  "card": "Völklinger Hütte"
+ },
+ "m_saarbrueckerschloss": {
+  "wiki": "Saarbrücker Schloss",
+  "q": "Saarbrücker Schloss",
+  "card": "Saarbrücker Schloss"
+ },
+ "m_heidelbergerschloss": {
+  "wiki": "Heidelberger Schloss",
+  "q": "Heidelberger Schloss",
+  "card": "Heidelberger Schloss"
+ },
+ "m_ulmermuenster": {
+  "wiki": "Ulmer Münster",
+  "q": "Ulmer Münster",
+  "card": "Ulmer Münster"
+ },
+ "m_burghohenzollern": {
+  "wiki": "Burg Hohenzollern",
+  "q": "Burg Hohenzollern",
+  "card": "Burg Hohenzollern"
+ },
+ "m_freiburgermuenster": {
+  "wiki": "Freiburger Münster",
+  "q": "Freiburger Münster",
+  "card": "Freiburger Münster"
+ },
+ "m_klostermaulbronn": {
+  "wiki": "Kloster Maulbronn",
+  "q": "Kloster Maulbronn",
+  "card": "Kloster Maulbronn"
+ },
+ "m_neuschwanstein": {
+  "wiki": "Schloss Neuschwanstein",
+  "q": "Neuschwanstein",
+  "card": "Neuschwanstein"
+ },
+ "m_wuerzburgerresidenz": {
+  "wiki": "Würzburger Residenz",
+  "q": "Würzburger Residenz",
+  "card": "Würzburger Residenz"
+ },
+ "m_nymphenburg": {
+  "wiki": "Schloss Nymphenburg",
+  "q": "Nymphenburg",
+  "card": "Nymphenburg"
+ },
+ "m_walhalla": {
+  "wiki": "Walhalla (Donaustauf)",
+  "q": "Walhalla",
+  "card": "Walhalla"
+ },
+ "m_frauenkirchemuenchen": {
+  "wiki": "Frauenkirche (München)",
+  "q": "Frauenkirche München",
+  "card": "Frauenkirche München"
+ },
+ "m_bambergerdom": {
+  "wiki": "Bamberger Dom",
+  "q": "Bamberger Dom",
+  "card": "Bamberger Dom"
+ }
+}
