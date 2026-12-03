@@ -1,0 +1,341 @@
+{
+ "title": "Das Essen jedes Landes",
+ "mode": "world",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Land fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Das Essen jedes Landes 🌍🍕 Welches Land fehlt? Schreib es in die Kommentare 👇 #weltessen #essen #länder #geographie #lecker",
+ "scenes": [
+  {
+   "land": "Deutschland",
+   "geo": "Germany",
+   "items": [
+    [
+     "die Currywurst",
+     "currywurst"
+    ],
+    [
+     "die Brezel",
+     "brezel"
+    ],
+    [
+     "das Eisbein",
+     "w_eisbein"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "USA",
+   "geo": "United States of America",
+   "items": [
+    [
+     "den Hamburger",
+     "w_hamburger"
+    ],
+    [
+     "den Apple Pie",
+     "w_applepie"
+    ],
+    [
+     "den Mac and Cheese",
+     "w_macncheese"
+    ]
+   ],
+   "verb": "haben",
+   "text": "Die USA",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Mexiko",
+   "geo": "Mexico",
+   "items": [
+    [
+     "die Tacos",
+     "w_tacos"
+    ],
+    [
+     "die Guacamole",
+     "w_guacamole"
+    ],
+    [
+     "den Burrito",
+     "w_burrito"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Brasilien",
+   "geo": "Brazil",
+   "items": [
+    [
+     "die Feijoada",
+     "w_feijoadab"
+    ],
+    [
+     "den Brigadeiro",
+     "w_brigadeiro"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Spanien",
+   "geo": "Spain",
+   "items": [
+    [
+     "die Paella",
+     "w_paella"
+    ],
+    [
+     "die Churros",
+     "w_churros"
+    ],
+    [
+     "den Gazpacho",
+     "w_gazpacho"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Frankreich",
+   "geo": "France",
+   "items": [
+    [
+     "das Croissant",
+     "w_croissant"
+    ],
+    [
+     "das Baguette",
+     "w_baguette"
+    ],
+    [
+     "die Ratatouille",
+     "w_ratatouille"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Großbritannien",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "die Fish and Chips",
+     "w_fish"
+    ],
+    [
+     "den Yorkshire Pudding",
+     "w_yorkshire"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Schweden",
+   "geo": "Sweden",
+   "items": [
+    [
+     "die Köttbullar",
+     "w_koettbullar"
+    ],
+    [
+     "die Zimtschnecke",
+     "w_zimtschnecke"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Österreich",
+   "geo": "Austria",
+   "items": [
+    [
+     "das Wiener Schnitzel",
+     "w_schnitzel"
+    ],
+    [
+     "die Sachertorte",
+     "w_sachertorte"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Schweiz",
+   "geo": "Switzerland",
+   "items": [
+    [
+     "die Rösti",
+     "w_roesti"
+    ],
+    [
+     "das Käsefondue",
+     "w_kaesefondue3"
+    ],
+    [
+     "das Zürcher Geschnetzelte",
+     "w_geschnetzeltes"
+    ]
+   ],
+   "verb": "hat",
+   "text": "Die Schweiz",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Italien",
+   "geo": "Italy",
+   "items": [
+    [
+     "die Pizza",
+     "w_pizza"
+    ],
+    [
+     "die Lasagne",
+     "w_lasagne"
+    ],
+    [
+     "das Tiramisu",
+     "w_tiramisu"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Griechenland",
+   "geo": "Greece",
+   "items": [
+    [
+     "das Gyros",
+     "w_gyros"
+    ],
+    [
+     "die Moussaka",
+     "w_moussaka"
+    ],
+    [
+     "das Souvlaki",
+     "w_souvlaki"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Türkei",
+   "geo": "Turkey",
+   "items": [
+    [
+     "das Baklava",
+     "w_baklava"
+    ],
+    [
+     "das Lahmacun",
+     "w_lahmacun"
+    ],
+    [
+     "den Döner",
+     "w_doener"
+    ]
+   ],
+   "verb": "hat",
+   "text": "Die Türkei",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Indien",
+   "geo": "India",
+   "items": [
+    [
+     "das Naan",
+     "w_naan"
+    ],
+    [
+     "die Samosa",
+     "w_samosa"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "China",
+   "geo": "China",
+   "items": [
+    [
+     "das Dim Sum",
+     "w_dimsum"
+    ],
+    [
+     "die Jiaozi",
+     "w_gyoza"
+    ],
+    [
+     "das Mapo Tofu",
+     "w_mapotofu"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Südkorea",
+   "geo": "South Korea",
+   "items": [
+    [
+     "das Kimchi",
+     "w_kimchi"
+    ],
+    [
+     "das Bibimbap",
+     "w_bibimbap"
+    ],
+    [
+     "das Bulgogi",
+     "w_bulgogi"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Japan",
+   "geo": "Japan",
+   "items": [
+    [
+     "das Sushi",
+     "w_sushi"
+    ],
+    [
+     "die Ramen",
+     "w_ramen"
+    ],
+    [
+     "das Tempura",
+     "w_tempura"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  }
+ ]
+}

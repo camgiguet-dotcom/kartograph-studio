@@ -1,0 +1,3 @@
+20261203-1-personen.json
+20261203-2-wahrzeichen.json
+20261203-3-weltessen.json

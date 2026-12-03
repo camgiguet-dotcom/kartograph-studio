@@ -1,0 +1,304 @@
+{
+ "title": "Die berühmtesten Persönlichkeiten jedes Bundeslandes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Deine Lieblingsperson fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Persönlichkeiten jedes Bundeslandes 🇩🇪🌟 Wer fehlt? Schreib es in die Kommentare 👇 #deutschland #bundesländer #persönlichkeiten #berühmt #geographie",
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "items": [
+    [
+     "Thomas Mann",
+     "p_thomasmann"
+    ],
+    [
+     "Max Planck",
+     "p_maxplanck"
+    ],
+    [
+     "Willy Brandt",
+     "p_willybrandt"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Hamburg",
+   "items": [
+    [
+     "Helmut Schmidt",
+     "p_helmutschmidt"
+    ],
+    [
+     "Angela Merkel",
+     "p_angelamerkel"
+    ],
+    [
+     "Johannes Brahms",
+     "p_johannesbrahms"
+    ],
+    [
+     "Karl Lagerfeld",
+     "p_karllagerfeld"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "items": [
+    [
+     "Caspar David Friedrich",
+     "p_caspardavidfriedrich"
+    ],
+    [
+     "Heinrich Schliemann",
+     "p_heinrichschliemann"
+    ],
+    [
+     "Toni Kroos",
+     "p_tonikroos"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Brandenburg",
+   "items": [
+    [
+     "Theodor Fontane",
+     "p_theodorfontane"
+    ],
+    [
+     "Loriot",
+     "p_loriot"
+    ],
+    [
+     "Max Schmeling",
+     "p_maxschmeling"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Berlin",
+   "items": [
+    [
+     "Marlene Dietrich",
+     "p_marlenedietrich"
+    ],
+    [
+     "Alexander von Humboldt",
+     "p_alexandervonhumboldt"
+    ],
+    [
+     "Nina Hagen",
+     "p_ninahagen"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "items": [
+    [
+     "Georg Friedrich Händel",
+     "p_georgfriedrichhandel"
+    ],
+    [
+     "Martin Luther",
+     "p_martinluther"
+    ],
+    [
+     "Otto von Bismarck",
+     "p_ottovonbismarck"
+    ],
+    [
+     "Georg Philipp Telemann",
+     "p_georgphilipptelemann"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Sachsen",
+   "items": [
+    [
+     "Richard Wagner",
+     "p_richardwagner"
+    ],
+    [
+     "Erich Kästner",
+     "p_erichkaestner"
+    ],
+    [
+     "Karl May",
+     "p_karlmay"
+    ],
+    [
+     "Michael Ballack",
+     "p_michaelballack"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Thüringen",
+   "items": [
+    [
+     "Johann Sebastian Bach",
+     "p_johannsebastianbach"
+    ],
+    [
+     "Clueso",
+     "p_clueso"
+    ],
+    [
+     "Ulf Merbold",
+     "p_ulfmerbold"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Hessen",
+   "items": [
+    [
+     "Johann Wolfgang von Goethe",
+     "p_johannwolfgangvongoethe"
+    ],
+    [
+     "Otto Hahn",
+     "p_ottohahn"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Niedersachsen",
+   "items": [
+    [
+     "Carl Friedrich Gauß",
+     "p_carlfriedrichgauss"
+    ],
+    [
+     "Lena Meyer-Landrut",
+     "p_lenameyerlandrut"
+    ],
+    [
+     "Otto Waalkes",
+     "p_ottowaalkes"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "items": [
+    [
+     "Ludwig van Beethoven",
+     "p_ludwigvanbeethoven"
+    ],
+    [
+     "Wilhelm Conrad Röntgen",
+     "p_wilhelmroentgen"
+    ],
+    [
+     "Heidi Klum",
+     "p_heidiklum"
+    ],
+    [
+     "Michael Schumacher",
+     "p_michaelschumacher"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "items": [
+    [
+     "Karl Marx",
+     "p_karlmarx"
+    ],
+    [
+     "Johannes Gutenberg",
+     "p_johannesgutenberg"
+    ],
+    [
+     "Helmut Kohl",
+     "p_helmutkohl"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Baden-Württemberg",
+   "items": [
+    [
+     "Albert Einstein",
+     "p_alberteinstein"
+    ],
+    [
+     "Friedrich Schiller",
+     "p_friedrichschiller"
+    ],
+    [
+     "Jürgen Klopp",
+     "p_jurgenklopp"
+    ],
+    [
+     "Hermann Hesse",
+     "p_hermannhesse"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Bayern",
+   "say": "Bayern,",
+   "items": [
+    [
+     "Thomas Müller",
+     "p_thomasmuller"
+    ],
+    [
+     "Dirk Nowitzki",
+     "p_dirknowitzki"
+    ],
+    [
+     "Albrecht Dürer",
+     "p_albrechtduerer"
+    ],
+    [
+     "Levi Strauss",
+     "p_levistrauss"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  }
+ ]
+}

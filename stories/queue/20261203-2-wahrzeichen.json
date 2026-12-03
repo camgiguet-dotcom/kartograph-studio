@@ -1,0 +1,326 @@
+{
+ "title": "Die Wahrzeichen jedes Bundeslandes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Wahrzeichen fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die Wahrzeichen jedes Bundeslandes 🇩🇪🏰 Welches fehlt? Schreib es in die Kommentare 👇 #deutschland #bundesländer #wahrzeichen #sehenswürdigkeiten #geographie",
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "items": [
+    [
+     "das Holstentor",
+     "m_holstentor"
+    ],
+    [
+     "das Schloss Gottorf",
+     "m_schlossgottorf"
+    ],
+    [
+     "die Rendsburger Hochbrücke",
+     "m_rendsburgerhochbruecke"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Hamburg",
+   "items": [
+    [
+     "die Elbphilharmonie",
+     "m_elbphilharmonie"
+    ],
+    [
+     "den Michel",
+     "m_michel"
+    ],
+    [
+     "die Speicherstadt",
+     "m_speicherstadt"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Bremen",
+   "items": [
+    [
+     "das Bremer Rathaus",
+     "m_bremerrathaus"
+    ],
+    [
+     "die Bremer Stadtmusikanten",
+     "m_stadtmusikanten"
+    ],
+    [
+     "den Schnoor",
+     "m_schnoor"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Niedersachsen",
+   "items": [
+    [
+     "die Herrenhäuser Gärten",
+     "m_herrenhaeusergaerten"
+    ],
+    [
+     "die Kaiserpfalz Goslar",
+     "m_kaiserpfalzgoslar"
+    ],
+    [
+     "das Schloss Celle",
+     "m_schlosscelle"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "items": [
+    [
+     "das Schweriner Schloss",
+     "m_schwerinerschloss"
+    ],
+    [
+     "den Königsstuhl",
+     "m_koenigsstuhl"
+    ],
+    [
+     "das Kap Arkona",
+     "m_kaparkona"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Brandenburg",
+   "items": [
+    [
+     "das Schloss Sanssouci",
+     "m_sanssouci"
+    ],
+    [
+     "das Schloss Cecilienhof",
+     "m_cecilienhof"
+    ],
+    [
+     "das Kloster Chorin",
+     "m_klosterchorin"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Berlin",
+   "items": [
+    [
+     "das Brandenburger Tor",
+     "m_brandenburgertor"
+    ],
+    [
+     "den Reichstag",
+     "m_reichstag"
+    ],
+    [
+     "den Fernsehturm",
+     "m_fernsehturm"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "items": [
+    [
+     "den Naumburger Dom",
+     "m_naumburgerdom"
+    ],
+    [
+     "das Bauhaus Dessau",
+     "m_bauhausdessau"
+    ],
+    [
+     "den Magdeburger Dom",
+     "m_magdeburgerdom"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Sachsen",
+   "items": [
+    [
+     "die Frauenkirche",
+     "m_frauenkirche"
+    ],
+    [
+     "den Zwinger",
+     "m_zwinger"
+    ],
+    [
+     "das Völkerschlachtdenkmal",
+     "m_voelkerschlachtdenkmal"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Thüringen",
+   "items": [
+    [
+     "die Wartburg",
+     "m_wartburg"
+    ],
+    [
+     "die Krämerbrücke",
+     "m_kraemerbruecke"
+    ],
+    [
+     "das Schloss Friedenstein",
+     "m_schlossfriedenstein"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Hessen",
+   "items": [
+    [
+     "den Römer",
+     "m_roemer"
+    ],
+    [
+     "den Herkules",
+     "m_herkules"
+    ],
+    [
+     "den Frankfurter Dom",
+     "m_frankfurterdom"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "items": [
+    [
+     "den Kölner Dom",
+     "m_koelnerdom"
+    ],
+    [
+     "die Zeche Zollverein",
+     "m_zechezollverein"
+    ],
+    [
+     "den Aachener Dom",
+     "m_aachenerdom"
+    ],
+    [
+     "die Externsteine",
+     "m_externsteine"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "items": [
+    [
+     "die Porta Nigra",
+     "m_portanigra"
+    ],
+    [
+     "die Burg Eltz",
+     "m_burgeltz"
+    ],
+    [
+     "die Loreley",
+     "m_loreley"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Saarland",
+   "items": [
+    [
+     "die Saarschleife",
+     "m_saarschleife"
+    ],
+    [
+     "die Völklinger Hütte",
+     "m_voelklingerhuette"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Baden-Württemberg",
+   "items": [
+    [
+     "das Heidelberger Schloss",
+     "m_heidelbergerschloss"
+    ],
+    [
+     "das Ulmer Münster",
+     "m_ulmermuenster"
+    ],
+    [
+     "die Burg Hohenzollern",
+     "m_burghohenzollern"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Bayern",
+   "say": "Bayern,",
+   "items": [
+    [
+     "das Schloss Neuschwanstein",
+     "m_neuschwanstein"
+    ],
+    [
+     "die Würzburger Residenz",
+     "m_wuerzburgerresidenz"
+    ],
+    [
+     "das Schloss Nymphenburg",
+     "m_nymphenburg"
+    ],
+    [
+     "den Bamberger Dom",
+     "m_bambergerdom"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  }
+ ]
+}
