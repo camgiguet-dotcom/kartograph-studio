@@ -3,13 +3,14 @@ on:
   workflow_dispatch:
     inputs:
       tags: {description: "Tags de Releases séparés par des espaces (vide = vérifier l'accès seulement)", required: false, default: ""}
+      at: {description: "now = tout de suite, HH:MM = programmée à cette heure de Berlin, vide = créneau auto", required: false, default: ""}
 permissions: {contents: read}
 jobs:
   youtube:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - env: {GH_TOKEN: "${{ github.token }}", YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", TAGS: "${{ inputs.tags }}"}
+      - env: {GH_TOKEN: "${{ github.token }}", YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", TAGS: "${{ inputs.tags }}", YT_AT: "${{ inputs.at }}"}
         run: |
           if [ -z "$TAGS" ]; then python scripts/youtube_upload.py --check; exit 0; fi
           mkdir -p dl

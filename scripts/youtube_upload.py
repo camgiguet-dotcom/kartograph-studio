@@ -35,6 +35,11 @@ if m and int(m.group(2)) in SLOTS:
     h,mi=SLOTS[int(m.group(2))];d=dt.datetime.strptime(m.group(1),'%Y%m%d')
     when=dt.datetime(d.year,d.month,d.day,h,mi,tzinfo=berlin)
     if when<dt.datetime.now(berlin)+dt.timedelta(minutes=20):when=None
+AT=os.environ.get('YT_AT','')
+if AT=='now':when=None
+elif AT:
+    h,mi=map(int,AT.split(':'));when=dt.datetime.now(berlin).replace(hour=h,minute=mi,second=0,microsecond=0)
+    if when<dt.datetime.now(berlin)+dt.timedelta(minutes=20):when+=dt.timedelta(days=1)
 if when:status.update(privacyStatus='private',publishAt=when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
 else:status['privacyStatus']='public'
 meta=json.dumps({'snippet':{'title':title,'description':desc,'tags':tags[:20],'categoryId':'27','defaultLanguage':'de','defaultAudioLanguage':'de'},'status':status}).encode()
