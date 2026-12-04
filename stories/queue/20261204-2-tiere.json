@@ -1,0 +1,319 @@
+{
+ "title": "Die Tiere jedes Landes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Tier fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die Tiere jedes Landes 🌍🐾 Welches Tier fehlt? Schreib es in die Kommentare 👇 #tiere #tierwelt #länder #geographie #natur",
+ "scenes": [
+  {
+   "land": "Deutschland",
+   "items": [
+    [
+     "den Wolf",
+     "t_wolf"
+    ],
+    [
+     "den Luchs",
+     "t_luchs"
+    ],
+    [
+     "die Wildkatze",
+     "t_wildkatze"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Germany"
+  },
+  {
+   "land": "USA",
+   "items": [
+    [
+     "den Weißkopfseeadler",
+     "t_weisskopfseeadler"
+    ],
+    [
+     "den Bison",
+     "t_bison"
+    ]
+   ],
+   "verb": "haben",
+   "color": "#95dd76",
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "items": [
+    [
+     "den Biber",
+     "t_biber"
+    ],
+    [
+     "den Eisbären",
+     "t_eisbaer"
+    ],
+    [
+     "den Elch",
+     "t_elch"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Canada"
+  },
+  {
+   "land": "Mexiko",
+   "items": [
+    [
+     "den Axolotl",
+     "t_axolotl"
+    ],
+    [
+     "den Monarchfalter",
+     "t_monarchfalter"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Mexico"
+  },
+  {
+   "land": "Brasilien",
+   "items": [
+    [
+     "den Jaguar",
+     "t_jaguar"
+    ],
+    [
+     "den Tukan",
+     "t_tukan"
+    ],
+    [
+     "den Ameisenbären",
+     "t_ameisenbaer"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Brazil"
+  },
+  {
+   "land": "Peru",
+   "items": [
+    [
+     "das Alpaka",
+     "t_alpaka"
+    ],
+    [
+     "das Vikunja",
+     "t_vikunja"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Peru"
+  },
+  {
+   "land": "Südafrika",
+   "items": [
+    [
+     "den Springbock",
+     "t_springbock"
+    ],
+    [
+     "den Brillenpinguin",
+     "t_brillenpinguin"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "South Africa"
+  },
+  {
+   "land": "Tansania",
+   "items": [
+    [
+     "den Löwen",
+     "t_loewe"
+    ],
+    [
+     "das Gnu",
+     "t_gnu"
+    ],
+    [
+     "die Giraffe",
+     "t_giraffe"
+    ],
+    [
+     "den Geparden",
+     "t_gepard"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "United Republic of Tanzania"
+  },
+  {
+   "land": "Madagaskar",
+   "items": [
+    [
+     "den Katta",
+     "t_katta"
+    ],
+    [
+     "die Fossa",
+     "t_fossa"
+    ],
+    [
+     "das Pantherchamäleon",
+     "t_pantherchamaeleon"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Madagascar"
+  },
+  {
+   "land": "Indien",
+   "items": [
+    [
+     "den Bengaltiger",
+     "t_bengaltiger"
+    ],
+    [
+     "den Pfau",
+     "t_pfau"
+    ],
+    [
+     "das Panzernashorn",
+     "t_panzernashorn"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "India"
+  },
+  {
+   "land": "China",
+   "items": [
+    [
+     "den Panda",
+     "t_panda"
+    ],
+    [
+     "den Stumpfnasenaffen",
+     "t_stumpfnasenaffe"
+    ],
+    [
+     "den Schneeleoparden",
+     "t_schneeleopard"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "China"
+  },
+  {
+   "land": "Japan",
+   "items": [
+    [
+     "den Schneeaffen",
+     "t_schneeaffe"
+    ],
+    [
+     "den Shiba Inu",
+     "t_shibainu"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Japan"
+  },
+  {
+   "land": "Australien",
+   "items": [
+    [
+     "das Känguru",
+     "t_kaenguru"
+    ],
+    [
+     "den Koala",
+     "t_koala"
+    ],
+    [
+     "das Schnabeltier",
+     "t_schnabeltier"
+    ],
+    [
+     "den Wombat",
+     "t_wombat"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Australia"
+  },
+  {
+   "land": "Neuseeland",
+   "items": [
+    [
+     "den Kiwi",
+     "t_kiwi"
+    ],
+    [
+     "den Kea",
+     "t_kea"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "New Zealand"
+  },
+  {
+   "land": "Großbritannien",
+   "items": [
+    [
+     "das Highlandrind",
+     "t_highlandrind"
+    ],
+    [
+     "den Papageitaucher",
+     "t_papageitaucher"
+    ],
+    [
+     "das Rotkehlchen",
+     "t_rotkehlchen"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Marokko",
+   "items": [
+    [
+     "den Berberaffen",
+     "t_berberaffe"
+    ],
+    [
+     "den Waldrapp",
+     "t_waldrapp"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Morocco"
+  }
+ ],
+ "mode": "world"
+}

@@ -1,0 +1,291 @@
+{
+ "title": "Die schönsten Naturorte jedes Bundeslandes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Naturort fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die schönsten Naturorte jedes Bundeslandes 🇩🇪🏞️ Welcher Ort fehlt? Schreib es in die Kommentare 👇 #deutschland #bundesländer #natur #landschaft #reisen",
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "items": [
+    [
+     "Sylt",
+     "n_sylt"
+    ],
+    [
+     "Helgoland",
+     "n_helgoland"
+    ],
+    [
+     "den Großen Plöner See",
+     "n_ploenersee"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Hamburg",
+   "items": [
+    [
+     "die Alster",
+     "n_alster"
+    ],
+    [
+     "die Fischbeker Heide",
+     "n_fischbekerheide"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Niedersachsen",
+   "items": [
+    [
+     "das Steinhuder Meer",
+     "n_steinhudermeer"
+    ],
+    [
+     "Norderney",
+     "n_norderney"
+    ],
+    [
+     "Borkum",
+     "n_borkum"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "items": [
+    [
+     "die Müritz",
+     "n_mueritz"
+    ],
+    [
+     "den Darß",
+     "n_darss"
+    ],
+    [
+     "Usedom",
+     "n_usedom"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Brandenburg",
+   "items": [
+    [
+     "den Spreewald",
+     "n_spreewald"
+    ],
+    [
+     "den Scharmützelsee",
+     "n_scharmuetzelsee"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Berlin",
+   "items": [
+    [
+     "den Müggelsee",
+     "n_mueggelsee"
+    ],
+    [
+     "den Großen Wannsee",
+     "n_wannsee"
+    ],
+    [
+     "den Großen Tiergarten",
+     "n_tiergarten"
+    ],
+    [
+     "den Teufelsberg",
+     "n_teufelsberg"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "items": [
+    [
+     "den Brocken",
+     "n_brocken"
+    ],
+    [
+     "das Bodetal",
+     "n_bodetal"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Sachsen",
+   "items": [
+    [
+     "die Sächsische Schweiz",
+     "n_saechsischeschweiz"
+    ],
+    [
+     "den Fichtelberg",
+     "n_fichtelberg"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Thüringen",
+   "items": [
+    [
+     "den Großen Inselsberg",
+     "n_inselsberg"
+    ],
+    [
+     "den Nationalpark Hainich",
+     "n_hainich"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba"
+  },
+  {
+   "land": "Hessen",
+   "items": [
+    [
+     "den Edersee",
+     "n_edersee"
+    ],
+    [
+     "den Großen Feldberg",
+     "n_feldbergtaunus"
+    ],
+    [
+     "die Wasserkuppe",
+     "n_wasserkuppe"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f06a5a"
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "items": [
+    [
+     "den Möhnesee",
+     "n_moehnesee"
+    ],
+    [
+     "den Kahlen Asten",
+     "n_kahlerasten"
+    ],
+    [
+     "das Siebengebirge",
+     "n_siebengebirge"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#87cefa"
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "items": [
+    [
+     "den Laacher See",
+     "n_laachersee"
+    ],
+    [
+     "den Geysir Andernach",
+     "n_geysirandernach"
+    ],
+    [
+     "den Donnersberg",
+     "n_donnersberg"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f5a05a"
+  },
+  {
+   "land": "Saarland",
+   "items": [
+    [
+     "den Bostalsee",
+     "n_bostalsee"
+    ],
+    [
+     "den Schaumberg",
+     "n_schaumberg"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f0c83c"
+  },
+  {
+   "land": "Baden-Württemberg",
+   "items": [
+    [
+     "den Bodensee",
+     "n_bodensee"
+    ],
+    [
+     "den Feldberg",
+     "n_feldbergschwarzwald"
+    ],
+    [
+     "den Titisee",
+     "n_titisee"
+    ],
+    [
+     "den Mummelsee",
+     "n_mummelsee"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#95dd76"
+  },
+  {
+   "land": "Bayern",
+   "items": [
+    [
+     "die Zugspitze",
+     "n_zugspitze"
+    ],
+    [
+     "den Königssee",
+     "n_koenigssee"
+    ],
+    [
+     "den Chiemsee",
+     "n_chiemsee"
+    ],
+    [
+     "den Watzmann",
+     "n_watzmann"
+    ]
+   ],
+   "verb": "hat",
+   "color": "#f2bdba",
+   "say": "Bayern,"
+  }
+ ]
+}
