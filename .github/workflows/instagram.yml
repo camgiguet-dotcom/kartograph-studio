@@ -18,11 +18,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", GH_TOKEN: "${{ github.token }}"}
+      - env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", GH_TOKEN: "${{ github.token }}", IN_NAME: "${{ inputs.name }}", IN_AT: "${{ inputs.at }}"}
         run: |
           if [ "${{ inputs.check }}" = "true" ]; then python3 scripts/instagram_post.py --check; exit 0; fi
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python3 scripts/instagram_post.py ${{ inputs.name && format('--name {0}', inputs.name) || '' }} ${{ inputs.at && format('--at {0}', inputs.at) || '' }}
+          A=(); [ -n "$IN_NAME" ] && A+=(--name "$IN_NAME"); [ -n "$IN_AT" ] && A+=(--at "$IN_AT")
+          python3 scripts/instagram_post.py "${A[@]}"
       - if: ${{ !inputs.check }}
         run: |
           git config user.name publish-bot; git config user.email publish-bot@users.noreply.github.com
