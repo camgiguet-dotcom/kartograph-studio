@@ -5,7 +5,8 @@ Secrets : IG_TOKEN (utilisateur système zodiac-publisher), IG_USER_ID ; GH_TOKE
 Les vidéos 4K sont réduites en 1080x1920 (limite Instagram). Suivi : un fichier par vidéo dans posted/instagram/."""
 import json,os,subprocess,sys,time,urllib.parse,urllib.request
 API='https://graph.facebook.com/v24.0';TOKEN=os.environ['IG_TOKEN'];IG=os.environ.get('IG_USER_ID') or '17841440409004828'
-REPO=os.environ.get('GITHUB_REPOSITORY','camgiguet-dotcom/kartograph-studio');START=os.environ.get('START_DATE','20261205')
+REPO=os.environ.get('GITHUB_REPOSITORY','camgiguet-dotcom/kartograph-studio');import datetime as _d;from zoneinfo import ZoneInfo as _Z
+TODAY=_d.datetime.now(_Z('Europe/Berlin')).strftime('%Y%m%d')  # seulement les vidéos fabriquées CE jour-là
 POSTED='posted/instagram'
 def call(m,u,p=None,data=None,h=None):
     if p:u+=('&' if '?' in u else '?')+urllib.parse.urlencode(p)
@@ -18,7 +19,7 @@ if '--check' in sys.argv:
 os.makedirs(POSTED,exist_ok=True)
 done=set(os.listdir(POSTED))
 rel=json.loads(gh('release','list','--limit','100','--json','tagName,name,createdAt'))
-rel=[r for r in rel if r['tagName'].startswith('video-') and r['name'][:8].isdigit() and r['name'][:8]>=START and r['name'] not in done]
+rel=[r for r in rel if r['tagName'].startswith('video-') and r['name'][:8].isdigit() and r['name'][:8]==TODAY and r['name'] not in done]
 rel.sort(key=lambda r:r['name'])
 if '--name' in sys.argv:  # vidéo précise (même ancienne)
     want=sys.argv[sys.argv.index('--name')+1]
