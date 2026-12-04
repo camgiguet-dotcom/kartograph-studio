@@ -9,8 +9,9 @@ for p in sys.argv[1:]:
     if d.get('voice')!='en-US-AndrewMultilingualNeural' or d.get('rate')!='+6%' or d.get('min')!=61.5:e.append('voice/rate/min doivent être ceux du modèle')
     if d.get('caption','').count('#')!=5:e.append('caption : exactement 5 hashtags')
     if not 40<=N<=50:e.append(f'{N} éléments, il en faut 40 à 50')
-    if world and S[0]['land']!='Deutschland':e.append('monde : commencer par Deutschland')
-    if world and S[1].get('geo')!='United States of America':e.append('monde : 2e pays = USA')
+    if world and S[-1].get('geo')!='Germany':e.append('monde : Deutschland en DERNIER')
+    import re as _r
+    if _r.search(r'schl(o|ö)ss|burg|monument|wahrzeichen|natur|tiere',d.get('title','').lower()):e.append('sujet interdit (voir GUIDE)')
     if not world and S[0]['land']=='Bayern':e.append('Bayern jamais en premier')
     L=[]
     for i,s in enumerate(S):
