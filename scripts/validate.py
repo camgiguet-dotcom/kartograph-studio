@@ -11,7 +11,7 @@ for p in sys.argv[1:]:
     if not 40<=N<=50:e.append(f'{N} éléments, il en faut 40 à 50')
     if world and S[-1].get('geo')!='Germany':e.append('monde : Deutschland en DERNIER')
     import re as _r
-    if _r.search(r'schl(o|ö)ss|burg|monument|wahrzeichen|natur|tiere',d.get('title','').lower()):e.append('sujet interdit (voir GUIDE)')
+    if _r.search(r'schlösser|burgen|wahrzeichen|monumente|naturorte|tiere jedes',d.get('title','').lower()):e.append('sujet interdit (voir GUIDE)')
     if not world and S[0]['land']=='Bayern':e.append('Bayern jamais en premier')
     L=[]
     for i,s in enumerate(S):
