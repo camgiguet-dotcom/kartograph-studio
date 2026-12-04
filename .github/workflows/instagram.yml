@@ -8,12 +8,13 @@ on:
   workflow_dispatch:
     inputs:
       check: {description: "Vérifier l'accès seulement", type: boolean, default: false}
+      name: {description: "Vidéo précise (nom de la Release), vide = la suivante", required: false, default: ""}
+      at: {description: "Heure de Berlin HH:MM (attendre avant de publier), vide = tout de suite", required: false, default: ""}
 permissions: {contents: write}
-concurrency: {group: publier-instagram, cancel-in-progress: false}
 jobs:
   ig:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -21,7 +22,7 @@ jobs:
         run: |
           if [ "${{ inputs.check }}" = "true" ]; then python3 scripts/instagram_post.py --check; exit 0; fi
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          python3 scripts/instagram_post.py
+          python3 scripts/instagram_post.py ${{ inputs.name && format('--name {0}', inputs.name) || '' }} ${{ inputs.at && format('--at {0}', inputs.at) || '' }}
       - if: ${{ !inputs.check }}
         run: |
           git config user.name publish-bot; git config user.email publish-bot@users.noreply.github.com

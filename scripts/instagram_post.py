@@ -2,11 +2,11 @@
 Secrets : IG_TOKEN (utilisateur système zodiac-publisher), IG_USER_ID ; GH_TOKEN pour lire les Releases.
   python scripts/instagram_post.py           -> publie 1 vidéo (la plus ancienne non publiée)
   python scripts/instagram_post.py --check   -> vérifie l'accès
-Les vidéos 4K sont réduites en 1080x1920 (limite Instagram). Suivi : posted/instagram.txt."""
+Les vidéos 4K sont réduites en 1080x1920 (limite Instagram). Suivi : un fichier par vidéo dans posted/instagram/."""
 import json,os,subprocess,sys,time,urllib.parse,urllib.request
 API='https://graph.facebook.com/v24.0';TOKEN=os.environ['IG_TOKEN'];IG=os.environ.get('IG_USER_ID') or '17841440409004828'
 REPO=os.environ.get('GITHUB_REPOSITORY','camgiguet-dotcom/kartograph-studio');START=os.environ.get('START_DATE','20261205')
-POSTED='posted/instagram.txt'
+POSTED='posted/instagram'
 def call(m,u,p=None,data=None,h=None):
     if p:u+=('&' if '?' in u else '?')+urllib.parse.urlencode(p)
     try:
@@ -15,11 +15,19 @@ def call(m,u,p=None,data=None,h=None):
 def gh(*a):return subprocess.run(['gh',*a,'--repo',REPO],check=True,capture_output=True,text=True).stdout
 if '--check' in sys.argv:
     print('Accès OK ->',call('GET',f'{API}/{IG}',{'fields':'username,followers_count,media_count','access_token':TOKEN}));sys.exit(0)
-os.makedirs('posted',exist_ok=True)
-done=set(open(POSTED).read().split()) if os.path.exists(POSTED) else set()
+os.makedirs(POSTED,exist_ok=True)
+done=set(os.listdir(POSTED))
 rel=json.loads(gh('release','list','--limit','100','--json','tagName,name,createdAt'))
 rel=[r for r in rel if r['tagName'].startswith('video-') and r['name'][:8].isdigit() and r['name'][:8]>=START and r['name'] not in done]
 rel.sort(key=lambda r:r['name'])
+if '--name' in sys.argv:  # vidéo précise (même ancienne)
+    want=sys.argv[sys.argv.index('--name')+1]
+    rel=[r for r in json.loads(gh('release','list','--limit','100','--json','tagName,name')) if r['name']==want]
+if '--at' in sys.argv:  # attendre l'heure de Berlin indiquée (HH:MM)
+    import datetime as dt;from zoneinfo import ZoneInfo
+    b=ZoneInfo('Europe/Berlin');h,mi=map(int,sys.argv[sys.argv.index('--at')+1].split(':'))
+    t=dt.datetime.now(b).replace(hour=h,minute=mi,second=0,microsecond=0);w=(t-dt.datetime.now(b)).total_seconds()
+    if w>0:print(f'Attente jusqu à {h:02d}:{mi:02d} Berlin ({w/60:.0f} min)',flush=True);time.sleep(max(0,w-240))  # ~4 min de préparation
 if not rel:print('Rien à publier sur Instagram.');sys.exit(0)
 tag,name=rel[0]['tagName'],rel[0]['name']
 os.makedirs('dl',exist_ok=True);gh('release','download',tag,'-p','*.mp4','-p','*.txt','-D','dl','--clobber')
@@ -44,4 +52,4 @@ for _ in range(90):
 else:raise SystemExit('Traitement trop long.')
 pub=call('POST',f'{API}/{IG}/media_publish',{'creation_id':cid,'access_token':TOKEN})
 print('Instagram ✓',name,'id',pub.get('id'))
-open(POSTED,'a').write(name+'\n')
+open(f'{POSTED}/{name}','w').write(str(pub.get('id')))
