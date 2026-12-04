@@ -86,6 +86,10 @@ jobs:
         continue-on-error: true
         env: {GD_CLIENT_ID: "${{ secrets.GD_CLIENT_ID }}", GD_CLIENT_SECRET: "${{ secrets.GD_CLIENT_SECRET }}", GD_REFRESH_TOKEN: "${{ secrets.GD_REFRESH_TOKEN }}", GD_FOLDER: "${{ secrets.GD_FOLDER }}", N: "${{ needs.voix.outputs.name }}"}
         run: python scripts/drive_upload.py "out/$N.mp4" "out/$N.txt"
+      - name: Mettre en ligne sur YouTube
+        continue-on-error: true
+        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", N: "${{ needs.voix.outputs.name }}", S: "${{ needs.voix.outputs.story }}"}
+        run: if [ -n "$YT_REFRESH_TOKEN" ]; then python scripts/youtube_upload.py "out/$N.mp4" "out/$N.txt" "$S"; else echo "YouTube pas encore branché"; fi
       - name: Retirer de la file et lancer la suivante
         run: |
           git pull -q --rebase origin main
