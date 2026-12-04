@@ -1,0 +1,15 @@
+name: envoyer-drive
+on:
+  workflow_dispatch:
+    inputs:
+      tags: {description: "Tags de Releases séparés par des espaces", required: true}
+permissions: {contents: read}
+jobs:
+  drive:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: "${{ github.token }}", GD_CLIENT_ID: "${{ secrets.GD_CLIENT_ID }}", GD_CLIENT_SECRET: "${{ secrets.GD_CLIENT_SECRET }}", GD_REFRESH_TOKEN: "${{ secrets.GD_REFRESH_TOKEN }}", GD_FOLDER: "${{ secrets.GD_FOLDER }}", TAGS: "${{ inputs.tags }}"}
+        run: |
+          mkdir -p dl; for t in $TAGS; do gh release download "$t" -D dl --clobber; done
+          python scripts/drive_upload.py dl/*

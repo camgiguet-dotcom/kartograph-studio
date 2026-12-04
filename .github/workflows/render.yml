@@ -82,6 +82,10 @@ jobs:
           python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption') or d['title'])"
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration -of csv "out/$N.mp4"
           gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" --title "$N" --notes "Vidéo prête à poster."
+      - name: Envoyer dans Google Drive
+        continue-on-error: true
+        env: {GD_CLIENT_ID: "${{ secrets.GD_CLIENT_ID }}", GD_CLIENT_SECRET: "${{ secrets.GD_CLIENT_SECRET }}", GD_REFRESH_TOKEN: "${{ secrets.GD_REFRESH_TOKEN }}", GD_FOLDER: "${{ secrets.GD_FOLDER }}", N: "${{ needs.voix.outputs.name }}"}
+        run: python scripts/drive_upload.py "out/$N.mp4" "out/$N.txt"
       - name: Retirer de la file et lancer la suivante
         run: |
           git pull -q --rebase origin main
