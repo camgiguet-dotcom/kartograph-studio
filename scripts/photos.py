@@ -16,15 +16,30 @@ def get(u,**p):
         time.sleep(8*(t+1))
     return None
 CO='https://commons.wikimedia.org/w/api.php'
-def info(titles):
-    r=get(CO,action='query',format='json',titles='|'.join(titles),prop='imageinfo',iiprop='url|extmetadata|size|mime',iiurlwidth=1280)
+def info(titles,api=CO):
+    r=get(api,action='query',format='json',titles='|'.join(titles),prop='imageinfo',iiprop='url|extmetadata|size|mime',iiurlwidth=1280)
     return list(r.json().get('query',{}).get('pages',{}).values()) if r else []
-def ok(p):
+def ok(p,nonfree=False):
     if 'imageinfo' not in p:return None
     i=p['imageinfo'][0];m=i.get('extmetadata',{});lic=m.get('LicenseShortName',{}).get('value','')
-    if i.get('mime') not in('image/jpeg','image/png') or i['width']<420 or not re.search(r'CC0|CC BY|Public domain|PD|Attribution|GFDL',lic,re.I) or re.search('NC|ND',lic):return None
+    if i.get('mime') not in(('image/jpeg','image/png','image/svg+xml') if nonfree else ('image/jpeg','image/png')) or (i['width']<(150 if nonfree else 420) and i.get('mime')!='image/svg+xml'):return None
+    if not nonfree and (not re.search(r'CC0|CC BY|Public domain|PD|Attribution|GFDL',lic,re.I) or re.search('NC|ND',lic)):return None
     return dict(title=p['title'],lic=lic,artist=re.sub('<[^>]+>','',m.get('Artist',{}).get('value',''))[:120].strip(),url=i['descriptionurl'],src=i.get('thumburl') or i['url'])
 def cands(v):
+    if v.get('nonfree'):   # affiche officielle : image de l'infobox de l'article en.wikipedia (images non libres absentes de de.wikipedia)
+        out=[]
+        for lang in('en','de'):
+            api=f'https://{lang}.wikipedia.org/w/api.php'
+            r=get(api,action='query',format='json',titles=v.get('en') if lang=='en' and v.get('en') else v['wiki'],prop='revisions',rvprop='content',rvslots='main',redirects=1,formatversion=2)
+            try:txt=r.json()['query']['pages'][0]['revisions'][0]['slots']['main']['content']
+            except Exception:continue
+            for m in re.findall(r'\|\s*(?:image|Bild|poster|cover)\s*=\s*(?:\[\[)?(?:File:|Datei:|Image:)?([^\n|\]<{]+\.(?:jpg|jpeg|png|svg|JPG|PNG|SVG))',txt)[:2]:
+                for q in info(['File:'+m.strip()],api):
+                    c=ok(q,True)
+                    if c and c['url'] not in [x['url'] for x in out]:c['lic']=c['lic'] or 'non libre (affiche)';out.append(c)
+            time.sleep(.5)
+            if out:break
+        if out:return out[:3]
     T=[]
     if v.get('wiki'):
         for lang in('de','en'):
@@ -39,7 +54,12 @@ def cands(v):
     if not T:return []
     d={p['title']:ok(p) for p in info(T)};return [d[t] for t in T if d.get(t)][:3]
 def img(c):
-    b=get(c['src']);return Image.open(io.BytesIO(b.content)).convert('RGB') if b else None
+    b=get(c['src'])
+    if not b:return None
+    im=Image.open(io.BytesIO(b.content))
+    if im.mode in('RGBA','LA','P'):   # logo transparent : posé sur fond blanc
+        im=im.convert('RGBA');bg=Image.new('RGB',im.size,'white');bg.paste(im,(0,0),im);return bg
+    return im.convert('RGB')
 _s={}
 def cut(im,mod):
     from rembg import remove,new_session
@@ -53,7 +73,10 @@ def oval(im):
     w,h=im.size;m=Image.new('L',(w*2,h*2));ImageDraw.Draw(m).ellipse((8,8,w*2-8,h*2-8),fill=255);im=im.convert('RGBA');im.putalpha(m.resize((w,h)));return finish(im)
 def card(im,name):
     import cv2
-    w,h=im.size;g=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY);cy=h*.38;cx=w/2;side=min(w,h*.8)
+    w,h=im.size
+    if w/h>1.6:   # logo / bandeau : on le centre entier sur fond blanc
+        bg=Image.new('RGB',(int(w*1.1),int(w*1.1/.8)),'white');bg.paste(im,(int(w*.05),(bg.height-h)//2));im=bg;w,h=im.size
+    g=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY);cy=h*.38;cx=w/2;side=min(w,h*.8)
     try:
         f=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml').detectMultiScale(g,1.1,6,minSize=(w//12,w//12))
         if len(f):x,y,fw,fh=max(f,key=lambda z:z[2]*z[3]);cx,cy=x+fw/2,y+fh*.62;side=min(w,h*.8,max(fw*2.3,min(w,h)*.3))
