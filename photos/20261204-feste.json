@@ -1,0 +1,257 @@
+{
+ "f_kielerwoche": {
+  "wiki": "Kieler Woche",
+  "q": "Kieler Woche",
+  "card": "Kieler Woche"
+ },
+ "f_wacken": {
+  "wiki": "Wacken Open Air",
+  "q": "Wacken Open Air",
+  "card": "Wacken Open Air"
+ },
+ "f_travemuenderwoche": {
+  "wiki": "Travemünder Woche",
+  "q": "Travemünder Woche",
+  "card": "Travemünder Woche"
+ },
+ "f_hamburgerdom": {
+  "wiki": "Hamburger DOM",
+  "q": "Hamburger DOM",
+  "card": "Hamburger DOM"
+ },
+ "f_hafengeburtstag": {
+  "wiki": "Hamburger Hafengeburtstag",
+  "q": "Hamburger Hafengeburtstag",
+  "card": "Hamburger Hafengeburtstag"
+ },
+ "f_reeperbahnfestival": {
+  "wiki": "Reeperbahn Festival",
+  "q": "Reeperbahn Festival",
+  "card": "Reeperbahn Festival"
+ },
+ "f_freimarkt": {
+  "wiki": "Bremer Freimarkt",
+  "q": "Bremer Freimarkt",
+  "card": "Bremer Freimarkt"
+ },
+ "f_eiswette": {
+  "wiki": "Eiswette",
+  "q": "Eiswette",
+  "card": "Eiswette"
+ },
+ "f_schlachtezauber": {
+  "wiki": "Schlachte-Zauber",
+  "q": "Schlachte-Zauber",
+  "card": "Schlachte-Zauber"
+ },
+ "f_schuetzenfesthannover": {
+  "wiki": "Schützenfest Hannover",
+  "q": "Schützenfest Hannover",
+  "card": "Schützenfest Hannover"
+ },
+ "f_maschseefest": {
+  "wiki": "Maschseefest",
+  "q": "Maschseefest",
+  "card": "Maschseefest"
+ },
+ "f_kramermarkt": {
+  "wiki": "Oldenburger Kramermarkt",
+  "q": "Oldenburger Kramermarkt",
+  "card": "Oldenburger Kramermarkt"
+ },
+ "f_hansesail": {
+  "wiki": "Hanse Sail",
+  "q": "Hanse Sail",
+  "card": "Hanse Sail"
+ },
+ "f_stoertebeker": {
+  "wiki": "Störtebeker Festspiele",
+  "q": "Störtebeker Festspiele",
+  "card": "Störtebeker Festspiele"
+ },
+ "f_warnemuenderwoche": {
+  "wiki": "Warnemünder Woche",
+  "q": "Warnemünder Woche",
+  "card": "Warnemünder Woche"
+ },
+ "f_schloessernacht": {
+  "wiki": "Potsdamer Schlössernacht",
+  "q": "Potsdamer Schlössernacht",
+  "card": "Potsdamer Schlössernacht"
+ },
+ "f_gurkenfest": {
+  "wiki": "Lübbenauer Gurkenfest",
+  "q": "Lübbenauer Gurkenfest",
+  "card": "Lübbenauer Gurkenfest"
+ },
+ "f_brandenburgerlandpartie": {
+  "wiki": "Brandenburger Landpartie",
+  "q": "Brandenburger Landpartie",
+  "card": "Brandenburger Landpartie"
+ },
+ "f_karnevalderkulturen": {
+  "wiki": "Karneval der Kulturen",
+  "q": "Karneval der Kulturen",
+  "card": "Karneval der Kulturen"
+ },
+ "f_festivaloflights": {
+  "wiki": "Festival of Lights (Berlin)",
+  "q": "Festival of Lights",
+  "card": "Festival of Lights"
+ },
+ "f_berlinmarathon": {
+  "wiki": "Berlin-Marathon",
+  "q": "Berlin-Marathon",
+  "card": "Berlin-Marathon"
+ },
+ "f_haendelfestspiele": {
+  "wiki": "Händel-Festspiele Halle",
+  "q": "Händel-Festspiele Halle",
+  "card": "Händel-Festspiele Halle"
+ },
+ "f_lutherhochzeit": {
+  "wiki": "Lutherhochzeit",
+  "q": "Lutherhochzeit",
+  "card": "Lutherhochzeit"
+ },
+ "f_rosenfest": {
+  "wiki": "Rosenfest Sangerhausen",
+  "q": "Rosenfest Sangerhausen",
+  "card": "Rosenfest Sangerhausen"
+ },
+ "f_striezelmarkt": {
+  "wiki": "Dresdner Striezelmarkt",
+  "q": "Dresdner Striezelmarkt",
+  "card": "Dresdner Striezelmarkt"
+ },
+ "f_wavegotik": {
+  "wiki": "Wave-Gotik-Treffen",
+  "q": "Wave-Gotik-Treffen",
+  "card": "Wave-Gotik-Treffen"
+ },
+ "f_buchmesseleipzig": {
+  "wiki": "Leipziger Buchmesse",
+  "q": "Leipziger Buchmesse",
+  "card": "Leipziger Buchmesse"
+ },
+ "f_stadtfestdresden": {
+  "wiki": "Dresdner Stadtfest",
+  "q": "Dresdner Stadtfest",
+  "card": "Dresdner Stadtfest"
+ },
+ "f_zwiebelmarkt": {
+  "wiki": "Weimarer Zwiebelmarkt",
+  "q": "Weimarer Zwiebelmarkt",
+  "card": "Weimarer Zwiebelmarkt"
+ },
+ "f_rudolstadt": {
+  "wiki": "Rudolstadt-Festival",
+  "q": "Rudolstadt-Festival",
+  "card": "Rudolstadt-Festival"
+ },
+ "f_sommergewinn": {
+  "wiki": "Eisenacher Sommergewinn",
+  "q": "Eisenacher Sommergewinn",
+  "card": "Eisenacher Sommergewinn"
+ },
+ "f_buchmessefrankfurt": {
+  "wiki": "Frankfurter Buchmesse",
+  "q": "Frankfurter Buchmesse",
+  "card": "Frankfurter Buchmesse"
+ },
+ "f_documenta": {
+  "wiki": "Documenta",
+  "q": "Documenta",
+  "card": "Documenta"
+ },
+ "f_hessentag": {
+  "wiki": "Hessentag",
+  "q": "Hessentag",
+  "card": "Hessentag"
+ },
+ "f_koelnerkarneval": {
+  "wiki": "Kölner Karneval",
+  "q": "Kölner Karneval",
+  "card": "Kölner Karneval"
+ },
+ "f_crangerkirmes": {
+  "wiki": "Cranger Kirmes",
+  "q": "Cranger Kirmes",
+  "card": "Cranger Kirmes"
+ },
+ "f_rheinkirmes": {
+  "wiki": "Größte Kirmes am Rhein",
+  "q": "Größte Kirmes am Rhein",
+  "card": "Größte Kirmes am Rhein"
+ },
+ "f_mainzerfastnacht": {
+  "wiki": "Mainzer Fastnacht",
+  "q": "Mainzer Fastnacht",
+  "card": "Mainzer Fastnacht"
+ },
+ "f_wurstmarkt": {
+  "wiki": "Wurstmarkt (Bad Dürkheim)",
+  "q": "Wurstmarkt",
+  "card": "Wurstmarkt"
+ },
+ "f_rockamring": {
+  "wiki": "Rock am Ring",
+  "q": "Rock am Ring",
+  "card": "Rock am Ring"
+ },
+ "f_altstadtfestsaarbruecken": {
+  "wiki": "Saarbrücker Altstadtfest",
+  "q": "Saarbrücker Altstadtfest",
+  "card": "Saarbrücker Altstadtfest"
+ },
+ "f_roccodelschlacko": {
+  "wiki": "Rocco del Schlacko",
+  "q": "Rocco del Schlacko",
+  "card": "Rocco del Schlacko"
+ },
+ "f_cannstatterwasen": {
+  "wiki": "Cannstatter Volksfest",
+  "q": "Cannstatter Volksfest",
+  "card": "Cannstatter Volksfest"
+ },
+ "f_narrensprung": {
+  "wiki": "Rottweiler Narrensprung",
+  "q": "Rottweiler Narrensprung",
+  "card": "Rottweiler Narrensprung"
+ },
+ "f_schlossbeleuchtung": {
+  "wiki": "Heidelberger Schlossbeleuchtung",
+  "q": "Heidelberger Schlossbeleuchtung",
+  "card": "Heidelberger Schlossbeleuchtung"
+ },
+ "f_oktoberfest": {
+  "wiki": "Oktoberfest",
+  "q": "Oktoberfest",
+  "card": "Oktoberfest"
+ },
+ "f_christkindlesmarkt": {
+  "wiki": "Nürnberger Christkindlesmarkt",
+  "q": "Nürnberger Christkindlesmarkt",
+  "card": "Nürnberger Christkindlesmarkt"
+ },
+ "f_landshuterhochzeit": {
+  "wiki": "Landshuter Hochzeit",
+  "q": "Landshuter Hochzeit",
+  "card": "Landshuter Hochzeit"
+ },
+ "f_passionsspiele": {
+  "wiki": "Oberammergauer Passionsspiele",
+  "q": "Oberammergauer Passionsspiele",
+  "card": "Oberammergauer Passionsspiele"
+ },
+ "f_kirchweihfuerth": {
+  "wiki": "Fürther Michaelis-Kirchweih",
+  "q": "Fürther Michaelis-Kirchweih",
+  "card": "Fürther Michaelis-Kirchweih"
+ },
+ "f_gaeubodenvolksfest": {
+  "wiki": "Gäubodenvolksfest",
+  "q": "Gäubodenvolksfest",
+  "card": "Gäubodenvolksfest"
+ }
+}

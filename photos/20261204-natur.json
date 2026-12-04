@@ -1,0 +1,292 @@
+{
+ "n_sylt": {
+  "wiki": "Sylt",
+  "q": "Sylt",
+  "card": "Sylt"
+ },
+ "n_helgoland": {
+  "wiki": "Helgoland",
+  "q": "Helgoland",
+  "card": "Helgoland"
+ },
+ "n_ploenersee": {
+  "wiki": "Großer Plöner See",
+  "q": "Großer Plöner See",
+  "card": "Großer Plöner See"
+ },
+ "n_wattenmeer": {
+  "wiki": "Schleswig-Holsteinisches Wattenmeer",
+  "q": "Schleswig-Holsteinisches Wattenmeer",
+  "card": "Schleswig-Holsteinisches Wattenmeer"
+ },
+ "n_alster": {
+  "wiki": "Alster",
+  "q": "Alster",
+  "card": "Alster"
+ },
+ "n_elbe": {
+  "wiki": "Elbe",
+  "q": "Elbe",
+  "card": "Elbe"
+ },
+ "n_fischbekerheide": {
+  "wiki": "Fischbeker Heide",
+  "q": "Fischbeker Heide",
+  "card": "Fischbeker Heide"
+ },
+ "n_weser": {
+  "wiki": "Weser",
+  "q": "Weser",
+  "card": "Weser"
+ },
+ "n_buergerpark": {
+  "wiki": "Bürgerpark (Bremen)",
+  "q": "Bürgerpark",
+  "card": "Bürgerpark"
+ },
+ "n_lueneburgerheide": {
+  "wiki": "Lüneburger Heide",
+  "q": "Lüneburger Heide",
+  "card": "Lüneburger Heide"
+ },
+ "n_wurmberg": {
+  "wiki": "Wurmberg (Harz)",
+  "q": "Wurmberg",
+  "card": "Wurmberg"
+ },
+ "n_norderney": {
+  "wiki": "Norderney",
+  "q": "Norderney",
+  "card": "Norderney"
+ },
+ "n_steinhudermeer": {
+  "wiki": "Steinhuder Meer",
+  "q": "Steinhuder Meer",
+  "card": "Steinhuder Meer"
+ },
+ "n_borkum": {
+  "wiki": "Borkum",
+  "q": "Borkum",
+  "card": "Borkum"
+ },
+ "n_ruegen": {
+  "wiki": "Rügen",
+  "q": "Rügen",
+  "card": "Rügen"
+ },
+ "n_mueritz": {
+  "wiki": "Müritz",
+  "q": "Müritz",
+  "card": "Müritz"
+ },
+ "n_darss": {
+  "wiki": "Darß",
+  "q": "Darß",
+  "card": "Darß"
+ },
+ "n_usedom": {
+  "wiki": "Usedom",
+  "q": "Usedom",
+  "card": "Usedom"
+ },
+ "n_spreewald": {
+  "wiki": "Spreewald",
+  "q": "Spreewald",
+  "card": "Spreewald"
+ },
+ "n_scharmuetzelsee": {
+  "wiki": "Scharmützelsee",
+  "q": "Scharmützelsee",
+  "card": "Scharmützelsee"
+ },
+ "n_schorfheide": {
+  "wiki": "Schorfheide",
+  "q": "Schorfheide",
+  "card": "Schorfheide"
+ },
+ "n_mueggelsee": {
+  "wiki": "Müggelsee",
+  "q": "Müggelsee",
+  "card": "Müggelsee"
+ },
+ "n_wannsee": {
+  "wiki": "Großer Wannsee",
+  "q": "Großer Wannsee",
+  "card": "Großer Wannsee"
+ },
+ "n_tiergarten": {
+  "wiki": "Großer Tiergarten",
+  "q": "Großer Tiergarten",
+  "card": "Großer Tiergarten"
+ },
+ "n_teufelsberg": {
+  "wiki": "Teufelsberg",
+  "q": "Teufelsberg",
+  "card": "Teufelsberg"
+ },
+ "n_brocken": {
+  "wiki": "Brocken",
+  "q": "Brocken",
+  "card": "Brocken"
+ },
+ "n_bodetal": {
+  "wiki": "Bodetal",
+  "q": "Bodetal",
+  "card": "Bodetal"
+ },
+ "n_saechsischeschweiz": {
+  "wiki": "Sächsische Schweiz",
+  "q": "Sächsische Schweiz",
+  "card": "Sächsische Schweiz"
+ },
+ "n_fichtelberg": {
+  "wiki": "Fichtelberg",
+  "q": "Fichtelberg",
+  "card": "Fichtelberg"
+ },
+ "n_bastei": {
+  "wiki": "Bastei (Felsformation)",
+  "q": "Bastei",
+  "card": "Bastei"
+ },
+ "n_thueringerwald": {
+  "wiki": "Thüringer Wald",
+  "q": "Thüringer Wald",
+  "card": "Thüringer Wald"
+ },
+ "n_inselsberg": {
+  "wiki": "Großer Inselsberg",
+  "q": "Großer Inselsberg",
+  "card": "Großer Inselsberg"
+ },
+ "n_hainich": {
+  "wiki": "Nationalpark Hainich",
+  "q": "Nationalpark Hainich",
+  "card": "Nationalpark Hainich"
+ },
+ "n_edersee": {
+  "wiki": "Edersee",
+  "q": "Edersee",
+  "card": "Edersee"
+ },
+ "n_feldbergtaunus": {
+  "wiki": "Großer Feldberg (Taunus)",
+  "q": "Großer Feldberg",
+  "card": "Großer Feldberg"
+ },
+ "n_wasserkuppe": {
+  "wiki": "Wasserkuppe",
+  "q": "Wasserkuppe",
+  "card": "Wasserkuppe"
+ },
+ "n_siebengebirge": {
+  "wiki": "Siebengebirge",
+  "q": "Siebengebirge",
+  "card": "Siebengebirge"
+ },
+ "n_moehnesee": {
+  "wiki": "Möhnesee",
+  "q": "Möhnesee",
+  "card": "Möhnesee"
+ },
+ "n_kahlerasten": {
+  "wiki": "Kahler Asten",
+  "q": "Kahler Asten",
+  "card": "Kahler Asten"
+ },
+ "n_laachersee": {
+  "wiki": "Laacher See",
+  "q": "Laacher See",
+  "card": "Laacher See"
+ },
+ "n_donnersberg": {
+  "wiki": "Donnersberg (Pfalz)",
+  "q": "Donnersberg",
+  "card": "Donnersberg"
+ },
+ "n_pfaelzerwald": {
+  "wiki": "Pfälzerwald",
+  "q": "Pfälzerwald",
+  "card": "Pfälzerwald"
+ },
+ "n_geysirandernach": {
+  "wiki": "Geysir Andernach",
+  "q": "Geysir Andernach",
+  "card": "Geysir Andernach"
+ },
+ "n_bostalsee": {
+  "wiki": "Bostalsee",
+  "q": "Bostalsee",
+  "card": "Bostalsee"
+ },
+ "n_schaumberg": {
+  "wiki": "Schaumberg",
+  "q": "Schaumberg",
+  "card": "Schaumberg"
+ },
+ "n_bliesgau": {
+  "wiki": "Biosphärenreservat Bliesgau",
+  "q": "Biosphärenreservat Bliesgau",
+  "card": "Biosphärenreservat Bliesgau"
+ },
+ "n_bodensee": {
+  "wiki": "Bodensee",
+  "q": "Bodensee",
+  "card": "Bodensee"
+ },
+ "n_feldbergschwarzwald": {
+  "wiki": "Feldberg (Schwarzwald)",
+  "q": "Feldberg",
+  "card": "Feldberg"
+ },
+ "n_titisee": {
+  "wiki": "Titisee",
+  "q": "Titisee",
+  "card": "Titisee"
+ },
+ "n_mainau": {
+  "wiki": "Mainau",
+  "q": "Mainau",
+  "card": "Mainau"
+ },
+ "n_mummelsee": {
+  "wiki": "Mummelsee",
+  "q": "Mummelsee",
+  "card": "Mummelsee"
+ },
+ "n_schwaebischealb": {
+  "wiki": "Schwäbische Alb",
+  "q": "Schwäbische Alb",
+  "card": "Schwäbische Alb"
+ },
+ "n_zugspitze": {
+  "wiki": "Zugspitze",
+  "q": "Zugspitze",
+  "card": "Zugspitze"
+ },
+ "n_koenigssee": {
+  "wiki": "Königssee",
+  "q": "Königssee",
+  "card": "Königssee"
+ },
+ "n_chiemsee": {
+  "wiki": "Chiemsee",
+  "q": "Chiemsee",
+  "card": "Chiemsee"
+ },
+ "n_partnachklamm": {
+  "wiki": "Partnachklamm",
+  "q": "Partnachklamm",
+  "card": "Partnachklamm"
+ },
+ "n_watzmann": {
+  "wiki": "Watzmann",
+  "q": "Watzmann",
+  "card": "Watzmann"
+ },
+ "n_bayerischerwald": {
+  "wiki": "Nationalpark Bayerischer Wald",
+  "q": "Nationalpark Bayerischer Wald",
+  "card": "Nationalpark Bayerischer Wald"
+ }
+}

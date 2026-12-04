@@ -1,0 +1,230 @@
+{
+ "t_seeadler": {
+  "wiki": "Seeadler",
+  "q": "Seeadler"
+ },
+ "t_wolf": {
+  "wiki": "Wolf",
+  "q": "Wolf"
+ },
+ "t_luchs": {
+  "wiki": "Eurasischer Luchs",
+  "q": "Eurasischer Luchs"
+ },
+ "t_wildkatze": {
+  "wiki": "Europäische Wildkatze",
+  "q": "Europäische Wildkatze"
+ },
+ "t_weisskopfseeadler": {
+  "wiki": "Weißkopfseeadler",
+  "q": "Weißkopfseeadler"
+ },
+ "t_bison": {
+  "wiki": "Amerikanischer Bison",
+  "q": "Amerikanischer Bison"
+ },
+ "t_alligator": {
+  "wiki": "Mississippi-Alligator",
+  "q": "Mississippi-Alligator"
+ },
+ "t_grizzly": {
+  "wiki": "Grizzlybär",
+  "q": "Grizzlybär"
+ },
+ "t_biber": {
+  "wiki": "Kanadischer Biber",
+  "q": "Kanadischer Biber"
+ },
+ "t_elch": {
+  "wiki": "Elch",
+  "q": "Elch"
+ },
+ "t_eisbaer": {
+  "wiki": "Eisbär",
+  "q": "Eisbär"
+ },
+ "t_axolotl": {
+  "wiki": "Axolotl",
+  "q": "Axolotl"
+ },
+ "t_jaguar": {
+  "wiki": "Jaguar",
+  "q": "Jaguar"
+ },
+ "t_monarchfalter": {
+  "wiki": "Monarchfalter",
+  "q": "Monarchfalter"
+ },
+ "t_alpaka": {
+  "wiki": "Alpaka",
+  "q": "Alpaka"
+ },
+ "t_vikunja": {
+  "wiki": "Vikunja",
+  "q": "Vikunja"
+ },
+ "t_andenkondor": {
+  "wiki": "Andenkondor",
+  "q": "Andenkondor"
+ },
+ "t_tukan": {
+  "wiki": "Riesentukan",
+  "q": "Riesentukan"
+ },
+ "t_faultier": {
+  "wiki": "Faultiere",
+  "q": "Faultiere"
+ },
+ "t_ameisenbaer": {
+  "wiki": "Großer Ameisenbär",
+  "q": "Großer Ameisenbär"
+ },
+ "t_springbock": {
+  "wiki": "Springbock",
+  "q": "Springbock"
+ },
+ "t_brillenpinguin": {
+  "wiki": "Brillenpinguin",
+  "q": "Brillenpinguin"
+ },
+ "t_loewe": {
+  "wiki": "Löwe",
+  "q": "Löwe"
+ },
+ "t_katta": {
+  "wiki": "Katta",
+  "q": "Katta"
+ },
+ "t_fossa": {
+  "wiki": "Fossa (Raubtier)",
+  "q": "Fossa"
+ },
+ "t_pantherchamaeleon": {
+  "wiki": "Pantherchamäleon",
+  "q": "Pantherchamäleon"
+ },
+ "t_bengaltiger": {
+  "wiki": "Königstiger",
+  "q": "Königstiger"
+ },
+ "t_pfau": {
+  "wiki": "Pfau",
+  "q": "Pfau"
+ },
+ "t_panzernashorn": {
+  "wiki": "Panzernashorn",
+  "q": "Panzernashorn"
+ },
+ "t_przewalski": {
+  "wiki": "Przewalski-Pferd",
+  "q": "Przewalski-Pferd"
+ },
+ "t_trampeltier": {
+  "wiki": "Wildes Trampeltier",
+  "q": "Wildes Trampeltier"
+ },
+ "t_schneeleopard": {
+  "wiki": "Schneeleopard",
+  "q": "Schneeleopard"
+ },
+ "t_panda": {
+  "wiki": "Großer Panda",
+  "q": "Großer Panda"
+ },
+ "t_riesensalamander": {
+  "wiki": "Chinesischer Riesensalamander",
+  "q": "Chinesischer Riesensalamander"
+ },
+ "t_stumpfnasenaffe": {
+  "wiki": "Goldstumpfnase",
+  "q": "Goldstumpfnase"
+ },
+ "t_schneeaffe": {
+  "wiki": "Japanmakak",
+  "q": "Japanmakak"
+ },
+ "t_koi": {
+  "wiki": "Koi",
+  "q": "Koi"
+ },
+ "t_shibainu": {
+  "wiki": "Shiba Inu",
+  "q": "Shiba Inu"
+ },
+ "t_orangutan": {
+  "wiki": "Orang-Utans",
+  "q": "Orang-Utans"
+ },
+ "t_komodowaran": {
+  "wiki": "Komodowaran",
+  "q": "Komodowaran"
+ },
+ "t_kaenguru": {
+  "wiki": "Rotes Riesenkänguru",
+  "q": "Rotes Riesenkänguru"
+ },
+ "t_koala": {
+  "wiki": "Koala",
+  "q": "Koala"
+ },
+ "t_schnabeltier": {
+  "wiki": "Schnabeltier",
+  "q": "Schnabeltier"
+ },
+ "t_wombat": {
+  "wiki": "Nacktnasenwombat",
+  "q": "Nacktnasenwombat"
+ },
+ "t_dingo": {
+  "wiki": "Dingo",
+  "q": "Dingo"
+ },
+ "t_kiwi": {
+  "wiki": "Kiwis",
+  "q": "Kiwis"
+ },
+ "t_kea": {
+  "wiki": "Kea",
+  "q": "Kea"
+ },
+ "t_tuatara": {
+  "wiki": "Brückenechse",
+  "q": "Brückenechse"
+ },
+ "t_gnu": {
+  "wiki": "Streifengnu",
+  "q": "Streifengnu"
+ },
+ "t_giraffe": {
+  "wiki": "Massai-Giraffe",
+  "q": "Massai-Giraffe"
+ },
+ "t_gepard": {
+  "wiki": "Gepard",
+  "q": "Gepard"
+ },
+ "t_papageitaucher": {
+  "wiki": "Papageitaucher",
+  "q": "Papageitaucher"
+ },
+ "t_highlandrind": {
+  "wiki": "Schottisches Hochlandrind",
+  "q": "Schottisches Hochlandrind"
+ },
+ "t_rotkehlchen": {
+  "wiki": "Rotkehlchen",
+  "q": "Rotkehlchen"
+ },
+ "t_kaiseradler": {
+  "wiki": "Spanischer Kaiseradler",
+  "q": "Spanischer Kaiseradler"
+ },
+ "t_berberaffe": {
+  "wiki": "Berberaffe",
+  "q": "Berberaffe"
+ },
+ "t_waldrapp": {
+  "wiki": "Waldrapp",
+  "q": "Waldrapp"
+ }
+}
