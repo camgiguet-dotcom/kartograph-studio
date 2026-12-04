@@ -1,0 +1,28 @@
+# Publie 1 Reel sur Instagram (@der.kartograf) à chaque créneau : 12:00, 17:00, 19:30 heure de Berlin (hiver = UTC+1).
+name: publier-instagram
+on:
+  schedule:
+    - cron: '0 11 * * *'
+    - cron: '0 16 * * *'
+    - cron: '30 18 * * *'
+  workflow_dispatch:
+    inputs:
+      check: {description: "Vérifier l'accès seulement", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: publier-instagram, cancel-in-progress: false}
+jobs:
+  ig:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          if [ "${{ inputs.check }}" = "true" ]; then python3 scripts/instagram_post.py --check; exit 0; fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 scripts/instagram_post.py
+      - if: ${{ !inputs.check }}
+        run: |
+          git config user.name publish-bot; git config user.email publish-bot@users.noreply.github.com
+          git add posted; git diff --cached --quiet || (git commit -qm "Publié sur Instagram [skip ci]" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done)
