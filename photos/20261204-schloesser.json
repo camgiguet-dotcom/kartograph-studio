@@ -1,0 +1,452 @@
+{
+ "s_glueckburg": {
+  "wiki": "Schloss Glücksburg",
+  "q": "Schloss Glücksburg",
+  "card": "Schloss Glücksburg"
+ },
+ "s_eutin": {
+  "wiki": "Schloss Eutin",
+  "q": "Schloss Eutin",
+  "card": "Schloss Eutin"
+ },
+ "s_ploen": {
+  "wiki": "Schloss Plön",
+  "q": "Schloss Plön",
+  "card": "Schloss Plön"
+ },
+ "s_ahrensburg": {
+  "wiki": "Schloss Ahrensburg",
+  "q": "Schloss Ahrensburg",
+  "card": "Schloss Ahrensburg"
+ },
+ "s_husum": {
+  "wiki": "Schloss vor Husum",
+  "q": "Schloss vor Husum",
+  "card": "Schloss vor Husum"
+ },
+ "s_herrenhausen": {
+  "wiki": "Schloss Herrenhausen",
+  "q": "Schloss Herrenhausen",
+  "card": "Schloss Herrenhausen"
+ },
+ "s_marienburg": {
+  "wiki": "Schloss Marienburg (Pattensen)",
+  "q": "Schloss Marienburg (Pattensen)",
+  "card": "Schloss Marienburg"
+ },
+ "s_celle": {
+  "wiki": "Schloss Celle",
+  "q": "Schloss Celle",
+  "card": "Schloss Celle"
+ },
+ "s_wolfenbuettel": {
+  "wiki": "Schloss Wolfenbüttel",
+  "q": "Schloss Wolfenbüttel",
+  "card": "Schloss Wolfenbüttel"
+ },
+ "s_bueckeburg": {
+  "wiki": "Schloss Bückeburg",
+  "q": "Schloss Bückeburg",
+  "card": "Schloss Bückeburg"
+ },
+ "s_schwerin": {
+  "wiki": "Schweriner Schloss",
+  "q": "Schweriner Schloss",
+  "card": "Schweriner Schloss"
+ },
+ "s_ludwigslust": {
+  "wiki": "Schloss Ludwigslust",
+  "q": "Schloss Ludwigslust",
+  "card": "Schloss Ludwigslust"
+ },
+ "s_guestrow": {
+  "wiki": "Schloss Güstrow",
+  "q": "Schloss Güstrow",
+  "card": "Schloss Güstrow"
+ },
+ "s_granitz": {
+  "wiki": "Jagdschloss Granitz",
+  "q": "Jagdschloss Granitz",
+  "card": "Jagdschloss Granitz"
+ },
+ "s_bothmer": {
+  "wiki": "Schloss Bothmer",
+  "q": "Schloss Bothmer",
+  "card": "Schloss Bothmer"
+ },
+ "s_sanssouci": {
+  "wiki": "Schloss Sanssouci",
+  "q": "Schloss Sanssouci",
+  "card": "Schloss Sanssouci"
+ },
+ "s_neuespalais": {
+  "wiki": "Neues Palais (Potsdam)",
+  "q": "Neues Palais (Potsdam)",
+  "card": "Neues Palais"
+ },
+ "s_cecilienhof": {
+  "wiki": "Schloss Cecilienhof",
+  "q": "Schloss Cecilienhof",
+  "card": "Schloss Cecilienhof"
+ },
+ "s_branitz": {
+  "wiki": "Schloss Branitz",
+  "q": "Schloss Branitz",
+  "card": "Schloss Branitz"
+ },
+ "s_rheinsberg": {
+  "wiki": "Schloss Rheinsberg",
+  "q": "Schloss Rheinsberg",
+  "card": "Schloss Rheinsberg"
+ },
+ "s_babelsberg": {
+  "wiki": "Schloss Babelsberg",
+  "q": "Schloss Babelsberg",
+  "card": "Schloss Babelsberg"
+ },
+ "s_charlottenburg": {
+  "wiki": "Schloss Charlottenburg",
+  "q": "Schloss Charlottenburg",
+  "card": "Schloss Charlottenburg"
+ },
+ "s_bellevue": {
+  "wiki": "Schloss Bellevue",
+  "q": "Schloss Bellevue",
+  "card": "Schloss Bellevue"
+ },
+ "s_koepenick": {
+  "wiki": "Schloss Köpenick",
+  "q": "Schloss Köpenick",
+  "card": "Schloss Köpenick"
+ },
+ "s_grunewald": {
+  "wiki": "Jagdschloss Grunewald",
+  "q": "Jagdschloss Grunewald",
+  "card": "Jagdschloss Grunewald"
+ },
+ "s_humboldt": {
+  "wiki": "Humboldt Forum",
+  "q": "Humboldt Forum",
+  "card": "Humboldt Forum"
+ },
+ "s_wernigerode": {
+  "wiki": "Schloss Wernigerode",
+  "q": "Schloss Wernigerode",
+  "card": "Schloss Wernigerode"
+ },
+ "s_quedlinburg": {
+  "wiki": "Schloss Quedlinburg",
+  "q": "Schloss Quedlinburg",
+  "card": "Schloss Quedlinburg"
+ },
+ "s_woerlitz": {
+  "wiki": "Schloss Wörlitz",
+  "q": "Schloss Wörlitz",
+  "card": "Schloss Wörlitz"
+ },
+ "s_mosigkau": {
+  "wiki": "Schloss Mosigkau",
+  "q": "Schloss Mosigkau",
+  "card": "Schloss Mosigkau"
+ },
+ "s_neuenburg": {
+  "wiki": "Schloss Neuenburg (Freyburg)",
+  "q": "Schloss Neuenburg (Freyburg)",
+  "card": "Schloss Neuenburg"
+ },
+ "s_oranienbaum": {
+  "wiki": "Schloss Oranienbaum",
+  "q": "Schloss Oranienbaum",
+  "card": "Schloss Oranienbaum"
+ },
+ "s_zwinger": {
+  "wiki": "Dresdner Zwinger",
+  "q": "Dresdner Zwinger",
+  "card": "Dresdner Zwinger"
+ },
+ "s_moritzburg": {
+  "wiki": "Schloss Moritzburg (Sachsen)",
+  "q": "Schloss Moritzburg (Sachsen)",
+  "card": "Schloss Moritzburg"
+ },
+ "s_albrechtsburg": {
+  "wiki": "Albrechtsburg",
+  "q": "Albrechtsburg",
+  "card": "Albrechtsburg"
+ },
+ "s_hartenfels": {
+  "wiki": "Schloss Hartenfels",
+  "q": "Schloss Hartenfels",
+  "card": "Schloss Hartenfels"
+ },
+ "s_pillnitz": {
+  "wiki": "Schloss Pillnitz",
+  "q": "Schloss Pillnitz",
+  "card": "Schloss Pillnitz"
+ },
+ "s_colditz": {
+  "wiki": "Schloss Colditz",
+  "q": "Schloss Colditz",
+  "card": "Schloss Colditz"
+ },
+ "s_weesenstein": {
+  "wiki": "Schloss Weesenstein",
+  "q": "Schloss Weesenstein",
+  "card": "Schloss Weesenstein"
+ },
+ "s_wartburg": {
+  "wiki": "Wartburg",
+  "q": "Wartburg",
+  "card": "Wartburg"
+ },
+ "s_friedenstein": {
+  "wiki": "Schloss Friedenstein",
+  "q": "Schloss Friedenstein",
+  "card": "Schloss Friedenstein"
+ },
+ "s_heidecksburg": {
+  "wiki": "Heidecksburg",
+  "q": "Heidecksburg",
+  "card": "Heidecksburg"
+ },
+ "s_belvedere": {
+  "wiki": "Schloss Belvedere (Weimar)",
+  "q": "Schloss Belvedere (Weimar)",
+  "card": "Schloss Belvedere"
+ },
+ "s_altenstein": {
+  "wiki": "Schloss Altenstein",
+  "q": "Schloss Altenstein",
+  "card": "Schloss Altenstein"
+ },
+ "s_wilhelmsburg": {
+  "wiki": "Schloss Wilhelmsburg (Schmalkalden)",
+  "q": "Schloss Wilhelmsburg (Schmalkalden)",
+  "card": "Schloss Wilhelmsburg"
+ },
+ "s_wilhelmshoehe": {
+  "wiki": "Schloss Wilhelmshöhe",
+  "q": "Schloss Wilhelmshöhe",
+  "card": "Schloss Wilhelmshöhe"
+ },
+ "s_biebrich": {
+  "wiki": "Schloss Biebrich",
+  "q": "Schloss Biebrich",
+  "card": "Schloss Biebrich"
+ },
+ "s_fasanerie": {
+  "wiki": "Schloss Fasanerie",
+  "q": "Schloss Fasanerie",
+  "card": "Schloss Fasanerie"
+ },
+ "s_braunfels": {
+  "wiki": "Schloss Braunfels",
+  "q": "Schloss Braunfels",
+  "card": "Schloss Braunfels"
+ },
+ "s_johannisberg": {
+  "wiki": "Schloss Johannisberg",
+  "q": "Schloss Johannisberg",
+  "card": "Schloss Johannisberg"
+ },
+ "s_friedrichshof": {
+  "wiki": "Schloss Friedrichshof",
+  "q": "Schloss Friedrichshof",
+  "card": "Schloss Friedrichshof"
+ },
+ "s_benrath": {
+  "wiki": "Schloss Benrath",
+  "q": "Schloss Benrath",
+  "card": "Schloss Benrath"
+ },
+ "s_augustusburg": {
+  "wiki": "Schloss Augustusburg (Brühl)",
+  "q": "Schloss Augustusburg (Brühl)",
+  "card": "Schloss Augustusburg"
+ },
+ "s_burgsolingen": {
+  "wiki": "Schloss Burg",
+  "q": "Schloss Burg",
+  "card": "Schloss Burg"
+ },
+ "s_nordkirchen": {
+  "wiki": "Schloss Nordkirchen",
+  "q": "Schloss Nordkirchen",
+  "card": "Schloss Nordkirchen"
+ },
+ "s_moyland": {
+  "wiki": "Schloss Moyland",
+  "q": "Schloss Moyland",
+  "card": "Schloss Moyland"
+ },
+ "s_drachenburg": {
+  "wiki": "Schloss Drachenburg",
+  "q": "Schloss Drachenburg",
+  "card": "Schloss Drachenburg"
+ },
+ "s_vischering": {
+  "wiki": "Burg Vischering",
+  "q": "Burg Vischering",
+  "card": "Burg Vischering"
+ },
+ "s_dyck": {
+  "wiki": "Schloss Dyck",
+  "q": "Schloss Dyck",
+  "card": "Schloss Dyck"
+ },
+ "s_anholt": {
+  "wiki": "Wasserburg Anholt",
+  "q": "Wasserburg Anholt",
+  "card": "Wasserburg Anholt"
+ },
+ "s_eltz": {
+  "wiki": "Burg Eltz",
+  "q": "Burg Eltz",
+  "card": "Burg Eltz"
+ },
+ "s_stolzenfels": {
+  "wiki": "Schloss Stolzenfels",
+  "q": "Schloss Stolzenfels",
+  "card": "Schloss Stolzenfels"
+ },
+ "s_marksburg": {
+  "wiki": "Marksburg",
+  "q": "Marksburg",
+  "card": "Marksburg"
+ },
+ "s_pfalzgrafenstein": {
+  "wiki": "Burg Pfalzgrafenstein",
+  "q": "Burg Pfalzgrafenstein",
+  "card": "Burg Pfalzgrafenstein"
+ },
+ "s_cochem": {
+  "wiki": "Reichsburg Cochem",
+  "q": "Reichsburg Cochem",
+  "card": "Reichsburg Cochem"
+ },
+ "s_hambach": {
+  "wiki": "Hambacher Schloss",
+  "q": "Hambacher Schloss",
+  "card": "Hambacher Schloss"
+ },
+ "s_trifels": {
+  "wiki": "Burg Trifels",
+  "q": "Burg Trifels",
+  "card": "Burg Trifels"
+ },
+ "s_rheinfels": {
+  "wiki": "Burg Rheinfels",
+  "q": "Burg Rheinfels",
+  "card": "Burg Rheinfels"
+ },
+ "s_saarschloss": {
+  "wiki": "Saarbrücker Schloss",
+  "q": "Saarbrücker Schloss",
+  "card": "Saarbrücker Schloss"
+ },
+ "s_halberg": {
+  "wiki": "Schloss Halberg",
+  "q": "Schloss Halberg",
+  "card": "Schloss Halberg"
+ },
+ "s_montclair": {
+  "wiki": "Burg Montclair",
+  "q": "Burg Montclair",
+  "card": "Burg Montclair"
+ },
+ "s_dagstuhl": {
+  "wiki": "Schloss Dagstuhl",
+  "q": "Schloss Dagstuhl",
+  "card": "Schloss Dagstuhl"
+ },
+ "s_heidelberg": {
+  "wiki": "Heidelberger Schloss",
+  "q": "Heidelberger Schloss",
+  "card": "Heidelberger Schloss"
+ },
+ "s_hohenzollern": {
+  "wiki": "Burg Hohenzollern",
+  "q": "Burg Hohenzollern",
+  "card": "Burg Hohenzollern"
+ },
+ "s_lichtenstein": {
+  "wiki": "Schloss Lichtenstein",
+  "q": "Schloss Lichtenstein",
+  "card": "Schloss Lichtenstein"
+ },
+ "s_schwetzingen": {
+  "wiki": "Schloss Schwetzingen",
+  "q": "Schloss Schwetzingen",
+  "card": "Schloss Schwetzingen"
+ },
+ "s_ludwigsburg": {
+  "wiki": "Residenzschloss Ludwigsburg",
+  "q": "Residenzschloss Ludwigsburg",
+  "card": "Residenzschloss Ludwigsburg"
+ },
+ "s_mannheim": {
+  "wiki": "Mannheimer Schloss",
+  "q": "Mannheimer Schloss",
+  "card": "Mannheimer Schloss"
+ },
+ "s_sigmaringen": {
+  "wiki": "Schloss Sigmaringen",
+  "q": "Schloss Sigmaringen",
+  "card": "Schloss Sigmaringen"
+ },
+ "s_bruchsal": {
+  "wiki": "Schloss Bruchsal",
+  "q": "Schloss Bruchsal",
+  "card": "Schloss Bruchsal"
+ },
+ "s_meersburg": {
+  "wiki": "Burg Meersburg",
+  "q": "Burg Meersburg",
+  "card": "Burg Meersburg"
+ },
+ "s_neuschwanstein": {
+  "wiki": "Schloss Neuschwanstein",
+  "q": "Schloss Neuschwanstein",
+  "card": "Schloss Neuschwanstein"
+ },
+ "s_linderhof": {
+  "wiki": "Schloss Linderhof",
+  "q": "Schloss Linderhof",
+  "card": "Schloss Linderhof"
+ },
+ "s_herrenchiemsee": {
+  "wiki": "Schloss Herrenchiemsee",
+  "q": "Schloss Herrenchiemsee",
+  "card": "Schloss Herrenchiemsee"
+ },
+ "s_nymphenburg": {
+  "wiki": "Schloss Nymphenburg",
+  "q": "Schloss Nymphenburg",
+  "card": "Schloss Nymphenburg"
+ },
+ "s_hohenschwangau": {
+  "wiki": "Schloss Hohenschwangau",
+  "q": "Schloss Hohenschwangau",
+  "card": "Schloss Hohenschwangau"
+ },
+ "s_residenzwuerzburg": {
+  "wiki": "Würzburger Residenz",
+  "q": "Würzburger Residenz",
+  "card": "Würzburger Residenz"
+ },
+ "s_veste": {
+  "wiki": "Veste Coburg",
+  "q": "Veste Coburg",
+  "card": "Veste Coburg"
+ },
+ "s_kaiserburg": {
+  "wiki": "Nürnberger Burg",
+  "q": "Nürnberger Burg",
+  "card": "Nürnberger Burg"
+ },
+ "s_burghausen": {
+  "wiki": "Burg zu Burghausen",
+  "q": "Burg zu Burghausen",
+  "card": "Burg zu Burghausen"
+ }
+}
