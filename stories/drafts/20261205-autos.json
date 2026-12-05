@@ -1,7 +1,7 @@
 {
  "title": "Die bekanntesten Autos jedes Landes",
  "mode": "world",
- "voice": "en-US-AndrewMultilingualNeural",
+ "voice": "de-DE-ConradNeural",
  "rate": "+6%",
  "min": 61.5,
  "pause": 0,

@@ -2,7 +2,7 @@
 Chaque vidéo = « [Lieu] hat A, B und C. » lieu après lieu, sur une carte animée, plus de 61 s, tout en ALLEMAND impeccable. Le style est figé (scripts/*) : n'y touche jamais. Tu écris seulement des fichiers dans `stories/queue/` et `photos/`.
 
 ## Forme d'une story (modèle : stories/done/001-essen.json)
-`{"title","mode":"world" seulement si pays,"voice":"en-US-AndrewMultilingualNeural","rate":"+6%","min":61.5,"lead":"","outro":[...],"caption","scenes":[{"land","verb":"hat","color","items":[["die Brezel","brezel"],...]}]}`
+`{"title","mode":"world" seulement si pays,"voice":"de-DE-ConradNeural","rate":"+6%","min":61.5,"lead":"","outro":[...],"caption","scenes":[{"land","verb":"hat","color","items":[["die Brezel","brezel"],...]}]}`
 - 40 à 50 éléments en tout, 2 à 4 par lieu. Article à l'accusatif (den/die/das) devant une chose ; AUCUN article devant une personne. Jamais de chiffre, virgule ou point dans un texte, 30 caractères maximum.
 - `color` : #f0c83c #95dd76 #f2bdba #f06a5a #87cefa #f5a05a en alternance, jamais deux fois de suite.
 - Bundesländer (pas de `mode`) : 14 à 16 Länder, noms officiels, de voisin en voisin. Jamais Bayern en premier ; Bayern a toujours `"say":"Bayern,"` et passe en dernier si possible.

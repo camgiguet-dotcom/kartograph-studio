@@ -6,7 +6,7 @@ for p in sys.argv[1:]:
     e=[];d=json.load(open(p));S=d['scenes'];world=d.get('mode')=='world';N=sum(len(s['items']) for s in S)
     for k in('title','caption','outro','voice','rate','min'):
         if k not in d:e.append('manque '+k)
-    if d.get('voice')!='en-US-AndrewMultilingualNeural' or d.get('rate')!='+6%' or d.get('min')!=61.5:e.append('voice/rate/min doivent être ceux du modèle')
+    if d.get('voice')!='de-DE-ConradNeural' or d.get('rate')!='+6%' or d.get('min')!=61.5:e.append('voice/rate/min doivent être ceux du modèle')
     if d.get('caption','').count('#')!=5:e.append('caption : exactement 5 hashtags')
     if not 40<=N<=50:e.append(f'{N} éléments, il en faut 40 à 50')
     if world and S[-1].get('geo')!='Germany':e.append('monde : Deutschland en DERNIER')
