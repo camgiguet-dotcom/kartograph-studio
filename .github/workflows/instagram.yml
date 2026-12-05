@@ -1,10 +1,7 @@
-# Publie 1 Reel sur Instagram (@der.kartograf) à chaque créneau : 12:00, 17:00, 19:30 heure de Berlin (hiver = UTC+1).
+# Publie 1 Reel sur Instagram (@der.kartograf) à chaque créneau : 12:00, 17:00, 19:30 heure de Berlin.
+# Créneaux déclenchés par Railway (astro-video-studio/railway-reveil) avec at=HH:MM : le cron GitHub arrivait avec des heures de retard.
 name: publier-instagram
 on:
-  schedule:
-    - cron: '0 11 * * *'
-    - cron: '0 16 * * *'
-    - cron: '30 18 * * *'
   workflow_dispatch:
     inputs:
       check: {description: "Vérifier l'accès seulement", type: boolean, default: false}
