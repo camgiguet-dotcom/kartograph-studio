@@ -1,0 +1,703 @@
+{
+ "b_guinness": [
+  {
+   "title": "File:Guinness logo dark text.svg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Guinness_logo_dark_text.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f8/Guinness_logo_dark_text.svg/1280px-Guinness_logo_dark_text.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_kilkenny": [
+  {
+   "title": "File:Kilkenny Irish beer.JPG",
+   "lic": "Public domain",
+   "artist": "LeeKeoma",
+   "url": "https://commons.wikimedia.org/wiki/File:Kilkenny_Irish_beer.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Kilkenny_Irish_beer.JPG/1280px-Kilkenny_Irish_beer.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_murphys": [
+  {
+   "title": "File:Murphy's Irish Stout logo.png",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Murphy%27s_Irish_Stout_logo.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/8/82/Murphy%27s_Irish_Stout_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_stella": [
+  {
+   "title": "File:Stella Artois chalice filled.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Anheuser-Busch InBev UK",
+   "url": "https://commons.wikimedia.org/wiki/File:Stella_Artois_chalice_filled.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Stella_Artois_chalice_filled.jpg/1280px-Stella_Artois_chalice_filled.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_leffe": [
+  {
+   "title": "File:Leffe.Brun.JPG",
+   "lic": "Public domain",
+   "artist": "LeeKeoma",
+   "url": "https://commons.wikimedia.org/wiki/File:Leffe.Brun.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Leffe.Brun.JPG/1280px-Leffe.Brun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Leffe - vieille cuvée.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Ludovic Péron",
+   "url": "https://commons.wikimedia.org/wiki/File:Leffe_-_vieille_cuv%C3%A9e.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Leffe_-_vieille_cuv%C3%A9e.jpg/1280px-Leffe_-_vieille_cuv%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Leffe landscape 02.JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Ago76",
+   "url": "https://commons.wikimedia.org/wiki/File:Leffe_landscape_02.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Leffe_landscape_02.JPG/1280px-Leffe_landscape_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_duvel": [
+  {
+   "title": "File:Biere Duvel.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "No machine-readable author provided. Arnaud 25 assumed (based on copyright claims).",
+   "url": "https://commons.wikimedia.org/wiki/File:Biere_Duvel.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Biere_Duvel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Duvel beer and glass, 2024.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Kgbo",
+   "url": "https://commons.wikimedia.org/wiki/File:Duvel_beer_and_glass,_2024.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Duvel_beer_and_glass%2C_2024.jpg/1280px-Duvel_beer_and_glass%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:A Duvel in Brussels (14676540481).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Erik Cleves Kristensen",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Duvel_in_Brussels_(14676540481).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_Duvel_in_Brussels_%2814676540481%29.jpg/1280px-A_Duvel_in_Brussels_%2814676540481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_chimay": [
+  {
+   "title": "File:Chimay2012 6.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "DirkVE",
+   "url": "https://commons.wikimedia.org/wiki/File:Chimay2012_6.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Chimay2012_6.jpg/1280px-Chimay2012_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Espace Chimay.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Elgaard",
+   "url": "https://commons.wikimedia.org/wiki/File:Espace_Chimay.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Espace_Chimay.jpg/1280px-Espace_Chimay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Chimay triple.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Ludovic Péron",
+   "url": "https://commons.wikimedia.org/wiki/File:Chimay_triple.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Chimay_triple.jpg/1280px-Chimay_triple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_heineken": [
+  {
+   "title": "File:Heineken Bottle.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Uttamstef12",
+   "url": "https://commons.wikimedia.org/wiki/File:Heineken_Bottle.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Heineken_Bottle.jpg/1280px-Heineken_Bottle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_grolsch": [
+  {
+   "title": "File:Boekelo Enschede Grolsch brewery.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Stahlkocher",
+   "url": "https://commons.wikimedia.org/wiki/File:Boekelo_Enschede_Grolsch_brewery.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Boekelo_Enschede_Grolsch_brewery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Grolsch premium lager bottle unopened.jpg",
+   "lic": "CC0",
+   "artist": "Ccyyrree",
+   "url": "https://commons.wikimedia.org/wiki/File:Grolsch_premium_lager_bottle_unopened.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Grolsch_premium_lager_bottle_unopened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Grolsch Brewery IMG 5797.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "FlippyFlink",
+   "url": "https://commons.wikimedia.org/wiki/File:Grolsch_Brewery_IMG_5797.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Grolsch_Brewery_IMG_5797.jpg/1280px-Grolsch_Brewery_IMG_5797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_amstel": [
+  {
+   "title": "File:Amstel Premium Lager.JPG",
+   "lic": "Public domain",
+   "artist": "LeeKeoma",
+   "url": "https://commons.wikimedia.org/wiki/File:Amstel_Premium_Lager.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Amstel_Premium_Lager.JPG/1280px-Amstel_Premium_Lager.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_bavaria": [
+  {
+   "title": "File:Brauerei Hacklberg Passau.jpg",
+   "lic": "CC BY 3.0 de",
+   "artist": "High Contrast",
+   "url": "https://commons.wikimedia.org/wiki/File:Brauerei_Hacklberg_Passau.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Brauerei_Hacklberg_Passau.jpg/1280px-Brauerei_Hacklberg_Passau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Bavaria-Brauerei St. Pauli um 1900.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Bavaria-Brauerei_St._Pauli_um_1900.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bavaria-Brauerei_St._Pauli_um_1900.jpg/1280px-Bavaria-Brauerei_St._Pauli_um_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Reklame Bavaria Brauerei Aschaffenburg.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Plagman",
+   "url": "https://commons.wikimedia.org/wiki/File:Reklame_Bavaria_Brauerei_Aschaffenburg.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Reklame_Bavaria_Brauerei_Aschaffenburg.jpg/1280px-Reklame_Bavaria_Brauerei_Aschaffenburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_carlsberg": [
+  {
+   "title": "File:Carlsberg Elephant Gate.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Carlsberg_Elephant_Gate.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carlsberg_Elephant_Gate.jpg/1280px-Carlsberg_Elephant_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_tuborg": [
+  {
+   "title": "File:Thomas Guldborg Christiansen, 2013-04-14.JPG",
+   "lic": "CC0",
+   "artist": "Jssfrk",
+   "url": "https://commons.wikimedia.org/wiki/File:Thomas_Guldborg_Christiansen,_2013-04-14.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Thomas_Guldborg_Christiansen%2C_2013-04-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Tuborg brewery wagon, Carlsberg Visitor's Center.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Karl Baron",
+   "url": "https://commons.wikimedia.org/wiki/File:Tuborg_brewery_wagon,_Carlsberg_Visitor%27s_Center.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tuborg_brewery_wagon%2C_Carlsberg_Visitor%27s_Center.jpg/1280px-Tuborg_brewery_wagon%2C_Carlsberg_Visitor%27s_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Tuborg brewery wagon.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Steven Lek",
+   "url": "https://commons.wikimedia.org/wiki/File:Tuborg_brewery_wagon.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tuborg_brewery_wagon.jpg/1280px-Tuborg_brewery_wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_zywiec": [
+  {
+   "title": "File:Żywiec Brewery 2018.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Adrian Tync",
+   "url": "https://commons.wikimedia.org/wiki/File:%C5%BBywiec_Brewery_2018.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C5%BBywiec_Brewery_2018.jpg/1280px-%C5%BBywiec_Brewery_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_tyskie": [
+  {
+   "title": "File:TyskieDesign.png",
+   "lic": "Copyrighted free use",
+   "artist": "Cekay",
+   "url": "https://commons.wikimedia.org/wiki/File:TyskieDesign.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/TyskieDesign.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_lech": [
+  {
+   "title": "File:Lech Brewery Poznan.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "MOs810",
+   "url": "https://commons.wikimedia.org/wiki/File:Lech_Brewery_Poznan.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Lech_Brewery_Poznan.JPG/1280px-Lech_Brewery_Poznan.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Lech Premium bottle.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "DaLee_pl",
+   "url": "https://commons.wikimedia.org/wiki/File:Lech_Premium_bottle.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lech_Premium_bottle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_pilsner": [
+  {
+   "title": "File:Pilsner Urquell logo.svg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Pilsner_Urquell_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pilsner_Urquell_logo.svg/1280px-Pilsner_Urquell_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_budvar": [
+  {
+   "title": "File:Budweiser Budvar brewery, 01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Czeva",
+   "url": "https://commons.wikimedia.org/wiki/File:Budweiser_Budvar_brewery,_01.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Budweiser_Budvar_brewery%2C_01.jpg/1280px-Budweiser_Budvar_brewery%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:CZE – Südböhmische Region — Böhmisch-Budweis — Karolíny Světlé 512-4 (Brauerei Budvar) 2022-07-14 Mattes.jpg",
+   "lic": "CC BY 3.0 de",
+   "artist": "User:Mateus2019",
+   "url": "https://commons.wikimedia.org/wiki/File:CZE_%E2%80%93_S%C3%BCdb%C3%B6hmische_Region_%E2%80%94_B%C3%B6hmisch-Budweis_%E2%80%94_Karol%C3%ADny_Sv%C4%9Btl%C3%A9_512-4_(Brauerei_Budvar)_2022-07-14_Mattes.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CZE_%E2%80%93_S%C3%BCdb%C3%B6hmische_Region_%E2%80%94_B%C3%B6hmisch-Budweis_%E2%80%94_Karol%C3%ADny_Sv%C4%9Btl%C3%A9_512-4_%28Brauerei_Budvar%29_2022-07-14_Mattes.jpg/1280px-CZE_%E2%80%93_S%C3%BCdb%C3%B6hmische_Region_%E2%80%94_B%C3%B6hmisch-Budweis_%E2%80%94_Karol%C3%ADny_Sv%C4%9Btl%C3%A9_512-4_%28Brauerei_Budvar%29_2022-07-14_Mattes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Budweiser Budvar - 2013 - Sarah Stierch.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Missvain",
+   "url": "https://commons.wikimedia.org/wiki/File:Budweiser_Budvar_-_2013_-_Sarah_Stierch.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Budweiser_Budvar_-_2013_-_Sarah_Stierch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_staropramen": [
+  {
+   "title": "File:Staropramen.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "User:ŠJů",
+   "url": "https://commons.wikimedia.org/wiki/File:Staropramen.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Staropramen.jpg/1280px-Staropramen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_kozel": [
+  {
+   "title": "File:Kozelek.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "No machine-readable author provided. Mohylek assumed (based on copyright claims).",
+   "url": "https://commons.wikimedia.org/wiki/File:Kozelek.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kozelek.jpg/1280px-Kozelek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Velkopopovický Kozel beer glass (4).jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "I would appreciate being notified if you use my work outside Wikimedia.\nDo not copy this image illegally by ignoring the",
+   "url": "https://commons.wikimedia.org/wiki/File:Velkopopovick%C3%BD_Kozel_beer_glass_(4).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Velkopopovick%C3%BD_Kozel_beer_glass_%284%29.jpg/1280px-Velkopopovick%C3%BD_Kozel_beer_glass_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Velkopopovický Kozel Premium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "McKaby",
+   "url": "https://commons.wikimedia.org/wiki/File:Velkopopovick%C3%BD_Kozel_Premium.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Velkopopovick%C3%BD_Kozel_Premium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_estrella": [
+  {
+   "title": "File:Estrella Damm Barcelona.JPG",
+   "lic": "CC0",
+   "artist": "LeeKeoma",
+   "url": "https://commons.wikimedia.org/wiki/File:Estrella_Damm_Barcelona.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Estrella_Damm_Barcelona.JPG/1280px-Estrella_Damm_Barcelona.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_mahou": [
+  {
+   "title": "File:Fabrica Mahou (Madrid)-1-.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Iny",
+   "url": "https://commons.wikimedia.org/wiki/File:Fabrica_Mahou_(Madrid)-1-.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Fabrica_Mahou_%28Madrid%29-1-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Mahou, in a Brussels tapas bar.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Abi Skipp from London, England",
+   "url": "https://commons.wikimedia.org/wiki/File:Mahou,_in_a_Brussels_tapas_bar.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mahou%2C_in_a_Brussels_tapas_bar.jpg/1280px-Mahou%2C_in_a_Brussels_tapas_bar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Mahou años 20.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Mahoucoleccion",
+   "url": "https://commons.wikimedia.org/wiki/File:Mahou_a%C3%B1os_20.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Mahou_a%C3%B1os_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_sanmiguel": [
+  {
+   "title": "File:San Mig Light Beer (Philippines) 01.jpg",
+   "lic": "CC0",
+   "artist": "Obsidian Soul",
+   "url": "https://commons.wikimedia.org/wiki/File:San_Mig_Light_Beer_(Philippines)_01.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/San_Mig_Light_Beer_%28Philippines%29_01.jpg/1280px-San_Mig_Light_Beer_%28Philippines%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:San Miguel Pale Pilsen Beer (Philippines) 01.jpg",
+   "lic": "CC0",
+   "artist": "Obsidian Soul",
+   "url": "https://commons.wikimedia.org/wiki/File:San_Miguel_Pale_Pilsen_Beer_(Philippines)_01.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/San_Miguel_Pale_Pilsen_Beer_%28Philippines%29_01.jpg/1280px-San_Miguel_Pale_Pilsen_Beer_%28Philippines%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:San Mig Light Beer (Philippines) 03.jpg",
+   "lic": "CC0",
+   "artist": "Obsidian Soul",
+   "url": "https://commons.wikimedia.org/wiki/File:San_Mig_Light_Beer_(Philippines)_03.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/San_Mig_Light_Beer_%28Philippines%29_03.jpg/1280px-San_Mig_Light_Beer_%28Philippines%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_brahma": [
+  {
+   "title": "File:Cerverja Brahma (tamanhos).JPG",
+   "lic": "CC BY 3.0 br",
+   "artist": "Almanaque Lusofonista",
+   "url": "https://commons.wikimedia.org/wiki/File:Cerverja_Brahma_(tamanhos).JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cerverja_Brahma_%28tamanhos%29.JPG/1280px-Cerverja_Brahma_%28tamanhos%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_skol": [
+  {
+   "title": "File:2015 Sokal, Kamienice na placu w centrum miasta.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Marcin Konsek",
+   "url": "https://commons.wikimedia.org/wiki/File:2015_Sokal,_Kamienice_na_placu_w_centrum_miasta.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2015_Sokal%2C_Kamienice_na_placu_w_centrum_miasta.JPG/1280px-2015_Sokal%2C_Kamienice_na_placu_w_centrum_miasta.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Skol, Aisle 15, Morrisons, Wetherby (14th June 2019).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Mtaylor848",
+   "url": "https://commons.wikimedia.org/wiki/File:Skol,_Aisle_15,_Morrisons,_Wetherby_(14th_June_2019).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Skol%2C_Aisle_15%2C_Morrisons%2C_Wetherby_%2814th_June_2019%29.jpg/1280px-Skol%2C_Aisle_15%2C_Morrisons%2C_Wetherby_%2814th_June_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Skol asbak.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Targje",
+   "url": "https://commons.wikimedia.org/wiki/File:Skol_asbak.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Skol_asbak.jpg/1280px-Skol_asbak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_corona": [
+  {
+   "title": "File:Corona Extra.svg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Corona_Extra.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Corona_Extra.svg/1280px-Corona_Extra.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_sol": [
+  {
+   "title": "File:Sol Truck (41417230).jpeg",
+   "lic": "CC BY 3.0",
+   "artist": "Troy Sandblom",
+   "url": "https://commons.wikimedia.org/wiki/File:Sol_Truck_(41417230).jpeg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sol_Truck_%2841417230%29.jpeg/1280px-Sol_Truck_%2841417230%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Cerveza sol.jpg",
+   "lic": "Public domain",
+   "artist": "Kjetil2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Cerveza_sol.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cerveza_sol.jpg/1280px-Cerveza_sol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Interior Árbol de Navidad -- 2013 -- Puerta del Sol, Madrid, España.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Jose María Ligero Loarte",
+   "url": "https://commons.wikimedia.org/wiki/File:Interior_%C3%81rbol_de_Navidad_--_2013_--_Puerta_del_Sol,_Madrid,_Espa%C3%B1a.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Interior_%C3%81rbol_de_Navidad_--_2013_--_Puerta_del_Sol%2C_Madrid%2C_Espa%C3%B1a.jpg/1280px-Interior_%C3%81rbol_de_Navidad_--_2013_--_Puerta_del_Sol%2C_Madrid%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_modelo": [
+  {
+   "title": "File:Instalaciones de Grupo Modelo en el Complejo Tres Centurias 02.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Luis Alvaz",
+   "url": "https://commons.wikimedia.org/wiki/File:Instalaciones_de_Grupo_Modelo_en_el_Complejo_Tres_Centurias_02.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Instalaciones_de_Grupo_Modelo_en_el_Complejo_Tres_Centurias_02.jpg/1280px-Instalaciones_de_Grupo_Modelo_en_el_Complejo_Tres_Centurias_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Instalaciones de Grupo Modelo en el Complejo Tres Centurias 01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Luis Alvaz",
+   "url": "https://commons.wikimedia.org/wiki/File:Instalaciones_de_Grupo_Modelo_en_el_Complejo_Tres_Centurias_01.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Instalaciones_de_Grupo_Modelo_en_el_Complejo_Tres_Centurias_01.jpg/1280px-Instalaciones_de_Grupo_Modelo_en_el_Complejo_Tres_Centurias_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Grupo Modelo Zacatecas.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Ederaguirrebarrera",
+   "url": "https://commons.wikimedia.org/wiki/File:Grupo_Modelo_Zacatecas.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Grupo_Modelo_Zacatecas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_budweiser": [
+  {
+   "title": "File:Budweiser Magnum 500ml Tin Pack 02.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Indrajit Das",
+   "url": "https://commons.wikimedia.org/wiki/File:Budweiser_Magnum_500ml_Tin_Pack_02.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Budweiser_Magnum_500ml_Tin_Pack_02.jpg/1280px-Budweiser_Magnum_500ml_Tin_Pack_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Budweiser Magnum 500ml Tin Pack 01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Indrajit Das",
+   "url": "https://commons.wikimedia.org/wiki/File:Budweiser_Magnum_500ml_Tin_Pack_01.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Budweiser_Magnum_500ml_Tin_Pack_01.jpg/1280px-Budweiser_Magnum_500ml_Tin_Pack_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Budweiser beer.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Matthew Hurst",
+   "url": "https://commons.wikimedia.org/wiki/File:Budweiser_beer.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Budweiser_beer.jpg/1280px-Budweiser_beer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_coors": [
+  {
+   "title": "File:Coors Brewing Company Logo.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Coors_Brewing_Company_Logo.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Coors_Brewing_Company_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Jacob Leinenkugel Brewing Milwaukee.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Asher Heimermann",
+   "url": "https://commons.wikimedia.org/wiki/File:Jacob_Leinenkugel_Brewing_Milwaukee.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jacob_Leinenkugel_Brewing_Milwaukee.jpg/1280px-Jacob_Leinenkugel_Brewing_Milwaukee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Coors Lager, TGI Fridays Carousel, 2026 (01).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Bahnfrend",
+   "url": "https://commons.wikimedia.org/wiki/File:Coors_Lager,_TGI_Fridays_Carousel,_2026_(01).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Coors_Lager%2C_TGI_Fridays_Carousel%2C_2026_%2801%29.jpg/1280px-Coors_Lager%2C_TGI_Fridays_Carousel%2C_2026_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_miller": [
+  {
+   "title": "File:Miller Brewery.png",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Asher Heimermann",
+   "url": "https://commons.wikimedia.org/wiki/File:Miller_Brewery.png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Miller_Brewery.png/1280px-Miller_Brewery.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_asahi": [
+  {
+   "title": "File:Asahi Breweries Headquarters (derivative image).jpg",
+   "lic": "CC BY 2.5",
+   "artist": "663highland",
+   "url": "https://commons.wikimedia.org/wiki/File:Asahi_Breweries_Headquarters_(derivative_image).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Asahi_Breweries_Headquarters_%28derivative_image%29.jpg/1280px-Asahi_Breweries_Headquarters_%28derivative_image%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_kirin": [
+  {
+   "title": "File:Nakano Central Park S.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Akonnchiroll",
+   "url": "https://commons.wikimedia.org/wiki/File:Nakano_Central_Park_S.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nakano_Central_Park_S.jpg/1280px-Nakano_Central_Park_S.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_sapporo": [
+  {
+   "title": "File:Sapporo Holdings Headoffice.JPG",
+   "lic": "CC0",
+   "artist": "Melkul",
+   "url": "https://commons.wikimedia.org/wiki/File:Sapporo_Holdings_Headoffice.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sapporo_Holdings_Headoffice.JPG/1280px-Sapporo_Holdings_Headoffice.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_singha": [
+  {
+   "title": "File:Singha Beer.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "GBKK",
+   "url": "https://commons.wikimedia.org/wiki/File:Singha_Beer.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Singha_Beer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_chang": [
+  {
+   "title": "File:BeerChang-set.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Siren-Com",
+   "url": "https://commons.wikimedia.org/wiki/File:BeerChang-set.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/BeerChang-set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Chang-Beer a.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Radosław Drożdżewski (Zwiadowca21)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chang-Beer_a.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Chang-Beer_a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Chang Beer 320ml.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Absolutelyandrea",
+   "url": "https://commons.wikimedia.org/wiki/File:Chang_Beer_320ml.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Chang_Beer_320ml.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_goesser": [
+  {
+   "title": "File:Gösser Märzen.JPG",
+   "lic": "Public domain",
+   "artist": "LeeKeoma",
+   "url": "https://commons.wikimedia.org/wiki/File:G%C3%B6sser_M%C3%A4rzen.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/G%C3%B6sser_M%C3%A4rzen.JPG/1280px-G%C3%B6sser_M%C3%A4rzen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Capsule de bière Gösser (Autriche).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Mini.fb",
+   "url": "https://commons.wikimedia.org/wiki/File:Capsule_de_bi%C3%A8re_G%C3%B6sser_(Autriche).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Capsule_de_bi%C3%A8re_G%C3%B6sser_%28Autriche%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Gösser Natur Radler (Brau Union Österreich).jpg",
+   "lic": "CC0",
+   "artist": "Pansebert",
+   "url": "https://commons.wikimedia.org/wiki/File:G%C3%B6sser_Natur_Radler_(Brau_Union_%C3%96sterreich).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/G%C3%B6sser_Natur_Radler_%28Brau_Union_%C3%96sterreich%29.jpg/1280px-G%C3%B6sser_Natur_Radler_%28Brau_Union_%C3%96sterreich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_stiegl": [
+  {
+   "title": "File:Stieglbrauerei Salzburg seen from Gaisberg.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "User:MatthiasKabel",
+   "url": "https://commons.wikimedia.org/wiki/File:Stieglbrauerei_Salzburg_seen_from_Gaisberg.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Stieglbrauerei_Salzburg_seen_from_Gaisberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_zipfer": [
+  {
+   "title": "File:Neukirchen an der Vöckla - Brauerei Zipf (b).JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "C.Stadler/Bwag (talk / email)",
+   "url": "https://commons.wikimedia.org/wiki/File:Neukirchen_an_der_V%C3%B6ckla_-_Brauerei_Zipf_(b).JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Neukirchen_an_der_V%C3%B6ckla_-_Brauerei_Zipf_%28b%29.JPG/1280px-Neukirchen_an_der_V%C3%B6ckla_-_Brauerei_Zipf_%28b%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Zipfer Sparkling.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Linda Preisinger",
+   "url": "https://commons.wikimedia.org/wiki/File:Zipfer_Sparkling.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Zipfer_Sparkling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Zipfer Josefibock.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Linda Preisinger",
+   "url": "https://commons.wikimedia.org/wiki/File:Zipfer_Josefibock.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Zipfer_Josefibock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_schwechater": [
+  {
+   "title": "File:Brauerei Schwechat 2010.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Waerfelu",
+   "url": "https://commons.wikimedia.org/wiki/File:Brauerei_Schwechat_2010.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Brauerei_Schwechat_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Brewery Schwechat - sculpture.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Herzi Pinki",
+   "url": "https://commons.wikimedia.org/wiki/File:Brewery_Schwechat_-_sculpture.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Brewery_Schwechat_-_sculpture.jpg/1280px-Brewery_Schwechat_-_sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Brauerei Schwechat Gartenpavillon.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Thomas Ledl",
+   "url": "https://commons.wikimedia.org/wiki/File:Brauerei_Schwechat_Gartenpavillon.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Brauerei_Schwechat_Gartenpavillon.JPG/1280px-Brauerei_Schwechat_Gartenpavillon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_krombacher": [
+  {
+   "title": "File:Kromabacher.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "SDTERA",
+   "url": "https://commons.wikimedia.org/wiki/File:Kromabacher.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Kromabacher.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_bitburger": [
+  {
+   "title": "File:ICE 100 Karlsruhe - Frankfurt Main Flughafen (29860500127).jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Dining Car from Wien",
+   "url": "https://commons.wikimedia.org/wiki/File:ICE_100_Karlsruhe_-_Frankfurt_Main_Flughafen_(29860500127).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ICE_100_Karlsruhe_-_Frankfurt_Main_Flughafen_%2829860500127%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "b_becks": [
+  {
+   "title": "File:Bremen Weser 0011.JPG",
+   "lic": "CC BY 2.5",
+   "artist": "Rami Tarawneh",
+   "url": "https://commons.wikimedia.org/wiki/File:Bremen_Weser_0011.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bremen_Weser_0011.JPG/1280px-Bremen_Weser_0011.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_paulaner": [
+  {
+   "title": "File:Paulaner Hefe-weißbier.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "CarlDurose",
+   "url": "https://commons.wikimedia.org/wiki/File:Paulaner_Hefe-wei%C3%9Fbier.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Paulaner_Hefe-wei%C3%9Fbier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Paulaner Oktoberfest Marzen 11.2oz bottle and beer mug.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Scott A. Miller",
+   "url": "https://commons.wikimedia.org/wiki/File:Paulaner_Oktoberfest_Marzen_11.2oz_bottle_and_beer_mug.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Paulaner_Oktoberfest_Marzen_11.2oz_bottle_and_beer_mug.jpg/1280px-Paulaner_Oktoberfest_Marzen_11.2oz_bottle_and_beer_mug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Paulaner - Oktoberfest 2008.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Sijtze Reurich",
+   "url": "https://commons.wikimedia.org/wiki/File:Paulaner_-_Oktoberfest_2008.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Paulaner_-_Oktoberfest_2008.jpg/1280px-Paulaner_-_Oktoberfest_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_warsteiner": [
+  {
+   "title": "File:Warsteiner-Logo.svg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Warsteiner-Logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/Warsteiner-Logo.svg/1280px-Warsteiner-Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "b_veltins": [
+  {
+   "title": "File:Flasche Veltins.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Euku",
+   "url": "https://commons.wikimedia.org/wiki/File:Flasche_Veltins.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Flasche_Veltins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ]
+}
