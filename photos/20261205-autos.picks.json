@@ -1,0 +1,174 @@
+{
+ "a_ferrari": [
+  1,
+  "A"
+ ],
+ "a_lamborghini": [
+  1,
+  "A"
+ ],
+ "a_fiatpanda": [
+  0,
+  "A"
+ ],
+ "a_alfagiulia": [
+  2,
+  "A"
+ ],
+ "a_ente": [
+  1,
+  "A"
+ ],
+ "a_twingo": [
+  0,
+  "A"
+ ],
+ "a_clio": [
+  2,
+  "A"
+ ],
+ "a_veyron": [
+  0,
+  "A"
+ ],
+ "a_ibiza": [
+  0,
+  "A"
+ ],
+ "a_leon": [
+  0,
+  "A"
+ ],
+ "a_formentor": [
+  0,
+  "A"
+ ],
+ "a_mini": [
+  2,
+  "A"
+ ],
+ "a_rollsroyce": [
+  1,
+  "A"
+ ],
+ "a_astonmartin": [
+  1,
+  "A"
+ ],
+ "a_defender": [
+  1,
+  "A"
+ ],
+ "a_volvo": [
+  1,
+  "A"
+ ],
+ "a_saab": [
+  0,
+  "A"
+ ],
+ "a_koenigsegg": [
+  1,
+  "A"
+ ],
+ "a_polestar": [
+  1,
+  "A"
+ ],
+ "a_octavia": [
+  0,
+  "A"
+ ],
+ "a_fabia": [
+  0,
+  "A"
+ ],
+ "a_superb": [
+  0,
+  "A"
+ ],
+ "a_duster": [
+  0,
+  "A"
+ ],
+ "a_sandero": [
+  0,
+  "A"
+ ],
+ "a_logan": [
+  0,
+  "A"
+ ],
+ "a_tucson": [
+  0,
+  "A"
+ ],
+ "a_sportage": [
+  1,
+  "A"
+ ],
+ "a_ceed": [
+  1,
+  "A"
+ ],
+ "a_prius": [
+  0,
+  "A"
+ ],
+ "a_skyline": [
+  0,
+  "A"
+ ],
+ "a_supra": [
+  0,
+  "A"
+ ],
+ "a_civic": [
+  0,
+  "A"
+ ],
+ "a_byd": [
+  0,
+  "A"
+ ],
+ "a_nio": [
+  0,
+  "A"
+ ],
+ "a_xiaomi": [
+  1,
+  "A"
+ ],
+ "a_mustang": [
+  0,
+  "A"
+ ],
+ "a_corvette": [
+  0,
+  "A"
+ ],
+ "a_tesla": [
+  0,
+  "A"
+ ],
+ "a_cybertruck": [
+  0,
+  "A"
+ ],
+ "a_kaefer": [
+  0,
+  "A"
+ ],
+ "a_golf": [
+  1,
+  "A"
+ ],
+ "a_elfer": [
+  0,
+  "A"
+ ],
+ "a_gklasse": [
+  1,
+  "A"
+ ]
+}
