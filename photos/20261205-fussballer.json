@@ -1,0 +1,287 @@
+{
+ "f_suarez": {
+  "wiki": "Luis Suárez",
+  "q": "Luis Suárez",
+  "card": "Luis Suárez"
+ },
+ "f_cavani": {
+  "wiki": "Edinson Cavani",
+  "q": "Edinson Cavani",
+  "card": "Edinson Cavani"
+ },
+ "f_forlan": {
+  "wiki": "Diego Forlán",
+  "q": "Diego Forlán",
+  "card": "Diego Forlán"
+ },
+ "f_messi": {
+  "wiki": "Lionel Messi",
+  "q": "Lionel Messi",
+  "card": "Lionel Messi"
+ },
+ "f_maradona": {
+  "wiki": "Diego Maradona",
+  "q": "Diego Maradona",
+  "card": "Diego Maradona"
+ },
+ "f_dimaria": {
+  "wiki": "Ángel Di María",
+  "q": "Ángel Di María",
+  "card": "Ángel Di María"
+ },
+ "f_batistuta": {
+  "wiki": "Gabriel Batistuta",
+  "q": "Gabriel Batistuta",
+  "card": "Gabriel Batistuta"
+ },
+ "f_pele": {
+  "wiki": "Pelé",
+  "q": "Pelé",
+  "card": "Pelé"
+ },
+ "f_neymar": {
+  "wiki": "Neymar",
+  "q": "Neymar",
+  "card": "Neymar"
+ },
+ "f_ronaldinho": {
+  "wiki": "Ronaldinho",
+  "q": "Ronaldinho",
+  "card": "Ronaldinho"
+ },
+ "f_ronaldo9": {
+  "wiki": "Ronaldo (brasilianischer Fußballspieler)",
+  "q": "Ronaldo (brasilianischer Fußballspieler)",
+  "card": "Ronaldo"
+ },
+ "f_romario": {
+  "wiki": "Romário",
+  "q": "Romário",
+  "card": "Romário"
+ },
+ "f_kaka": {
+  "wiki": "Kaká",
+  "q": "Kaká",
+  "card": "Kaká"
+ },
+ "f_cr7": {
+  "wiki": "Cristiano Ronaldo",
+  "q": "Cristiano Ronaldo",
+  "card": "Cristiano Ronaldo"
+ },
+ "f_figo": {
+  "wiki": "Luís Figo",
+  "q": "Luís Figo",
+  "card": "Luís Figo"
+ },
+ "f_eusebio": {
+  "wiki": "Eusébio",
+  "q": "Eusébio",
+  "card": "Eusébio"
+ },
+ "f_iniesta": {
+  "wiki": "Andrés Iniesta",
+  "q": "Andrés Iniesta",
+  "card": "Andrés Iniesta"
+ },
+ "f_xavi": {
+  "wiki": "Xavi Hernández",
+  "q": "Xavi Hernández",
+  "card": "Xavi"
+ },
+ "f_casillas": {
+  "wiki": "Iker Casillas",
+  "q": "Iker Casillas",
+  "card": "Iker Casillas"
+ },
+ "f_ramos": {
+  "wiki": "Sergio Ramos",
+  "q": "Sergio Ramos",
+  "card": "Sergio Ramos"
+ },
+ "f_yamal": {
+  "wiki": "Lamine Yamal",
+  "q": "Lamine Yamal",
+  "card": "Lamine Yamal"
+ },
+ "f_raul": {
+  "wiki": "Raúl González Blanco",
+  "q": "Raúl González Blanco",
+  "card": "Raúl"
+ },
+ "f_mbappe": {
+  "wiki": "Kylian Mbappé",
+  "q": "Kylian Mbappé",
+  "card": "Kylian Mbappé"
+ },
+ "f_zidane": {
+  "wiki": "Zinédine Zidane",
+  "q": "Zinédine Zidane",
+  "card": "Zinédine Zidane"
+ },
+ "f_griezmann": {
+  "wiki": "Antoine Griezmann",
+  "q": "Antoine Griezmann",
+  "card": "Antoine Griezmann"
+ },
+ "f_benzema": {
+  "wiki": "Karim Benzema",
+  "q": "Karim Benzema",
+  "card": "Karim Benzema"
+ },
+ "f_henry": {
+  "wiki": "Thierry Henry",
+  "q": "Thierry Henry",
+  "card": "Thierry Henry"
+ },
+ "f_ribery": {
+  "wiki": "Franck Ribéry",
+  "q": "Franck Ribéry",
+  "card": "Franck Ribéry"
+ },
+ "f_beckham": {
+  "wiki": "David Beckham",
+  "q": "David Beckham",
+  "card": "David Beckham"
+ },
+ "f_kane": {
+  "wiki": "Harry Kane",
+  "q": "Harry Kane",
+  "card": "Harry Kane"
+ },
+ "f_bellingham": {
+  "wiki": "Jude Bellingham",
+  "q": "Jude Bellingham",
+  "card": "Jude Bellingham"
+ },
+ "f_rooney": {
+  "wiki": "Wayne Rooney",
+  "q": "Wayne Rooney",
+  "card": "Wayne Rooney"
+ },
+ "f_gerrard": {
+  "wiki": "Steven Gerrard",
+  "q": "Steven Gerrard",
+  "card": "Steven Gerrard"
+ },
+ "f_cruyff": {
+  "wiki": "Johan Cruyff",
+  "q": "Johan Cruyff",
+  "card": "Johan Cruyff"
+ },
+ "f_vanbasten": {
+  "wiki": "Marco van Basten",
+  "q": "Marco van Basten",
+  "card": "Marco van Basten"
+ },
+ "f_vandijk": {
+  "wiki": "Virgil van Dijk",
+  "q": "Virgil van Dijk",
+  "card": "Virgil van Dijk"
+ },
+ "f_robben": {
+  "wiki": "Arjen Robben",
+  "q": "Arjen Robben",
+  "card": "Arjen Robben"
+ },
+ "f_debruyne": {
+  "wiki": "Kevin De Bruyne",
+  "q": "Kevin De Bruyne",
+  "card": "Kevin De Bruyne"
+ },
+ "f_hazard": {
+  "wiki": "Eden Hazard",
+  "q": "Eden Hazard",
+  "card": "Eden Hazard"
+ },
+ "f_lukaku": {
+  "wiki": "Romelu Lukaku",
+  "q": "Romelu Lukaku",
+  "card": "Romelu Lukaku"
+ },
+ "f_buffon": {
+  "wiki": "Gianluigi Buffon",
+  "q": "Gianluigi Buffon",
+  "card": "Gianluigi Buffon"
+ },
+ "f_totti": {
+  "wiki": "Francesco Totti",
+  "q": "Francesco Totti",
+  "card": "Francesco Totti"
+ },
+ "f_pirlo": {
+  "wiki": "Andrea Pirlo",
+  "q": "Andrea Pirlo",
+  "card": "Andrea Pirlo"
+ },
+ "f_maldini": {
+  "wiki": "Paolo Maldini",
+  "q": "Paolo Maldini",
+  "card": "Paolo Maldini"
+ },
+ "f_baggio": {
+  "wiki": "Roberto Baggio",
+  "q": "Roberto Baggio",
+  "card": "Roberto Baggio"
+ },
+ "f_modric": {
+  "wiki": "Luka Modrić",
+  "q": "Luka Modrić",
+  "card": "Luka Modrić"
+ },
+ "f_rakitic": {
+  "wiki": "Ivan Rakitić",
+  "q": "Ivan Rakitić",
+  "card": "Ivan Rakitić"
+ },
+ "f_lewandowski": {
+  "wiki": "Robert Lewandowski",
+  "q": "Robert Lewandowski",
+  "card": "Robert Lewandowski"
+ },
+ "f_boniek": {
+  "wiki": "Zbigniew Boniek",
+  "q": "Zbigniew Boniek",
+  "card": "Zbigniew Boniek"
+ },
+ "f_haaland": {
+  "wiki": "Erling Haaland",
+  "q": "Erling Haaland",
+  "card": "Erling Haaland"
+ },
+ "f_odegaard": {
+  "wiki": "Martin Ødegaard",
+  "q": "Martin Ødegaard",
+  "card": "Martin Ødegaard"
+ },
+ "f_beckenbauer": {
+  "wiki": "Franz Beckenbauer",
+  "q": "Franz Beckenbauer",
+  "card": "Franz Beckenbauer"
+ },
+ "f_neuer": {
+  "wiki": "Manuel Neuer",
+  "q": "Manuel Neuer",
+  "card": "Manuel Neuer"
+ },
+ "f_lahm": {
+  "wiki": "Philipp Lahm",
+  "q": "Philipp Lahm",
+  "card": "Philipp Lahm"
+ },
+ "f_kahn": {
+  "wiki": "Oliver Kahn",
+  "q": "Oliver Kahn",
+  "card": "Oliver Kahn"
+ },
+ "f_matthaeus": {
+  "wiki": "Lothar Matthäus",
+  "q": "Lothar Matthäus",
+  "card": "Lothar Matthäus"
+ },
+ "f_musiala": {
+  "wiki": "Jamal Musiala",
+  "q": "Jamal Musiala",
+  "card": "Jamal Musiala"
+ }
+}
