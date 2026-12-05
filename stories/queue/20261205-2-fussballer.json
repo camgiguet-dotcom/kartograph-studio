@@ -1,0 +1,295 @@
+{
+ "title": "Die besten Fußballer jedes Landes",
+ "mode": "world",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Fußballer fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die besten Fußballer jedes Landes ⚽🌍 Wer fehlt bei dir? Schreib es in die Kommentare 👇 #fußball #fußballer #weltstars #deutschland #legenden",
+ "scenes": [
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Argentina",
+   "items": [
+    [
+     "Messi",
+     "f_messi"
+    ],
+    [
+     "Maradona",
+     "f_maradona"
+    ],
+    [
+     "Di María",
+     "f_dimaria"
+    ]
+   ]
+  },
+  {
+   "land": "Uruguay",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Uruguay",
+   "items": [
+    [
+     "Cavani",
+     "f_cavani"
+    ],
+    [
+     "Forlán",
+     "f_forlan"
+    ],
+    [
+     "Suárez",
+     "f_suarez2"
+    ]
+   ]
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Brazil",
+   "items": [
+    [
+     "Neymar",
+     "f_neymar"
+    ],
+    [
+     "Ronaldinho",
+     "f_ronaldinho"
+    ],
+    [
+     "Kaká",
+     "f_kaka"
+    ]
+   ]
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Portugal",
+   "items": [
+    [
+     "Cristiano Ronaldo",
+     "f_cr7"
+    ],
+    [
+     "Figo",
+     "f_figo"
+    ],
+    [
+     "Eusébio",
+     "f_eusebio"
+    ]
+   ]
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Spain",
+   "items": [
+    [
+     "Iniesta",
+     "f_iniesta"
+    ],
+    [
+     "Xavi",
+     "f_xavi"
+    ],
+    [
+     "Sergio Ramos",
+     "f_ramos"
+    ],
+    [
+     "Lamine Yamal",
+     "f_yamal"
+    ]
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "France",
+   "items": [
+    [
+     "Henry",
+     "f_henry"
+    ],
+    [
+     "Benzema",
+     "f_benzema"
+    ],
+    [
+     "Griezmann",
+     "f_griezmann"
+    ],
+    [
+     "Mbappé",
+     "f_mbappe"
+    ]
+   ]
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Italy",
+   "items": [
+    [
+     "Buffon",
+     "f_buffon"
+    ],
+    [
+     "Pirlo",
+     "f_pirlo"
+    ],
+    [
+     "Baggio",
+     "f_baggio"
+    ],
+    [
+     "Del Piero",
+     "f_delpiero"
+    ]
+   ]
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Belgium",
+   "items": [
+    [
+     "De Bruyne",
+     "f_debruyne"
+    ],
+    [
+     "Hazard",
+     "f_hazard"
+    ],
+    [
+     "Lukaku",
+     "f_lukaku"
+    ]
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "geo": "Netherlands",
+   "items": [
+    [
+     "Cruyff",
+     "f_cruyff"
+    ],
+    [
+     "van Basten",
+     "f_vanbasten"
+    ],
+    [
+     "van Dijk",
+     "f_vandijk"
+    ],
+    [
+     "Robben",
+     "f_robben"
+    ]
+   ],
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "England",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "Beckham",
+     "f_beckham"
+    ],
+    [
+     "Rooney",
+     "f_rooney"
+    ],
+    [
+     "Kane",
+     "f_kane"
+    ],
+    [
+     "Bellingham",
+     "f_bellingham"
+    ]
+   ]
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "geo": "Sweden",
+   "items": [
+    [
+     "Ibrahimović",
+     "f_ibra"
+    ],
+    [
+     "Larsson",
+     "f_larsson"
+    ]
+   ],
+   "color": "#87cefa"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Norway",
+   "items": [
+    [
+     "Haaland",
+     "f_haaland"
+    ],
+    [
+     "Ødegaard",
+     "f_odegaard"
+    ]
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Germany",
+   "items": [
+    [
+     "Beckenbauer",
+     "f_beckenbauer"
+    ],
+    [
+     "Kahn",
+     "f_kahn"
+    ],
+    [
+     "Neuer",
+     "f_neuer"
+    ],
+    [
+     "Musiala",
+     "f_musiala"
+    ]
+   ]
+  }
+ ]
+}

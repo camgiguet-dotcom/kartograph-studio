@@ -1,0 +1,276 @@
+{
+ "title": "Die Fußballvereine jedes Bundeslandes",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Verein fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die Fußballvereine jedes Bundeslandes ⚽🇩🇪 Welcher Verein fehlt? Schreib es in die Kommentare 👇 #fußball #bundesliga #vereine #bundesländer #heimat",
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Holstein Kiel",
+     "c_kiel"
+    ],
+    [
+     "VfB Lübeck",
+     "c_luebeck"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den HSV",
+     "c_hsv"
+    ],
+    [
+     "den FC St Pauli",
+     "c_stpauli"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Eintracht Braunschweig",
+     "c_braunschweig"
+    ],
+    [
+     "den VfL Wolfsburg",
+     "c_wolfsburg"
+    ],
+    [
+     "Hannover Sechsundneunzig",
+     "c_hannover"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den FC Köln",
+     "c_koeln"
+    ],
+    [
+     "Bayer Leverkusen",
+     "c_leverkusen"
+    ],
+    [
+     "den FC Schalke",
+     "c_schalke"
+    ],
+    [
+     "Borussia Dortmund",
+     "c_bvb"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Mainz Null Fünf",
+     "c_mainz"
+    ],
+    [
+     "den FC Kaiserslautern",
+     "c_fck"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den FC Saarbrücken",
+     "c_saarbruecken"
+    ],
+    [
+     "den SV Elversberg",
+     "c_elversberg"
+    ],
+    [
+     "den FC Homburg",
+     "c_homburg"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den SC Freiburg",
+     "c_freiburg"
+    ],
+    [
+     "den FC Heidenheim",
+     "c_heidenheim"
+    ],
+    [
+     "TSG Hoffenheim",
+     "c_hoffenheim"
+    ],
+    [
+     "den VfB Stuttgart",
+     "c_stuttgart"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Kickers Offenbach",
+     "c_offenbach"
+    ],
+    [
+     "Wehen Wiesbaden",
+     "c_wehen"
+    ],
+    [
+     "Darmstadt Achtundneunzig",
+     "c_darmstadt"
+    ],
+    [
+     "Eintracht Frankfurt",
+     "c_frankfurt"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Rot-Weiß Erfurt",
+     "c_erfurt"
+    ],
+    [
+     "Carl Zeiss Jena",
+     "c_jena"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Halleschen FC",
+     "c_halle"
+    ],
+    [
+     "den FC Magdeburg",
+     "c_magdeburg"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den SV Babelsberg",
+     "c_babelsberg"
+    ],
+    [
+     "Energie Cottbus",
+     "c_cottbus"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den BFC Dynamo",
+     "c_bfc"
+    ],
+    [
+     "Union Berlin",
+     "c_union"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Chemnitzer FC",
+     "c_chemnitz"
+    ],
+    [
+     "Erzgebirge Aue",
+     "c_aue"
+    ],
+    [
+     "Dynamo Dresden",
+     "c_dresden"
+    ],
+    [
+     "RB Leipzig",
+     "c_leipzig"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den FC Augsburg",
+     "c_augsburg"
+    ],
+    [
+     "Sechzig München",
+     "c_sechzig"
+    ],
+    [
+     "den FC Nürnberg",
+     "c_nuernberg"
+    ],
+    [
+     "den FC Bayern",
+     "c_bayern"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
