@@ -1,0 +1,206 @@
+{
+ "a_ferrari": {
+  "wiki": "Ferrari 488 GTB",
+  "q": "Ferrari 488"
+ },
+ "a_lamborghini": {
+  "wiki": "Lamborghini Huracán",
+  "q": "Lamborghini Huracán"
+ },
+ "a_fiatpanda": {
+  "wiki": "Fiat Panda",
+  "q": "Fiat Panda"
+ },
+ "a_alfagiulia": {
+  "wiki": "Alfa Romeo Giulia",
+  "q": "Alfa Romeo Giulia (952)"
+ },
+ "a_maserati": {
+  "wiki": "Maserati",
+  "q": "Maserati Ghibli"
+ },
+ "a_ente": {
+  "wiki": "Citroën 2CV",
+  "q": "Citroën 2CV"
+ },
+ "a_twingo": {
+  "wiki": "Renault Twingo",
+  "q": "Renault Twingo"
+ },
+ "a_veyron": {
+  "wiki": "Bugatti Veyron",
+  "q": "Bugatti Veyron"
+ },
+ "a_clio": {
+  "wiki": "Renault Clio",
+  "q": "Renault Clio"
+ },
+ "a_peugeot": {
+  "wiki": "Peugeot 205",
+  "q": "Peugeot 205"
+ },
+ "a_ibiza": {
+  "wiki": "Seat Ibiza",
+  "q": "Seat Ibiza"
+ },
+ "a_formentor": {
+  "wiki": "Cupra Formentor",
+  "q": "Cupra Formentor"
+ },
+ "a_leon": {
+  "wiki": "Seat León",
+  "q": "Seat León"
+ },
+ "a_mini": {
+  "wiki": "Mini Cooper",
+  "q": "Mini Cooper"
+ },
+ "a_rollsroyce": {
+  "wiki": "Rolls-Royce Phantom",
+  "q": "Rolls-Royce Phantom"
+ },
+ "a_astonmartin": {
+  "wiki": "Aston Martin DB5",
+  "q": "Aston Martin DB5"
+ },
+ "a_defender": {
+  "wiki": "Land Rover Defender",
+  "q": "Land Rover Defender"
+ },
+ "a_bentley": {
+  "wiki": "Bentley Continental GT",
+  "q": "Bentley Continental GT"
+ },
+ "a_volvo": {
+  "wiki": "Volvo V70",
+  "q": "Volvo V70"
+ },
+ "a_saab": {
+  "wiki": "Saab 900",
+  "q": "Saab 900"
+ },
+ "a_koenigsegg": {
+  "wiki": "Koenigsegg Agera",
+  "q": "Koenigsegg Agera"
+ },
+ "a_polestar": {
+  "wiki": "Polestar 2",
+  "q": "Polestar 2"
+ },
+ "a_octavia": {
+  "wiki": "Škoda Octavia",
+  "q": "Škoda Octavia"
+ },
+ "a_fabia": {
+  "wiki": "Škoda Fabia",
+  "q": "Škoda Fabia"
+ },
+ "a_superb": {
+  "wiki": "Škoda Superb",
+  "q": "Škoda Superb"
+ },
+ "a_duster": {
+  "wiki": "Dacia Duster",
+  "q": "Dacia Duster"
+ },
+ "a_sandero": {
+  "wiki": "Dacia Sandero",
+  "q": "Dacia Sandero"
+ },
+ "a_logan": {
+  "wiki": "Dacia Logan",
+  "q": "Dacia Logan"
+ },
+ "a_tucson": {
+  "wiki": "Hyundai Tucson",
+  "q": "Hyundai Tucson"
+ },
+ "a_sportage": {
+  "wiki": "Kia Sportage",
+  "q": "Kia Sportage"
+ },
+ "a_ceed": {
+  "wiki": "Kia Ceed",
+  "q": "Kia Ceed"
+ },
+ "a_prius": {
+  "wiki": "Toyota Prius",
+  "q": "Toyota Prius"
+ },
+ "a_skyline": {
+  "wiki": "Nissan Skyline GT-R",
+  "q": "Nissan Skyline GT-R"
+ },
+ "a_civic": {
+  "wiki": "Honda Civic",
+  "q": "Honda Civic"
+ },
+ "a_mx5": {
+  "wiki": "Mazda MX-5",
+  "q": "Mazda MX-5"
+ },
+ "a_supra": {
+  "wiki": "Toyota Supra",
+  "q": "Toyota Supra"
+ },
+ "a_mustang": {
+  "wiki": "Ford Mustang",
+  "q": "Ford Mustang"
+ },
+ "a_tesla": {
+  "wiki": "Tesla Model S",
+  "q": "Tesla Model S"
+ },
+ "a_corvette": {
+  "wiki": "Chevrolet Corvette",
+  "q": "Chevrolet Corvette"
+ },
+ "a_wrangler": {
+  "wiki": "Jeep Wrangler",
+  "q": "Jeep Wrangler"
+ },
+ "a_cybertruck": {
+  "wiki": "Tesla Cybertruck",
+  "q": "Tesla Cybertruck"
+ },
+ "a_byd": {
+  "wiki": "BYD Dolphin",
+  "q": "BYD Dolphin"
+ },
+ "a_nio": {
+  "wiki": "Nio ET7",
+  "q": "Nio ET7"
+ },
+ "a_xiaomi": {
+  "wiki": "Xiaomi SU7",
+  "q": "Xiaomi SU7"
+ },
+ "a_golf": {
+  "wiki": "VW Golf",
+  "q": "VW Golf"
+ },
+ "a_kaefer": {
+  "wiki": "VW Käfer",
+  "q": "VW Käfer"
+ },
+ "a_elfer": {
+  "wiki": "Porsche 911",
+  "q": "Porsche 911"
+ },
+ "a_gklasse": {
+  "wiki": "Mercedes G-Klasse",
+  "q": "Mercedes-Benz G-Klasse"
+ },
+ "a_bmw3": {
+  "wiki": "BMW 3er",
+  "q": "BMW 3er"
+ },
+ "a_audi": {
+  "wiki": "Audi A4",
+  "q": "Audi A4"
+ },
+ "a_trabant": {
+  "wiki": "Trabant",
+  "q": "Trabant"
+ }
+}
