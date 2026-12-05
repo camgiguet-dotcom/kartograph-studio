@@ -1,0 +1,324 @@
+{
+ "b_guinness": {
+  "wiki": "Guinness",
+  "q": "Guinness",
+  "card": "Guinness",
+  "nonfree": true,
+  "en": "Guinness"
+ },
+ "b_kilkenny": {
+  "wiki": "Kilkenny (Bier)",
+  "q": "Kilkenny (Bier)",
+  "card": "Kilkenny",
+  "nonfree": true,
+  "en": "Kilkenny (beer)"
+ },
+ "b_murphys": {
+  "wiki": "Murphy's Irish Stout",
+  "q": "Murphy's Irish Stout",
+  "card": "Murphy's",
+  "nonfree": true,
+  "en": "Murphy's Irish Stout"
+ },
+ "b_stella": {
+  "wiki": "Stella Artois",
+  "q": "Stella Artois",
+  "card": "Stella Artois",
+  "nonfree": true,
+  "en": "Stella Artois"
+ },
+ "b_leffe": {
+  "wiki": "Leffe",
+  "q": "Leffe",
+  "card": "Leffe",
+  "nonfree": true,
+  "en": "Leffe"
+ },
+ "b_duvel": {
+  "wiki": "Duvel",
+  "q": "Duvel",
+  "card": "Duvel",
+  "nonfree": true,
+  "en": "Duvel (beer)"
+ },
+ "b_chimay": {
+  "wiki": "Chimay-Brauerei",
+  "q": "Chimay-Brauerei",
+  "card": "Chimay",
+  "nonfree": true,
+  "en": "Chimay Brewery"
+ },
+ "b_heineken": {
+  "wiki": "Heineken",
+  "q": "Heineken",
+  "card": "Heineken",
+  "nonfree": true,
+  "en": "Heineken"
+ },
+ "b_grolsch": {
+  "wiki": "Grolsch",
+  "q": "Grolsch",
+  "card": "Grolsch",
+  "nonfree": true,
+  "en": "Grolsch Brewery"
+ },
+ "b_amstel": {
+  "wiki": "Amstel (Brauerei)",
+  "q": "Amstel (Brauerei)",
+  "card": "Amstel",
+  "nonfree": true,
+  "en": "Amstel Brewery"
+ },
+ "b_bavaria": {
+  "wiki": "Bavaria (Brauerei)",
+  "q": "Bavaria (Brauerei)",
+  "card": "Bavaria",
+  "nonfree": true,
+  "en": "Bavaria Brewery"
+ },
+ "b_carlsberg": {
+  "wiki": "Carlsberg",
+  "q": "Carlsberg",
+  "card": "Carlsberg",
+  "nonfree": true,
+  "en": "Carlsberg Group"
+ },
+ "b_tuborg": {
+  "wiki": "Tuborg",
+  "q": "Tuborg",
+  "card": "Tuborg",
+  "nonfree": true,
+  "en": "Tuborg"
+ },
+ "b_zywiec": {
+  "wiki": "Żywiec (Bier)",
+  "q": "Żywiec (Bier)",
+  "card": "Żywiec",
+  "nonfree": true,
+  "en": "Żywiec (beer)"
+ },
+ "b_tyskie": {
+  "wiki": "Tyskie",
+  "q": "Tyskie",
+  "card": "Tyskie",
+  "nonfree": true,
+  "en": "Tyskie"
+ },
+ "b_lech": {
+  "wiki": "Lech (Bier)",
+  "q": "Lech (Bier)",
+  "card": "Lech",
+  "nonfree": true,
+  "en": "Lech Browary Wielkopolski"
+ },
+ "b_pilsner": {
+  "wiki": "Pilsner Urquell",
+  "q": "Pilsner Urquell",
+  "card": "Pilsner Urquell",
+  "nonfree": true,
+  "en": "Pilsner Urquell"
+ },
+ "b_budvar": {
+  "wiki": "Budweiser Budvar",
+  "q": "Budweiser Budvar",
+  "card": "Budweiser Budvar",
+  "nonfree": true,
+  "en": "Budweiser Budvar Brewery"
+ },
+ "b_staropramen": {
+  "wiki": "Staropramen",
+  "q": "Staropramen",
+  "card": "Staropramen",
+  "nonfree": true,
+  "en": "Staropramen Brewery"
+ },
+ "b_kozel": {
+  "wiki": "Velkopopovický Kozel",
+  "q": "Velkopopovický Kozel",
+  "card": "Kozel",
+  "nonfree": true,
+  "en": "Velkopopovický Kozel"
+ },
+ "b_estrella": {
+  "wiki": "Estrella Damm",
+  "q": "Estrella Damm",
+  "card": "Estrella Damm",
+  "nonfree": true,
+  "en": "Estrella Damm"
+ },
+ "b_mahou": {
+  "wiki": "Mahou",
+  "q": "Mahou",
+  "card": "Mahou",
+  "nonfree": true,
+  "en": "Mahou"
+ },
+ "b_sanmiguel": {
+  "wiki": "San Miguel (Bier)",
+  "q": "San Miguel (Bier)",
+  "card": "San Miguel",
+  "nonfree": true,
+  "en": "San Miguel Brewery"
+ },
+ "b_brahma": {
+  "wiki": "Brahma (Brauerei)",
+  "q": "Brahma (Brauerei)",
+  "card": "Brahma",
+  "nonfree": true,
+  "en": "Brahma (beer)"
+ },
+ "b_skol": {
+  "wiki": "Skol",
+  "q": "Skol",
+  "card": "Skol",
+  "nonfree": true,
+  "en": "Skol (beer)"
+ },
+ "b_corona": {
+  "wiki": "Corona (Bier)",
+  "q": "Corona (Bier)",
+  "card": "Corona",
+  "nonfree": true,
+  "en": "Corona (beer)"
+ },
+ "b_sol": {
+  "wiki": "Sol (Bier)",
+  "q": "Sol (Bier)",
+  "card": "Sol",
+  "nonfree": true,
+  "en": "Sol (beer)"
+ },
+ "b_modelo": {
+  "wiki": "Grupo Modelo",
+  "q": "Grupo Modelo",
+  "card": "Modelo",
+  "nonfree": true,
+  "en": "Grupo Modelo"
+ },
+ "b_budweiser": {
+  "wiki": "Budweiser",
+  "q": "Budweiser",
+  "card": "Budweiser",
+  "nonfree": true,
+  "en": "Budweiser"
+ },
+ "b_coors": {
+  "wiki": "Coors Brewing Company",
+  "q": "Coors Brewing Company",
+  "card": "Coors",
+  "nonfree": true,
+  "en": "Coors Brewing Company"
+ },
+ "b_miller": {
+  "wiki": "Miller Brewing Company",
+  "q": "Miller Brewing Company",
+  "card": "Miller",
+  "nonfree": true,
+  "en": "Miller Brewing Company"
+ },
+ "b_asahi": {
+  "wiki": "Asahi Breweries",
+  "q": "Asahi Breweries",
+  "card": "Asahi",
+  "nonfree": true,
+  "en": "Asahi Breweries"
+ },
+ "b_kirin": {
+  "wiki": "Kirin Brewery",
+  "q": "Kirin Brewery",
+  "card": "Kirin",
+  "nonfree": true,
+  "en": "Kirin Brewery"
+ },
+ "b_sapporo": {
+  "wiki": "Sapporo Breweries",
+  "q": "Sapporo Breweries",
+  "card": "Sapporo",
+  "nonfree": true,
+  "en": "Sapporo Breweries"
+ },
+ "b_singha": {
+  "wiki": "Singha",
+  "q": "Singha",
+  "card": "Singha",
+  "nonfree": true,
+  "en": "Singha"
+ },
+ "b_chang": {
+  "wiki": "Chang Beer",
+  "q": "Chang Beer",
+  "card": "Chang",
+  "nonfree": true,
+  "en": "Chang Beer"
+ },
+ "b_goesser": {
+  "wiki": "Gösser",
+  "q": "Gösser",
+  "card": "Gösser",
+  "nonfree": true,
+  "en": "Gösser Brewery"
+ },
+ "b_stiegl": {
+  "wiki": "Stiegl",
+  "q": "Stiegl",
+  "card": "Stiegl",
+  "nonfree": true,
+  "en": "Stiegl"
+ },
+ "b_zipfer": {
+  "wiki": "Zipfer",
+  "q": "Zipfer",
+  "card": "Zipfer",
+  "nonfree": true,
+  "en": "Zipfer"
+ },
+ "b_schwechater": {
+  "wiki": "Brauerei Schwechat",
+  "q": "Brauerei Schwechat",
+  "card": "Schwechater",
+  "nonfree": true,
+  "en": "Schwechater Brewery"
+ },
+ "b_krombacher": {
+  "wiki": "Krombacher Brauerei",
+  "q": "Krombacher Brauerei",
+  "card": "Krombacher",
+  "nonfree": true,
+  "en": "Krombacher Brauerei"
+ },
+ "b_bitburger": {
+  "wiki": "Bitburger Brauerei",
+  "q": "Bitburger Brauerei",
+  "card": "Bitburger",
+  "nonfree": true,
+  "en": "Bitburger Brewery"
+ },
+ "b_becks": {
+  "wiki": "Beck's",
+  "q": "Beck's",
+  "card": "Beck's",
+  "nonfree": true,
+  "en": "Beck's"
+ },
+ "b_paulaner": {
+  "wiki": "Paulaner",
+  "q": "Paulaner",
+  "card": "Paulaner",
+  "nonfree": true,
+  "en": "Paulaner Brewery"
+ },
+ "b_warsteiner": {
+  "wiki": "Warsteiner",
+  "q": "Warsteiner",
+  "card": "Warsteiner",
+  "nonfree": true,
+  "en": "Warsteiner"
+ },
+ "b_veltins": {
+  "wiki": "Veltins",
+  "q": "Veltins",
+  "card": "Veltins",
+  "nonfree": true,
+  "en": "Veltins"
+ }
+}

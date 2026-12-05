@@ -1,0 +1,338 @@
+{
+ "c_kiel": {
+  "wiki": "Holstein Kiel",
+  "q": "Holstein Kiel",
+  "card": "Holstein Kiel",
+  "nonfree": true,
+  "en": "Holstein Kiel"
+ },
+ "c_luebeck": {
+  "wiki": "VfB Lübeck",
+  "q": "VfB Lübeck",
+  "card": "VfB Lübeck",
+  "nonfree": true,
+  "en": "VfB Lübeck"
+ },
+ "c_hsv": {
+  "wiki": "Hamburger SV",
+  "q": "Hamburger SV",
+  "card": "HSV",
+  "nonfree": true,
+  "en": "Hamburger SV"
+ },
+ "c_stpauli": {
+  "wiki": "FC St. Pauli",
+  "q": "FC St. Pauli",
+  "card": "FC St Pauli",
+  "nonfree": true,
+  "en": "FC St. Pauli"
+ },
+ "c_wolfsburg": {
+  "wiki": "VfL Wolfsburg",
+  "q": "VfL Wolfsburg",
+  "card": "VfL Wolfsburg",
+  "nonfree": true,
+  "en": "VfL Wolfsburg"
+ },
+ "c_hannover": {
+  "wiki": "Hannover 96",
+  "q": "Hannover 96",
+  "card": "Hannover 96",
+  "nonfree": true,
+  "en": "Hannover 96"
+ },
+ "c_braunschweig": {
+  "wiki": "Eintracht Braunschweig",
+  "q": "Eintracht Braunschweig",
+  "card": "Eintracht Braunschweig",
+  "nonfree": true,
+  "en": "Eintracht Braunschweig"
+ },
+ "c_osnabrueck": {
+  "wiki": "VfL Osnabrück",
+  "q": "VfL Osnabrück",
+  "card": "VfL Osnabrück",
+  "nonfree": true,
+  "en": "VfL Osnabrück"
+ },
+ "c_bvb": {
+  "wiki": "Borussia Dortmund",
+  "q": "Borussia Dortmund",
+  "card": "Borussia Dortmund",
+  "nonfree": true,
+  "en": "Borussia Dortmund"
+ },
+ "c_schalke": {
+  "wiki": "FC Schalke 04",
+  "q": "FC Schalke 04",
+  "card": "FC Schalke 04",
+  "nonfree": true,
+  "en": "FC Schalke 04"
+ },
+ "c_koeln": {
+  "wiki": "1. FC Köln",
+  "q": "1. FC Köln",
+  "card": "FC Köln",
+  "nonfree": true,
+  "en": "1. FC Köln"
+ },
+ "c_leverkusen": {
+  "wiki": "Bayer 04 Leverkusen",
+  "q": "Bayer 04 Leverkusen",
+  "card": "Bayer Leverkusen",
+  "nonfree": true,
+  "en": "Bayer 04 Leverkusen"
+ },
+ "c_gladbach": {
+  "wiki": "Borussia Mönchengladbach",
+  "q": "Borussia Mönchengladbach",
+  "card": "Borussia Mönchengladbach",
+  "nonfree": true,
+  "en": "Borussia Mönchengladbach"
+ },
+ "c_mainz": {
+  "wiki": "1. FSV Mainz 05",
+  "q": "1. FSV Mainz 05",
+  "card": "Mainz 05",
+  "nonfree": true,
+  "en": "1. FSV Mainz 05"
+ },
+ "c_fck": {
+  "wiki": "1. FC Kaiserslautern",
+  "q": "1. FC Kaiserslautern",
+  "card": "FC Kaiserslautern",
+  "nonfree": true,
+  "en": "1. FC Kaiserslautern"
+ },
+ "c_saarbruecken": {
+  "wiki": "1. FC Saarbrücken",
+  "q": "1. FC Saarbrücken",
+  "card": "FC Saarbrücken",
+  "nonfree": true,
+  "en": "1. FC Saarbrücken"
+ },
+ "c_elversberg": {
+  "wiki": "SV Elversberg",
+  "q": "SV Elversberg",
+  "card": "SV Elversberg",
+  "nonfree": true,
+  "en": "SV 07 Elversberg"
+ },
+ "c_homburg": {
+  "wiki": "FC 08 Homburg",
+  "q": "FC 08 Homburg",
+  "card": "FC Homburg",
+  "nonfree": true,
+  "en": "FC 08 Homburg"
+ },
+ "c_stuttgart": {
+  "wiki": "VfB Stuttgart",
+  "q": "VfB Stuttgart",
+  "card": "VfB Stuttgart",
+  "nonfree": true,
+  "en": "VfB Stuttgart"
+ },
+ "c_freiburg": {
+  "wiki": "SC Freiburg",
+  "q": "SC Freiburg",
+  "card": "SC Freiburg",
+  "nonfree": true,
+  "en": "SC Freiburg"
+ },
+ "c_hoffenheim": {
+  "wiki": "TSG 1899 Hoffenheim",
+  "q": "TSG 1899 Hoffenheim",
+  "card": "TSG Hoffenheim",
+  "nonfree": true,
+  "en": "TSG 1899 Hoffenheim"
+ },
+ "c_heidenheim": {
+  "wiki": "1. FC Heidenheim",
+  "q": "1. FC Heidenheim",
+  "card": "FC Heidenheim",
+  "nonfree": true,
+  "en": "1. FC Heidenheim"
+ },
+ "c_ksc": {
+  "wiki": "Karlsruher SC",
+  "q": "Karlsruher SC",
+  "card": "Karlsruher SC",
+  "nonfree": true,
+  "en": "Karlsruher SC"
+ },
+ "c_frankfurt": {
+  "wiki": "Eintracht Frankfurt",
+  "q": "Eintracht Frankfurt",
+  "card": "Eintracht Frankfurt",
+  "nonfree": true,
+  "en": "Eintracht Frankfurt"
+ },
+ "c_darmstadt": {
+  "wiki": "SV Darmstadt 98",
+  "q": "SV Darmstadt 98",
+  "card": "SV Darmstadt 98",
+  "nonfree": true,
+  "en": "SV Darmstadt 98"
+ },
+ "c_offenbach": {
+  "wiki": "Kickers Offenbach",
+  "q": "Kickers Offenbach",
+  "card": "Kickers Offenbach",
+  "nonfree": true,
+  "en": "Kickers Offenbach"
+ },
+ "c_wehen": {
+  "wiki": "SV Wehen Wiesbaden",
+  "q": "SV Wehen Wiesbaden",
+  "card": "Wehen Wiesbaden",
+  "nonfree": true,
+  "en": "SV Wehen Wiesbaden"
+ },
+ "c_jena": {
+  "wiki": "FC Carl Zeiss Jena",
+  "q": "FC Carl Zeiss Jena",
+  "card": "Carl Zeiss Jena",
+  "nonfree": true,
+  "en": "FC Carl Zeiss Jena"
+ },
+ "c_erfurt": {
+  "wiki": "FC Rot-Weiß Erfurt",
+  "q": "FC Rot-Weiß Erfurt",
+  "card": "Rot-Weiß Erfurt",
+  "nonfree": true,
+  "en": "FC Rot-Weiß Erfurt"
+ },
+ "c_magdeburg": {
+  "wiki": "1. FC Magdeburg",
+  "q": "1. FC Magdeburg",
+  "card": "FC Magdeburg",
+  "nonfree": true,
+  "en": "1. FC Magdeburg"
+ },
+ "c_halle": {
+  "wiki": "Hallescher FC",
+  "q": "Hallescher FC",
+  "card": "Hallescher FC",
+  "nonfree": true,
+  "en": "Hallescher FC"
+ },
+ "c_cottbus": {
+  "wiki": "FC Energie Cottbus",
+  "q": "FC Energie Cottbus",
+  "card": "Energie Cottbus",
+  "nonfree": true,
+  "en": "FC Energie Cottbus"
+ },
+ "c_babelsberg": {
+  "wiki": "SV Babelsberg 03",
+  "q": "SV Babelsberg 03",
+  "card": "Babelsberg 03",
+  "nonfree": true,
+  "en": "SV Babelsberg 03"
+ },
+ "c_hertha": {
+  "wiki": "Hertha BSC",
+  "q": "Hertha BSC",
+  "card": "Hertha BSC",
+  "nonfree": true,
+  "en": "Hertha BSC"
+ },
+ "c_union": {
+  "wiki": "1. FC Union Berlin",
+  "q": "1. FC Union Berlin",
+  "card": "Union Berlin",
+  "nonfree": true,
+  "en": "1. FC Union Berlin"
+ },
+ "c_bfc": {
+  "wiki": "BFC Dynamo",
+  "q": "BFC Dynamo",
+  "card": "BFC Dynamo",
+  "nonfree": true,
+  "en": "BFC Dynamo"
+ },
+ "c_leipzig": {
+  "wiki": "RB Leipzig",
+  "q": "RB Leipzig",
+  "card": "RB Leipzig",
+  "nonfree": true,
+  "en": "RB Leipzig"
+ },
+ "c_dresden": {
+  "wiki": "SG Dynamo Dresden",
+  "q": "SG Dynamo Dresden",
+  "card": "Dynamo Dresden",
+  "nonfree": true,
+  "en": "Dynamo Dresden"
+ },
+ "c_aue": {
+  "wiki": "FC Erzgebirge Aue",
+  "q": "FC Erzgebirge Aue",
+  "card": "Erzgebirge Aue",
+  "nonfree": true,
+  "en": "FC Erzgebirge Aue"
+ },
+ "c_chemnitz": {
+  "wiki": "Chemnitzer FC",
+  "q": "Chemnitzer FC",
+  "card": "Chemnitzer FC",
+  "nonfree": true,
+  "en": "Chemnitzer FC"
+ },
+ "c_zwickau": {
+  "wiki": "FSV Zwickau",
+  "q": "FSV Zwickau",
+  "card": "FSV Zwickau",
+  "nonfree": true,
+  "en": "FSV Zwickau"
+ },
+ "c_bayern": {
+  "wiki": "FC Bayern München",
+  "q": "FC Bayern München",
+  "card": "FC Bayern München",
+  "nonfree": true,
+  "en": "FC Bayern Munich"
+ },
+ "c_nuernberg": {
+  "wiki": "1. FC Nürnberg",
+  "q": "1. FC Nürnberg",
+  "card": "1. FC Nürnberg",
+  "nonfree": true,
+  "en": "1. FC Nürnberg"
+ },
+ "c_augsburg": {
+  "wiki": "FC Augsburg",
+  "q": "FC Augsburg",
+  "card": "FC Augsburg",
+  "nonfree": true,
+  "en": "FC Augsburg"
+ },
+ "c_sechzig": {
+  "wiki": "TSV 1860 München",
+  "q": "TSV 1860 München",
+  "card": "TSV 1860 München",
+  "nonfree": true,
+  "en": "TSV 1860 Munich"
+ },
+ "c_fuerth": {
+  "wiki": "SpVgg Greuther Fürth",
+  "q": "SpVgg Greuther Fürth",
+  "card": "Greuther Fürth",
+  "nonfree": true,
+  "en": "SpVgg Greuther Fürth"
+ },
+ "c_hansa": {
+  "wiki": "FC Hansa Rostock",
+  "q": "FC Hansa Rostock",
+  "card": "Hansa Rostock",
+  "nonfree": true,
+  "en": "FC Hansa Rostock"
+ },
+ "c_werder": {
+  "wiki": "SV Werder Bremen",
+  "q": "SV Werder Bremen",
+  "card": "Werder Bremen",
+  "nonfree": true,
+  "en": "SV Werder Bremen"
+ }
+}
