@@ -1,0 +1,327 @@
+{
+ "s_edithpiaf": {
+  "wiki": "Édith Piaf",
+  "q": "Édith Piaf",
+  "card": "Édith Piaf"
+ },
+ "s_charlesaznavour": {
+  "wiki": "Charles Aznavour",
+  "q": "Charles Aznavour",
+  "card": "Charles Aznavour"
+ },
+ "s_zaz": {
+  "wiki": "Zaz (Sängerin)",
+  "q": "Zaz (Sängerin)",
+  "card": "Zaz"
+ },
+ "s_andreabocelli": {
+  "wiki": "Andrea Bocelli",
+  "q": "Andrea Bocelli",
+  "card": "Andrea Bocelli"
+ },
+ "s_erosramazzotti": {
+  "wiki": "Eros Ramazzotti",
+  "q": "Eros Ramazzotti",
+  "card": "Eros Ramazzotti"
+ },
+ "s_laurapausini": {
+  "wiki": "Laura Pausini",
+  "q": "Laura Pausini",
+  "card": "Laura Pausini"
+ },
+ "s_julioiglesias": {
+  "wiki": "Julio Iglesias",
+  "q": "Julio Iglesias",
+  "card": "Julio Iglesias"
+ },
+ "s_enriqueiglesias": {
+  "wiki": "Enrique Iglesias",
+  "q": "Enrique Iglesias",
+  "card": "Enrique Iglesias"
+ },
+ "s_rosalia": {
+  "wiki": "Rosalía",
+  "q": "Rosalía",
+  "card": "Rosalía"
+ },
+ "s_adele": {
+  "wiki": "Adele",
+  "q": "Adele",
+  "card": "Adele"
+ },
+ "s_edsheeran": {
+  "wiki": "Ed Sheeran",
+  "q": "Ed Sheeran",
+  "card": "Ed Sheeran"
+ },
+ "s_eltonjohn": {
+  "wiki": "Elton John",
+  "q": "Elton John",
+  "card": "Elton John"
+ },
+ "s_dualipa": {
+  "wiki": "Dua Lipa",
+  "q": "Dua Lipa",
+  "card": "Dua Lipa"
+ },
+ "s_bono": {
+  "wiki": "Bono",
+  "q": "Bono",
+  "card": "Bono"
+ },
+ "s_enya": {
+  "wiki": "Enya",
+  "q": "Enya",
+  "card": "Enya"
+ },
+ "s_michaeljackson": {
+  "wiki": "Michael Jackson",
+  "q": "Michael Jackson",
+  "card": "Michael Jackson"
+ },
+ "s_eminem": {
+  "wiki": "Eminem",
+  "q": "Eminem",
+  "card": "Eminem"
+ },
+ "s_taylorswift": {
+  "wiki": "Taylor Swift",
+  "q": "Taylor Swift",
+  "card": "Taylor Swift"
+ },
+ "s_elvispresley": {
+  "wiki": "Elvis Presley",
+  "q": "Elvis Presley",
+  "card": "Elvis Presley"
+ },
+ "s_justinbieber": {
+  "wiki": "Justin Bieber",
+  "q": "Justin Bieber",
+  "card": "Justin Bieber"
+ },
+ "s_celinedion": {
+  "wiki": "Céline Dion",
+  "q": "Céline Dion",
+  "card": "Céline Dion"
+ },
+ "s_theweeknd": {
+  "wiki": "The Weeknd",
+  "q": "The Weeknd",
+  "card": "The Weeknd"
+ },
+ "s_bobmarley": {
+  "wiki": "Bob Marley",
+  "q": "Bob Marley",
+  "card": "Bob Marley"
+ },
+ "s_seanpaul": {
+  "wiki": "Sean Paul",
+  "q": "Sean Paul",
+  "card": "Sean Paul"
+ },
+ "s_rihanna": {
+  "wiki": "Rihanna",
+  "q": "Rihanna",
+  "card": "Rihanna"
+ },
+ "s_shakira": {
+  "wiki": "Shakira",
+  "q": "Shakira",
+  "card": "Shakira"
+ },
+ "s_jbalvin": {
+  "wiki": "J Balvin",
+  "q": "J Balvin",
+  "card": "J Balvin"
+ },
+ "s_avicii": {
+  "wiki": "Avicii",
+  "q": "Avicii",
+  "card": "Avicii"
+ },
+ "s_zaralarsson": {
+  "wiki": "Zara Larsson",
+  "q": "Zara Larsson",
+  "card": "Zara Larsson"
+ },
+ "s_kygo": {
+  "wiki": "Kygo",
+  "q": "Kygo",
+  "card": "Kygo"
+ },
+ "s_tiesto": {
+  "wiki": "Tiësto",
+  "q": "Tiësto",
+  "card": "Tiësto"
+ },
+ "s_martingarrix": {
+  "wiki": "Martin Garrix",
+  "q": "Martin Garrix",
+  "card": "Martin Garrix"
+ },
+ "s_andrerieu": {
+  "wiki": "André Rieu",
+  "q": "André Rieu",
+  "card": "André Rieu"
+ },
+ "s_stromae": {
+  "wiki": "Stromae",
+  "q": "Stromae",
+  "card": "Stromae"
+ },
+ "s_lostfrequencies": {
+  "wiki": "Lost Frequencies",
+  "q": "Lost Frequencies",
+  "card": "Lost Frequencies"
+ },
+ "s_falco": {
+  "wiki": "Falco (Musiker)",
+  "q": "Falco (Musiker)",
+  "card": "Falco"
+ },
+ "s_andreasgabalier": {
+  "wiki": "Andreas Gabalier",
+  "q": "Andreas Gabalier",
+  "card": "Andreas Gabalier"
+ },
+ "s_conchitawurst": {
+  "wiki": "Conchita Wurst",
+  "q": "Conchita Wurst",
+  "card": "Conchita Wurst"
+ },
+ "s_djbobo": {
+  "wiki": "DJ Bobo",
+  "q": "DJ Bobo",
+  "card": "DJ Bobo"
+ },
+ "s_lucahaenni": {
+  "wiki": "Luca Hänni",
+  "q": "Luca Hänni",
+  "card": "Luca Hänni"
+ },
+ "s_tarkan": {
+  "wiki": "Tarkan",
+  "q": "Tarkan",
+  "card": "Tarkan"
+ },
+ "s_sezenaksu": {
+  "wiki": "Sezen Aksu",
+  "q": "Sezen Aksu",
+  "card": "Sezen Aksu"
+ },
+ "s_kylieminogue": {
+  "wiki": "Kylie Minogue",
+  "q": "Kylie Minogue",
+  "card": "Kylie Minogue"
+ },
+ "s_sia": {
+  "wiki": "Sia",
+  "q": "Sia",
+  "card": "Sia"
+ },
+ "s_psy": {
+  "wiki": "Psy",
+  "q": "Psy",
+  "card": "Psy"
+ },
+ "s_jimin": {
+  "wiki": "Jimin",
+  "q": "Jimin",
+  "card": "Jimin"
+ },
+ "s_jungkook": {
+  "wiki": "Jungkook",
+  "q": "Jungkook",
+  "card": "Jungkook"
+ },
+ "s_herbertgroenemeyer": {
+  "wiki": "Herbert Grönemeyer",
+  "q": "Herbert Grönemeyer",
+  "card": "Herbert Grönemeyer"
+ },
+ "s_nena": {
+  "wiki": "Nena",
+  "q": "Nena",
+  "card": "Nena"
+ },
+ "s_udolindenberg": {
+  "wiki": "Udo Lindenberg",
+  "q": "Udo Lindenberg",
+  "card": "Udo Lindenberg"
+ },
+ "s_sido": {
+  "wiki": "Sido (Rapper)",
+  "q": "Sido (Rapper)",
+  "card": "Sido"
+ },
+ "s_sarahconnor": {
+  "wiki": "Sarah Connor",
+  "q": "Sarah Connor",
+  "card": "Sarah Connor"
+ },
+ "s_markforster": {
+  "wiki": "Mark Forster",
+  "q": "Mark Forster",
+  "card": "Mark Forster"
+ },
+ "s_maxgiesinger": {
+  "wiki": "Max Giesinger",
+  "q": "Max Giesinger",
+  "card": "Max Giesinger"
+ },
+ "s_billkaulitz": {
+  "wiki": "Bill Kaulitz",
+  "q": "Bill Kaulitz",
+  "card": "Bill Kaulitz"
+ },
+ "s_till": {
+  "wiki": "Till Lindemann",
+  "q": "Till Lindemann",
+  "card": "Till Lindemann"
+ },
+ "s_helenefischer": {
+  "wiki": "Helene Fischer",
+  "q": "Helene Fischer",
+  "card": "Helene Fischer"
+ },
+ "s_capitalbra": {
+  "wiki": "Capital Bra",
+  "q": "Capital Bra",
+  "card": "Capital Bra"
+ },
+ "s_ladygaga": {
+  "wiki": "Lady Gaga",
+  "q": "Lady Gaga",
+  "card": "Lady Gaga"
+ },
+ "s_beyonce": {
+  "wiki": "Beyoncé",
+  "q": "Beyoncé",
+  "card": "Beyoncé"
+ },
+ "s_brunomars": {
+  "wiki": "Bruno Mars",
+  "q": "Bruno Mars",
+  "card": "Bruno Mars"
+ },
+ "s_harrystyles": {
+  "wiki": "Harry Styles",
+  "q": "Harry Styles",
+  "card": "Harry Styles"
+ },
+ "s_drake": {
+  "wiki": "Drake (Rapper)",
+  "q": "Drake (Rapper)",
+  "card": "Drake"
+ },
+ "s_anitta": {
+  "wiki": "Anitta",
+  "q": "Anitta",
+  "card": "Anitta"
+ },
+ "s_freddiemercury": {
+  "wiki": "Freddie Mercury",
+  "q": "Freddie Mercury",
+  "card": "Freddie Mercury"
+ }
+}
