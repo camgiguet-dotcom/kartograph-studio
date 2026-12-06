@@ -94,4 +94,6 @@ jobs:
         run: |
           git pull -q --rebase origin main
           case "$S" in stories/queue/*) mkdir -p stories/done; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com; git mv "$S" stories/done/; git commit -m "Vidéo fabriquée"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep 5; done;; esac
-          if ls stories/queue/*.json >/dev/null 2>&1; then gh workflow run render.yml --ref main; fi
+          if ls stories/queue/*.json >/dev/null 2>&1; then gh workflow run render.yml --ref main
+          else case "$S" in stories/queue/*)  # dernière vidéo de la nuit : Instagram publie les 3 du jour à 12:00, 17:00, 19:30 (Berlin)
+            gh workflow run instagram.yml --ref main -f at=12:00 -f suite="17:00 19:30";; esac; fi

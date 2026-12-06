@@ -1,5 +1,6 @@
 # Publie 1 Reel sur Instagram (@der.kartograf) à chaque créneau : 12:00, 17:00, 19:30 heure de Berlin.
-# Créneaux déclenchés par Railway (astro-video-studio/railway-reveil) avec at=HH:MM : le cron GitHub arrivait avec des heures de retard.
+# Créneaux : la fabrication de nuit lance at=12:00 suite="17:00 19:30" ; chaque publication relance la suivante (le cron GitHub arrivait avec des heures de retard).
+# Seules les vidéos fabriquées le jour même sont publiées (instagram_post.py).
 name: publier-instagram
 on:
   workflow_dispatch:
@@ -7,7 +8,8 @@ on:
       check: {description: "Vérifier l'accès seulement", type: boolean, default: false}
       name: {description: "Vidéo précise (nom de la Release), vide = la suivante", required: false, default: ""}
       at: {description: "Heure de Berlin HH:MM (attendre avant de publier), vide = tout de suite", required: false, default: ""}
-permissions: {contents: write}
+      suite: {description: "Créneaux suivants à enchaîner, ex. 17:00 19:30", required: false, default: ""}
+permissions: {contents: write, actions: write}
 jobs:
   ig:
     runs-on: ubuntu-24.04
@@ -15,12 +17,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", GH_TOKEN: "${{ github.token }}", IN_NAME: "${{ inputs.name }}", IN_AT: "${{ inputs.at }}"}
+      - env: {IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", GH_TOKEN: "${{ github.token }}", IN_NAME: "${{ inputs.name }}", IN_AT: "${{ inputs.at }}", IN_SUITE: "${{ inputs.suite }}"}
         run: |
           if [ "${{ inputs.check }}" = "true" ]; then python3 scripts/instagram_post.py --check; exit 0; fi
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           A=(); [ -n "$IN_NAME" ] && A+=(--name "$IN_NAME"); [ -n "$IN_AT" ] && A+=(--at "$IN_AT")
-          python3 scripts/instagram_post.py "${A[@]}"
+          if [ -n "$IN_AT" ] && [ -z "$IN_NAME" ]; then  # attente de plus de 5 h : on relance plus tard (limite 6 h par tâche)
+            W=$(python3 -c "import datetime as d,zoneinfo as z,sys;b=z.ZoneInfo('Europe/Berlin');h,m=map(int,sys.argv[1].split(':'));n=d.datetime.now(b);print(int((n.replace(hour=h,minute=m,second=0)-n).total_seconds()))" "$IN_AT")
+            if [ "$W" -gt 18000 ]; then sleep 16200; gh workflow run instagram.yml --ref main -f at="$IN_AT" -f suite="$IN_SUITE"; echo "relance=yes" >> "$GITHUB_ENV"; exit 0; fi
+          fi
+          python3 scripts/instagram_post.py "${A[@]}" || F=1
+          if [ -n "$IN_SUITE" ]; then set -- $IN_SUITE; N1=$1; shift; gh workflow run instagram.yml --ref main -f at="$N1" -f suite="$*"; fi
+          exit ${F:-0}
       - if: ${{ !inputs.check }}
         run: |
           git config user.name publish-bot; git config user.email publish-bot@users.noreply.github.com
