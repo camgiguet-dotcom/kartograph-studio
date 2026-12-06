@@ -1,0 +1,308 @@
+{
+ "title": "Die berühmtesten Sänger jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Lieblingssänger fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Sänger jedes Landes 🎤🌍 Wer fehlt bei dir? Schreib es in die Kommentare 👇 #sänger #musik #weltstars #deutschland #charts",
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Édith Piaf",
+     "s_edithpiaf"
+    ],
+    [
+     "Charles Aznavour",
+     "s_charlesaznavour"
+    ],
+    [
+     "Zaz",
+     "s_zaz"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Julio Iglesias",
+     "s_julioiglesias"
+    ],
+    [
+     "Enrique Iglesias",
+     "s_enriqueiglesias"
+    ],
+    [
+     "Rosalía",
+     "s_rosalia"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Andrea Bocelli",
+     "s_andreabocelli"
+    ],
+    [
+     "Eros Ramazzotti",
+     "s_erosramazzotti"
+    ],
+    [
+     "Laura Pausini",
+     "s_laurapausini"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Enya",
+     "s_enya"
+    ],
+    [
+     "Bono",
+     "s_bono"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "England",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Adele",
+     "s_adele"
+    ],
+    [
+     "Ed Sheeran",
+     "s_edsheeran"
+    ],
+    [
+     "Elton John",
+     "s_eltonjohn"
+    ],
+    [
+     "Dua Lipa",
+     "s_dualipa"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Elvis Presley",
+     "s_elvispresley"
+    ],
+    [
+     "Michael Jackson",
+     "s_michaeljackson"
+    ],
+    [
+     "Taylor Swift",
+     "s_taylorswift"
+    ],
+    [
+     "Eminem",
+     "s_eminem"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Céline Dion",
+     "s_celinedion"
+    ],
+    [
+     "The Weeknd",
+     "s_theweeknd"
+    ],
+    [
+     "Drake",
+     "s_drake"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Kylie Minogue",
+     "s_kylieminogue"
+    ],
+    [
+     "Sia",
+     "s_sia"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Psy",
+     "s_psy"
+    ],
+    [
+     "Jimin",
+     "s_jimin"
+    ],
+    [
+     "Jungkook",
+     "s_jungkook"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Avicii",
+     "s_avicii"
+    ],
+    [
+     "Zara Larsson",
+     "s_zaralarsson"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Tiësto",
+     "s_tiesto"
+    ],
+    [
+     "Martin Garrix",
+     "s_martingarrix"
+    ],
+    [
+     "André Rieu",
+     "s_andrerieu"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Stromae",
+     "s_stromae"
+    ],
+    [
+     "Lost Frequencies",
+     "s_lostfrequencies"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "DJ Bobo",
+     "s_djbobo"
+    ],
+    [
+     "Luca Hänni",
+     "s_lucahaenni"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Andreas Gabalier",
+     "s_andreasgabalier"
+    ],
+    [
+     "Conchita Wurst",
+     "s_conchitawurst"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Nena",
+     "s_nena"
+    ],
+    [
+     "Sido",
+     "s_sido"
+    ],
+    [
+     "Herbert Grönemeyer",
+     "s_herbertgroenemeyer"
+    ],
+    [
+     "Udo Lindenberg",
+     "s_udolindenberg"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}

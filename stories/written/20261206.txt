@@ -1,0 +1,3 @@
+20261206-1-saenger.json
+20261206-2-clubs.json
+20261206-3-gerichte.json

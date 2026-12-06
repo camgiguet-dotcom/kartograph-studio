@@ -1,0 +1,310 @@
+{
+ "title": "Die Spezialitäten jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Lieblingsgericht fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die Spezialitäten jedes Bundeslandes 🇩🇪🍽️ Welches Gericht fehlt bei dir? Schreib es in die Kommentare 👇 #bundesländer #essen #deutschland #heimat #regional",
+ "scenes": [
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Sanddorntorte",
+     "sanddorntorte"
+    ],
+    [
+     "die Rote Grütze",
+     "rotegruetze"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Holsteiner Schnitzel",
+     "g_holsteinerschnitzel"
+    ],
+    [
+     "den Matjes",
+     "g_matjes"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Labskaus",
+     "labskaus"
+    ],
+    [
+     "das Fischbrötchen",
+     "fischbroetchen"
+    ],
+    [
+     "Birnen Bohnen und Speck",
+     "g_birnenbohnen"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Pinkel",
+     "g_pinkel"
+    ],
+    [
+     "den Knipp",
+     "g_knipp"
+    ],
+    [
+     "den Bremer Klaben",
+     "x_klaben"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Friesentorte",
+     "friesentorte"
+    ],
+    [
+     "die Buchweizentorte",
+     "buchweizentorte"
+    ],
+    [
+     "das Heidesand",
+     "x_heidesand"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Himmel un Ääd",
+     "g_himmelunaeaed"
+    ],
+    [
+     "die Reibekuchen",
+     "g_kartoffelpuffer"
+    ],
+    [
+     "den Rheinischen Sauerbraten",
+     "g_sauerbraten"
+    ],
+    [
+     "den Pumpernickel",
+     "g_pumpernickel"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Saumagen",
+     "g_saumagen"
+    ],
+    [
+     "den Spundekäs",
+     "g_spundekaes"
+    ],
+    [
+     "den Zwiebelkuchen",
+     "g_zwiebelkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Lyoner",
+     "g_lyoner"
+    ],
+    [
+     "den Dibbelabbes",
+     "g_dibbelabbes"
+    ],
+    [
+     "die Gefillde",
+     "g_gefillde"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Maultaschen",
+     "maultaschen"
+    ],
+    [
+     "den Zwiebelrostbraten",
+     "g_zwiebelrostbraten"
+    ],
+    [
+     "die Linsen mit Spätzle",
+     "g_linsenspaetzle"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Apfelwein",
+     "g_apfelwein"
+    ],
+    [
+     "den Handkäse",
+     "handkaese"
+    ],
+    [
+     "die Grüne Soße",
+     "gruenesosse"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Rostbratwurst",
+     "g_rostbratwurst"
+    ],
+    [
+     "die Thüringer Klöße",
+     "g_kloesse"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Harzer Käse",
+     "g_harzerkaese"
+    ],
+    [
+     "den Baumkuchen",
+     "baumkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Eierschecke",
+     "eierschecke"
+    ],
+    [
+     "die Quarkkeulchen",
+     "quarkkeulchen"
+    ],
+    [
+     "den Dresdner Stollen",
+     "stollen"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Spreewaldgurken",
+     "g_spreewaldgurken"
+    ],
+    [
+     "die Teltower Rübchen",
+     "g_teltoerruebchen"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Bulette",
+     "g_bulette"
+    ],
+    [
+     "die Currywurst",
+     "currywurst"
+    ],
+    [
+     "den Döner",
+     "doener"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Obatzda",
+     "g_obatzda"
+    ],
+    [
+     "den Leberkäse",
+     "g_leberkaese"
+    ],
+    [
+     "die Nürnberger Würstchen",
+     "g_nuernberger"
+    ],
+    [
+     "die Weißwurst",
+     "weisswurst"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

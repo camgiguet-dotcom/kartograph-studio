@@ -1,0 +1,295 @@
+{
+ "title": "Die größten Fußballvereine jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Verein fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die größten Fußballvereine jedes Landes ⚽🌍 Welcher Verein fehlt bei dir? Schreib es in die Kommentare 👇 #fußball #vereine #championsleague #bundesliga #europa",
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Paris Saint-Germain",
+     "cl_paris"
+    ],
+    [
+     "Olympique Marseille",
+     "cl_marseille"
+    ],
+    [
+     "Olympique Lyon",
+     "cl_lyon"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Real Madrid",
+     "cl_real"
+    ],
+    [
+     "den FC Barcelona",
+     "cl_barca"
+    ],
+    [
+     "Atlético Madrid",
+     "cl_atletico"
+    ],
+    [
+     "den FC Sevilla",
+     "cl_sevilla"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Benfica Lissabon",
+     "cl_benfica"
+    ],
+    [
+     "den FC Porto",
+     "cl_porto"
+    ],
+    [
+     "Sporting Lissabon",
+     "cl_sporting"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "England",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Manchester United",
+     "cl_manutd"
+    ],
+    [
+     "den FC Liverpool",
+     "cl_liverpool"
+    ],
+    [
+     "den FC Chelsea",
+     "cl_chelsea"
+    ],
+    [
+     "den FC Arsenal",
+     "cl_arsenal"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den PSV Eindhoven",
+     "cl_psv"
+    ],
+    [
+     "Feyenoord Rotterdam",
+     "cl_feyenoord"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Anderlecht",
+     "cl_anderlecht"
+    ],
+    [
+     "den FC Brügge",
+     "cl_bruegge"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den FC Basel",
+     "cl_basel"
+    ],
+    [
+     "Young Boys Bern",
+     "cl_youngboys"
+    ],
+    [
+     "den FC Zürich",
+     "cl_zuerich"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Juventus Turin",
+     "cl_juve"
+    ],
+    [
+     "den AC Mailand",
+     "cl_milan"
+    ],
+    [
+     "Inter Mailand",
+     "cl_inter"
+    ],
+    [
+     "den AS Rom",
+     "cl_roma"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Red Bull Salzburg",
+     "cl_salzburg"
+    ],
+    [
+     "Rapid Wien",
+     "cl_rapid"
+    ],
+    [
+     "Austria Wien",
+     "cl_wien"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Olympiakos",
+     "cl_olympiakos"
+    ],
+    [
+     "Panathinaikos",
+     "cl_panathinaikos"
+    ],
+    [
+     "AEK Athen",
+     "cl_aek"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Galatasaray",
+     "cl_galatasaray"
+    ],
+    [
+     "Fenerbahçe",
+     "cl_fenerbahce"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Boca Juniors",
+     "cl_boca"
+    ],
+    [
+     "River Plate",
+     "cl_river"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Flamengo",
+     "cl_flamengo"
+    ],
+    [
+     "den FC Santos",
+     "cl_santos"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "RB Leipzig",
+     "c_leipzig"
+    ],
+    [
+     "Bayer Leverkusen",
+     "c_leverkusen"
+    ],
+    [
+     "Borussia Dortmund",
+     "c_bvb"
+    ],
+    [
+     "den FC Bayern",
+     "c_bayern"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}
