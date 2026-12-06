@@ -79,14 +79,6 @@
   0,
   "C"
  ],
- "cl_spurs": [
-  0,
-  "C"
- ],
- "cl_ajax": [
-  0,
-  "C"
- ],
  "cl_psv": [
   0,
   "C"
@@ -108,10 +100,6 @@
   "C"
  ],
  "cl_fenerbahce": [
-  0,
-  "C"
- ],
- "cl_besiktas": [
   0,
   "C"
  ],
@@ -168,6 +156,10 @@
   "C"
  ],
  "cl_legia": [
+  0,
+  "C"
+ ],
+ "cl_kopenhagen": [
   0,
   "C"
  ]
