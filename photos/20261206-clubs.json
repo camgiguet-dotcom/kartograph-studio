@@ -1,0 +1,310 @@
+{
+ "cl_paris": {
+  "wiki": "Paris Saint-Germain",
+  "q": "Paris Saint-Germain",
+  "card": "PSG",
+  "nonfree": true,
+  "en": "Paris Saint-Germain F.C."
+ },
+ "cl_marseille": {
+  "wiki": "Olympique Marseille",
+  "q": "Olympique Marseille",
+  "card": "Olympique Marseille",
+  "nonfree": true,
+  "en": "Olympique de Marseille"
+ },
+ "cl_lyon": {
+  "wiki": "Olympique Lyon",
+  "q": "Olympique Lyon",
+  "card": "Olympique Lyon",
+  "nonfree": true,
+  "en": "Olympique Lyonnais"
+ },
+ "cl_real": {
+  "wiki": "Real Madrid",
+  "q": "Real Madrid",
+  "card": "Real Madrid",
+  "nonfree": true,
+  "en": "Real Madrid CF"
+ },
+ "cl_barca": {
+  "wiki": "FC Barcelona",
+  "q": "FC Barcelona",
+  "card": "FC Barcelona",
+  "nonfree": true,
+  "en": "FC Barcelona"
+ },
+ "cl_atletico": {
+  "wiki": "Atlético Madrid",
+  "q": "Atlético Madrid",
+  "card": "Atlético Madrid",
+  "nonfree": true,
+  "en": "Atlético Madrid"
+ },
+ "cl_sevilla": {
+  "wiki": "FC Sevilla",
+  "q": "FC Sevilla",
+  "card": "FC Sevilla",
+  "nonfree": true,
+  "en": "Sevilla FC"
+ },
+ "cl_benfica": {
+  "wiki": "Benfica Lissabon",
+  "q": "Benfica Lissabon",
+  "card": "Benfica",
+  "nonfree": true,
+  "en": "S.L. Benfica"
+ },
+ "cl_porto": {
+  "wiki": "FC Porto",
+  "q": "FC Porto",
+  "card": "FC Porto",
+  "nonfree": true,
+  "en": "FC Porto"
+ },
+ "cl_sporting": {
+  "wiki": "Sporting Lissabon",
+  "q": "Sporting Lissabon",
+  "card": "Sporting Lissabon",
+  "nonfree": true,
+  "en": "Sporting CP"
+ },
+ "cl_juve": {
+  "wiki": "Juventus Turin",
+  "q": "Juventus Turin",
+  "card": "Juventus",
+  "nonfree": true,
+  "en": "Juventus FC"
+ },
+ "cl_milan": {
+  "wiki": "AC Mailand",
+  "q": "AC Mailand",
+  "card": "AC Mailand",
+  "nonfree": true,
+  "en": "AC Milan"
+ },
+ "cl_inter": {
+  "wiki": "Inter Mailand",
+  "q": "Inter Mailand",
+  "card": "Inter Mailand",
+  "nonfree": true,
+  "en": "Inter Milan"
+ },
+ "cl_roma": {
+  "wiki": "AS Rom",
+  "q": "AS Rom",
+  "card": "AS Rom",
+  "nonfree": true,
+  "en": "AS Roma"
+ },
+ "cl_napoli": {
+  "wiki": "SSC Neapel",
+  "q": "SSC Neapel",
+  "card": "SSC Neapel",
+  "nonfree": true,
+  "en": "S.S.C. Napoli"
+ },
+ "cl_manutd": {
+  "wiki": "Manchester United",
+  "q": "Manchester United",
+  "card": "Manchester United",
+  "nonfree": true,
+  "en": "Manchester United F.C."
+ },
+ "cl_liverpool": {
+  "wiki": "FC Liverpool",
+  "q": "FC Liverpool",
+  "card": "FC Liverpool",
+  "nonfree": true,
+  "en": "Liverpool F.C."
+ },
+ "cl_chelsea": {
+  "wiki": "FC Chelsea",
+  "q": "FC Chelsea",
+  "card": "FC Chelsea",
+  "nonfree": true,
+  "en": "Chelsea F.C."
+ },
+ "cl_arsenal": {
+  "wiki": "FC Arsenal",
+  "q": "FC Arsenal",
+  "card": "FC Arsenal",
+  "nonfree": true,
+  "en": "Arsenal F.C."
+ },
+ "cl_mancity": {
+  "wiki": "Manchester City",
+  "q": "Manchester City",
+  "card": "Manchester City",
+  "nonfree": true,
+  "en": "Manchester City F.C."
+ },
+ "cl_spurs": {
+  "wiki": "Tottenham Hotspur",
+  "q": "Tottenham Hotspur",
+  "card": "Tottenham",
+  "nonfree": true,
+  "en": "Tottenham Hotspur F.C."
+ },
+ "cl_ajax": {
+  "wiki": "Ajax Amsterdam",
+  "q": "Ajax Amsterdam",
+  "card": "Ajax Amsterdam",
+  "nonfree": true,
+  "en": "AFC Ajax"
+ },
+ "cl_psv": {
+  "wiki": "PSV Eindhoven",
+  "q": "PSV Eindhoven",
+  "card": "PSV Eindhoven",
+  "nonfree": true,
+  "en": "PSV Eindhoven"
+ },
+ "cl_feyenoord": {
+  "wiki": "Feyenoord Rotterdam",
+  "q": "Feyenoord Rotterdam",
+  "card": "Feyenoord",
+  "nonfree": true,
+  "en": "Feyenoord"
+ },
+ "cl_anderlecht": {
+  "wiki": "RSC Anderlecht",
+  "q": "RSC Anderlecht",
+  "card": "Anderlecht",
+  "nonfree": true,
+  "en": "R.S.C. Anderlecht"
+ },
+ "cl_bruegge": {
+  "wiki": "FC Brügge",
+  "q": "FC Brügge",
+  "card": "FC Brügge",
+  "nonfree": true,
+  "en": "Club Brugge KV"
+ },
+ "cl_galatasaray": {
+  "wiki": "Galatasaray Istanbul",
+  "q": "Galatasaray Istanbul",
+  "card": "Galatasaray",
+  "nonfree": true,
+  "en": "Galatasaray S.K."
+ },
+ "cl_fenerbahce": {
+  "wiki": "Fenerbahçe Istanbul",
+  "q": "Fenerbahçe Istanbul",
+  "card": "Fenerbahçe",
+  "nonfree": true,
+  "en": "Fenerbahçe S.K."
+ },
+ "cl_besiktas": {
+  "wiki": "Beşiktaş Istanbul",
+  "q": "Beşiktaş Istanbul",
+  "card": "Beşiktaş",
+  "nonfree": true,
+  "en": "Beşiktaş J.K."
+ },
+ "cl_olympiakos": {
+  "wiki": "Olympiakos Piräus",
+  "q": "Olympiakos Piräus",
+  "card": "Olympiakos",
+  "nonfree": true,
+  "en": "Olympiacos F.C."
+ },
+ "cl_panathinaikos": {
+  "wiki": "Panathinaikos Athen",
+  "q": "Panathinaikos Athen",
+  "card": "Panathinaikos",
+  "nonfree": true,
+  "en": "Panathinaikos F.C."
+ },
+ "cl_aek": {
+  "wiki": "AEK Athen",
+  "q": "AEK Athen",
+  "card": "AEK Athen",
+  "nonfree": true,
+  "en": "AEK Athens F.C."
+ },
+ "cl_boca": {
+  "wiki": "Boca Juniors",
+  "q": "Boca Juniors",
+  "card": "Boca Juniors",
+  "nonfree": true,
+  "en": "Boca Juniors"
+ },
+ "cl_river": {
+  "wiki": "CA River Plate",
+  "q": "CA River Plate",
+  "card": "River Plate",
+  "nonfree": true,
+  "en": "Club Atlético River Plate"
+ },
+ "cl_flamengo": {
+  "wiki": "Flamengo Rio de Janeiro",
+  "q": "Flamengo Rio de Janeiro",
+  "card": "Flamengo",
+  "nonfree": true,
+  "en": "CR Flamengo"
+ },
+ "cl_santos": {
+  "wiki": "FC Santos",
+  "q": "FC Santos",
+  "card": "FC Santos",
+  "nonfree": true,
+  "en": "Santos FC"
+ },
+ "cl_salzburg": {
+  "wiki": "FC Red Bull Salzburg",
+  "q": "FC Red Bull Salzburg",
+  "card": "Red Bull Salzburg",
+  "nonfree": true,
+  "en": "FC Red Bull Salzburg"
+ },
+ "cl_rapid": {
+  "wiki": "SK Rapid Wien",
+  "q": "SK Rapid Wien",
+  "card": "Rapid Wien",
+  "nonfree": true,
+  "en": "SK Rapid Wien"
+ },
+ "cl_basel": {
+  "wiki": "FC Basel",
+  "q": "FC Basel",
+  "card": "FC Basel",
+  "nonfree": true,
+  "en": "FC Basel"
+ },
+ "cl_youngboys": {
+  "wiki": "BSC Young Boys",
+  "q": "BSC Young Boys",
+  "card": "Young Boys",
+  "nonfree": true,
+  "en": "BSC Young Boys"
+ },
+ "cl_wien": {
+  "wiki": "FK Austria Wien",
+  "q": "FK Austria Wien",
+  "card": "Austria Wien",
+  "nonfree": true,
+  "en": "FK Austria Wien"
+ },
+ "cl_zuerich": {
+  "wiki": "FC Zürich",
+  "q": "FC Zürich",
+  "card": "FC Zürich",
+  "nonfree": true,
+  "en": "FC Zürich"
+ },
+ "cl_legia": {
+  "wiki": "Legia Warschau",
+  "q": "Legia Warschau",
+  "card": "Legia Warschau",
+  "nonfree": true,
+  "en": "Legia Warsaw"
+ },
+ "cl_kopenhagen": {
+  "wiki": "FC Kopenhagen",
+  "q": "FC Kopenhagen",
+  "card": "FC Kopenhagen",
+  "nonfree": true,
+  "en": "F.C. Copenhagen"
+ }
+}
