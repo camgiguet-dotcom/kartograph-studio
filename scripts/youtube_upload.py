@@ -1,13 +1,11 @@
 """Met une vidéo finie en ligne sur YouTube (Short) avec l'API officielle, programmée à une heure de pointe allemande.
 python scripts/youtube_upload.py out/NOM.mp4 out/NOM.txt STORY.json      secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 python scripts/youtube_upload.py --check                                 vérifie juste l'accès
-Créneaux (heure de Berlin) selon le n° du jour dans le nom AAAAMMJJ-n : 1 -> 17:00, 2 -> 19:30.
-YouTube : 2 vidéos par jour maximum (même compte Google que les autres chaînes) ; la n°3 reste sur Instagram seulement
-(sauf envoi manuel avec YT_AT).
+Créneaux (heure de Berlin) selon le n° du jour dans le nom AAAAMMJJ-n : 1 -> 12:00, 2 -> 17:00, 3 -> 19:30.
 Si le créneau est déjà passé : publiée tout de suite."""
 import datetime as dt,json,os,re,sys,time,urllib.parse,urllib.request
 from zoneinfo import ZoneInfo
-SLOTS={1:(17,0),2:(19,30)}
+SLOTS={1:(12,0),2:(17,0),3:(19,30)}
 def http(m,u,data=None,h=None,tries=5):
     for i in range(tries):
         try:
@@ -25,9 +23,6 @@ if '--check' in sys.argv:
     it=json.loads(b)['items'][0];print('Accès OK ->',it['snippet']['title'],it['statistics']);sys.exit(0)
 mp4,txt,story=sys.argv[1:4]
 name=os.path.basename(mp4)[:-4]
-_n=re.match(r'\d{8}-(\d+)',name)
-if _n and int(_n.group(1)) not in SLOTS and not os.environ.get('YT_AT'):
-    print(f'{name} : pas sur YouTube (2 vidéos par jour maximum), Instagram seulement.');sys.exit(0)
 S=json.load(open(story)) if os.path.exists(story) else {}
 cap=open(txt).read().strip() if os.path.exists(txt) else S.get('title',name)
 title=(S.get('title') or cap.split('#')[0]).strip()
