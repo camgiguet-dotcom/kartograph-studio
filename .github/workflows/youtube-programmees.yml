@@ -3,6 +3,7 @@ name: youtube-programmees
 on:
   workflow_dispatch:
     inputs:
+      tout: {description: "Lister toutes les vidéos", type: boolean, default: false}
       annuler: {description: "Retirer la programmation de toutes les vidéos programmées", type: boolean, default: false}
 jobs:
   yt:
@@ -10,4 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
-        run: python3 scripts/youtube_programmees.py ${{ inputs.annuler && '--annuler' || '' }}
+        run: python3 scripts/youtube_programmees.py ${{ inputs.annuler && '--annuler' || '' }} ${{ inputs.tout && '--tout' || '' }}

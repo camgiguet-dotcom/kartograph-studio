@@ -15,8 +15,12 @@ while True:
     if not pt:break
 prog=[]
 for k in range(0,len(ids),50):
-    for v in json.loads(http('GET','https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id='+','.join(ids[k:k+50]),h=A)).get('items',[]):
+    for v in json.loads(http('GET','https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id='+','.join(ids[k:k+50]),h=A)).get('items',[]):
         if v['status'].get('publishAt'):prog.append(v)
+if '--tout' in sys.argv:
+    vs=[]
+    for k in range(0,len(ids),50):vs+=json.loads(http('GET','https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id='+','.join(ids[k:k+50]),h=A)).get('items',[])
+    for v in sorted(vs,key=lambda v:v['snippet']['publishedAt']):print('  TOUT |',v['snippet']['publishedAt'],'|',v['contentDetails']['duration'],'|',v['status']['privacyStatus'],v['status'].get('publishAt',''),'|',v['id'],'|',v['snippet']['title'])
 prog.sort(key=lambda v:v['status']['publishAt'])
 print(f'{len(ids)} vidéos au total, {len(prog)} programmée(s) :')
 for v in prog:print(' ',v['status']['publishAt'],'UTC |',v['id'],'|',v['snippet']['title'])
