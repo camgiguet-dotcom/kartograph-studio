@@ -12,6 +12,20 @@ for p in sys.argv[1:]:
     if world and S[-1].get('geo')!='Germany':e.append('monde : Deutschland en DERNIER')
     import re as _r
     if _r.search(r'schlösser|burgen|wahrzeichen|monumente|naturorte|tiere jedes',d.get('title','').lower()):e.append('sujet interdit (voir GUIDE)')
+    # OUBLI VOLONTAIRE (règle Camille 2026-12-07) : sur le 2e ou 3e lieu, il manque un élément évident
+    o=d.get('oubli') or {}
+    if not o.get('lieu') or not o.get('manque'):e.append('manque "oubli": {"lieu":..., "manque":...} (oubli volontaire sur le 2e ou 3e lieu)')
+    else:
+        pos=[i for i,s in enumerate(S) if o['lieu'] in (s['land'],s.get('geo'))]
+        if not pos or pos[0] not in (1,2):e.append('oubli : le lieu doit être le 2e ou le 3e de la vidéo')
+        elif any(o['manque'].lower() in t.lower() for t,k in S[pos[0]]['items']):e.append('oubli : "'+o['manque']+'" ne doit PAS être dans la liste de '+o['lieu'])
+    # jamais un sujet déjà fait
+    def sujet(t):return (t.lower().split(' jedes')[0].split()[-1] if ' jedes' in t.lower() else t.lower())[:6]
+    if not p.startswith('stories/done'):
+        for q in os.listdir('stories/done'):
+            try:dt=json.load(open('stories/done/'+q))['title']
+            except Exception:continue
+            if sujet(dt)==sujet(d.get('title','')) or ('fußball' in dt.lower() and 'fußball' in d.get('title','').lower()):e.append('sujet déjà fait : '+dt)
     if not world and S[0]['land']=='Bayern':e.append('Bayern jamais en premier')
     L=[]
     for i,s in enumerate(S):
