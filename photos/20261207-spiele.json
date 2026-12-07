@@ -1,0 +1,387 @@
+{
+ "v_rayman": {
+  "wiki": "Rayman",
+  "q": "Rayman",
+  "card": "Rayman",
+  "nonfree": true,
+  "en": "Rayman"
+ },
+ "v_lifeisstrange": {
+  "wiki": "Life Is Strange",
+  "q": "Life Is Strange",
+  "card": "Life is Strange",
+  "nonfree": true,
+  "en": "Life Is Strange"
+ },
+ "v_justdance": {
+  "wiki": "Just Dance (Spieleserie)",
+  "q": "Just Dance (Spieleserie)",
+  "card": "Just Dance",
+  "nonfree": true,
+  "en": "Just Dance (video game series)"
+ },
+ "v_tombraider": {
+  "wiki": "Tomb Raider",
+  "q": "Tomb Raider",
+  "card": "Tomb Raider",
+  "nonfree": true,
+  "en": "Tomb Raider"
+ },
+ "v_fallguys": {
+  "wiki": "Fall Guys",
+  "q": "Fall Guys",
+  "card": "Fall Guys",
+  "nonfree": true,
+  "en": "Fall Guys"
+ },
+ "v_footballmanager": {
+  "wiki": "Football Manager",
+  "q": "Football Manager",
+  "card": "Football Manager",
+  "nonfree": true,
+  "en": "Football Manager (series)"
+ },
+ "v_fortnite": {
+  "wiki": "Fortnite",
+  "q": "Fortnite",
+  "card": "Fortnite",
+  "nonfree": true,
+  "en": "Fortnite"
+ },
+ "v_cod": {
+  "wiki": "Call of Duty",
+  "q": "Call of Duty",
+  "card": "Call of Duty",
+  "nonfree": true,
+  "en": "Call of Duty"
+ },
+ "v_gta": {
+  "wiki": "Grand Theft Auto",
+  "q": "Grand Theft Auto",
+  "card": "GTA",
+  "nonfree": true,
+  "en": "Grand Theft Auto"
+ },
+ "v_sims": {
+  "wiki": "Die Sims",
+  "q": "Die Sims",
+  "card": "Die Sims",
+  "nonfree": true,
+  "en": "The Sims"
+ },
+ "v_countertrike": {
+  "wiki": "Counter-Strike",
+  "q": "Counter-Strike",
+  "card": "Counter-Strike",
+  "nonfree": true,
+  "en": "Counter-Strike"
+ },
+ "v_amongus": {
+  "wiki": "Among Us",
+  "q": "Among Us",
+  "card": "Among Us",
+  "nonfree": true,
+  "en": "Among Us"
+ },
+ "v_wow": {
+  "wiki": "World of Warcraft",
+  "q": "World of Warcraft",
+  "card": "World of Warcraft",
+  "nonfree": true,
+  "en": "World of Warcraft"
+ },
+ "v_mario": {
+  "wiki": "Super Mario",
+  "q": "Super Mario",
+  "card": "Super Mario",
+  "nonfree": true,
+  "en": "Super Mario"
+ },
+ "v_pokemon": {
+  "wiki": "Pokémon",
+  "q": "Pokémon",
+  "card": "Pokémon",
+  "nonfree": true,
+  "en": "Pokémon"
+ },
+ "v_zelda": {
+  "wiki": "The Legend of Zelda",
+  "q": "The Legend of Zelda",
+  "card": "Zelda",
+  "nonfree": true,
+  "en": "The Legend of Zelda"
+ },
+ "v_ff": {
+  "wiki": "Final Fantasy",
+  "q": "Final Fantasy",
+  "card": "Final Fantasy",
+  "nonfree": true,
+  "en": "Final Fantasy"
+ },
+ "v_pacman": {
+  "wiki": "Pac-Man",
+  "q": "Pac-Man",
+  "card": "Pac-Man",
+  "nonfree": true,
+  "en": "Pac-Man"
+ },
+ "v_sonic": {
+  "wiki": "Sonic the Hedgehog",
+  "q": "Sonic the Hedgehog",
+  "card": "Sonic",
+  "nonfree": true,
+  "en": "Sonic the Hedgehog"
+ },
+ "v_animalcrossing": {
+  "wiki": "Animal Crossing",
+  "q": "Animal Crossing",
+  "card": "Animal Crossing",
+  "nonfree": true,
+  "en": "Animal Crossing"
+ },
+ "v_darksouls": {
+  "wiki": "Dark Souls",
+  "q": "Dark Souls",
+  "card": "Dark Souls",
+  "nonfree": true,
+  "en": "Dark Souls"
+ },
+ "v_pubg": {
+  "wiki": "PlayerUnknown’s Battlegrounds",
+  "q": "PlayerUnknown’s Battlegrounds",
+  "card": "PUBG",
+  "nonfree": true,
+  "en": "PUBG: Battlegrounds"
+ },
+ "v_maplestory": {
+  "wiki": "MapleStory",
+  "q": "MapleStory",
+  "card": "MapleStory",
+  "nonfree": true,
+  "en": "MapleStory"
+ },
+ "v_genshin": {
+  "wiki": "Genshin Impact",
+  "q": "Genshin Impact",
+  "card": "Genshin Impact",
+  "nonfree": true,
+  "en": "Genshin Impact"
+ },
+ "v_honor": {
+  "wiki": "Honor of Kings",
+  "q": "Honor of Kings",
+  "card": "Honor of Kings",
+  "nonfree": true,
+  "en": "Honor of Kings"
+ },
+ "v_wukong": {
+  "wiki": "Black Myth: Wukong",
+  "q": "Black Myth: Wukong",
+  "card": "Black Myth Wukong",
+  "nonfree": true,
+  "en": "Black Myth: Wukong"
+ },
+ "v_tetris": {
+  "wiki": "Tetris",
+  "q": "Tetris",
+  "card": "Tetris",
+  "nonfree": true,
+  "en": "Tetris"
+ },
+ "v_tarkov": {
+  "wiki": "Escape from Tarkov",
+  "q": "Escape from Tarkov",
+  "card": "Escape from Tarkov",
+  "nonfree": true,
+  "en": "Escape from Tarkov"
+ },
+ "v_angrybirds": {
+  "wiki": "Angry Birds",
+  "q": "Angry Birds",
+  "card": "Angry Birds",
+  "nonfree": true,
+  "en": "Angry Birds"
+ },
+ "v_clashofclans": {
+  "wiki": "Clash of Clans",
+  "q": "Clash of Clans",
+  "card": "Clash of Clans",
+  "nonfree": true,
+  "en": "Clash of Clans"
+ },
+ "v_brawlstars": {
+  "wiki": "Brawl Stars",
+  "q": "Brawl Stars",
+  "card": "Brawl Stars",
+  "nonfree": true,
+  "en": "Brawl Stars"
+ },
+ "v_alanwake": {
+  "wiki": "Alan Wake",
+  "q": "Alan Wake",
+  "card": "Alan Wake",
+  "nonfree": true,
+  "en": "Alan Wake"
+ },
+ "v_citiesskylines": {
+  "wiki": "Cities: Skylines",
+  "q": "Cities: Skylines",
+  "card": "Cities Skylines",
+  "nonfree": true,
+  "en": "Cities: Skylines"
+ },
+ "v_minecraft": {
+  "wiki": "Minecraft",
+  "q": "Minecraft",
+  "card": "Minecraft",
+  "nonfree": true,
+  "en": "Minecraft"
+ },
+ "v_battlefield": {
+  "wiki": "Battlefield",
+  "q": "Battlefield",
+  "card": "Battlefield",
+  "nonfree": true,
+  "en": "Battlefield (video game series)"
+ },
+ "v_justcause": {
+  "wiki": "Just Cause",
+  "q": "Just Cause",
+  "card": "Just Cause",
+  "nonfree": true,
+  "en": "Just Cause (video game series)"
+ },
+ "v_candycrush": {
+  "wiki": "Candy Crush Saga",
+  "q": "Candy Crush Saga",
+  "card": "Candy Crush",
+  "nonfree": true,
+  "en": "Candy Crush Saga"
+ },
+ "v_hitman": {
+  "wiki": "Hitman (Spieleserie)",
+  "q": "Hitman (Spieleserie)",
+  "card": "Hitman",
+  "nonfree": true,
+  "en": "Hitman (franchise)"
+ },
+ "v_limbo": {
+  "wiki": "Limbo (Computerspiel)",
+  "q": "Limbo (Computerspiel)",
+  "card": "Limbo",
+  "nonfree": true,
+  "en": "Limbo (video game)"
+ },
+ "v_inside": {
+  "wiki": "Inside (Computerspiel)",
+  "q": "Inside (Computerspiel)",
+  "card": "Inside",
+  "nonfree": true,
+  "en": "Inside (video game)"
+ },
+ "v_horizon": {
+  "wiki": "Horizon Zero Dawn",
+  "q": "Horizon Zero Dawn",
+  "card": "Horizon Zero Dawn",
+  "nonfree": true,
+  "en": "Horizon Zero Dawn"
+ },
+ "v_killzone": {
+  "wiki": "Killzone",
+  "q": "Killzone",
+  "card": "Killzone",
+  "nonfree": true,
+  "en": "Killzone"
+ },
+ "v_witcher": {
+  "wiki": "The Witcher",
+  "q": "The Witcher",
+  "card": "The Witcher",
+  "nonfree": true,
+  "en": "The Witcher (video game series)"
+ },
+ "v_cyberpunk": {
+  "wiki": "Cyberpunk 2077",
+  "q": "Cyberpunk 2077",
+  "card": "Cyberpunk 2077",
+  "nonfree": true,
+  "en": "Cyberpunk 2077"
+ },
+ "v_dyinglight": {
+  "wiki": "Dying Light",
+  "q": "Dying Light",
+  "card": "Dying Light",
+  "nonfree": true,
+  "en": "Dying Light"
+ },
+ "v_mafia": {
+  "wiki": "Mafia (Computerspiel)",
+  "q": "Mafia (Computerspiel)",
+  "card": "Mafia",
+  "nonfree": true,
+  "en": "Mafia (series)"
+ },
+ "v_kcd": {
+  "wiki": "Kingdom Come: Deliverance",
+  "q": "Kingdom Come: Deliverance",
+  "card": "Kingdom Come Deliverance",
+  "nonfree": true,
+  "en": "Kingdom Come: Deliverance"
+ },
+ "v_arma": {
+  "wiki": "Arma (Spieleserie)",
+  "q": "Arma (Spieleserie)",
+  "card": "Arma",
+  "nonfree": true,
+  "en": "Arma (series)"
+ },
+ "v_stalker": {
+  "wiki": "S.T.A.L.K.E.R.",
+  "q": "S.T.A.L.K.E.R.",
+  "card": "S.T.A.L.K.E.R.",
+  "nonfree": true,
+  "en": "S.T.A.L.K.E.R.: Shadow of Chernobyl"
+ },
+ "v_cossacks": {
+  "wiki": "Cossacks",
+  "q": "Cossacks",
+  "card": "Cossacks",
+  "nonfree": true,
+  "en": "Cossacks: European Wars"
+ },
+ "v_anno": {
+  "wiki": "Anno 1800",
+  "q": "Anno 1800",
+  "card": "Anno 1800",
+  "nonfree": true,
+  "en": "Anno 1800"
+ },
+ "v_siedler": {
+  "wiki": "Die Siedler (Computerspiel)",
+  "q": "Die Siedler (Computerspiel)",
+  "card": "Die Siedler",
+  "nonfree": true,
+  "en": "The Settlers (video game series)"
+ },
+ "v_crysis": {
+  "wiki": "Crysis",
+  "q": "Crysis",
+  "card": "Crysis",
+  "nonfree": true,
+  "en": "Crysis"
+ },
+ "v_gothic": {
+  "wiki": "Gothic (Computerspiel)",
+  "q": "Gothic (Computerspiel)",
+  "card": "Gothic",
+  "nonfree": true,
+  "en": "Gothic (video game)"
+ },
+ "v_spellforce": {
+  "wiki": "SpellForce",
+  "q": "SpellForce",
+  "card": "SpellForce",
+  "nonfree": true,
+  "en": "SpellForce: The Order of Dawn"
+ }
+}
