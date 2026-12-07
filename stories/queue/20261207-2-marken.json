@@ -1,0 +1,280 @@
+{
+ "title": "Die bekanntesten Marken jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Deine Marke fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die bekanntesten Marken jedes Bundeslandes 🇩🇪🏭 Welche Marke fehlt bei dir? Schreib es in die Kommentare 👇 #marken #bundesländer #deutschland #heimat #madeingermany",
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Niederegger",
+     "q_niederegger"
+    ],
+    [
+     "Flensburger",
+     "r_flensburger2"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Nivea",
+     "q_nivea"
+    ],
+    [
+     "Tchibo",
+     "q_tchibo"
+    ],
+    [
+     "Otto",
+     "q_otto"
+    ],
+    [
+     "Hansaplast",
+     "r_hansaplast"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Kaffee HAG",
+     "q_kaffeehag"
+    ],
+    [
+     "Becks",
+     "r_becksbottle"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Volkswagen",
+     "q_vw"
+    ],
+    [
+     "Rossmann",
+     "q_rossmann"
+    ],
+    [
+     "Jägermeister",
+     "r_jaegermeister"
+    ],
+    [
+     "Leibniz",
+     "r_leibniz"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Halloren",
+     "q_halloren"
+    ],
+    [
+     "Hasseröder",
+     "q_hasseroeder"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Zalando",
+     "q_zalando"
+    ],
+    [
+     "BVG",
+     "q_bvg"
+    ],
+    [
+     "Berliner Kindl",
+     "q_berlinerkindl"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Trabant",
+     "q_trabant"
+    ],
+    [
+     "Bautzner Senf",
+     "r_bautzner"
+    ],
+    [
+     "Wernesgrüner",
+     "r_wernesgruener"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Vita Cola",
+     "q_vitacola"
+    ],
+    [
+     "Köstritzer",
+     "q_koestritzer"
+    ],
+    [
+     "Simson",
+     "q_simson"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Opel",
+     "q_opel"
+    ],
+    [
+     "Wella",
+     "q_wella"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Haribo",
+     "q_haribo"
+    ],
+    [
+     "Aldi",
+     "q_aldi"
+    ],
+    [
+     "Krombacher",
+     "q_krombacher"
+    ],
+    [
+     "Miele",
+     "q_miele"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "BioNTech",
+     "q_biontech"
+    ],
+    [
+     "Bitburger",
+     "q_bitburger"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Villeroy und Boch",
+     "q_villeroy"
+    ],
+    [
+     "Karlsberg",
+     "q_karlsberg"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mercedes",
+     "q_mercedes"
+    ],
+    [
+     "Porsche",
+     "q_porsche"
+    ],
+    [
+     "Ritter Sport",
+     "q_rittersport"
+    ],
+    [
+     "Hugo Boss",
+     "q_hugoboss"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "BMW",
+     "q_bmw"
+    ],
+    [
+     "Adidas",
+     "q_adidas"
+    ],
+    [
+     "Puma",
+     "q_puma"
+    ],
+    [
+     "Playmobil",
+     "q_playmobil"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

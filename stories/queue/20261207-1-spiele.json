@@ -1,0 +1,284 @@
+{
+ "title": "Die berühmtesten Videospiele jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Spiel fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Videospiele jedes Landes 🎮🌍 Welches Spiel fehlt bei dir? Schreib es in die Kommentare 👇 #videospiele #gaming #gamer #zocken #deutschland",
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Rayman",
+     "v_rayman"
+    ],
+    [
+     "Life Is Strange",
+     "v_lifeisstrange"
+    ],
+    [
+     "Just Dance",
+     "v_justdance"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Tomb Raider",
+     "v_tombraider"
+    ],
+    [
+     "Fall Guys",
+     "v_fallguys"
+    ],
+    [
+     "Football Manager",
+     "v_footballmanager"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Fortnite",
+     "v_fortnite"
+    ],
+    [
+     "Call of Duty",
+     "v_cod"
+    ],
+    [
+     "die Sims",
+     "v_sims"
+    ],
+    [
+     "Counter-Strike",
+     "v_countertrike"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Super Mario",
+     "v_mario"
+    ],
+    [
+     "Pokémon",
+     "v_pokemon"
+    ],
+    [
+     "Zelda",
+     "v_zelda"
+    ],
+    [
+     "Final Fantasy",
+     "v_ff"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "PUBG",
+     "v_pubg"
+    ],
+    [
+     "MapleStory",
+     "v_maplestory"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Genshin Impact",
+     "v_genshin"
+    ],
+    [
+     "Honor of Kings",
+     "v_honor"
+    ],
+    [
+     "Black Myth Wukong",
+     "v_wukong"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Finnland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Clash of Clans",
+     "v_clashofclans"
+    ],
+    [
+     "Brawl Stars",
+     "v_brawlstars"
+    ],
+    [
+     "Alan Wake",
+     "v_alanwake"
+    ],
+    [
+     "Cities Skylines",
+     "v_citiesskylines"
+    ]
+   ],
+   "geo": "Finland"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Minecraft",
+     "v_minecraft"
+    ],
+    [
+     "Battlefield",
+     "v_battlefield"
+    ],
+    [
+     "Just Cause",
+     "v_justcause"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Hitman",
+     "v_hitman"
+    ],
+    [
+     "Limbo",
+     "v_limbo"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Horizon Zero Dawn",
+     "v_horizon"
+    ],
+    [
+     "Killzone",
+     "v_killzone"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "The Witcher",
+     "v_witcher"
+    ],
+    [
+     "Cyberpunk",
+     "v_cyberpunk"
+    ],
+    [
+     "Dying Light",
+     "v_dyinglight"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Mafia",
+     "v_mafia"
+    ],
+    [
+     "Kingdom Come Deliverance",
+     "v_kcd"
+    ],
+    [
+     "Arma",
+     "v_arma"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Anno",
+     "v_anno"
+    ],
+    [
+     "die Siedler",
+     "v_siedler"
+    ],
+    [
+     "Crysis",
+     "v_crysis"
+    ],
+    [
+     "Gothic",
+     "v_gothic"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}
