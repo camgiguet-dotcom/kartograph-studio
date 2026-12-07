@@ -1,0 +1,355 @@
+{
+ "title": "Die besten Tennisspieler jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Tennisstar fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die besten Tennisspieler jedes Landes 🎾🌍 Wer fehlt bei dir? Schreib es in die Kommentare 👇 #tennis #tennisstars #wimbledon #deutschland #sport",
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Noah",
+     "tn_noah"
+    ],
+    [
+     "Monfils",
+     "tn_monfils"
+    ],
+    [
+     "Tsonga",
+     "tn_tsonga"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Nadal",
+     "tn_nadal"
+    ],
+    [
+     "Alcaraz",
+     "tn_alcaraz"
+    ],
+    [
+     "Ferrer",
+     "tn_ferrer"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Sinner",
+     "tn_sinner"
+    ],
+    [
+     "Berrettini",
+     "tn_berrettini"
+    ],
+    [
+     "Musetti",
+     "tn_musetti"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Tsitsipas",
+     "tn_tsitsipas"
+    ],
+    [
+     "Sakkari",
+     "tn_sakkari"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Serbien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Djokovic",
+     "tn_djokovic"
+    ],
+    [
+     "Ivanović",
+     "tn_ivanovic"
+    ]
+   ],
+   "geo": "Republic of Serbia"
+  },
+  {
+   "land": "Kroatien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Ivanišević",
+     "tn_ivanisevic"
+    ],
+    [
+     "Čilić",
+     "tn_cilic"
+    ]
+   ],
+   "geo": "Croatia"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Medwedew",
+     "tn_medvedev"
+    ],
+    [
+     "Scharapowa",
+     "tn_sharapova"
+    ],
+    [
+     "Safin",
+     "tn_safin"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Borg",
+     "tn_borg"
+    ],
+    [
+     "Edberg",
+     "tn_edberg"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Murray",
+     "tn_murray"
+    ],
+    [
+     "Raducanu",
+     "tn_raducanu"
+    ],
+    [
+     "Henman",
+     "tn_henman"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Serena Williams",
+     "tn_serena"
+    ],
+    [
+     "Venus Williams",
+     "tn_venus"
+    ],
+    [
+     "Sampras",
+     "tn_sampras"
+    ],
+    [
+     "McEnroe",
+     "tn_mcenroe"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Auger-Aliassime",
+     "tn_fa"
+    ],
+    [
+     "Shapovalov",
+     "tn_shapovalov"
+    ],
+    [
+     "Andreescu",
+     "tn_andreescu"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Kyrgios",
+     "tn_kyrgios"
+    ],
+    [
+     "Barty",
+     "tn_barty"
+    ],
+    [
+     "Hewitt",
+     "tn_hewitt"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Osaka",
+     "tn_osaka"
+    ],
+    [
+     "Nishikori",
+     "tn_nishikori"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Świątek",
+     "tn_swiatek"
+    ],
+    [
+     "Hurkacz",
+     "tn_hurkacz"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Navratilova",
+     "tn_navratilova"
+    ],
+    [
+     "Kvitová",
+     "tn_kvitova"
+    ],
+    [
+     "Berdych",
+     "tn_berdych"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Thiem",
+     "tn_thiem"
+    ],
+    [
+     "Muster",
+     "tn_muster"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Federer",
+     "tn_federer"
+    ],
+    [
+     "Wawrinka",
+     "tn_wawrinka"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Boris Becker",
+     "tn_becker"
+    ],
+    [
+     "Steffi Graf",
+     "tn_graf2"
+    ],
+    [
+     "Zverev",
+     "tn_zverev"
+    ],
+    [
+     "Kerber",
+     "tn_kerber"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}
