@@ -1,0 +1,401 @@
+{
+ "q_niederegger": {
+  "wiki": "Niederegger",
+  "q": "Niederegger",
+  "card": "Niederegger",
+  "nonfree": true,
+  "en": "Niederegger"
+ },
+ "q_schwartau": {
+  "wiki": "Schwartauer Werke",
+  "q": "Schwartauer Werke",
+  "card": "Schwartau",
+  "nonfree": true,
+  "en": "Schwartauer Werke"
+ },
+ "q_flensburger": {
+  "wiki": "Flensburger Brauerei",
+  "q": "Flensburger Brauerei",
+  "card": "Flensburger",
+  "nonfree": true,
+  "en": "Flensburger Brauerei"
+ },
+ "q_nivea": {
+  "wiki": "Nivea",
+  "q": "Nivea",
+  "card": "Nivea",
+  "nonfree": true,
+  "en": "Nivea"
+ },
+ "q_montblanc": {
+  "wiki": "Montblanc (Unternehmen)",
+  "q": "Montblanc (Unternehmen)",
+  "card": "Montblanc",
+  "nonfree": true,
+  "en": "Montblanc (company)"
+ },
+ "q_tchibo": {
+  "wiki": "Tchibo",
+  "q": "Tchibo",
+  "card": "Tchibo",
+  "nonfree": true,
+  "en": "Tchibo"
+ },
+ "q_otto": {
+  "wiki": "Otto Group",
+  "q": "Otto Group",
+  "card": "Otto",
+  "nonfree": true,
+  "en": "Otto Group"
+ },
+ "q_becks": {
+  "wiki": "Beck’s",
+  "q": "Beck’s",
+  "card": "Beck's",
+  "nonfree": true,
+  "en": "Beck's"
+ },
+ "q_kaffeehag": {
+  "wiki": "Kaffee HAG",
+  "q": "Kaffee HAG",
+  "card": "Kaffee HAG",
+  "nonfree": true,
+  "en": "Kaffee HAG"
+ },
+ "q_nordsee": {
+  "wiki": "Nordsee (Unternehmen)",
+  "q": "Nordsee (Unternehmen)",
+  "card": "Nordsee",
+  "nonfree": true,
+  "en": "Nordsee (restaurant)"
+ },
+ "q_hachez": {
+  "wiki": "Hachez",
+  "q": "Hachez",
+  "card": "Hachez",
+  "nonfree": true,
+  "en": "Hachez"
+ },
+ "q_vw": {
+  "wiki": "Volkswagen",
+  "q": "Volkswagen",
+  "card": "Volkswagen",
+  "nonfree": true,
+  "en": "Volkswagen"
+ },
+ "q_bahlsen": {
+  "wiki": "Bahlsen",
+  "q": "Bahlsen",
+  "card": "Bahlsen",
+  "nonfree": true,
+  "en": "Bahlsen"
+ },
+ "q_rossmann": {
+  "wiki": "Dirk Rossmann GmbH",
+  "q": "Dirk Rossmann GmbH",
+  "card": "Rossmann",
+  "nonfree": true,
+  "en": "Rossmann (company)"
+ },
+ "q_continental": {
+  "wiki": "Continental AG",
+  "q": "Continental AG",
+  "card": "Continental",
+  "nonfree": true,
+  "en": "Continental AG"
+ },
+ "q_rotkaeppchen": {
+  "wiki": "Rotkäppchen-Mumm",
+  "q": "Rotkäppchen-Mumm",
+  "card": "Rotkäppchen",
+  "nonfree": true,
+  "en": "Rotkäppchen-Mumm"
+ },
+ "q_halloren": {
+  "wiki": "Halloren Schokoladenfabrik",
+  "q": "Halloren Schokoladenfabrik",
+  "card": "Halloren",
+  "nonfree": true,
+  "en": "Halloren Schokoladenfabrik"
+ },
+ "q_hasseroeder": {
+  "wiki": "Hasseröder",
+  "q": "Hasseröder",
+  "card": "Hasseröder",
+  "nonfree": true,
+  "en": "Hasseröder"
+ },
+ "q_zalando": {
+  "wiki": "Zalando",
+  "q": "Zalando",
+  "card": "Zalando",
+  "nonfree": true,
+  "en": "Zalando"
+ },
+ "q_bvg": {
+  "wiki": "Berliner Verkehrsbetriebe",
+  "q": "Berliner Verkehrsbetriebe",
+  "card": "BVG",
+  "nonfree": true,
+  "en": "Berliner Verkehrsbetriebe"
+ },
+ "q_berlinerkindl": {
+  "wiki": "Berliner Kindl",
+  "q": "Berliner Kindl",
+  "card": "Berliner Kindl",
+  "nonfree": true,
+  "en": "Berliner Kindl"
+ },
+ "q_radeberger": {
+  "wiki": "Radeberger Exportbierbrauerei",
+  "q": "Radeberger Exportbierbrauerei",
+  "card": "Radeberger",
+  "nonfree": true,
+  "en": "Radeberger"
+ },
+ "q_trabant": {
+  "wiki": "Trabant",
+  "q": "Trabant",
+  "card": "Trabant",
+  "nonfree": true,
+  "en": "Trabant"
+ },
+ "q_meissen": {
+  "wiki": "Staatliche Porzellan-Manufaktur Meissen",
+  "q": "Staatliche Porzellan-Manufaktur Meissen",
+  "card": "Meissen",
+  "nonfree": true,
+  "en": "Meissen (porcelain)"
+ },
+ "q_vitacola": {
+  "wiki": "Vita Cola",
+  "q": "Vita Cola",
+  "card": "Vita Cola",
+  "nonfree": true,
+  "en": "Vita Cola"
+ },
+ "q_koestritzer": {
+  "wiki": "Köstritzer Schwarzbierbrauerei",
+  "q": "Köstritzer Schwarzbierbrauerei",
+  "card": "Köstritzer",
+  "nonfree": true,
+  "en": "Köstritzer"
+ },
+ "q_simson": {
+  "wiki": "Simson S 51",
+  "q": "Simson S 51",
+  "card": "Simson",
+  "nonfree": true,
+  "en": "Simson S51"
+ },
+ "q_opel": {
+  "wiki": "Opel",
+  "q": "Opel",
+  "card": "Opel",
+  "nonfree": true,
+  "en": "Opel"
+ },
+ "q_merck": {
+  "wiki": "Merck KGaA",
+  "q": "Merck KGaA",
+  "card": "Merck",
+  "nonfree": true,
+  "en": "Merck Group"
+ },
+ "q_wella": {
+  "wiki": "Wella",
+  "q": "Wella",
+  "card": "Wella",
+  "nonfree": true,
+  "en": "Wella"
+ },
+ "q_haribo": {
+  "wiki": "Haribo",
+  "q": "Haribo",
+  "card": "Haribo",
+  "nonfree": true,
+  "en": "Haribo"
+ },
+ "q_aldi": {
+  "wiki": "Aldi",
+  "q": "Aldi",
+  "card": "Aldi",
+  "nonfree": true,
+  "en": "Aldi"
+ },
+ "q_droetker": {
+  "wiki": "Dr. Oetker",
+  "q": "Dr. Oetker",
+  "card": "Dr. Oetker",
+  "nonfree": true,
+  "en": "Dr. Oetker"
+ },
+ "q_krombacher": {
+  "wiki": "Krombacher Brauerei",
+  "q": "Krombacher Brauerei",
+  "card": "Krombacher",
+  "nonfree": true,
+  "en": "Krombacher Brewery"
+ },
+ "q_basf": {
+  "wiki": "BASF",
+  "q": "BASF",
+  "card": "BASF",
+  "nonfree": true,
+  "en": "BASF"
+ },
+ "q_biontech": {
+  "wiki": "BioNTech",
+  "q": "BioNTech",
+  "card": "BioNTech",
+  "nonfree": true,
+  "en": "BioNTech"
+ },
+ "q_bitburger": {
+  "wiki": "Bitburger Brauerei",
+  "q": "Bitburger Brauerei",
+  "card": "Bitburger",
+  "nonfree": true,
+  "en": "Bitburger Brewery"
+ },
+ "q_gerolsteiner": {
+  "wiki": "Gerolsteiner Brunnen",
+  "q": "Gerolsteiner Brunnen",
+  "card": "Gerolsteiner",
+  "nonfree": true,
+  "en": "Gerolsteiner Brunnen"
+ },
+ "q_villeroy": {
+  "wiki": "Villeroy & Boch",
+  "q": "Villeroy & Boch",
+  "card": "Villeroy und Boch",
+  "nonfree": true,
+  "en": "Villeroy & Boch"
+ },
+ "q_karlsberg": {
+  "wiki": "Karlsberg Brauerei",
+  "q": "Karlsberg Brauerei",
+  "card": "Karlsberg",
+  "nonfree": true,
+  "en": "Karlsberg Brewery"
+ },
+ "q_globus": {
+  "wiki": "Globus Holding",
+  "q": "Globus Holding",
+  "card": "Globus",
+  "nonfree": true,
+  "en": "Globus (retailer)"
+ },
+ "q_mercedes": {
+  "wiki": "Mercedes-Benz Group",
+  "q": "Mercedes-Benz Group",
+  "card": "Mercedes",
+  "nonfree": true,
+  "en": "Mercedes-Benz"
+ },
+ "q_porsche": {
+  "wiki": "Porsche",
+  "q": "Porsche",
+  "card": "Porsche",
+  "nonfree": true,
+  "en": "Porsche"
+ },
+ "q_rittersport": {
+  "wiki": "Ritter Sport",
+  "q": "Ritter Sport",
+  "card": "Ritter Sport",
+  "nonfree": true,
+  "en": "Ritter Sport"
+ },
+ "q_lidl": {
+  "wiki": "Lidl",
+  "q": "Lidl",
+  "card": "Lidl",
+  "nonfree": true,
+  "en": "Lidl"
+ },
+ "q_bmw": {
+  "wiki": "BMW",
+  "q": "BMW",
+  "card": "BMW",
+  "nonfree": true,
+  "en": "BMW"
+ },
+ "q_adidas": {
+  "wiki": "Adidas",
+  "q": "Adidas",
+  "card": "Adidas",
+  "nonfree": true,
+  "en": "Adidas"
+ },
+ "q_audi": {
+  "wiki": "Audi",
+  "q": "Audi",
+  "card": "Audi",
+  "nonfree": true,
+  "en": "Audi"
+ },
+ "q_puma": {
+  "wiki": "Puma (Unternehmen)",
+  "q": "Puma (Unternehmen)",
+  "card": "Puma",
+  "nonfree": true,
+  "en": "Puma (brand)"
+ },
+ "q_playmobil": {
+  "wiki": "Playmobil",
+  "q": "Playmobil",
+  "card": "Playmobil",
+  "nonfree": true,
+  "en": "Playmobil"
+ },
+ "q_bosch": {
+  "wiki": "Robert Bosch GmbH",
+  "q": "Robert Bosch GmbH",
+  "card": "Bosch",
+  "nonfree": true,
+  "en": "Robert Bosch GmbH"
+ },
+ "q_hugoboss": {
+  "wiki": "Hugo Boss",
+  "q": "Hugo Boss",
+  "card": "Hugo Boss",
+  "nonfree": true,
+  "en": "Hugo Boss"
+ },
+ "q_maerklin": {
+  "wiki": "Märklin",
+  "q": "Märklin",
+  "card": "Märklin",
+  "nonfree": true,
+  "en": "Märklin"
+ },
+ "q_steiff": {
+  "wiki": "Steiff",
+  "q": "Steiff",
+  "card": "Steiff",
+  "nonfree": true,
+  "en": "Steiff"
+ },
+ "q_henkel": {
+  "wiki": "Henkel",
+  "q": "Henkel",
+  "card": "Henkel",
+  "nonfree": true,
+  "en": "Henkel"
+ },
+ "q_miele": {
+  "wiki": "Miele",
+  "q": "Miele",
+  "card": "Miele",
+  "nonfree": true,
+  "en": "Miele"
+ },
+ "q_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding-Brauerei",
+  "card": "Binding",
+  "nonfree": true,
+  "en": "Binding Brewery"
+ }
+}
