@@ -1,0 +1,47 @@
+{
+ "tn_hurkacz": {
+  "wiki": "Hubert Hurkacz",
+  "q": "Hubert Hurkacz",
+  "card": "Hurkacz"
+ },
+ "tn_medvedev": {
+  "wiki": "Daniil Medwedew",
+  "q": "Daniil Medwedew",
+  "card": "Medwedew"
+ },
+ "tn_sharapova": {
+  "wiki": "Maria Scharapowa",
+  "q": "Maria Scharapowa",
+  "card": "Scharapowa"
+ },
+ "tn_safin": {
+  "wiki": "Marat Safin",
+  "q": "Marat Safin",
+  "card": "Safin"
+ },
+ "tn_murray": {
+  "wiki": "Andy Murray",
+  "q": "Andy Murray",
+  "card": "Murray"
+ },
+ "tn_raducanu": {
+  "wiki": "Emma Raducanu",
+  "q": "Emma Raducanu",
+  "card": "Raducanu"
+ },
+ "tn_henman": {
+  "wiki": "Tim Henman",
+  "q": "Tim Henman",
+  "card": "Henman"
+ },
+ "tn_serena": {
+  "wiki": "Serena Williams",
+  "q": "Serena Williams",
+  "card": "Serena Williams"
+ },
+ "tn_venus": {
+  "wiki": "Venus Williams",
+  "q": "Venus Williams",
+  "card": "Venus Williams"
+ }
+}

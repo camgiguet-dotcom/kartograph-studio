@@ -1,0 +1,47 @@
+{
+ "tn_borg": {
+  "wiki": "Björn Borg",
+  "q": "Björn Borg",
+  "card": "Borg"
+ },
+ "tn_edberg": {
+  "wiki": "Stefan Edberg",
+  "q": "Stefan Edberg",
+  "card": "Edberg"
+ },
+ "tn_navratilova": {
+  "wiki": "Martina Navratilova",
+  "q": "Martina Navratilova",
+  "card": "Navratilova"
+ },
+ "tn_kvitova": {
+  "wiki": "Petra Kvitová",
+  "q": "Petra Kvitová",
+  "card": "Kvitová"
+ },
+ "tn_berdych": {
+  "wiki": "Tomáš Berdych",
+  "q": "Tomáš Berdych",
+  "card": "Berdych"
+ },
+ "tn_ivanisevic": {
+  "wiki": "Goran Ivanišević",
+  "q": "Goran Ivanišević",
+  "card": "Ivanišević"
+ },
+ "tn_cilic": {
+  "wiki": "Marin Čilić",
+  "q": "Marin Čilić",
+  "card": "Čilić"
+ },
+ "tn_osaka": {
+  "wiki": "Naomi Osaka",
+  "q": "Naomi Osaka",
+  "card": "Osaka"
+ },
+ "tn_nishikori": {
+  "wiki": "Kei Nishikori",
+  "q": "Kei Nishikori",
+  "card": "Nishikori"
+ }
+}

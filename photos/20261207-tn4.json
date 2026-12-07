@@ -1,0 +1,47 @@
+{
+ "tn_sampras": {
+  "wiki": "Pete Sampras",
+  "q": "Pete Sampras",
+  "card": "Sampras"
+ },
+ "tn_agassi": {
+  "wiki": "Andre Agassi",
+  "q": "Andre Agassi",
+  "card": "Agassi"
+ },
+ "tn_mcenroe": {
+  "wiki": "John McEnroe",
+  "q": "John McEnroe",
+  "card": "McEnroe"
+ },
+ "tn_fa": {
+  "wiki": "Félix Auger-Aliassime",
+  "q": "Félix Auger-Aliassime",
+  "card": "Auger-Aliassime"
+ },
+ "tn_shapovalov": {
+  "wiki": "Denis Shapovalov",
+  "q": "Denis Shapovalov",
+  "card": "Shapovalov"
+ },
+ "tn_andreescu": {
+  "wiki": "Bianca Andreescu",
+  "q": "Bianca Andreescu",
+  "card": "Andreescu"
+ },
+ "tn_kyrgios": {
+  "wiki": "Nick Kyrgios",
+  "q": "Nick Kyrgios",
+  "card": "Kyrgios"
+ },
+ "tn_barty": {
+  "wiki": "Ashleigh Barty",
+  "q": "Ashleigh Barty",
+  "card": "Barty"
+ },
+ "tn_hewitt": {
+  "wiki": "Lleyton Hewitt",
+  "q": "Lleyton Hewitt",
+  "card": "Hewitt"
+ }
+}

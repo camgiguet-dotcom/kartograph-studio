@@ -1,0 +1,47 @@
+{
+ "tn_federer": {
+  "wiki": "Roger Federer",
+  "q": "Roger Federer",
+  "card": "Federer"
+ },
+ "tn_wawrinka": {
+  "wiki": "Stan Wawrinka",
+  "q": "Stan Wawrinka",
+  "card": "Wawrinka"
+ },
+ "tn_thiem": {
+  "wiki": "Dominic Thiem",
+  "q": "Dominic Thiem",
+  "card": "Thiem"
+ },
+ "tn_muster": {
+  "wiki": "Thomas Muster",
+  "q": "Thomas Muster",
+  "card": "Muster"
+ },
+ "tn_djokovic": {
+  "wiki": "Novak Đoković",
+  "q": "Novak Đoković",
+  "card": "Djokovic"
+ },
+ "tn_ivanovic": {
+  "wiki": "Ana Ivanović",
+  "q": "Ana Ivanović",
+  "card": "Ivanović"
+ },
+ "tn_tsitsipas": {
+  "wiki": "Stefanos Tsitsipas",
+  "q": "Stefanos Tsitsipas",
+  "card": "Tsitsipas"
+ },
+ "tn_sakkari": {
+  "wiki": "Maria Sakkari",
+  "q": "Maria Sakkari",
+  "card": "Sakkari"
+ },
+ "tn_swiatek": {
+  "wiki": "Iga Świątek",
+  "q": "Iga Świątek",
+  "card": "Świątek"
+ }
+}

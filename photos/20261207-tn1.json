@@ -1,0 +1,47 @@
+{
+ "tn_noah": {
+  "wiki": "Yannick Noah",
+  "q": "Yannick Noah",
+  "card": "Noah"
+ },
+ "tn_monfils": {
+  "wiki": "Gaël Monfils",
+  "q": "Gaël Monfils",
+  "card": "Monfils"
+ },
+ "tn_tsonga": {
+  "wiki": "Jo-Wilfried Tsonga",
+  "q": "Jo-Wilfried Tsonga",
+  "card": "Tsonga"
+ },
+ "tn_nadal": {
+  "wiki": "Rafael Nadal",
+  "q": "Rafael Nadal",
+  "card": "Nadal"
+ },
+ "tn_alcaraz": {
+  "wiki": "Carlos Alcaraz",
+  "q": "Carlos Alcaraz",
+  "card": "Alcaraz"
+ },
+ "tn_ferrer": {
+  "wiki": "David Ferrer",
+  "q": "David Ferrer",
+  "card": "Ferrer"
+ },
+ "tn_sinner": {
+  "wiki": "Jannik Sinner",
+  "q": "Jannik Sinner",
+  "card": "Sinner"
+ },
+ "tn_berrettini": {
+  "wiki": "Matteo Berrettini",
+  "q": "Matteo Berrettini",
+  "card": "Berrettini"
+ },
+ "tn_musetti": {
+  "wiki": "Lorenzo Musetti",
+  "q": "Lorenzo Musetti",
+  "card": "Musetti"
+ }
+}

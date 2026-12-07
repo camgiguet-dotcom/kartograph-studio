@@ -1,0 +1,42 @@
+{
+ "tn_becker": {
+  "wiki": "Boris Becker",
+  "q": "Boris Becker",
+  "card": "Boris Becker"
+ },
+ "tn_graf": {
+  "wiki": "Steffi Graf",
+  "q": "Steffi Graf",
+  "card": "Steffi Graf"
+ },
+ "tn_zverev": {
+  "wiki": "Alexander Zverev",
+  "q": "Alexander Zverev",
+  "card": "Zverev"
+ },
+ "tn_kerber": {
+  "wiki": "Angelique Kerber",
+  "q": "Angelique Kerber",
+  "card": "Kerber"
+ },
+ "tn_stich": {
+  "wiki": "Michael Stich",
+  "q": "Michael Stich",
+  "card": "Stich"
+ },
+ "tn_ruud": {
+  "wiki": "Casper Ruud",
+  "q": "Casper Ruud",
+  "card": "Ruud"
+ },
+ "tn_sabalenka": {
+  "wiki": "Aryna Sabalenka",
+  "q": "Aryna Sabalenka",
+  "card": "Sabalenka"
+ },
+ "tn_gauff": {
+  "wiki": "Coco Gauff",
+  "q": "Coco Gauff",
+  "card": "Gauff"
+ }
+}
