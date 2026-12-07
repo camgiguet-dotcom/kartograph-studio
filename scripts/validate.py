@@ -19,13 +19,13 @@ for p in sys.argv[1:]:
         pos=[i for i,s in enumerate(S) if o['lieu'] in (s['land'],s.get('geo'))]
         if not pos or pos[0] not in (1,2):e.append('oubli : le lieu doit être le 2e ou le 3e de la vidéo')
         elif any(o['manque'].lower() in t.lower() for t,k in S[pos[0]]['items']):e.append('oubli : "'+o['manque']+'" ne doit PAS être dans la liste de '+o['lieu'])
-    # jamais un sujet déjà fait
-    def sujet(t):return (t.lower().split(' jedes')[0].split()[-1] if ' jedes' in t.lower() else t.lower())[:6]
+    # jamais deux fois la MÊME vidéo (même mot-sujet) ; un thème déjà fait peut revenir sous un autre angle
+    def sujet(t):return t.lower().split(' jedes')[0].split()[-1] if ' jedes' in t.lower() else t.lower()
     if not p.startswith('stories/done'):
         for q in os.listdir('stories/done'):
             try:dt=json.load(open('stories/done/'+q))['title']
             except Exception:continue
-            if sujet(dt)==sujet(d.get('title','')) or ('fußball' in dt.lower() and 'fußball' in d.get('title','').lower()):e.append('sujet déjà fait : '+dt)
+            if sujet(dt)==sujet(d.get('title','')):e.append('même vidéo déjà faite : '+dt+' (garde le thème mais change d angle)')
     if not world and S[0]['land']=='Bayern':e.append('Bayern jamais en premier')
     L=[]
     for i,s in enumerate(S):
