@@ -13,6 +13,9 @@ ids=[i['contentDetails']['videoId'] for i in get(f'{Y}/playlistItems?part=conten
 if ids:
     for v in get(f'{Y}/videos?part=snippet,statistics,status,contentDetails&id={",".join(ids)}',H).get('items',[]):
         out['youtube'].append({'id':v['id'],'title':v['snippet']['title'],'published':v['snippet']['publishedAt'],'status':v['status']['privacyStatus'],'publishAt':v['status'].get('publishAt'),'duration':v['contentDetails']['duration'],**v['statistics']})
+for v in out['youtube']:
+    c=get(f'{Y}/commentThreads?part=snippet&maxResults=40&order=relevance&videoId={v["id"]}',H)
+    v['comments']=[i['snippet']['topLevelComment']['snippet']['textOriginal'][:160] for i in c.get('items',[])]
 # YouTube Analytics (rétention) si autorisé
 a=get('https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2026-12-01&endDate=2026-12-31&metrics=views,averageViewDuration,averageViewPercentage,subscribersGained&dimensions=video&sort=-views&maxResults=50',H)
 out['yt_analytics']=a
@@ -22,5 +25,6 @@ out['ig_account']=get(f'{G}/{IG}?fields=username,followers_count,media_count&acc
 for m in get(f'{G}/{IG}/media?fields=id,caption,timestamp,like_count,comments_count,permalink,media_product_type&limit=50&access_token={T}').get('data',[]):
     ins=get(f'{G}/{m["id"]}/insights?metric=views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time&access_token={T}')
     m['insights']={d['name']:d['values'][0]['value'] for d in ins.get('data',[])} if 'data' in ins else ins
+    cm=get(f'{G}/{m["id"]}/comments?fields=text&limit=50&access_token={T}');m['comments']=[x['text'][:160] for x in cm.get('data',[])] if 'data' in cm else cm
     m['caption']=(m.get('caption') or '')[:70];out['instagram'].append(m)
 os.makedirs('out',exist_ok=True);json.dump(out,open('out/stats.json','w'),ensure_ascii=False,indent=1);print(json.dumps(out,ensure_ascii=False))
