@@ -1,0 +1,122 @@
+{
+ "r_flensburger2": {
+  "wiki": "Flensburger Pilsener",
+  "q": "Flensburger Pilsener bottle"
+ },
+ "r_fritzkola": {
+  "wiki": "Fritz-Kola",
+  "q": "Fritz-Kola bottle"
+ },
+ "r_tesa": {
+  "wiki": "Tesa (Unternehmen)",
+  "q": "tesafilm roll"
+ },
+ "r_hansaplast": {
+  "wiki": "Hansaplast",
+  "q": "Hansaplast plaster"
+ },
+ "r_labello": {
+  "wiki": "Labello",
+  "q": "Labello lip balm"
+ },
+ "r_becksbottle": {
+  "wiki": "Beck’s",
+  "q": "Beck's beer bottle"
+ },
+ "r_jaegermeister": {
+  "wiki": "Jägermeister",
+  "q": "Jägermeister bottle"
+ },
+ "r_jever": {
+  "wiki": "Jever Pilsener",
+  "q": "Jever Pilsener bottle"
+ },
+ "r_leibniz": {
+  "wiki": "Leibniz-Butterkeks",
+  "q": "Leibniz Butterkeks"
+ },
+ "r_rotkaeppchen2": {
+  "wiki": "Rotkäppchen Sekt",
+  "q": "Rotkäppchen Sekt bottle"
+ },
+ "r_kathi": {
+  "wiki": "Kathi Rainer Thiele",
+  "q": "Kathi Backmischung"
+ },
+ "r_bautzner": {
+  "wiki": "Bautz’ner Senf",
+  "q": "Bautzner Senf"
+ },
+ "r_wernesgruener": {
+  "wiki": "Wernesgrüner Brauerei",
+  "q": "Wernesgrüner Pils"
+ },
+ "r_radeberger2": {
+  "wiki": "Radeberger Pilsner",
+  "q": "Radeberger Pilsner bottle"
+ },
+ "r_glashuette": {
+  "wiki": "Glashütte Original",
+  "q": "Glashütte Original watch"
+ },
+ "r_kupferberg": {
+  "wiki": "Kupferberg Sekt",
+  "q": "Kupferberg Gold Sekt"
+ },
+ "r_fanta": {
+  "wiki": "Fanta",
+  "q": "Fanta bottle"
+ },
+ "r_underberg": {
+  "wiki": "Underberg",
+  "q": "Underberg bottle"
+ },
+ "r_persil": {
+  "wiki": "Persil",
+  "q": "Persil detergent box"
+ },
+ "r_uhu": {
+  "wiki": "Uhu (Klebstoff)",
+  "q": "UHU glue"
+ },
+ "r_capri": {
+  "wiki": "Capri-Sonne",
+  "q": "Capri-Sun pouch"
+ },
+ "r_schleich": {
+  "wiki": "Schleich (Unternehmen)",
+  "q": "Schleich figurines"
+ },
+ "r_paulaner": {
+  "wiki": "Paulaner Brauerei",
+  "q": "Paulaner Weissbier bottle"
+ },
+ "r_clubmate": {
+  "wiki": "Club-Mate",
+  "q": "Club-Mate bottle"
+ },
+ "r_tempo": {
+  "wiki": "Tempo (Taschentuch)",
+  "q": "Tempo tissues"
+ },
+ "r_warsteiner": {
+  "wiki": "Warsteiner",
+  "q": "Warsteiner bottle"
+ },
+ "r_hachez2": {
+  "wiki": "Hachez",
+  "q": "Hachez Chocolade"
+ },
+ "r_spreewald": {
+  "wiki": "Spreewaldgurke",
+  "q": "Spreewaldgurken glass"
+ },
+ "r_kaercher": {
+  "wiki": "Kärcher",
+  "q": "Kärcher pressure washer"
+ },
+ "r_bionade": {
+  "wiki": "Bionade",
+  "q": "Bionade bottle"
+ }
+}
