@@ -1,0 +1,12 @@
+name: stats
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  s:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}"}
+        run: python3 scripts/stats.py
+      - uses: actions/upload-artifact@v4
+        with: {name: stats, path: out/stats.json}
