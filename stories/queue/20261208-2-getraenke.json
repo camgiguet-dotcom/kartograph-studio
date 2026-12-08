@@ -1,0 +1,333 @@
+{
+ "title": "Die berühmtesten Getränke jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Champagner",
+     "d_champagner"
+    ],
+    [
+     "den Cognac",
+     "d_cognac"
+    ],
+    [
+     "den Pastis",
+     "d_pastis"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Stella Artois",
+     "d_stella"
+    ],
+    [
+     "das Duvel",
+     "d_duvel"
+    ],
+    [
+     "das Jupiler",
+     "d_jupiler"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Grolsch",
+     "d_grolsch"
+    ],
+    [
+     "den Jenever",
+     "d_jenever"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Johnnie Walker",
+     "d_johnniewalker"
+    ],
+    [
+     "den Earl Grey",
+     "d_earlgrey"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Guinness",
+     "d_guinness"
+    ],
+    [
+     "den Jameson",
+     "d_jameson"
+    ],
+    [
+     "den Baileys",
+     "d_baileys"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Coca-Cola",
+     "d_cocacola"
+    ],
+    [
+     "die Pepsi",
+     "d_pepsi"
+    ],
+    [
+     "den Jack Daniels",
+     "d_jackdaniels"
+    ],
+    [
+     "den Dr Pepper",
+     "d_drpepper"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Tequila",
+     "d_tequila"
+    ],
+    [
+     "die Margarita",
+     "d_margarita"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Kuba",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Mojito",
+     "d_mojito"
+    ],
+    [
+     "den Havana Club",
+     "d_havanaclub"
+    ]
+   ],
+   "geo": "Cuba"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Caipirinha",
+     "d_caipirinha"
+    ],
+    [
+     "das Guaraná",
+     "d_guarana"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Sangria",
+     "d_sangria"
+    ],
+    [
+     "den Cava",
+     "d_cava"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Espresso",
+     "d_espresso"
+    ],
+    [
+     "den Aperol Spritz",
+     "d_aperol"
+    ],
+    [
+     "den Campari",
+     "d_campari"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Ouzo",
+     "d_ouzo"
+    ],
+    [
+     "den Frappé",
+     "d_frappe"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Raki",
+     "d_raki"
+    ],
+    [
+     "den Ayran",
+     "d_ayran"
+    ],
+    [
+     "den Türkischen Tee",
+     "d_cay3"
+    ]
+   ],
+   "geo": "Turkey",
+   "text": "Die Türkei"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Wodka",
+     "d_wodka"
+    ],
+    [
+     "den Kwas",
+     "d_kwas"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Sake",
+     "d_sake"
+    ],
+    [
+     "den Matcha",
+     "d_matcha"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Almdudler",
+     "d_almdudler"
+    ],
+    [
+     "das Stiegl",
+     "d_stiegl"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Fanta",
+     "d_fanta"
+    ],
+    [
+     "den Jägermeister",
+     "r_jaegermeister"
+    ],
+    [
+     "die Club-Mate",
+     "r_clubmate"
+    ],
+    [
+     "die Apfelschorle",
+     "d_apfelschorle"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsgetränk fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Getränke jedes Landes 🌍🍹 Wer fehlt? Schreib es in die Kommentare 👇 #getränke #länder #bier #drinks #geographie",
+ "oubli": {
+  "lieu": "Niederlande",
+  "manque": "Heineken"
+ },
+ "mode": "world"
+}

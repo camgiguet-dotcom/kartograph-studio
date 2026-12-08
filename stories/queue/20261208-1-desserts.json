@@ -1,0 +1,287 @@
+{
+ "title": "Die Desserts jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "scenes": [
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Mohnkuchen",
+     "mohnkuchen"
+    ],
+    [
+     "den Streuselkuchen",
+     "streusel"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Eierschecke",
+     "eierschecke"
+    ],
+    [
+     "die Quarkkeulchen",
+     "quarkkeulchen"
+    ],
+    [
+     "die Leipziger Lerche",
+     "lerche"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Baumkuchen",
+     "baumkuchen"
+    ],
+    [
+     "die Hallorenkugeln",
+     "q_halloren"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Spritzkuchen",
+     "spritzkuchen"
+    ],
+    [
+     "die Plinsen",
+     "x_pfannkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Berliner",
+     "berliner"
+    ],
+    [
+     "die Berliner Luft",
+     "x_berlinerluft"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Sanddorntorte",
+     "sanddorntorte"
+    ],
+    [
+     "die Rote Grütze",
+     "rotegruetze"
+    ],
+    [
+     "die Buttermilchplinsen",
+     "x_buttermilchplinsen"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Marzipantorte",
+     "marzipantorte"
+    ],
+    [
+     "das Niederegger Marzipan",
+     "q_niederegger"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Franzbrötchen",
+     "franzbroetchen"
+    ],
+    [
+     "den Heißwecken",
+     "x_heisswecken"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Butterkuchen",
+     "butterkuchen"
+    ],
+    [
+     "den Bremer Klaben",
+     "x_klaben"
+    ],
+    [
+     "die Bremer Kluten",
+     "x_kluten5"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Friesentorte",
+     "friesentorte"
+    ],
+    [
+     "die Buchweizentorte",
+     "buchweizentorte"
+    ],
+    [
+     "das Heidesand",
+     "x_heidesand"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Aachener Printen",
+     "printen"
+    ],
+    [
+     "den Spekulatius",
+     "spekulatius"
+    ],
+    [
+     "die Mutzen",
+     "x_mutzen3"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Bethmännchen",
+     "bethmaennchen"
+    ],
+    [
+     "den Frankfurter Kranz",
+     "kranz"
+    ],
+    [
+     "die Frankfurter Brenten",
+     "x_brenten2"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Dampfnudeln",
+     "dampfnudeln"
+    ],
+    [
+     "den Bienenstich",
+     "bienenstich"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Schwarzwälder Kirschtorte",
+     "kirschtorte"
+    ],
+    [
+     "die Apfelküchle",
+     "apfelkuechle"
+    ],
+    [
+     "die Springerle",
+     "springerle"
+    ],
+    [
+     "den Gugelhupf",
+     "x_gugelhupf"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Nürnberger Lebkuchen",
+     "lebkuchen"
+    ],
+    [
+     "die Prinzregententorte",
+     "prinzregent"
+    ],
+    [
+     "den Zwetschgendatschi",
+     "datschi"
+    ],
+    [
+     "die Bayerische Creme",
+     "x_bayerischecreme"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ],
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsdessert fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die Desserts jedes Bundeslandes 🇩🇪🍰 Wer fehlt bei dir? Schreib es in die Kommentare 👇 #desserts #bundesländer #kuchen #deutschland #heimat",
+ "oubli": {
+  "lieu": "Sachsen",
+  "manque": "Stollen"
+ }
+}

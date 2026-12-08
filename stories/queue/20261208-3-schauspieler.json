@@ -1,0 +1,300 @@
+{
+ "title": "Die berühmtesten Schauspieler jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Jean Reno",
+     "a_jeanreno"
+    ],
+    [
+     "Omar Sy",
+     "a_omarsy"
+    ],
+    [
+     "Louis de Funès",
+     "a_defunes"
+    ],
+    [
+     "Marion Cotillard",
+     "a_cotillard"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Terence Hill",
+     "a_terencehill"
+    ],
+    [
+     "Sophia Loren",
+     "a_sophialoren"
+    ],
+    [
+     "Monica Bellucci",
+     "a_monicabellucci"
+    ],
+    [
+     "Roberto Benigni",
+     "a_benigni"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Antonio Banderas",
+     "a_banderas"
+    ],
+    [
+     "Penélope Cruz",
+     "a_penelopecruz"
+    ],
+    [
+     "Javier Bardem",
+     "a_bardem"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Salma Hayek",
+     "a_salmahayek"
+    ],
+    [
+     "Gael García Bernal",
+     "a_gaelgarcia"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Brad Pitt",
+     "a_bradpitt"
+    ],
+    [
+     "Leonardo DiCaprio",
+     "a_dicaprio"
+    ],
+    [
+     "Tom Cruise",
+     "a_tomcruise"
+    ],
+    [
+     "Will Smith",
+     "a_willsmith"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Ryan Reynolds",
+     "a_ryanreynolds"
+    ],
+    [
+     "Jim Carrey",
+     "a_jimcarrey"
+    ],
+    [
+     "Keanu Reeves",
+     "a_keanu"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Hugh Jackman",
+     "a_hughjackman"
+    ],
+    [
+     "Margot Robbie",
+     "a_margotrobbie"
+    ],
+    [
+     "Chris Hemsworth",
+     "a_hemsworth"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Daniel Radcliffe",
+     "a_radcliffe"
+    ],
+    [
+     "Hugh Grant",
+     "a_hughgrant"
+    ],
+    [
+     "Sean Connery",
+     "a_connery"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Cillian Murphy",
+     "a_cillian"
+    ],
+    [
+     "Colin Farrell",
+     "a_farrell"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Mads Mikkelsen",
+     "a_mikkelsen"
+    ],
+    [
+     "Nikolaj Coster-Waldau",
+     "a_costerwaldau"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Stellan Skarsgård",
+     "a_stellan"
+    ],
+    [
+     "Alexander Skarsgård",
+     "a_alexskars"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Bruno Ganz",
+     "a_ganz"
+    ],
+    [
+     "Ursula Andress",
+     "a_andress"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Arnold Schwarzenegger",
+     "a_schwarzenegger"
+    ],
+    [
+     "Christoph Waltz",
+     "a_waltz"
+    ],
+    [
+     "Romy Schneider",
+     "a_romyschneider"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Til Schweiger",
+     "a_schweiger"
+    ],
+    [
+     "Matthias Schweighöfer",
+     "a_schweighoefer"
+    ],
+    [
+     "Elyas M’Barek",
+     "a_mbarek"
+    ],
+    [
+     "Moritz Bleibtreu",
+     "a_bleibtreu"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsschauspieler fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Schauspieler jedes Landes 🎬🌍 Wer fehlt? Schreib es in die Kommentare 👇 #schauspieler #film #kino #hollywood #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Bud Spencer"
+ },
+ "mode": "world"
+}
