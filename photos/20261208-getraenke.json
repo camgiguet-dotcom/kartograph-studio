@@ -1,0 +1,214 @@
+{
+ "d_champagner": {
+  "wiki": "Champagner",
+  "q": "Champagner Flasche Glas"
+ },
+ "d_cognac": {
+  "wiki": "Cognac",
+  "q": "Cognac Glas"
+ },
+ "d_pastis": {
+  "wiki": "Pastis",
+  "q": "Pastis 51"
+ },
+ "d_stella": {
+  "wiki": "Stella Artois",
+  "q": "Stella Artois"
+ },
+ "d_duvel": {
+  "wiki": "Duvel",
+  "q": "Duvel beer"
+ },
+ "d_jupiler": {
+  "wiki": "Jupiler",
+  "q": "Jupiler beer"
+ },
+ "d_trappist": {
+  "wiki": "Trappistenbier",
+  "q": "Trappist beer Chimay"
+ },
+ "d_amstel": {
+  "wiki": "Amstel (Brauerei)",
+  "q": "Amstel beer"
+ },
+ "d_grolsch": {
+  "wiki": "Grolsch",
+  "q": "Grolsch bottle"
+ },
+ "d_jenever": {
+  "wiki": "Jenever",
+  "q": "jenever"
+ },
+ "d_heineken": {
+  "wiki": "Heineken",
+  "q": "Heineken bottle"
+ },
+ "d_earlgrey": {
+  "wiki": "Earl Grey (Tee)",
+  "q": "Earl Grey tea"
+ },
+ "d_gin": {
+  "wiki": "Gin",
+  "q": "Gin bottle"
+ },
+ "d_johnniewalker": {
+  "wiki": "Johnnie Walker",
+  "q": "Johnnie Walker whisky"
+ },
+ "d_guinness": {
+  "wiki": "Guinness",
+  "q": "Guinness pint"
+ },
+ "d_jameson": {
+  "wiki": "Jameson Irish Whiskey",
+  "q": "Jameson whiskey"
+ },
+ "d_baileys": {
+  "wiki": "Baileys",
+  "q": "Baileys Irish Cream"
+ },
+ "d_cocacola": {
+  "wiki": "Coca-Cola",
+  "q": "Coca-Cola bottle"
+ },
+ "d_pepsi": {
+  "wiki": "Pepsi",
+  "q": "Pepsi bottle"
+ },
+ "d_jackdaniels": {
+  "wiki": "Jack Daniel’s",
+  "q": "Jack Daniels bottle"
+ },
+ "d_drpepper": {
+  "wiki": "Dr Pepper",
+  "q": "Dr Pepper can"
+ },
+ "d_tequila": {
+  "wiki": "Tequila",
+  "q": "Tequila"
+ },
+ "d_corona": {
+  "wiki": "Corona Extra",
+  "q": "Corona beer bottle"
+ },
+ "d_margarita": {
+  "wiki": "Margarita (Cocktail)",
+  "q": "Margarita cocktail"
+ },
+ "d_mojito": {
+  "wiki": "Mojito",
+  "q": "Mojito"
+ },
+ "d_havanaclub": {
+  "wiki": "Havana Club",
+  "q": "Havana Club rum"
+ },
+ "d_caipirinha": {
+  "wiki": "Caipirinha",
+  "q": "Caipirinha"
+ },
+ "d_guarana": {
+  "wiki": "Guaraná Antarctica",
+  "q": "Guarana Antarctica"
+ },
+ "d_sangria": {
+  "wiki": "Sangría",
+  "q": "Sangria"
+ },
+ "d_cava": {
+  "wiki": "Cava",
+  "q": "Cava sparkling wine"
+ },
+ "d_espresso": {
+  "wiki": "Espresso",
+  "q": "Espresso cup"
+ },
+ "d_aperol": {
+  "wiki": "Aperol Spritz",
+  "q": "Aperol Spritz"
+ },
+ "d_campari": {
+  "wiki": "Campari",
+  "q": "Campari bottle"
+ },
+ "d_ouzo": {
+  "wiki": "Ouzo",
+  "q": "Ouzo"
+ },
+ "d_frappe": {
+  "wiki": "Frappé",
+  "q": "Frappe coffee"
+ },
+ "d_raki": {
+  "wiki": "Rakı",
+  "q": "Raki"
+ },
+ "d_ayran": {
+  "wiki": "Ayran",
+  "q": "Ayran"
+ },
+ "d_cay": {
+  "wiki": "Tee",
+  "q": "Turkish tea glass"
+ },
+ "d_wodka": {
+  "wiki": "Wodka",
+  "q": "Vodka bottle"
+ },
+ "d_kwas": {
+  "wiki": "Kwas",
+  "q": "Kvass"
+ },
+ "d_sake": {
+  "wiki": "Sake",
+  "q": "Sake"
+ },
+ "d_matcha": {
+  "wiki": "Matcha",
+  "q": "Matcha tea"
+ },
+ "d_redbull": {
+  "wiki": "Red Bull",
+  "q": "Red Bull can"
+ },
+ "d_almdudler": {
+  "wiki": "Almdudler",
+  "q": "Almdudler"
+ },
+ "d_stiegl": {
+  "wiki": "Stiegl",
+  "q": "Stiegl beer"
+ },
+ "d_rivella": {
+  "wiki": "Rivella",
+  "q": "Rivella bottle"
+ },
+ "d_ovomaltine": {
+  "wiki": "Ovomaltine",
+  "q": "Ovomaltine"
+ },
+ "d_fanta": {
+  "wiki": "Fanta",
+  "q": "Fanta bottle"
+ },
+ "d_apfelschorle": {
+  "wiki": "Apfelschorle",
+  "q": "Apfelschorle"
+ },
+ "d_radler": {
+  "wiki": "Radler (Getränk)",
+  "q": "Radler beer"
+ },
+ "d_whisky": {
+  "wiki": "Whisky",
+  "q": "Scotch whisky glass"
+ },
+ "d_port": {
+  "wiki": "Portwein",
+  "q": "Port wine"
+ },
+ "d_kaffee_brasil": {
+  "wiki": "Cachaça",
+  "q": "Cachaça"
+ }
+}
