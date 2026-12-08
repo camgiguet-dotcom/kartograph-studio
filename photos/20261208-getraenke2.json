@@ -1,0 +1,50 @@
+{
+ "d_redbull2": {
+  "wiki": "Red Bull",
+  "q": "Red Bull energy drink can"
+ },
+ "d_redbull3": {
+  "wiki": "Red Bull GmbH",
+  "q": "Red Bull Dose"
+ },
+ "d_ovo2": {
+  "wiki": "Ovomaltine",
+  "q": "Ovomaltine Dose Pulver"
+ },
+ "d_ovo3": {
+  "wiki": "Wander AG",
+  "q": "Ovomaltine can"
+ },
+ "d_corona2": {
+  "wiki": "Corona Extra",
+  "q": "Corona Extra Flasche Limette"
+ },
+ "d_cay2": {
+  "wiki": "Çay",
+  "q": "Turkish tea tulip glass çay"
+ },
+ "d_cay3": {
+  "wiki": "Türkischer Tee",
+  "q": "Türkischer Tee Glas"
+ },
+ "d_cola2": {
+  "wiki": "Coca-Cola",
+  "q": "Coca-Cola Dose"
+ },
+ "d_schweppes": {
+  "wiki": "Schweppes",
+  "q": "Schweppes bottle"
+ },
+ "d_appenzeller": {
+  "wiki": "Rivella",
+  "q": "Rivella Flasche rot"
+ },
+ "d_irn": {
+  "wiki": "Irn-Bru",
+  "q": "Irn-Bru can"
+ },
+ "d_vitamin": {
+  "wiki": "Vimto",
+  "q": "Vimto bottle"
+ }
+}
