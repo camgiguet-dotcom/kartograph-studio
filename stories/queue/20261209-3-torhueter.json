@@ -1,0 +1,358 @@
+{
+ "title": "Die besten Torhüter jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Torhüter fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die besten Torhüter jedes Landes 🧤🌍 Wer fehlt bei dir? Schreib es in die Kommentare 👇 #torhüter #fußball #neuer #weltstars #deutschland",
+ "oubli": {
+  "lieu": "Spanien",
+  "manque": "Iker Casillas"
+ },
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Hugo Lloris",
+     "tw_lloris"
+    ],
+    [
+     "Fabien Barthez",
+     "tw_barthez"
+    ],
+    [
+     "Mike Maignan",
+     "tw_maignan"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "David de Gea",
+     "tw_degea"
+    ],
+    [
+     "Unai Simón",
+     "tw_simon"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Vítor Baía",
+     "tw_baia"
+    ],
+    [
+     "Diogo Costa",
+     "tw_diogocosta"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Alisson",
+     "tw_alisson"
+    ],
+    [
+     "Ederson",
+     "tw_ederson"
+    ],
+    [
+     "Júlio César",
+     "tw_juliocesar"
+    ],
+    [
+     "Cláudio Taffarel",
+     "tw_taffarel"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Emiliano Martínez",
+     "tw_emimartinez"
+    ],
+    [
+     "Ubaldo Fillol",
+     "tw_fillol"
+    ],
+    [
+     "Sergio Goycochea",
+     "tw_goycochea"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Guillermo Ochoa",
+     "tw_ochoa"
+    ],
+    [
+     "Jorge Campos",
+     "tw_campos"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Tim Howard",
+     "tw_howard"
+    ],
+    [
+     "Brad Friedel",
+     "tw_friedel"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "England",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "David Seaman",
+     "tw_seaman"
+    ],
+    [
+     "Jordan Pickford",
+     "tw_pickford"
+    ],
+    [
+     "Joe Hart",
+     "tw_hart"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Edwin van der Sar",
+     "tw_vandersar"
+    ],
+    [
+     "Maarten Stekelenburg",
+     "tw_stekelenburg"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Thibaut Courtois",
+     "tw_courtois"
+    ],
+    [
+     "Simon Mignolet",
+     "tw_mignolet"
+    ],
+    [
+     "Michel Preud'homme",
+     "tw_preudhomme"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Yann Sommer",
+     "tw_sommer"
+    ],
+    [
+     "Gregor Kobel",
+     "tw_kobel"
+    ],
+    [
+     "Roman Bürki",
+     "tw_buerki"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Gianluigi Buffon",
+     "f_buffon"
+    ],
+    [
+     "Gianluigi Donnarumma",
+     "tw_donnarumma"
+    ],
+    [
+     "Dino Zoff",
+     "tw_zoff"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Kroatien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Dominik Livaković",
+     "tw_livakovic"
+    ],
+    [
+     "Danijel Subašić",
+     "tw_subasic"
+    ]
+   ],
+   "geo": "Croatia"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Rüştü Reçber",
+     "tw_ruestue"
+    ],
+    [
+     "Volkan Demirel",
+     "tw_demirel"
+    ],
+    [
+     "Uğurcan Çakır",
+     "tw_cakir"
+    ]
+   ],
+   "geo": "Turkey",
+   "text": "Die Türkei"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Lew Jaschin",
+     "tw_jaschin"
+    ],
+    [
+     "Igor Akinfejew",
+     "tw_akinfeev"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Wojciech Szczęsny",
+     "tw_szczesny"
+    ],
+    [
+     "Artur Boruc",
+     "tw_boruc"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Peter Schmeichel",
+     "tw_pschmeichel"
+    ],
+    [
+     "Kasper Schmeichel",
+     "tw_kschmeichel"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Manuel Neuer",
+     "f_neuer"
+    ],
+    [
+     "Oliver Kahn",
+     "f_kahn"
+    ],
+    [
+     "Sepp Maier",
+     "tw_maier"
+    ],
+    [
+     "Marc-André ter Stegen",
+     "tw_terstegen"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

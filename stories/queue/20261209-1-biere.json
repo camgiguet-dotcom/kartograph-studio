@@ -1,0 +1,304 @@
+{
+ "title": "Die berühmtesten Biere jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsbier fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Biere jedes Landes 🍺🌍 Welches Bier fehlt? Schreib es in die Kommentare 👇 #bier #biere #länder #deutschland #prost",
+ "oubli": {
+  "lieu": "Mexiko",
+  "manque": "Corona"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Budweiser",
+     "b_budweiser"
+    ],
+    [
+     "das Coors",
+     "b_coors"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Asahi",
+     "b_asahi"
+    ],
+    [
+     "das Kirin",
+     "b_kirin"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Sol",
+     "b_sol"
+    ],
+    [
+     "das Modelo",
+     "b_modelo2"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Sagres",
+     "b_sagres"
+    ],
+    [
+     "das Super Bock",
+     "b_superbock"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Estrella Damm",
+     "b_estrelladamm"
+    ],
+    [
+     "das Mahou",
+     "b_mahou"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Kronenbourg",
+     "b_kronenbourg"
+    ],
+    [
+     "das Pelforth",
+     "b_pelforth"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Peroni",
+     "b_peroni"
+    ],
+    [
+     "das Birra Moretti",
+     "b_moretti"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Gösser",
+     "b_goesser"
+    ],
+    [
+     "das Zipfer",
+     "b_zipfer2"
+    ],
+    [
+     "das Stiegl",
+     "b_stiegl"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Pilsner Urquell",
+     "b_pilsner"
+    ],
+    [
+     "das Budweiser Budvar",
+     "b_budvar2"
+    ],
+    [
+     "das Kozel",
+     "b_kozel"
+    ],
+    [
+     "das Staropramen",
+     "b_staropramen2"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Tyskie",
+     "b_tyskie"
+    ],
+    [
+     "das Żywiec",
+     "b_zywiec2"
+    ],
+    [
+     "das Okocim",
+     "b_okocim"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Heineken",
+     "d_heineken"
+    ],
+    [
+     "das Amstel",
+     "b_amstel"
+    ],
+    [
+     "das Grolsch",
+     "b_grolsch"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Leffe",
+     "b_leffe"
+    ],
+    [
+     "das Stella Artois",
+     "d_stella"
+    ],
+    [
+     "das Hoegaarden",
+     "b_hoegaarden"
+    ],
+    [
+     "das Jupiler",
+     "b_jupiler"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Guinness",
+     "d_guinness"
+    ],
+    [
+     "das Kilkenny",
+     "b_kilkenny"
+    ],
+    [
+     "das Smithwicks",
+     "b_smithwicks"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Newcastle Brown Ale",
+     "b_newcastle"
+    ],
+    [
+     "das Fullers London Pride",
+     "b_fullers"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Krombacher",
+     "q_krombacher"
+    ],
+    [
+     "das Bitburger",
+     "q_bitburger"
+    ],
+    [
+     "das Becks",
+     "r_becksbottle"
+    ],
+    [
+     "das Paulaner",
+     "r_paulaner"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

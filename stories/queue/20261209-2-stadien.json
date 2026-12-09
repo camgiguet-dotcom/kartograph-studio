@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Stadien jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Stadion fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Stadien jedes Bundeslandes ⚽🏟️ Welches Stadion fehlt? Schreib es in die Kommentare 👇 #stadion #fußball #bundesliga #bundesländer #deutschland",
+ "oubli": {
+  "lieu": "Nordrhein-Westfalen",
+  "manque": "Veltins"
+ },
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Holstein Stadion",
+     "st_holstein"
+    ],
+    [
+     "die Lohmühle",
+     "st_luebeck"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Volkswagen Arena",
+     "st_vwarena"
+    ],
+    [
+     "die HDI Arena",
+     "st_hannover4"
+    ],
+    [
+     "das Eintracht Stadion",
+     "st_eintracht4"
+    ],
+    [
+     "die Bremer Brücke",
+     "st_bremerbruecke2"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Signal Iduna Park",
+     "st_signal"
+    ],
+    [
+     "die BayArena",
+     "st_bayarena"
+    ],
+    [
+     "das RheinEnergieStadion",
+     "st_rheinenergie"
+    ],
+    [
+     "den Borussia Park",
+     "st_borussiapark"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Mewa Arena",
+     "st_mewa"
+    ],
+    [
+     "den Betzenberg",
+     "st_betze"
+    ],
+    [
+     "das Moselstadion",
+     "st_moselstadion"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Ludwigsparkstadion",
+     "st_ludwigspark"
+    ],
+    [
+     "das Hermann Neuberger Stadion",
+     "st_neuberger4"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die MHP Arena",
+     "st_mhp"
+    ],
+    [
+     "das Europa Park Stadion",
+     "st_europapark"
+    ],
+    [
+     "die PreZero Arena",
+     "st_prezero"
+    ],
+    [
+     "die Voith Arena",
+     "st_voith"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Deutsche Bank Park",
+     "st_dbpark"
+    ],
+    [
+     "den Bieberer Berg",
+     "st_bieberer2"
+    ],
+    [
+     "die BRITA Arena",
+     "st_brita4"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Ernst Abbe Sportfeld",
+     "st_abbe"
+    ],
+    [
+     "das Steigerwaldstadion",
+     "st_steigerwald"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Red Bull Arena",
+     "st_redbull"
+    ],
+    [
+     "das Rudolf Harbig Stadion",
+     "st_harbig"
+    ],
+    [
+     "das Erzgebirgsstadion",
+     "st_erzgebirge2"
+    ],
+    [
+     "die Gellertstraße",
+     "st_gellert4"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die MDCC Arena",
+     "st_mdcc"
+    ],
+    [
+     "den Erdgas Sportpark",
+     "st_erdgas"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Stadion der Freundschaft",
+     "st_cottbus"
+    ],
+    [
+     "das Karl Liebknecht Stadion",
+     "st_babelsberg"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Olympiastadion",
+     "st_olympia4"
+    ],
+    [
+     "die Alte Försterei",
+     "st_foersterei4"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Volksparkstadion",
+     "st_volkspark"
+    ],
+    [
+     "das Millerntor",
+     "st_millerntor4"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Allianz Arena",
+     "st_allianz4"
+    ],
+    [
+     "das Max Morlock Stadion",
+     "st_morlock"
+    ],
+    [
+     "die WWK Arena",
+     "st_wwk"
+    ],
+    [
+     "das Grünwalder Stadion",
+     "st_gruenwalder"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
