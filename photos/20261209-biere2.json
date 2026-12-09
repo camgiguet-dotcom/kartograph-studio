@@ -1,0 +1,90 @@
+{
+ "b_antarctica": {
+  "wiki": "Antarctica (Bier)",
+  "q": "Antarctica cerveja"
+ },
+ "b_bohemia": {
+  "wiki": "Bohemia (Bier)",
+  "q": "Cerveja Bohemia"
+ },
+ "b_asahi": {
+  "wiki": "Asahi Breweries",
+  "q": "Asahi Super Dry"
+ },
+ "b_sapporo": {
+  "wiki": "Sapporo Breweries",
+  "q": "Sapporo beer"
+ },
+ "b_kirin": {
+  "wiki": "Kirin Brewery",
+  "q": "Kirin Ichiban"
+ },
+ "b_newcastle": {
+  "wiki": "Newcastle Brown Ale",
+  "q": "Newcastle Brown Ale"
+ },
+ "b_brewdog": {
+  "wiki": "BrewDog",
+  "q": "BrewDog Punk IPA"
+ },
+ "b_fullers": {
+  "wiki": "Fuller's Brewery",
+  "q": "Fuller's London Pride"
+ },
+ "b_guinness2": {
+  "wiki": "Guinness",
+  "q": "Guinness pint"
+ },
+ "b_murphys2": {
+  "wiki": "Murphy's Irish Stout",
+  "q": "Murphy's stout pint"
+ },
+ "b_tecate": {
+  "wiki": "Tecate",
+  "q": "Tecate cerveza lata"
+ },
+ "b_miller2": {
+  "wiki": "Miller Lite",
+  "q": "Miller Lite can"
+ },
+ "b_hoegaarden": {
+  "wiki": "Hoegaarden (Bier)",
+  "q": "Hoegaarden beer"
+ },
+ "b_carlsberg2": {
+  "wiki": "Carlsberg Group",
+  "q": "Carlsberg Pilsner bottle"
+ },
+ "b_carlsberg3": {
+  "wiki": "Carlsberg",
+  "q": "Carlsberg"
+ },
+ "b_budvar2": {
+  "wiki": "Budějovický Budvar",
+  "q": "Budweiser Budvar bottle"
+ },
+ "b_staropramen2": {
+  "wiki": "Staropramen",
+  "q": "Staropramen beer bottle"
+ },
+ "b_zipfer2": {
+  "wiki": "Zipfer",
+  "q": "Zipfer Urtyp"
+ },
+ "b_zywiec2": {
+  "wiki": "Żywiec",
+  "q": "Zywiec beer bottle"
+ },
+ "b_modelo2": {
+  "wiki": "Modelo Especial",
+  "q": "Modelo Especial bottle"
+ },
+ "b_peroni2": {
+  "wiki": "Peroni",
+  "q": "Peroni Nastro Azzurro bottle"
+ },
+ "b_stella2": {
+  "wiki": "Stella Artois",
+  "q": "Stella Artois bottle"
+ }
+}
