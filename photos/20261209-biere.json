@@ -1,0 +1,142 @@
+{
+ "b_kilkenny": {
+  "wiki": "Kilkenny (Bier)",
+  "q": "Kilkenny beer"
+ },
+ "b_murphys": {
+  "wiki": "Murphy's Irish Stout",
+  "q": "Murphy's Irish Stout"
+ },
+ "b_budweiser": {
+  "wiki": "Budweiser",
+  "q": "Budweiser beer bottle"
+ },
+ "b_coors": {
+  "wiki": "Coors Brewing Company",
+  "q": "Coors Light"
+ },
+ "b_miller": {
+  "wiki": "Miller Brewing Company",
+  "q": "Miller Lite"
+ },
+ "b_corona": {
+  "wiki": "Corona Extra",
+  "q": "Corona Extra bottle"
+ },
+ "b_sol": {
+  "wiki": "Sol (Bier)",
+  "q": "Sol cerveza"
+ },
+ "b_modelo": {
+  "wiki": "Grupo Modelo",
+  "q": "Modelo Especial"
+ },
+ "b_brahma": {
+  "wiki": "Brahma (Bier)",
+  "q": "Brahma cerveja"
+ },
+ "b_skol": {
+  "wiki": "Skol",
+  "q": "Skol cerveja"
+ },
+ "b_sagres": {
+  "wiki": "Sagres (Bier)",
+  "q": "Sagres cerveja"
+ },
+ "b_superbock": {
+  "wiki": "Super Bock",
+  "q": "Super Bock cerveja"
+ },
+ "b_estrelladamm": {
+  "wiki": "Estrella Damm",
+  "q": "Estrella Damm"
+ },
+ "b_mahou": {
+  "wiki": "Mahou",
+  "q": "Mahou cerveza"
+ },
+ "b_sanmiguel": {
+  "wiki": "San Miguel (Bier)",
+  "q": "San Miguel cerveza"
+ },
+ "b_kronenbourg": {
+  "wiki": "Kronenbourg",
+  "q": "Kronenbourg 1664 bière"
+ },
+ "b_pelforth": {
+  "wiki": "Pelforth",
+  "q": "Pelforth bière"
+ },
+ "b_peroni": {
+  "wiki": "Peroni",
+  "q": "Peroni beer"
+ },
+ "b_moretti": {
+  "wiki": "Birra Moretti",
+  "q": "Birra Moretti"
+ },
+ "b_nastro": {
+  "wiki": "Nastro Azzurro",
+  "q": "Nastro Azzurro"
+ },
+ "b_carlsberg": {
+  "wiki": "Carlsberg",
+  "q": "Carlsberg beer bottle"
+ },
+ "b_tuborg": {
+  "wiki": "Tuborg",
+  "q": "Tuborg beer"
+ },
+ "b_tyskie": {
+  "wiki": "Tyskie",
+  "q": "Tyskie piwo"
+ },
+ "b_zywiec": {
+  "wiki": "Żywiec",
+  "q": "Żywiec piwo"
+ },
+ "b_pilsner": {
+  "wiki": "Pilsner Urquell",
+  "q": "Pilsner Urquell"
+ },
+ "b_budvar": {
+  "wiki": "Budweiser Budvar",
+  "q": "Budweiser Budvar"
+ },
+ "b_staropramen": {
+  "wiki": "Staropramen",
+  "q": "Staropramen"
+ },
+ "b_kozel": {
+  "wiki": "Velkopopovický Kozel",
+  "q": "Kozel pivo"
+ },
+ "b_goesser": {
+  "wiki": "Gösser",
+  "q": "Gösser Bier"
+ },
+ "b_zipfer": {
+  "wiki": "Zipfer",
+  "q": "Zipfer Bier"
+ },
+ "b_leffe": {
+  "wiki": "Leffe",
+  "q": "Leffe beer"
+ },
+ "b_lech": {
+  "wiki": "Lech (Bier)",
+  "q": "Lech piwo"
+ },
+ "b_faxe": {
+  "wiki": "Faxe Brewery",
+  "q": "Faxe beer"
+ },
+ "b_veltins": {
+  "wiki": "Veltins",
+  "q": "Veltins Bier Flasche"
+ },
+ "b_becksx": {
+  "wiki": "Beck's",
+  "q": "Beck's beer"
+ }
+}

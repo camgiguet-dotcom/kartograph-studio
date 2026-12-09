@@ -1,0 +1,182 @@
+{
+ "st_holstein": {
+  "wiki": "Holstein-Stadion",
+  "q": "Holstein-Stadion Kiel"
+ },
+ "st_luebeck": {
+  "wiki": "Stadion Lohmühle",
+  "q": "Stadion Lohmühle Lübeck"
+ },
+ "st_vwarena": {
+  "wiki": "Volkswagen Arena",
+  "q": "Volkswagen Arena Wolfsburg"
+ },
+ "st_hannover": {
+  "wiki": "Heinz-von-Heiden-Arena",
+  "q": "Heinz-von-Heiden-Arena"
+ },
+ "st_eintracht": {
+  "wiki": "Eintracht-Stadion",
+  "q": "Eintracht-Stadion Braunschweig"
+ },
+ "st_bremerbruecke": {
+  "wiki": "Stadion an der Bremer Brücke",
+  "q": "Bremer Brücke Osnabrück stadion"
+ },
+ "st_signal": {
+  "wiki": "Signal Iduna Park",
+  "q": "Signal Iduna Park"
+ },
+ "st_bayarena": {
+  "wiki": "BayArena",
+  "q": "BayArena Leverkusen"
+ },
+ "st_rheinenergie": {
+  "wiki": "RheinEnergieStadion",
+  "q": "RheinEnergieStadion Köln"
+ },
+ "st_borussiapark": {
+  "wiki": "Borussia-Park",
+  "q": "Borussia-Park Mönchengladbach"
+ },
+ "st_mewa": {
+  "wiki": "Mewa Arena",
+  "q": "Mewa Arena Mainz"
+ },
+ "st_betze": {
+  "wiki": "Fritz-Walter-Stadion",
+  "q": "Fritz-Walter-Stadion Kaiserslautern"
+ },
+ "st_ludwigspark": {
+  "wiki": "Ludwigsparkstadion",
+  "q": "Ludwigsparkstadion Saarbrücken"
+ },
+ "st_kaiserlinde": {
+  "wiki": "Ursapharm-Arena an der Kaiserlinde",
+  "q": "Kaiserlinde Elversberg stadion"
+ },
+ "st_neuberger": {
+  "wiki": "Hermann-Neuberger-Stadion",
+  "q": "Hermann-Neuberger-Stadion Völklingen"
+ },
+ "st_dbpark": {
+  "wiki": "Deutsche Bank Park",
+  "q": "Deutsche Bank Park Frankfurt"
+ },
+ "st_bieberer": {
+  "wiki": "Stadion Bieberer Berg",
+  "q": "Sparda-Bank-Hessen-Stadion Offenbach"
+ },
+ "st_boellenfall": {
+  "wiki": "Merck-Stadion am Böllenfalltor",
+  "q": "Böllenfalltor Darmstadt"
+ },
+ "st_brita": {
+  "wiki": "BRITA-Arena",
+  "q": "BRITA-Arena Wiesbaden"
+ },
+ "st_mhp": {
+  "wiki": "MHP Arena",
+  "q": "MHP Arena Stuttgart"
+ },
+ "st_europapark": {
+  "wiki": "Europa-Park Stadion",
+  "q": "Europa-Park Stadion Freiburg"
+ },
+ "st_prezero": {
+  "wiki": "PreZero Arena",
+  "q": "PreZero Arena Sinsheim"
+ },
+ "st_voith": {
+  "wiki": "Voith-Arena",
+  "q": "Voith-Arena Heidenheim"
+ },
+ "st_abbe": {
+  "wiki": "Ernst-Abbe-Sportfeld",
+  "q": "Ernst-Abbe-Sportfeld Jena"
+ },
+ "st_steigerwald": {
+  "wiki": "Steigerwaldstadion",
+  "q": "Steigerwaldstadion Erfurt"
+ },
+ "st_redbull": {
+  "wiki": "Red Bull Arena (Leipzig)",
+  "q": "Red Bull Arena Leipzig"
+ },
+ "st_harbig": {
+  "wiki": "Rudolf-Harbig-Stadion",
+  "q": "Rudolf-Harbig-Stadion Dresden"
+ },
+ "st_erzgebirge": {
+  "wiki": "Erzgebirgsstadion",
+  "q": "Erzgebirgsstadion Aue"
+ },
+ "st_gellert": {
+  "wiki": "Stadion an der Gellertstraße",
+  "q": "Stadion an der Gellertstraße Chemnitz"
+ },
+ "st_mdcc": {
+  "wiki": "MDCC-Arena",
+  "q": "MDCC-Arena Magdeburg"
+ },
+ "st_erdgas": {
+  "wiki": "Erdgas Sportpark",
+  "q": "Erdgas Sportpark Halle"
+ },
+ "st_cottbus": {
+  "wiki": "Stadion der Freundschaft (Cottbus)",
+  "q": "Stadion der Freundschaft Cottbus"
+ },
+ "st_babelsberg": {
+  "wiki": "Karl-Liebknecht-Stadion (Potsdam)",
+  "q": "Karl-Liebknecht-Stadion Babelsberg"
+ },
+ "st_olympia": {
+  "wiki": "Olympiastadion Berlin",
+  "q": "Olympiastadion Berlin"
+ },
+ "st_foersterei": {
+  "wiki": "Stadion An der Alten Försterei",
+  "q": "Stadion An der Alten Försterei"
+ },
+ "st_volkspark": {
+  "wiki": "Volksparkstadion",
+  "q": "Volksparkstadion Hamburg"
+ },
+ "st_millerntor": {
+  "wiki": "Millerntor-Stadion",
+  "q": "Millerntor-Stadion"
+ },
+ "st_allianz": {
+  "wiki": "Allianz Arena",
+  "q": "Allianz Arena"
+ },
+ "st_morlock": {
+  "wiki": "Max-Morlock-Stadion",
+  "q": "Max-Morlock-Stadion Nürnberg"
+ },
+ "st_wwk": {
+  "wiki": "WWK Arena",
+  "q": "WWK Arena Augsburg"
+ },
+ "st_gruenwalder": {
+  "wiki": "Grünwalder Stadion",
+  "q": "Grünwalder Stadion München"
+ },
+ "st_veltinsarena": {
+  "wiki": "Veltins-Arena",
+  "q": "Veltins-Arena Gelsenkirchen"
+ },
+ "st_weser": {
+  "wiki": "Weserstadion",
+  "q": "Weserstadion Bremen"
+ },
+ "st_ostsee": {
+  "wiki": "Ostseestadion",
+  "q": "Ostseestadion Rostock"
+ },
+ "st_poststadion": {
+  "wiki": "Poststadion",
+  "q": "Poststadion Berlin"
+ }
+}
