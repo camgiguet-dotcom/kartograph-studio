@@ -1,0 +1,158 @@
+{
+ "st_holstein": [
+  1,
+  "O"
+ ],
+ "st_luebeck": [
+  1,
+  "O"
+ ],
+ "st_vwarena": [
+  1,
+  "O"
+ ],
+ "st_hannover": [
+  0,
+  "A"
+ ],
+ "st_eintracht": [
+  1,
+  "A"
+ ],
+ "st_signal": [
+  0,
+  "A"
+ ],
+ "st_bayarena": [
+  0,
+  "A"
+ ],
+ "st_rheinenergie": [
+  2,
+  "O"
+ ],
+ "st_borussiapark": [
+  0,
+  "A"
+ ],
+ "st_mewa": [
+  2,
+  "O"
+ ],
+ "st_betze": [
+  1,
+  "A"
+ ],
+ "st_ludwigspark": [
+  0,
+  "O"
+ ],
+ "st_kaiserlinde": [
+  0,
+  "A"
+ ],
+ "st_dbpark": [
+  1,
+  "A"
+ ],
+ "st_bieberer": [
+  0,
+  "O"
+ ],
+ "st_boellenfall": [
+  0,
+  "A"
+ ],
+ "st_brita": [
+  0,
+  "A"
+ ],
+ "st_mhp": [
+  0,
+  "A"
+ ],
+ "st_europapark": [
+  2,
+  "O"
+ ],
+ "st_prezero": [
+  2,
+  "A"
+ ],
+ "st_voith": [
+  1,
+  "O"
+ ],
+ "st_abbe": [
+  0,
+  "A"
+ ],
+ "st_steigerwald": [
+  1,
+  "A"
+ ],
+ "st_redbull": [
+  0,
+  "A"
+ ],
+ "st_harbig": [
+  0,
+  "A"
+ ],
+ "st_erzgebirge": [
+  1,
+  "O"
+ ],
+ "st_gellert": [
+  2,
+  "A"
+ ],
+ "st_mdcc": [
+  0,
+  "A"
+ ],
+ "st_erdgas": [
+  1,
+  "O"
+ ],
+ "st_cottbus": [
+  0,
+  "O"
+ ],
+ "st_babelsberg": [
+  1,
+  "O"
+ ],
+ "st_olympia": [
+  0,
+  "B"
+ ],
+ "st_foersterei": [
+  1,
+  "A"
+ ],
+ "st_volkspark": [
+  0,
+  "A"
+ ],
+ "st_millerntor": [
+  1,
+  "A"
+ ],
+ "st_allianz": [
+  0,
+  "A"
+ ],
+ "st_morlock": [
+  1,
+  "A"
+ ],
+ "st_wwk": [
+  0,
+  "A"
+ ],
+ "st_gruenwalder": [
+  1,
+  "O"
+ ]
+}

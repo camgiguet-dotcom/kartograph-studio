@@ -1,0 +1,34 @@
+{
+ "st_moselstadion": {
+  "wiki": "Moselstadion",
+  "q": "Moselstadion Trier"
+ },
+ "st_bremerbruecke2": {
+  "wiki": "Stadion an der Bremer Brücke",
+  "q": "Bremer Brücke VfL Osnabrück Stadion"
+ },
+ "st_neuberger2": {
+  "wiki": "Hermann-Neuberger-Stadion",
+  "q": "Hermann-Neuberger-Stadion Völklingen Stadion"
+ },
+ "st_ostsee2": {
+  "wiki": "Ostseestadion",
+  "q": "Ostseestadion Rostock"
+ },
+ "st_holstein2": {
+  "wiki": "Holstein-Stadion",
+  "q": "Holstein-Stadion Kiel Tribüne"
+ },
+ "st_rheinenergie2": {
+  "wiki": "RheinEnergieStadion",
+  "q": "RheinEnergieStadion Köln Luftbild"
+ },
+ "st_mewa2": {
+  "wiki": "Mewa Arena",
+  "q": "Mewa Arena Mainz Luftbild"
+ },
+ "st_vwarena2": {
+  "wiki": "Volkswagen Arena",
+  "q": "Volkswagen Arena Wolfsburg Luftbild"
+ }
+}
