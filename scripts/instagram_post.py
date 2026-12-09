@@ -39,7 +39,7 @@ subprocess.run(['ffmpeg','-y','-v','error','-i',f'dl/{name}.mp4','-vf','scale=10
 size=os.path.getsize(v);print(f'{name} -> {size/1e6:.1f} Mo')
 data=open(v,'rb').read();cid=None
 for i in range(1):
-    c=call('POST',f'{API}/{IG}/media',{'media_type':'REELS','upload_type':'resumable','caption':cap,'share_to_feed':'true','thumb_offset':'1500','access_token':TOKEN})
+    c=call('POST',f'{API}/{IG}/media',{'media_type':'REELS','upload_type':'resumable','caption':cap,'share_to_feed':'true','thumb_offset':'0','access_token':TOKEN})
     try:
         call('POST',c.get('uri') or f'https://rupload.facebook.com/ig-api-upload/v24.0/{c["id"]}',data=data,h={'Authorization':f'OAuth {TOKEN}','offset':'0','file_size':str(size)})
         cid=c['id'];break
@@ -47,7 +47,7 @@ for i in range(1):
 if not cid:  # Instagram va chercher la version 1080p, mise en ligne dans la Release
     os.replace(v,f'dl/{name}-ig.mp4');gh('release','upload',tag,f'dl/{name}-ig.mp4','--clobber')
     url=f'https://github.com/{REPO}/releases/download/{tag}/{name}-ig.mp4';print('Envoi par lien :',url)
-    cid=call('POST',f'{API}/{IG}/media',{'media_type':'REELS','video_url':url,'caption':cap,'share_to_feed':'true','thumb_offset':'1500','access_token':TOKEN})['id']
+    cid=call('POST',f'{API}/{IG}/media',{'media_type':'REELS','video_url':url,'caption':cap,'share_to_feed':'true','thumb_offset':'0','access_token':TOKEN})['id']
 for _ in range(90):
     st=call('GET',f'{API}/{cid}',{'fields':'status_code,status','access_token':TOKEN})
     if st.get('status_code')=='FINISHED':break

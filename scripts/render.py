@@ -172,6 +172,7 @@ for n,rs in DE.items():
     if not WORLD and n not in [x['land'] for x in st['scenes']]:
         r=max(rs,key=lambda r:np.prod(r.max(0)-r.min(0)));p=cv2.moments(r.astype(np.float32).reshape(-1,1,2));o={'Brandenburg':(45*K,75*K),'Niedersachsen':(20*K,45*K)}.get(n,(0,0));REST.append(((p['m10']/p['m00']+o[0]/WIDE[2],p['m01']/p['m00']+o[1]/WIDE[2]),.8 if n not in('Bremen','Saarland') else .45))
 DEall=[] if WORLD else sum(DE.values(),[]);GER=[r for n,rs in world if n=='Germany' and not WORLD for r in rs];OTH=[r for n,rs in world if WORLD or n!='Germany' for r in rs]
+NOSUB=False
 def frame(t):
     cam=camera(t);fr=base(cam);s,tx,ty=view(cam)
     fr=lines(fr,OTH,cam,2,.6 if WORLD else .35);fr=lines(fr,DEall,cam,2,.6)
@@ -202,7 +203,7 @@ def frame(t):
             u=t-(BYE+.75+j*.07)
             if u>0:fr=paste(fr,QM,p[0]*s+tx,p[1]*s+ty,r*(.45+.7*ez(min(1,u/.13)) if u<.13 else 1.15-.15*ez(min(1,(u-.13)/.12))+.06*max(0,math.sin(u*5))),min(1,u/.07)*endfade)
     k=bisect.bisect(subT,t)-1
-    if 0<=k and t<END+(.15 if OUT else .5):
+    if 0<=k and t<END+(.15 if OUT else .5) and not NOSUB:
         u=t-subT[k];z=.75+.25*ez(min(1,u/.1));fr=paste(fr,subs[k][1],W/2,1345*K,z)
     return fr
 if '--still' in sys.argv:
@@ -210,6 +211,13 @@ if '--still' in sys.argv:
     o=[cv2.resize(frame(t),(270,480),interpolation=cv2.INTER_AREA) for t in T]
     while len(o)%7:o.append(np.zeros_like(o[0]))
     cv2.imwrite(sys.argv[3],np.vstack([np.hstack(o[i:i+7]) for i in range(0,len(o),7)]));print('DUR',DUR);sys.exit()
+COVT=min(S[0]['bye']-.08,S[0]['items'][-1][0]+.45)
+def cover():
+    global NOSUB
+    NOSUB=True
+    try:return frame(COVT)
+    finally:NOSUB=False
+if '--cover' in sys.argv:cv2.imwrite(sys.argv[sys.argv.index('--cover')+1],cover());print('COVER',COVT);sys.exit()
 ev=[]
 for i,x in enumerate(S):
     ev+=[(max(0,x['fill']-.02),'fill'),(x['ti']-.45,'in')]+[(y[0],'pop') for y in x['items']];ev+=[(x['bye']-.02,'out')]
@@ -223,7 +231,7 @@ if '--part' in sys.argv:
     w=int(sys.argv[-1]);A,B=n*w//NW,n*(w+1)//NW
     os.makedirs('out/parts',exist_ok=True);p=subprocess.Popen([FF,'-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',*(['-c:v','hevc_videotoolbox','-b:v','45M','-tag:v','hvc1'] if MAC and K>1 else ['-c:v','libx264','-preset','fast','-crf','17','-maxrate','60M','-bufsize','120M']),'-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',f'out/parts/{name}_{w}.mp4'],stdin=subprocess.PIPE)
     for i in range(A,B):
-        p.stdin.write(frame(i/FPS).tobytes())
+        p.stdin.write((cover() if i<2 else frame(i/FPS)).tobytes())   # 2 premières images = cover TikTok/Insta
         if (i-A)%50==0:print(w,i-A,B-A,flush=True)
     p.stdin.close();p.wait();sys.exit(p.returncode)
 os.makedirs('out/parts',exist_ok=True)
