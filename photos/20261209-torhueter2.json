@@ -1,1 +1,132 @@
-{"tw_shilton2": {"wiki": "Peter Shilton", "q": "Peter Shilton Torwart", "card": "Peter Shilton"}, "tw_banks2": {"wiki": "Gordon Banks", "q": "Gordon Banks Torwart", "card": "Gordon Banks"}, "tw_zenga2": {"wiki": "Walter Zenga", "q": "Walter Zenga Torwart", "card": "Walter Zenga"}, "tw_reina2": {"wiki": "Pepe Reina", "q": "Pepe Reina Torwart", "card": "Pepe Reina"}, "tw_kepa2": {"wiki": "Kepa Arrizabalaga", "q": "Kepa Arrizabalaga Torwart", "card": "Kepa Arrizabalaga"}, "tw_cillessen2": {"wiki": "Jasper Cillessen", "q": "Jasper Cillessen Torwart", "card": "Jasper Cillessen"}, "tw_pfaff2": {"wiki": "Jean-Marie Pfaff", "q": "Jean-Marie Pfaff Torwart", "card": "Jean-Marie Pfaff"}, "tw_mignolet2": {"wiki": "Simon Mignolet", "q": "Simon Mignolet Torwart", "card": "Simon Mignolet"}, "tw_casteels": {"wiki": "Koen Casteels", "q": "Koen Casteels Fußball", "card": "Koen Casteels"}, "tw_pschmeichel2": {"wiki": "Peter Schmeichel", "q": "Peter Schmeichel Torwart", "card": "Peter Schmeichel"}, "tw_akinfejew2": {"wiki": "Igor Akinfeev", "q": "Igor Akinfeev Torwart", "card": "Igor Akinfeev"}, "tw_fabianski2": {"wiki": "Łukasz Fabiański", "q": "Łukasz Fabiański Torwart", "card": "Łukasz Fabiański"}, "tw_handanovic2": {"wiki": "Samir Handanović", "q": "Samir Handanović Torwart", "card": "Samir Handanović"}, "tw_livakovic": {"wiki": "Dominik Livaković", "q": "Dominik Livaković Fußball", "card": "Dominik Livaković"}, "tw_subasic": {"wiki": "Danijel Subašić", "q": "Danijel Subašić Fußball", "card": "Danijel Subašić"}, "tw_ochoa": {"wiki": "Guillermo Ochoa", "q": "Guillermo Ochoa Fußball", "card": "Guillermo Ochoa"}, "tw_howard": {"wiki": "Tim Howard", "q": "Tim Howard Fußball", "card": "Tim Howard"}, "tw_higuita": {"wiki": "René Higuita", "q": "René Higuita Fußball", "card": "René Higuita"}, "tw_chilavert": {"wiki": "José Luis Chilavert", "q": "José Luis Chilavert Fußball", "card": "José Luis Chilavert"}, "tw_navas": {"wiki": "Keylor Navas", "q": "Keylor Navas Fußball", "card": "Keylor Navas"}, "tw_muslera": {"wiki": "Fernando Muslera", "q": "Fernando Muslera Fußball", "card": "Fernando Muslera"}, "tw_ravelli": {"wiki": "Thomas Ravelli", "q": "Thomas Ravelli Fußball", "card": "Thomas Ravelli"}, "tw_nkono": {"wiki": "Thomas N’Kono", "q": "Thomas N’Kono Fußball", "card": "Thomas N’Kono"}, "tw_kawashima": {"wiki": "Eiji Kawashima", "q": "Eiji Kawashima Fußball", "card": "Eiji Kawashima"}, "tw_preudhomme": {"wiki": "Michel Preud'homme", "q": "Michel Preud'homme Fußball", "card": "Michel Preud'homme"}, "tw_vaclik": {"wiki": "Tomáš Vaclík", "q": "Tomáš Vaclík Fußball", "card": "Tomáš Vaclík"}, "tw_mamardashvili": {"wiki": "Giorgi Mamardaschwili", "q": "Giorgi Mamardaschwili Fußball", "card": "Giorgi Mamardaschwili"}, "tw_nyland": {"wiki": "Ørjan Nyland", "q": "Ørjan Nyland Fußball", "card": "Ørjan Nyland"}}
+{
+ "tw_mignolet": {
+  "wiki": "Simon Mignolet",
+  "q": "Simon Mignolet",
+  "card": "Simon Mignolet"
+ },
+ "tw_preudhomme": {
+  "wiki": "Michel Preud'homme",
+  "q": "Michel Preud'homme",
+  "card": "Michel Preud'homme"
+ },
+ "tw_pschmeichel": {
+  "wiki": "Peter Schmeichel",
+  "q": "Peter Schmeichel",
+  "card": "Peter Schmeichel"
+ },
+ "tw_patricio": {
+  "wiki": "Rui Patrício",
+  "q": "Rui Patrício",
+  "card": "Rui Patrício"
+ },
+ "tw_baia": {
+  "wiki": "Vítor Baía",
+  "q": "Vítor Baía",
+  "card": "Vítor Baía"
+ },
+ "tw_diogocosta": {
+  "wiki": "Diogo Costa",
+  "q": "Diogo Costa",
+  "card": "Diogo Costa"
+ },
+ "tw_ochoa": {
+  "wiki": "Guillermo Ochoa",
+  "q": "Guillermo Ochoa",
+  "card": "Guillermo Ochoa"
+ },
+ "tw_campos": {
+  "wiki": "Jorge Campos",
+  "q": "Jorge Campos",
+  "card": "Jorge Campos"
+ },
+ "tw_higuita": {
+  "wiki": "René Higuita",
+  "q": "René Higuita",
+  "card": "René Higuita"
+ },
+ "tw_ospina": {
+  "wiki": "David Ospina",
+  "q": "David Ospina",
+  "card": "David Ospina"
+ },
+ "tw_navas": {
+  "wiki": "Keylor Navas",
+  "q": "Keylor Navas",
+  "card": "Keylor Navas"
+ },
+ "tw_howard": {
+  "wiki": "Tim Howard",
+  "q": "Tim Howard",
+  "card": "Tim Howard"
+ },
+ "tw_friedel": {
+  "wiki": "Brad Friedel",
+  "q": "Brad Friedel",
+  "card": "Brad Friedel"
+ },
+ "tw_given": {
+  "wiki": "Shay Given",
+  "q": "Shay Given",
+  "card": "Shay Given"
+ },
+ "tw_livakovic": {
+  "wiki": "Dominik Livaković",
+  "q": "Dominik Livaković",
+  "card": "Dominik Livaković"
+ },
+ "tw_subasic": {
+  "wiki": "Danijel Subašić",
+  "q": "Danijel Subašić",
+  "card": "Danijel Subašić"
+ },
+ "tw_mendy": {
+  "wiki": "Édouard Mendy",
+  "q": "Édouard Mendy",
+  "card": "Édouard Mendy"
+ },
+ "tw_kawashima": {
+  "wiki": "Eiji Kawashima",
+  "q": "Eiji Kawashima",
+  "card": "Eiji Kawashima"
+ },
+ "tw_pentz": {
+  "wiki": "Patrick Pentz",
+  "q": "Patrick Pentz",
+  "card": "Patrick Pentz"
+ },
+ "tw_akinfeev": {
+  "wiki": "Igor Akinfejew",
+  "q": "Igor Akinfejew",
+  "card": "Igor Akinfejew"
+ },
+ "tw_dasaev": {
+  "wiki": "Rinat Dassajew",
+  "q": "Rinat Dassajew",
+  "card": "Rinat Dassajew"
+ },
+ "tw_hart": {
+  "wiki": "Joe Hart",
+  "q": "Joe Hart",
+  "card": "Joe Hart"
+ },
+ "tw_schwarzer": {
+  "wiki": "Mark Schwarzer",
+  "q": "Mark Schwarzer",
+  "card": "Mark Schwarzer"
+ },
+ "tw_ryan": {
+  "wiki": "Mathew Ryan",
+  "q": "Mathew Ryan",
+  "card": "Mathew Ryan"
+ },
+ "tw_kahn2": {
+  "wiki": "Oliver Kahn",
+  "q": "Oliver Kahn",
+  "card": "Oliver Kahn"
+ },
+ "tw_neuer2": {
+  "wiki": "Manuel Neuer",
+  "q": "Manuel Neuer",
+  "card": "Manuel Neuer"
+ }
+}
