@@ -1,0 +1,106 @@
+{
+ "wm_dresden2": {
+  "q": "Dresdner Striezelmarkt",
+  "card": "Striezelmarkt Dresden"
+ },
+ "wm_leipzig2": {
+  "q": "Leipzig Weihnachtsmarkt Marktplatz Rathaus",
+  "card": "Weihnachtsmarkt Leipzig"
+ },
+ "wm_chemnitz2": {
+  "q": "Chemnitz Weihnachtsmarkt Rathaus",
+  "card": "Weihnachtsmarkt Chemnitz"
+ },
+ "wm_rothenburg2": {
+  "q": "Rothenburg ob der Tauber Reiterlesmarkt",
+  "card": "Reiterlesmarkt Rothenburg"
+ },
+ "wm_koblenz2": {
+  "q": "Koblenz Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Koblenz"
+ },
+ "wm_nuernberg2": {
+  "q": "Nürnberger Christkindlesmarkt Hauptmarkt",
+  "card": "Christkindlesmarkt Nürnberg"
+ },
+ "wm_flensburg2": {
+  "q": "Flensburg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Flensburg"
+ },
+ "wm_muenster": {
+  "q": "Münster Weihnachtsmarkt Prinzipalmarkt",
+  "card": "Weihnachtsmarkt Münster"
+ },
+ "wm_bonn": {
+  "q": "Bonner Weihnachtsmarkt Münsterplatz",
+  "card": "Weihnachtsmarkt Bonn"
+ },
+ "wm_duesseldorf2": {
+  "q": "Düsseldorf Weihnachtsmarkt Altstadt",
+  "card": "Weihnachtsmarkt Düsseldorf"
+ },
+ "wm_hildesheim": {
+  "q": "Hildesheimer Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Hildesheim"
+ },
+ "wm_osnabrueck": {
+  "q": "Osnabrück Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Osnabrück"
+ },
+ "wm_bamberg": {
+  "q": "Bamberg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Bamberg"
+ },
+ "wm_wuerzburg": {
+  "q": "Würzburger Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Würzburg"
+ },
+ "wm_speyer": {
+  "q": "Speyer Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Speyer"
+ },
+ "wm_worms": {
+  "q": "Wormser Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Worms"
+ },
+ "wm_darmstadt": {
+  "q": "Darmstädter Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Darmstadt"
+ },
+ "wm_fulda": {
+  "q": "Fuldaer Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Fulda"
+ },
+ "wm_potsdam3": {
+  "q": "Potsdamer Weihnachtsmarkt Brandenburger Straße",
+  "card": "Weihnachtsmarkt Potsdam"
+ },
+ "wm_brandenburg": {
+  "q": "Brandenburg an der Havel Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Brandenburg"
+ },
+ "wm_wernigerode3": {
+  "q": "Wernigeröder Weihnachtsmarkt Rathaus",
+  "card": "Weihnachtsmarkt Wernigerode"
+ },
+ "wm_quedlinburg": {
+  "q": "Quedlinburg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Quedlinburg"
+ },
+ "wm_weimar3": {
+  "q": "Weimarer Weihnachtsmarkt Markt",
+  "card": "Weihnachtsmarkt Weimar"
+ },
+ "wm_goerlitz": {
+  "q": "Görlitz Weihnachtsmarkt Untermarkt",
+  "card": "Weihnachtsmarkt Görlitz"
+ },
+ "wm_saarbruecken2": {
+  "q": "Saarbrücker Weihnachtsmarkt St. Johanner Markt",
+  "card": "Weihnachtsmarkt Saarbrücken"
+ },
+ "wm_trier2": {
+  "q": "Trierer Weihnachtsmarkt Hauptmarkt",
+  "card": "Weihnachtsmarkt Trier"
+ }
+}
