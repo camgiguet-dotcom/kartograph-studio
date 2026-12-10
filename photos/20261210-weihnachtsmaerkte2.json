@@ -1,0 +1,42 @@
+{
+ "wm_weimar2": {
+  "q": "Weimar Weihnachtsmarkt",
+  "card": "Weimar Weihnachtsmarkt"
+ },
+ "wm_eisenach": {
+  "q": "Eisenach Weihnachtsmarkt",
+  "card": "Eisenach Weihnachtsmarkt"
+ },
+ "wm_potsdam2": {
+  "q": "Potsdam Weihnachtsmarkt Brandenburger Straße",
+  "card": "Potsdam Weihnachtsmarkt"
+ },
+ "wm_cottbus2": {
+  "q": "Cottbus Weihnachtsmarkt",
+  "card": "Cottbus Weihnachtsmarkt"
+ },
+ "wm_wernigerode2": {
+  "q": "Wernigerode Weihnachtsmarkt",
+  "card": "Wernigerode Weihnachtsmarkt"
+ },
+ "wm_magdeburg2": {
+  "q": "Magdeburg Weihnachtsmarkt Alter Markt",
+  "card": "Magdeburg Weihnachtsmarkt"
+ },
+ "wm_saarbruecken": {
+  "q": "Saarbrücken St. Johanner Markt Weihnachtsmarkt",
+  "card": "Saarbrücken St. Johanner Markt Weihnachtsmarkt"
+ },
+ "wm_saarlouis": {
+  "q": "Saarlouis Weihnachtsmarkt",
+  "card": "Saarlouis Weihnachtsmarkt"
+ },
+ "wm_kassel2": {
+  "q": "Kassel Weihnachtsmarkt Königsplatz",
+  "card": "Kassel Weihnachtsmarkt"
+ },
+ "wm_giessen": {
+  "q": "Gießen Weihnachtsmarkt",
+  "card": "Gießen Weihnachtsmarkt"
+ }
+}

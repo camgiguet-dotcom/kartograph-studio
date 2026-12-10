@@ -1,206 +1,257 @@
 {
  "wm_dresden": {
   "wiki": "Dresdner Striezelmarkt",
-  "q": "Striezelmarkt Dresden"
+  "q": "Striezelmarkt Dresden",
+  "card": "Striezelmarkt Dresden"
  },
  "wm_leipzig": {
   "wiki": "Leipziger Weihnachtsmarkt",
-  "q": "Leipzig Weihnachtsmarkt"
+  "q": "Leipzig Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Leipzig"
  },
  "wm_chemnitz": {
   "wiki": "Chemnitzer Weihnachtsmarkt",
-  "q": "Chemnitz Weihnachtsmarkt"
+  "q": "Chemnitz Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Chemnitz"
  },
  "wm_annaberg": {
   "wiki": "Annaberger Weihnachtsmarkt",
-  "q": "Annaberg Weihnachtsmarkt"
+  "q": "Annaberg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Annaberg"
  },
  "wm_erfurt": {
   "wiki": "Erfurter Weihnachtsmarkt",
-  "q": "Erfurt Weihnachtsmarkt Domplatz"
+  "q": "Erfurt Weihnachtsmarkt Domplatz",
+  "card": "Weihnachtsmarkt Erfurt"
  },
  "wm_weimar": {
   "wiki": "Weimarer Weihnachtsmarkt",
-  "q": "Weimar Weihnachtsmarkt"
+  "q": "Weimar Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Weimar"
  },
  "wm_gotha": {
   "wiki": "Gothaer Weihnachtsmarkt",
-  "q": "Gotha Weihnachtsmarkt"
+  "q": "Gotha Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Gotha"
  },
  "wm_frankfurt": {
   "wiki": "Frankfurter Weihnachtsmarkt",
-  "q": "Frankfurt Weihnachtsmarkt Römerberg"
+  "q": "Frankfurt Weihnachtsmarkt Römerberg",
+  "card": "Weihnachtsmarkt Frankfurt"
  },
  "wm_kassel": {
   "wiki": "Kasseler Weihnachtsmarkt",
-  "q": "Kassel Weihnachtsmarkt"
+  "q": "Kassel Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Kassel"
  },
  "wm_wiesbaden": {
   "wiki": "Wiesbadener Sternschnuppenmarkt",
-  "q": "Wiesbaden Sternschnuppenmarkt"
+  "q": "Wiesbaden Sternschnuppenmarkt",
+  "card": "Sternschnuppenmarkt Wiesbaden"
  },
  "wm_trier": {
   "wiki": "Trierer Weihnachtsmarkt",
-  "q": "Trier Weihnachtsmarkt Hauptmarkt"
+  "q": "Trier Weihnachtsmarkt Hauptmarkt",
+  "card": "Weihnachtsmarkt Trier"
  },
  "wm_mainz": {
   "wiki": "Mainzer Weihnachtsmarkt",
-  "q": "Mainz Weihnachtsmarkt"
+  "q": "Mainz Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Mainz"
  },
  "wm_koblenz": {
   "wiki": "Koblenzer Weihnachtsmarkt",
-  "q": "Koblenz Weihnachtsmarkt"
+  "q": "Koblenz Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Koblenz"
  },
  "wm_koeln": {
   "wiki": "Kölner Weihnachtsmarkt",
-  "q": "Kölner Dom Weihnachtsmarkt"
+  "q": "Kölner Dom Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Köln"
  },
  "wm_dortmund": {
   "wiki": "Dortmunder Weihnachtsmarkt",
-  "q": "Dortmund Weihnachtsmarkt Weihnachtsbaum"
+  "q": "Dortmund Weihnachtsmarkt Weihnachtsbaum",
+  "card": "Weihnachtsmarkt Dortmund"
  },
  "wm_aachen": {
   "wiki": "Aachener Weihnachtsmarkt",
-  "q": "Aachen Weihnachtsmarkt"
+  "q": "Aachen Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Aachen"
  },
  "wm_duesseldorf": {
   "wiki": "Düsseldorfer Weihnachtsmarkt",
-  "q": "Düsseldorf Weihnachtsmarkt"
+  "q": "Düsseldorf Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Düsseldorf"
  },
  "wm_essen": {
   "wiki": "Essener Weihnachtsmarkt",
-  "q": "Essen Weihnachtsmarkt"
+  "q": "Essen Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Essen"
  },
  "wm_hannover": {
   "wiki": "Hannoverscher Weihnachtsmarkt",
-  "q": "Hannover Weihnachtsmarkt Altstadt"
+  "q": "Hannover Weihnachtsmarkt Altstadt",
+  "card": "Weihnachtsmarkt Hannover"
  },
  "wm_braunschweig": {
   "wiki": "Braunschweiger Weihnachtsmarkt",
-  "q": "Braunschweig Weihnachtsmarkt Burgplatz"
+  "q": "Braunschweig Weihnachtsmarkt Burgplatz",
+  "card": "Weihnachtsmarkt Braunschweig"
  },
  "wm_celle": {
   "wiki": "Celler Weihnachtsmarkt",
-  "q": "Celle Weihnachtsmarkt"
+  "q": "Celle Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Celle"
  },
  "wm_goettingen": {
   "wiki": "Göttinger Weihnachtsmarkt",
-  "q": "Göttingen Weihnachtsmarkt"
+  "q": "Göttingen Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Göttingen"
  },
  "wm_magdeburg": {
   "wiki": "Magdeburger Weihnachtsmarkt",
-  "q": "Magdeburg Weihnachtsmarkt"
+  "q": "Magdeburg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Magdeburg"
  },
  "wm_wernigerode": {
   "wiki": "Wernigeröder Weihnachtsmarkt",
-  "q": "Wernigerode Weihnachtsmarkt"
+  "q": "Wernigerode Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Wernigerode"
  },
  "wm_halle": {
   "wiki": "Hallescher Weihnachtsmarkt",
-  "q": "Halle Saale Weihnachtsmarkt"
+  "q": "Halle Saale Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Halle"
  },
  "wm_potsdam": {
   "wiki": "Potsdamer Weihnachtsmarkt",
-  "q": "Potsdam Weihnachtsmarkt Blauer Lichterglanz"
+  "q": "Potsdam Weihnachtsmarkt Blauer Lichterglanz",
+  "card": "Weihnachtsmarkt Potsdam"
  },
  "wm_cottbus": {
   "wiki": "Cottbuser Weihnachtsmarkt",
-  "q": "Cottbus Weihnachtsmarkt"
+  "q": "Cottbus Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Cottbus"
  },
  "wm_gendarmenmarkt": {
   "wiki": "Weihnachtsmarkt am Gendarmenmarkt",
-  "q": "Gendarmenmarkt Weihnachtsmarkt"
+  "q": "Gendarmenmarkt Weihnachtsmarkt",
+  "card": "Gendarmenmarkt Berlin"
  },
  "wm_charlottenburg": {
   "wiki": "Weihnachtsmarkt am Schloss Charlottenburg",
-  "q": "Schloss Charlottenburg Weihnachtsmarkt"
+  "q": "Schloss Charlottenburg Weihnachtsmarkt",
+  "card": "Schloss Charlottenburg"
  },
  "wm_spandau": {
   "wiki": "Spandauer Weihnachtsmarkt",
-  "q": "Spandau Weihnachtsmarkt"
+  "q": "Spandau Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Spandau"
  },
  "wm_alexanderplatz": {
   "wiki": "Weihnachtsmarkt am Alexanderplatz",
-  "q": "Alexanderplatz Weihnachtsmarkt"
+  "q": "Alexanderplatz Weihnachtsmarkt",
+  "card": "Alexanderplatz Berlin"
  },
  "wm_rostock": {
   "wiki": "Rostocker Weihnachtsmarkt",
-  "q": "Rostock Weihnachtsmarkt Neuer Markt"
+  "q": "Rostock Weihnachtsmarkt Neuer Markt",
+  "card": "Weihnachtsmarkt Rostock"
  },
  "wm_schwerin": {
   "wiki": "Schweriner Weihnachtsmarkt",
-  "q": "Schwerin Weihnachtsmarkt"
+  "q": "Schwerin Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Schwerin"
  },
  "wm_stralsund": {
   "wiki": "Stralsunder Weihnachtsmarkt",
-  "q": "Stralsund Weihnachtsmarkt"
+  "q": "Stralsund Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Stralsund"
  },
  "wm_luebeck": {
   "wiki": "Lübecker Weihnachtsmarkt",
-  "q": "Lübeck Weihnachtsmarkt"
+  "q": "Lübeck Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Lübeck"
  },
  "wm_kiel": {
   "wiki": "Kieler Weihnachtsmarkt",
-  "q": "Kiel Weihnachtsmarkt"
+  "q": "Kiel Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Kiel"
  },
  "wm_flensburg": {
   "wiki": "Flensburger Weihnachtsmarkt",
-  "q": "Flensburg Weihnachtsmarkt"
+  "q": "Flensburg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Flensburg"
  },
  "wm_hamburg": {
   "wiki": "Hamburger Weihnachtsmärkte",
-  "q": "Hamburg Rathausmarkt Weihnachtsmarkt"
+  "q": "Hamburg Rathausmarkt Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Hamburg"
  },
  "wm_santapauli": {
   "wiki": "Santa Pauli",
-  "q": "Santa Pauli Reeperbahn"
+  "q": "Santa Pauli Reeperbahn",
+  "card": "Santa Pauli Hamburg"
  },
  "wm_bremen": {
   "wiki": "Bremer Weihnachtsmarkt",
-  "q": "Bremen Weihnachtsmarkt Marktplatz"
+  "q": "Bremen Weihnachtsmarkt Marktplatz",
+  "card": "Weihnachtsmarkt Bremen"
  },
  "wm_schlachtezauber": {
   "wiki": "Schlachte-Zauber",
-  "q": "Schlachte Zauber Bremen"
+  "q": "Schlachte Zauber Bremen",
+  "card": "Schlachte-Zauber Bremen"
  },
  "wm_stuttgart": {
   "wiki": "Stuttgarter Weihnachtsmarkt",
-  "q": "Stuttgart Weihnachtsmarkt"
+  "q": "Stuttgart Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Stuttgart"
  },
  "wm_esslingen": {
   "wiki": "Esslinger Mittelalter- und Weihnachtsmarkt",
-  "q": "Esslingen Mittelaltermarkt Weihnachtsmarkt"
+  "q": "Esslingen Mittelaltermarkt Weihnachtsmarkt",
+  "card": "Mittelaltermarkt Esslingen"
  },
  "wm_heidelberg": {
   "wiki": "Heidelberger Weihnachtsmarkt",
-  "q": "Heidelberg Weihnachtsmarkt"
+  "q": "Heidelberg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Heidelberg"
  },
  "wm_freiburg": {
   "wiki": "Freiburger Weihnachtsmarkt",
-  "q": "Freiburg Weihnachtsmarkt Rathausplatz"
+  "q": "Freiburg Weihnachtsmarkt Rathausplatz",
+  "card": "Weihnachtsmarkt Freiburg"
  },
  "wm_badenbaden": {
   "wiki": "Baden-Badener Christkindelsmarkt",
-  "q": "Baden-Baden Christkindelsmarkt"
+  "q": "Baden-Baden Christkindelsmarkt",
+  "card": "Christkindelsmarkt Baden-Baden"
  },
  "wm_nuernberg": {
   "wiki": "Nürnberger Christkindlesmarkt",
-  "q": "Nürnberger Christkindlesmarkt"
+  "q": "Nürnberger Christkindlesmarkt",
+  "card": "Christkindlesmarkt Nürnberg"
  },
  "wm_muenchen": {
   "wiki": "Münchner Christkindlmarkt",
-  "q": "München Christkindlmarkt Marienplatz"
+  "q": "München Christkindlmarkt Marienplatz",
+  "card": "Christkindlmarkt München"
  },
  "wm_augsburg": {
   "wiki": "Augsburger Christkindlesmarkt",
-  "q": "Augsburg Christkindlesmarkt"
+  "q": "Augsburg Christkindlesmarkt",
+  "card": "Christkindlesmarkt Augsburg"
  },
  "wm_rothenburg": {
   "wiki": "Rothenburger Reiterlesmarkt",
-  "q": "Rothenburg ob der Tauber Reiterlesmarkt"
+  "q": "Rothenburg ob der Tauber Reiterlesmarkt",
+  "card": "Reiterlesmarkt Rothenburg"
  },
  "wm_regensburg": {
   "wiki": "Regensburger Weihnachtsmärkte",
-  "q": "Regensburg Weihnachtsmarkt"
+  "q": "Regensburg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Regensburg"
  }
 }
