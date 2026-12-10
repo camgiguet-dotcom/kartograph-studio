@@ -1,0 +1,62 @@
+{
+ "rf_hamilton2": {
+  "q": "Lewis Hamilton",
+  "card": "Lewis Hamilton"
+ },
+ "rf_hamilton3": {
+  "q": "Lewis Hamilton Mercedes F1",
+  "card": "Lewis Hamilton"
+ },
+ "rf_hamilton4": {
+  "q": "Lewis Hamilton Ferrari",
+  "card": "Lewis Hamilton"
+ },
+ "rf_senna2": {
+  "q": "Ayrton Senna",
+  "card": "Ayrton Senna"
+ },
+ "rf_fittipaldi2": {
+  "q": "Emerson Fittipaldi",
+  "card": "Emerson Fittipaldi"
+ },
+ "rf_webber2": {
+  "q": "Mark Webber",
+  "card": "Mark Webber"
+ },
+ "rf_gvilleneuve2": {
+  "q": "Gilles Villeneuve",
+  "card": "Gilles Villeneuve"
+ },
+ "rf_kmagnussen2": {
+  "q": "Kevin Magnussen",
+  "card": "Kevin Magnussen"
+ },
+ "rf_josverstappen2": {
+  "q": "Jos Verstappen",
+  "card": "Jos Verstappen"
+ },
+ "rf_regazzoni2": {
+  "q": "Clay Regazzoni",
+  "card": "Clay Regazzoni"
+ },
+ "rf_buemi2": {
+  "q": "Sébastien Buemi",
+  "card": "Sébastien Buemi"
+ },
+ "rf_fisichella2": {
+  "q": "Giancarlo Fisichella",
+  "card": "Giancarlo Fisichella"
+ },
+ "rf_kobayashi2": {
+  "q": "Kamui Kobayashi",
+  "card": "Kamui Kobayashi"
+ },
+ "rf_mclaren2": {
+  "q": "Bruce McLaren",
+  "card": "Bruce McLaren"
+ },
+ "rf_gutierrez": {
+  "q": "Esteban Gutiérrez",
+  "card": "Esteban Gutiérrez"
+ }
+}
