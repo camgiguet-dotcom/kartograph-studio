@@ -1,0 +1,113 @@
+{
+ "bq_astra": {
+  "q": "Astra Bier Flasche"
+ },
+ "bq_holsten": {
+  "q": "Holsten Pilsener Flasche"
+ },
+ "bq_ratsherrn": {
+  "q": "Ratsherrn Pils Flasche"
+ },
+ "bq_haakebeck": {
+  "q": "Haake-Beck Flasche"
+ },
+ "bq_herrenhaeuser": {
+  "q": "Herrenhäuser Pilsener Flasche"
+ },
+ "bq_einbecker": {
+  "q": "Einbecker Bier Flasche"
+ },
+ "bq_veltins": {
+  "q": "Veltins Pilsener Flasche"
+ },
+ "bq_frueh": {
+  "q": "Früh Kölsch Flasche"
+ },
+ "bq_diebels": {
+  "q": "Diebels Alt Flasche"
+ },
+ "bq_koenigsbacher": {
+  "q": "Königsbacher Pils Flasche"
+ },
+ "bq_beckers": {
+  "q": "Becker Bräu St. Ingbert Flasche"
+ },
+ "bq_rothaus": {
+  "q": "Rothaus Tannenzäpfle Flasche"
+ },
+ "bq_fuerstenberg": {
+  "q": "Fürstenberg Pils Flasche"
+ },
+ "bq_dinkelacker": {
+  "q": "Dinkelacker Bier Flasche"
+ },
+ "bq_eichbaum": {
+  "q": "Eichbaum Bier Flasche"
+ },
+ "bq_binding": {
+  "q": "Binding Römer Pils Flasche"
+ },
+ "bq_henninger": {
+  "q": "Henninger Bier Flasche"
+ },
+ "bq_licher": {
+  "q": "Licher Pils Flasche"
+ },
+ "bq_schoefferhofer": {
+  "q": "Schöfferhofer Weizen Flasche"
+ },
+ "bq_altenburger": {
+  "q": "Altenburger Pils Flasche"
+ },
+ "bq_radeberger": {
+  "q": "Radeberger Pilsner Flasche"
+ },
+ "bq_sternburg": {
+  "q": "Sternburg Export Flasche"
+ },
+ "bq_urkrostitzer": {
+  "q": "Ur-Krostitzer Flasche"
+ },
+ "bq_schultheiss": {
+  "q": "Schultheiss Bier Flasche"
+ },
+ "bq_berlinerpilsner": {
+  "q": "Berliner Pilsner Bier Flasche"
+ },
+ "bq_luebzer": {
+  "q": "Lübzer Pils Flasche"
+ },
+ "bq_stoertebeker": {
+  "q": "Störtebeker Bier Flasche"
+ },
+ "bq_rostocker": {
+  "q": "Rostocker Pils Flasche"
+ },
+ "bq_augustiner": {
+  "q": "Augustiner Helles Flasche"
+ },
+ "bq_erdinger": {
+  "q": "Erdinger Weißbier Flasche"
+ },
+ "bq_weihenstephaner": {
+  "q": "Weihenstephaner Weissbier Flasche"
+ },
+ "bq_hofbraeu": {
+  "q": "Hofbräu München Bier Flasche"
+ },
+ "bq_loewenbraeu": {
+  "q": "Löwenbräu Bier Flasche"
+ },
+ "bq_franziskaner": {
+  "q": "Franziskaner Weissbier Flasche"
+ },
+ "bq_krombacher2": {
+  "q": "Krombacher Pils Flasche Flasche"
+ },
+ "bq_warsteiner2": {
+  "q": "Warsteiner Pilsener Flasche Flasche"
+ },
+ "bq_hasseroeder": {
+  "q": "Hasseröder Pils Flasche"
+ }
+}
