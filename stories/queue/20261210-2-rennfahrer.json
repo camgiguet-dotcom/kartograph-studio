@@ -1,0 +1,360 @@
+{
+ "title": "Die berühmtesten Rennfahrer jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsfahrer fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Rennfahrer jedes Landes 🏎️🌍 Wer fehlt? Schreib es in die Kommentare 👇 #formel1 #f1 #rennfahrer #länder #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Alain Prost"
+ },
+ "scenes": [
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Lewis Hamilton",
+     "rf_hamilton5"
+    ],
+    [
+     "Lando Norris",
+     "rf_norris"
+    ],
+    [
+     "Jenson Button",
+     "rf_button"
+    ],
+    [
+     "Nigel Mansell",
+     "rf_mansell"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Jean Alesi",
+     "rf_alesi"
+    ],
+    [
+     "Pierre Gasly",
+     "rf_gasly"
+    ],
+    [
+     "Esteban Ocon",
+     "rf_ocon"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Fernando Alonso",
+     "rf_alonso"
+    ],
+    [
+     "Carlos Sainz",
+     "rf_sainz"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Kimi Antonelli",
+     "rf_antonelli"
+    ],
+    [
+     "Giancarlo Fisichella",
+     "rf_fisichella2"
+    ],
+    [
+     "Jarno Trulli",
+     "rf_trulli"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Niki Lauda",
+     "rf_lauda"
+    ],
+    [
+     "Gerhard Berger",
+     "rf_berger"
+    ],
+    [
+     "Alexander Wurz",
+     "rf_wurz"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Jacky Ickx",
+     "rf_ickx"
+    ],
+    [
+     "Stoffel Vandoorne",
+     "rf_vandoorne"
+    ],
+    [
+     "Thierry Boutsen",
+     "rf_boutsen"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Max Verstappen",
+     "rf_verstappen"
+    ],
+    [
+     "Jos Verstappen",
+     "rf_josverstappen2"
+    ],
+    [
+     "Nyck de Vries",
+     "rf_devries"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Kevin Magnussen",
+     "rf_kmagnussen2"
+    ],
+    [
+     "Tom Kristensen",
+     "rf_kristensen"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Ronnie Peterson",
+     "rf_peterson"
+    ],
+    [
+     "Marcus Ericsson",
+     "rf_ericsson"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Finnland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Kimi Räikkönen",
+     "rf_raikkonen2"
+    ],
+    [
+     "Mika Häkkinen",
+     "rf_hakkinen"
+    ],
+    [
+     "Valtteri Bottas",
+     "rf_bottas"
+    ],
+    [
+     "Keke Rosberg",
+     "rf_kekerosberg"
+    ]
+   ],
+   "geo": "Finland"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Ayrton Senna",
+     "rf_senna2"
+    ],
+    [
+     "Nelson Piquet",
+     "rf_piquet"
+    ],
+    [
+     "Felipe Massa",
+     "rf_massa"
+    ],
+    [
+     "Rubens Barrichello",
+     "rf_barrichello"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Juan Manuel Fangio",
+     "rf_fangio"
+    ],
+    [
+     "Carlos Reutemann",
+     "rf_reutemann"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mario Andretti",
+     "rf_andretti"
+    ],
+    [
+     "Danica Patrick",
+     "rf_patrick"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Jacques Villeneuve",
+     "rf_jvilleneuve"
+    ],
+    [
+     "Lance Stroll",
+     "rf_stroll"
+    ],
+    [
+     "Nicholas Latifi",
+     "rf_latifi"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Daniel Ricciardo",
+     "rf_ricciardo"
+    ],
+    [
+     "Oscar Piastri",
+     "rf_piastri"
+    ],
+    [
+     "Mark Webber",
+     "rf_webber2"
+    ],
+    [
+     "Jack Brabham",
+     "rf_brabham"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Takuma Sato",
+     "rf_sato"
+    ],
+    [
+     "Kamui Kobayashi",
+     "rf_kobayashi2"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Michael Schumacher",
+     "p_michaelschumacher"
+    ],
+    [
+     "Sebastian Vettel",
+     "rf_vettel2"
+    ],
+    [
+     "Nico Rosberg",
+     "rf_rosberg"
+    ],
+    [
+     "Ralf Schumacher",
+     "rf_ralf"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

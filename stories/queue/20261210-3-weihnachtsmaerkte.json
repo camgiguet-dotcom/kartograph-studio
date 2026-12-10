@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Weihnachtsmärkte jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Weihnachtsmarkt fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Weihnachtsmärkte jedes Bundeslandes 🎄✨ Welcher Weihnachtsmarkt fehlt? Schreib es in die Kommentare 👇 #weihnachtsmarkt #weihnachten #bundesländer #deutschland #glühwein",
+ "oubli": {
+  "lieu": "Baden-Württemberg",
+  "manque": "Stuttgart"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Kölner Weihnachtsmarkt",
+     "wm_koeln"
+    ],
+    [
+     "den Dortmunder Weihnachtsbaum",
+     "wm_dortmund"
+    ],
+    [
+     "den Aachener Weihnachtsmarkt",
+     "wm_aachen"
+    ],
+    [
+     "den Weihnachtsmarkt Düsseldorf",
+     "wm_duesseldorf2"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Trierer Weihnachtsmarkt",
+     "wm_trier"
+    ],
+    [
+     "den Mainzer Weihnachtsmarkt",
+     "wm_mainz"
+    ],
+    [
+     "den Koblenzer Weihnachtsmarkt",
+     "wm_koblenz2"
+    ],
+    [
+     "den Speyerer Weihnachtsmarkt",
+     "wm_speyer"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Weihnachtsmarkt Heidelberg",
+     "wm_heidelberg"
+    ],
+    [
+     "den Freiburger Weihnachtsmarkt",
+     "wm_freiburg"
+    ],
+    [
+     "den Esslinger Mittelaltermarkt",
+     "wm_esslingen"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Weihnachtsmarkt Frankfurt",
+     "wm_frankfurt"
+    ],
+    [
+     "den Sternschnuppenmarkt",
+     "wm_wiesbaden"
+    ],
+    [
+     "den Weihnachtsmarkt Darmstadt",
+     "wm_darmstadt"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Erfurter Weihnachtsmarkt",
+     "wm_erfurt"
+    ],
+    [
+     "den Eisenacher Weihnachtsmarkt",
+     "wm_eisenach"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Dresdner Striezelmarkt",
+     "wm_dresden"
+    ],
+    [
+     "den Leipziger Weihnachtsmarkt",
+     "wm_leipzig2"
+    ],
+    [
+     "den Annaberger Weihnachtsmarkt",
+     "wm_annaberg"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Weihnachtsmarkt Magdeburg",
+     "wm_magdeburg2"
+    ],
+    [
+     "den Weihnachtsmarkt Halle",
+     "wm_halle"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Markt am Gendarmenmarkt",
+     "wm_gendarmenmarkt"
+    ],
+    [
+     "den Spandauer Weihnachtsmarkt",
+     "wm_spandau"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Rostocker Weihnachtsmarkt",
+     "wm_rostock"
+    ],
+    [
+     "den Schweriner Weihnachtsmarkt",
+     "wm_schwerin"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Lübecker Weihnachtsmarkt",
+     "wm_luebeck"
+    ],
+    [
+     "den Kieler Weihnachtsmarkt",
+     "wm_kiel"
+    ],
+    [
+     "den Weihnachtsmarkt Flensburg",
+     "wm_flensburg2"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Hamburger Weihnachtsmarkt",
+     "wm_hamburg"
+    ],
+    [
+     "den Markt Santa Pauli",
+     "wm_santapauli"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Bremer Weihnachtsmarkt",
+     "wm_bremen"
+    ],
+    [
+     "den Schlachte Zauber",
+     "wm_schlachtezauber"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Weihnachtsmarkt Hannover",
+     "wm_hannover"
+    ],
+    [
+     "den Göttinger Weihnachtsmarkt",
+     "wm_goettingen"
+    ],
+    [
+     "den Celler Weihnachtsmarkt",
+     "wm_celle"
+    ],
+    [
+     "den Weihnachtsmarkt Osnabrück",
+     "wm_osnabrueck"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Christkindlesmarkt",
+     "wm_nuernberg2"
+    ],
+    [
+     "den Münchner Christkindlmarkt",
+     "wm_muenchen"
+    ],
+    [
+     "den Reiterlesmarkt",
+     "wm_rothenburg2"
+    ],
+    [
+     "den Würzburger Weihnachtsmarkt",
+     "wm_wuerzburg"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

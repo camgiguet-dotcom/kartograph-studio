@@ -1,0 +1,301 @@
+{
+ "title": "Die berühmtesten Käsesorten jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingskäse fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Käsesorten jedes Landes 🧀🌍 Welcher Käse fehlt? Schreib es in die Kommentare 👇 #käse #käsesorten #länder #deutschland #genuss",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Parmesan"
+ },
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Camembert",
+     "k_camembert"
+    ],
+    [
+     "den Brie",
+     "k_brie"
+    ],
+    [
+     "den Roquefort",
+     "k_roquefort"
+    ],
+    [
+     "den Comté",
+     "k_comte"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Gorgonzola",
+     "k_gorgonzola"
+    ],
+    [
+     "den Mascarpone",
+     "k_mascarpone"
+    ],
+    [
+     "die Burrata",
+     "k_burrata"
+    ],
+    [
+     "den Grana Padano",
+     "k_granapadano"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Feta",
+     "k_feta"
+    ],
+    [
+     "den Kefalotyri",
+     "k_kefalotyri"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Manchego",
+     "k_manchego"
+    ],
+    [
+     "den Tetilla",
+     "k_tetilla"
+    ],
+    [
+     "die Torta del Casar",
+     "k_torta"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Philadelphia",
+     "k_philadelphia"
+    ],
+    [
+     "den Monterey Jack",
+     "k_montereyjack"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Cashel Blue",
+     "k_cashelblue"
+    ],
+    [
+     "den Dubliner",
+     "k_dubliner2"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Stilton",
+     "k_stilton"
+    ],
+    [
+     "den Wensleydale",
+     "k_wensleydale"
+    ],
+    [
+     "den Red Leicester",
+     "k_redleicester"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Brunost",
+     "k_brunost"
+    ],
+    [
+     "den Norvegia",
+     "k_norvegia"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Herrgård",
+     "k_herrgard"
+    ],
+    [
+     "den Västerbotten",
+     "k_vaesterbotten"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Danablu",
+     "k_danablu"
+    ],
+    [
+     "den Esrom",
+     "k_esrom2"
+    ],
+    [
+     "den Danbo",
+     "k_danbo2"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Gouda",
+     "k_gouda"
+    ],
+    [
+     "den Edamer",
+     "k_edamer"
+    ],
+    [
+     "den Leerdammer",
+     "k_leerdammer"
+    ],
+    [
+     "den Maasdam",
+     "k_maasdam"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Emmentaler",
+     "k_emmentaler"
+    ],
+    [
+     "den Gruyère",
+     "k_gruyere"
+    ],
+    [
+     "den Appenzeller",
+     "k_appenzeller"
+    ],
+    [
+     "den Tête de Moine",
+     "k_tetedemoine"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Vorarlberger Bergkäse",
+     "k_vorarlberger"
+    ],
+    [
+     "den Tiroler Bergkäse",
+     "k_bergkaese"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Butterkäse",
+     "k_butterkaese"
+    ],
+    [
+     "den Limburger",
+     "k_limburger"
+    ],
+    [
+     "den Cambozola",
+     "k_cambozola"
+    ],
+    [
+     "den Allgäuer Bergkäse",
+     "k_allgaeuer2"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
