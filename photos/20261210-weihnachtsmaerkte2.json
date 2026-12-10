@@ -38,5 +38,33 @@
  "wm_giessen": {
   "q": "Gießen Weihnachtsmarkt",
   "card": "Gießen Weihnachtsmarkt"
+ },
+ "wm_dresden2": {
+  "q": "Dresdner Striezelmarkt",
+  "card": "Striezelmarkt Dresden"
+ },
+ "wm_leipzig2": {
+  "q": "Leipzig Weihnachtsmarkt Marktplatz",
+  "card": "Weihnachtsmarkt Leipzig"
+ },
+ "wm_chemnitz2": {
+  "q": "Chemnitz Weihnachtsmarkt Rathaus",
+  "card": "Weihnachtsmarkt Chemnitz"
+ },
+ "wm_rothenburg2": {
+  "q": "Rothenburg ob der Tauber Reiterlesmarkt",
+  "card": "Reiterlesmarkt Rothenburg"
+ },
+ "wm_koblenz2": {
+  "q": "Koblenz Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Koblenz"
+ },
+ "wm_nuernberg2": {
+  "q": "Nürnberger Christkindlesmarkt Hauptmarkt",
+  "card": "Christkindlesmarkt Nürnberg"
+ },
+ "wm_flensburg2": {
+  "q": "Flensburg Weihnachtsmarkt",
+  "card": "Weihnachtsmarkt Flensburg"
  }
 }
