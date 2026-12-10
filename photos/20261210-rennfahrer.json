@@ -1,0 +1,258 @@
+{
+ "rf_hamilton": {
+  "wiki": "Lewis Hamilton",
+  "card": "Lewis Hamilton"
+ },
+ "rf_norris": {
+  "wiki": "Lando Norris",
+  "card": "Lando Norris"
+ },
+ "rf_button": {
+  "wiki": "Jenson Button",
+  "card": "Jenson Button"
+ },
+ "rf_mansell": {
+  "wiki": "Nigel Mansell",
+  "card": "Nigel Mansell"
+ },
+ "rf_hill": {
+  "wiki": "Damon Hill",
+  "card": "Damon Hill"
+ },
+ "rf_prost": {
+  "wiki": "Alain Prost",
+  "card": "Alain Prost"
+ },
+ "rf_alesi": {
+  "wiki": "Jean Alesi",
+  "card": "Jean Alesi"
+ },
+ "rf_gasly": {
+  "wiki": "Pierre Gasly",
+  "card": "Pierre Gasly"
+ },
+ "rf_ocon": {
+  "wiki": "Esteban Ocon",
+  "card": "Esteban Ocon"
+ },
+ "rf_alonso": {
+  "wiki": "Fernando Alonso",
+  "card": "Fernando Alonso"
+ },
+ "rf_sainz": {
+  "wiki": "Carlos Sainz junior",
+  "card": "Carlos Sainz"
+ },
+ "rf_antonelli": {
+  "wiki": "Andrea Kimi Antonelli",
+  "card": "Kimi Antonelli"
+ },
+ "rf_fisichella": {
+  "wiki": "Giancarlo Fisichella",
+  "card": "Giancarlo Fisichella"
+ },
+ "rf_trulli": {
+  "wiki": "Jarno Trulli",
+  "card": "Jarno Trulli"
+ },
+ "rf_ascari": {
+  "wiki": "Alberto Ascari",
+  "card": "Alberto Ascari"
+ },
+ "rf_regazzoni": {
+  "wiki": "Clay Regazzoni",
+  "card": "Clay Regazzoni"
+ },
+ "rf_surer": {
+  "wiki": "Marc Surer",
+  "card": "Marc Surer"
+ },
+ "rf_buemi": {
+  "wiki": "Sébastien Buemi",
+  "card": "Sébastien Buemi"
+ },
+ "rf_lauda": {
+  "wiki": "Niki Lauda",
+  "card": "Niki Lauda"
+ },
+ "rf_berger": {
+  "wiki": "Gerhard Berger",
+  "card": "Gerhard Berger"
+ },
+ "rf_wurz": {
+  "wiki": "Alexander Wurz",
+  "card": "Alexander Wurz"
+ },
+ "rf_ickx": {
+  "wiki": "Jacky Ickx",
+  "card": "Jacky Ickx"
+ },
+ "rf_vandoorne": {
+  "wiki": "Stoffel Vandoorne",
+  "card": "Stoffel Vandoorne"
+ },
+ "rf_boutsen": {
+  "wiki": "Thierry Boutsen",
+  "card": "Thierry Boutsen"
+ },
+ "rf_verstappen": {
+  "wiki": "Max Verstappen",
+  "card": "Max Verstappen"
+ },
+ "rf_josverstappen": {
+  "wiki": "Jos Verstappen",
+  "card": "Jos Verstappen"
+ },
+ "rf_devries": {
+  "wiki": "Nyck de Vries",
+  "card": "Nyck de Vries"
+ },
+ "rf_kmagnussen": {
+  "wiki": "Kevin Magnussen",
+  "card": "Kevin Magnussen"
+ },
+ "rf_kristensen": {
+  "wiki": "Tom Kristensen",
+  "card": "Tom Kristensen"
+ },
+ "rf_janmagnussen": {
+  "wiki": "Jan Magnussen",
+  "card": "Jan Magnussen"
+ },
+ "rf_raikkonen": {
+  "wiki": "Kimi Räikkönen",
+  "card": "Kimi Räikkönen"
+ },
+ "rf_hakkinen": {
+  "wiki": "Mika Häkkinen",
+  "card": "Mika Häkkinen"
+ },
+ "rf_bottas": {
+  "wiki": "Valtteri Bottas",
+  "card": "Valtteri Bottas"
+ },
+ "rf_kekerosberg": {
+  "wiki": "Keke Rosberg",
+  "card": "Keke Rosberg"
+ },
+ "rf_gvilleneuve": {
+  "wiki": "Gilles Villeneuve",
+  "card": "Gilles Villeneuve"
+ },
+ "rf_jvilleneuve": {
+  "wiki": "Jacques Villeneuve",
+  "card": "Jacques Villeneuve"
+ },
+ "rf_stroll": {
+  "wiki": "Lance Stroll",
+  "card": "Lance Stroll"
+ },
+ "rf_latifi": {
+  "wiki": "Nicholas Latifi",
+  "card": "Nicholas Latifi"
+ },
+ "rf_andretti": {
+  "wiki": "Mario Andretti",
+  "card": "Mario Andretti"
+ },
+ "rf_patrick": {
+  "wiki": "Danica Patrick",
+  "card": "Danica Patrick"
+ },
+ "rf_senna": {
+  "wiki": "Ayrton Senna",
+  "card": "Ayrton Senna"
+ },
+ "rf_piquet": {
+  "wiki": "Nelson Piquet",
+  "card": "Nelson Piquet"
+ },
+ "rf_fittipaldi": {
+  "wiki": "Emerson Fittipaldi",
+  "card": "Emerson Fittipaldi"
+ },
+ "rf_massa": {
+  "wiki": "Felipe Massa",
+  "card": "Felipe Massa"
+ },
+ "rf_barrichello": {
+  "wiki": "Rubens Barrichello",
+  "card": "Rubens Barrichello"
+ },
+ "rf_fangio": {
+  "wiki": "Juan Manuel Fangio",
+  "card": "Juan Manuel Fangio"
+ },
+ "rf_reutemann": {
+  "wiki": "Carlos Reutemann",
+  "card": "Carlos Reutemann"
+ },
+ "rf_ricciardo": {
+  "wiki": "Daniel Ricciardo",
+  "card": "Daniel Ricciardo"
+ },
+ "rf_webber": {
+  "wiki": "Mark Webber",
+  "card": "Mark Webber"
+ },
+ "rf_piastri": {
+  "wiki": "Oscar Piastri",
+  "card": "Oscar Piastri"
+ },
+ "rf_brabham": {
+  "wiki": "Jack Brabham",
+  "card": "Jack Brabham"
+ },
+ "rf_vettel": {
+  "wiki": "Sebastian Vettel",
+  "card": "Sebastian Vettel"
+ },
+ "rf_rosberg": {
+  "wiki": "Nico Rosberg",
+  "card": "Nico Rosberg"
+ },
+ "rf_ralf": {
+  "wiki": "Ralf Schumacher",
+  "card": "Ralf Schumacher"
+ },
+ "rf_huelkenberg": {
+  "wiki": "Nico Hülkenberg",
+  "card": "Nico Hülkenberg"
+ },
+ "rf_mclaren": {
+  "wiki": "Bruce McLaren",
+  "card": "Bruce McLaren"
+ },
+ "rf_hulme": {
+  "wiki": "Denny Hulme",
+  "card": "Denny Hulme"
+ },
+ "rf_lawson": {
+  "wiki": "Liam Lawson",
+  "card": "Liam Lawson"
+ },
+ "rf_sato": {
+  "wiki": "Takuma Sato",
+  "card": "Takuma Sato"
+ },
+ "rf_kobayashi": {
+  "wiki": "Kamui Kobayashi",
+  "card": "Kamui Kobayashi"
+ },
+ "rf_perez": {
+  "wiki": "Sergio Pérez",
+  "card": "Sergio Pérez"
+ },
+ "rf_peterson": {
+  "wiki": "Ronnie Peterson",
+  "card": "Ronnie Peterson"
+ },
+ "rf_ericsson": {
+  "wiki": "Marcus Ericsson",
+  "card": "Marcus Ericsson"
+ },
+ "rf_leclerc": {
+  "wiki": "Charles Leclerc",
+  "card": "Charles Leclerc"
+ }
+}

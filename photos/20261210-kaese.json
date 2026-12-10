@@ -1,0 +1,218 @@
+{
+ "k_camembert": {
+  "wiki": "Camembert",
+  "q": "Camembert cheese"
+ },
+ "k_brie": {
+  "wiki": "Brie (Käse)",
+  "q": "Brie cheese"
+ },
+ "k_roquefort": {
+  "wiki": "Roquefort (Käse)",
+  "q": "Roquefort cheese"
+ },
+ "k_comte": {
+  "wiki": "Comté (Käse)",
+  "q": "Comté cheese"
+ },
+ "k_parmesan": {
+  "wiki": "Parmigiano Reggiano",
+  "q": "Parmigiano Reggiano cheese"
+ },
+ "k_gorgonzola": {
+  "wiki": "Gorgonzola (Käse)",
+  "q": "Gorgonzola cheese"
+ },
+ "k_mascarpone": {
+  "wiki": "Mascarpone",
+  "q": "Mascarpone cheese"
+ },
+ "k_pecorino": {
+  "wiki": "Pecorino",
+  "q": "Pecorino cheese"
+ },
+ "k_mozzarella": {
+  "wiki": "Mozzarella",
+  "q": "Mozzarella cheese"
+ },
+ "k_emmentaler": {
+  "wiki": "Emmentaler (Käse)",
+  "q": "Emmentaler cheese"
+ },
+ "k_gruyere": {
+  "wiki": "Gruyère (Käse)",
+  "q": "Gruyère cheese"
+ },
+ "k_appenzeller": {
+  "wiki": "Appenzeller (Käse)",
+  "q": "Appenzeller cheese"
+ },
+ "k_sbrinz": {
+  "wiki": "Sbrinz",
+  "q": "Sbrinz cheese"
+ },
+ "k_vorarlberger": {
+  "wiki": "Vorarlberger Bergkäse",
+  "q": "Vorarlberger Bergkäse cheese"
+ },
+ "k_graukaese": {
+  "wiki": "Tiroler Graukäse",
+  "q": "Tiroler Graukäse cheese"
+ },
+ "k_feta": {
+  "wiki": "Feta",
+  "q": "Feta cheese"
+ },
+ "k_kasseri": {
+  "wiki": "Kasseri",
+  "q": "Kasseri cheese"
+ },
+ "k_graviera": {
+  "wiki": "Graviera",
+  "q": "Graviera cheese"
+ },
+ "k_halloumi": {
+  "wiki": "Halloumi",
+  "q": "Halloumi cheese"
+ },
+ "k_anari": {
+  "wiki": "Anari",
+  "q": "Anari cheese"
+ },
+ "k_manchego": {
+  "wiki": "Manchego",
+  "q": "Manchego cheese"
+ },
+ "k_cabrales": {
+  "wiki": "Cabrales",
+  "q": "Cabrales cheese"
+ },
+ "k_mahon": {
+  "wiki": "Mahón (Käse)",
+  "q": "Mahón cheese"
+ },
+ "k_idiazabal": {
+  "wiki": "Idiazabal",
+  "q": "Idiazabal cheese"
+ },
+ "k_gouda": {
+  "wiki": "Gouda (Käse)",
+  "q": "Gouda cheese"
+ },
+ "k_edamer": {
+  "wiki": "Edamer",
+  "q": "Edamer cheese"
+ },
+ "k_leerdammer": {
+  "wiki": "Leerdammer",
+  "q": "Leerdammer cheese"
+ },
+ "k_maasdam": {
+  "wiki": "Maasdamer",
+  "q": "Maasdamer cheese"
+ },
+ "k_cheddar": {
+  "wiki": "Cheddar (Käse)",
+  "q": "Cheddar cheese"
+ },
+ "k_stilton": {
+  "wiki": "Stilton (Käse)",
+  "q": "Stilton cheese"
+ },
+ "k_wensleydale": {
+  "wiki": "Wensleydale (Käse)",
+  "q": "Wensleydale cheese"
+ },
+ "k_redleicester": {
+  "wiki": "Red Leicester",
+  "q": "Red Leicester cheese"
+ },
+ "k_cheshire": {
+  "wiki": "Cheshire (Käse)",
+  "q": "Cheshire cheese"
+ },
+ "k_dubliner": {
+  "wiki": "Dubliner",
+  "q": "Dubliner cheese"
+ },
+ "k_cashelblue": {
+  "wiki": "Cashel Blue",
+  "q": "Cashel Blue cheese"
+ },
+ "k_philadelphia": {
+  "wiki": "Philadelphia (Frischkäse)",
+  "q": "Philadelphia (Frischkäse) cheese"
+ },
+ "k_montereyjack": {
+  "wiki": "Monterey Jack",
+  "q": "Monterey Jack cheese"
+ },
+ "k_jarlsberg": {
+  "wiki": "Jarlsberger",
+  "q": "Jarlsberger cheese"
+ },
+ "k_norvegia": {
+  "wiki": "Norvegia",
+  "q": "Norvegia cheese"
+ },
+ "k_brunost": {
+  "wiki": "Brunost",
+  "q": "Brunost cheese"
+ },
+ "k_havarti": {
+  "wiki": "Havarti",
+  "q": "Havarti cheese"
+ },
+ "k_danablu": {
+  "wiki": "Danablu",
+  "q": "Danablu cheese"
+ },
+ "k_danbo": {
+  "wiki": "Danbo",
+  "q": "Danbo cheese"
+ },
+ "k_esrom": {
+  "wiki": "Esrom",
+  "q": "Esrom cheese"
+ },
+ "k_vaesterbotten": {
+  "wiki": "Västerbottensost",
+  "q": "Västerbottensost cheese"
+ },
+ "k_herrgard": {
+  "wiki": "Herrgårdsost",
+  "q": "Herrgårdsost cheese"
+ },
+ "k_herve": {
+  "wiki": "Herve (Käse)",
+  "q": "Herve cheese"
+ },
+ "k_passendale": {
+  "wiki": "Passendale",
+  "q": "Passendale cheese"
+ },
+ "k_allgaeuer": {
+  "wiki": "Allgäuer Emmentaler",
+  "q": "Allgäuer Emmentaler cheese"
+ },
+ "k_tilsiter": {
+  "wiki": "Tilsiter",
+  "q": "Tilsiter cheese"
+ },
+ "k_cambozola": {
+  "wiki": "Cambozola",
+  "q": "Cambozola cheese"
+ },
+ "k_butterkaese": {
+  "wiki": "Butterkäse",
+  "q": "Butterkäse cheese"
+ },
+ "k_limburger": {
+  "wiki": "Limburger",
+  "q": "Limburger cheese"
+ },
+ "k_romadur": {
+  "wiki": "Romadur",
+  "q": "Romadur cheese"
+ }
+}

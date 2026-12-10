@@ -1,0 +1,166 @@
+{
+ "bm_astra": {
+  "wiki": "Astra (Bier)",
+  "q": "Astra Bier Flasche"
+ },
+ "bm_holsten": {
+  "wiki": "Holsten",
+  "q": "Holsten Bier Flasche"
+ },
+ "bm_ratsherrn": {
+  "wiki": "Ratsherrn",
+  "q": "Ratsherrn Bier Flasche"
+ },
+ "bm_haakebeck": {
+  "wiki": "Haake-Beck",
+  "q": "Haake-Beck Bier Flasche"
+ },
+ "bm_hemelinger": {
+  "wiki": "Hemelinger",
+  "q": "Hemelinger Bier Flasche"
+ },
+ "bm_herrenhaeuser": {
+  "wiki": "Herrenhäuser Brauerei",
+  "q": "Herrenhäuser Brauerei Bier Flasche"
+ },
+ "bm_einbecker": {
+  "wiki": "Einbecker Brauhaus",
+  "q": "Einbecker Brauhaus Bier Flasche"
+ },
+ "bm_veltins": {
+  "wiki": "Veltins",
+  "q": "Veltins Bier Flasche"
+ },
+ "bm_frueh": {
+  "wiki": "Früh Kölsch",
+  "q": "Früh Kölsch Bier Flasche"
+ },
+ "bm_koenigsbacher": {
+  "wiki": "Königsbacher",
+  "q": "Königsbacher Bier Flasche"
+ },
+ "bm_beckers": {
+  "wiki": "Becker’s Bräu",
+  "q": "Becker’s Bräu Bier Flasche"
+ },
+ "bm_rothaus": {
+  "wiki": "Rothaus",
+  "q": "Rothaus Bier Flasche"
+ },
+ "bm_fuerstenberg": {
+  "wiki": "Fürstenberg (Brauerei)",
+  "q": "Fürstenberg Bier Flasche"
+ },
+ "bm_dinkelacker": {
+  "wiki": "Dinkelacker",
+  "q": "Dinkelacker Bier Flasche"
+ },
+ "bm_eichbaum": {
+  "wiki": "Eichbaum (Brauerei)",
+  "q": "Eichbaum Bier Flasche"
+ },
+ "bm_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding-Brauerei Bier Flasche"
+ },
+ "bm_henninger": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger-Bräu Bier Flasche"
+ },
+ "bm_licher": {
+  "wiki": "Licher Privatbrauerei",
+  "q": "Licher Privatbrauerei Bier Flasche"
+ },
+ "bm_schoefferhofer": {
+  "wiki": "Schöfferhofer",
+  "q": "Schöfferhofer Bier Flasche"
+ },
+ "bm_altenburger": {
+  "wiki": "Altenburger Brauerei",
+  "q": "Altenburger Brauerei Bier Flasche"
+ },
+ "bm_radeberger": {
+  "wiki": "Radeberger Pilsner",
+  "q": "Radeberger Pilsner Bier Flasche"
+ },
+ "bm_sternburg": {
+  "wiki": "Sternburg Bier",
+  "q": "Sternburg Bier Bier Flasche"
+ },
+ "bm_urkrostitzer": {
+  "wiki": "Ur-Krostitzer",
+  "q": "Ur-Krostitzer Bier Flasche"
+ },
+ "bm_schultheiss": {
+  "wiki": "Schultheiss (Brauerei)",
+  "q": "Schultheiss Bier Flasche"
+ },
+ "bm_berlinerpilsner": {
+  "wiki": "Berliner Pilsner",
+  "q": "Berliner Pilsner Bier Flasche"
+ },
+ "bm_luebzer": {
+  "wiki": "Lübzer",
+  "q": "Lübzer Bier Flasche"
+ },
+ "bm_stoertebeker": {
+  "wiki": "Störtebeker (Brauerei)",
+  "q": "Störtebeker Bier Flasche"
+ },
+ "bm_rostocker": {
+  "wiki": "Rostocker Brauerei",
+  "q": "Rostocker Brauerei Bier Flasche"
+ },
+ "bm_augustiner": {
+  "wiki": "Augustiner-Bräu",
+  "q": "Augustiner-Bräu Bier Flasche"
+ },
+ "bm_erdinger": {
+  "wiki": "Erdinger Weißbräu",
+  "q": "Erdinger Weißbräu Bier Flasche"
+ },
+ "bm_weihenstephaner": {
+  "wiki": "Weihenstephaner",
+  "q": "Weihenstephaner Bier Flasche"
+ },
+ "bm_franziskaner": {
+  "wiki": "Franziskaner (Bier)",
+  "q": "Franziskaner Bier Flasche"
+ },
+ "bm_hofbraeu": {
+  "wiki": "Hofbräu München",
+  "q": "Hofbräu München Bier Flasche"
+ },
+ "bm_loewenbraeu": {
+  "wiki": "Löwenbräu",
+  "q": "Löwenbräu Bier Flasche"
+ },
+ "bm_flensburger": {
+  "wiki": "Flensburger Brauerei",
+  "q": "Flensburger Brauerei Bier Flasche"
+ },
+ "bm_diebels": {
+  "wiki": "Diebels",
+  "q": "Diebels Bier Flasche"
+ },
+ "bm_warsteiner": {
+  "wiki": "Warsteiner",
+  "q": "Warsteiner Bier Flasche"
+ },
+ "bm_krombacher": {
+  "wiki": "Krombacher",
+  "q": "Krombacher Bier Flasche"
+ },
+ "bm_landskron": {
+  "wiki": "Landskron-Brauerei",
+  "q": "Landskron-Brauerei Bier Flasche"
+ },
+ "bm_hasseroeder": {
+  "wiki": "Hasseröder",
+  "q": "Hasseröder Bier Flasche"
+ },
+ "bm_wernesgruener": {
+  "wiki": "Wernesgrüner",
+  "q": "Wernesgrüner Bier Flasche"
+ }
+}
