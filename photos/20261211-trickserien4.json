@@ -1,0 +1,72 @@
+{
+ "tv_patmat3": {
+  "wiki": "Pat a Mat",
+  "q": "Pat a Mat",
+  "card": "Pat und Mat",
+  "nonfree": true,
+  "en": "Pat & Mat"
+ },
+ "tv_pippi2": {
+  "wiki": "Pippi Langstrumpf",
+  "q": "Pippi Langstrumpf",
+  "card": "Pippi Langstrumpf",
+  "nonfree": true,
+  "en": "Pippi Longstocking (TV series)"
+ },
+ "tv_reksio": {
+  "wiki": "Reksio",
+  "q": "Reksio",
+  "card": "Reksio",
+  "nonfree": true,
+  "en": "Reksio"
+ },
+ "tv_calimero3": {
+  "wiki": "Calimero",
+  "q": "Calimero",
+  "card": "Calimero",
+  "nonfree": true,
+  "en": "Calimero (TV series)"
+ },
+ "tv_kaeptn": {
+  "wiki": "Käpt’n Blaubär",
+  "q": "Käpt’n Blaubär",
+  "card": "Käpt’n Blaubär",
+  "nonfree": true,
+  "en": "Captain Bluebear"
+ },
+ "tv_bob2": {
+  "wiki": "Bob der Baumeister",
+  "q": "Bob der Baumeister",
+  "card": "Bob der Baumeister",
+  "nonfree": true,
+  "en": "Bob the Builder"
+ },
+ "tv_eisbaer": {
+  "wiki": "Lars der kleine Eisbär",
+  "q": "Lars der kleine Eisbär",
+  "card": "Der kleine Eisbär",
+  "nonfree": true,
+  "en": "Little Polar Bear"
+ },
+ "tv_fixfoxi": {
+  "wiki": "Fix und Foxi",
+  "q": "Fix und Foxi",
+  "card": "Fix und Foxi",
+  "nonfree": true,
+  "en": "Fix and Foxi"
+ },
+ "tv_bibi2": {
+  "wiki": "Bibi Blocksberg",
+  "q": "Bibi Blocksberg",
+  "card": "Bibi Blocksberg",
+  "nonfree": true,
+  "en": "Bibi Blocksberg"
+ },
+ "tv_winx3": {
+  "wiki": "Winx Club",
+  "q": "Winx Club",
+  "card": "Winx Club",
+  "nonfree": true,
+  "en": "Winx Club (TV series)"
+ }
+}
