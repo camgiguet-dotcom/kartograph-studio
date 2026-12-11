@@ -1,0 +1,62 @@
+{
+ "z3_goldbaer": {
+  "wiki": "Goldbären",
+  "q": "Goldbären",
+  "card": "Haribo Goldbären"
+ },
+ "z3_haribo": {
+  "wiki": "Haribo",
+  "q": "Haribo",
+  "card": "Haribo"
+ },
+ "z3_gummibaer": {
+  "wiki": "Gummibärchen",
+  "q": "Gummibärchen",
+  "card": "Gummibärchen"
+ },
+ "z3_waffel": {
+  "wiki": "Belgische Waffel",
+  "q": "Belgische Waffel",
+  "card": "Belgische Waffel"
+ },
+ "z3_neuhaus": {
+  "wiki": "Neuhaus (Schokolade)",
+  "q": "Neuhaus (Schokolade)",
+  "card": "Neuhaus"
+ },
+ "z3_timtam": {
+  "wiki": "Tim Tam",
+  "q": "Tim Tam",
+  "card": "Tim Tam"
+ },
+ "z3_lamington": {
+  "wiki": "Lamington",
+  "q": "Lamington",
+  "card": "Lamington"
+ },
+ "z3_kitkat": {
+  "wiki": "Kit Kat",
+  "q": "Kit Kat",
+  "card": "Kit Kat"
+ },
+ "z3_nutellab": {
+  "wiki": "Nutella",
+  "q": "Nutella",
+  "card": "Nutella"
+ },
+ "z3_ruebli": {
+  "wiki": "Leibniz-Keks",
+  "q": "Leibniz-Keks",
+  "card": "Leibniz Butterkeks"
+ },
+ "z3_ahorn": {
+  "wiki": "Ahornsirup",
+  "q": "Ahornsirup",
+  "card": "Ahornsirup"
+ },
+ "z3_mars": {
+  "wiki": "Mars (Schokoriegel)",
+  "q": "Mars (Schokoriegel)",
+  "card": "Mars"
+ }
+}
