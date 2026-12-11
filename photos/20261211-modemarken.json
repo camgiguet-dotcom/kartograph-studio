@@ -1,0 +1,282 @@
+{
+ "mo_gucci": {
+  "wiki": "Gucci",
+  "q": "Gucci",
+  "card": "Gucci",
+  "nonfree": true,
+  "en": "Gucci"
+ },
+ "mo_prada": {
+  "wiki": "Prada",
+  "q": "Prada",
+  "card": "Prada",
+  "nonfree": true,
+  "en": "Prada"
+ },
+ "mo_versace": {
+  "wiki": "Versace",
+  "q": "Versace",
+  "card": "Versace",
+  "nonfree": true,
+  "en": "Versace"
+ },
+ "mo_armani": {
+  "wiki": "Armani",
+  "q": "Armani",
+  "card": "Armani",
+  "nonfree": true,
+  "en": "Armani"
+ },
+ "mo_lv": {
+  "wiki": "Louis Vuitton",
+  "q": "Louis Vuitton",
+  "card": "Louis Vuitton",
+  "nonfree": true,
+  "en": "Louis Vuitton"
+ },
+ "mo_dior": {
+  "wiki": "Dior",
+  "q": "Dior",
+  "card": "Dior",
+  "nonfree": true,
+  "en": "Dior"
+ },
+ "mo_hermes": {
+  "wiki": "Hermès",
+  "q": "Hermès",
+  "card": "Hermès",
+  "nonfree": true,
+  "en": "Hermès"
+ },
+ "mo_lacoste": {
+  "wiki": "Lacoste",
+  "q": "Lacoste",
+  "card": "Lacoste",
+  "nonfree": true,
+  "en": "Lacoste"
+ },
+ "mo_zara": {
+  "wiki": "Zara (Unternehmen)",
+  "q": "Zara (Unternehmen)",
+  "card": "Zara",
+  "nonfree": true,
+  "en": "Zara (Unternehmen)"
+ },
+ "mo_mango": {
+  "wiki": "Mango (Unternehmen)",
+  "q": "Mango (Unternehmen)",
+  "card": "Mango",
+  "nonfree": true,
+  "en": "Mango (Unternehmen)"
+ },
+ "mo_desigual": {
+  "wiki": "Desigual",
+  "q": "Desigual",
+  "card": "Desigual",
+  "nonfree": true,
+  "en": "Desigual"
+ },
+ "mo_pullbear": {
+  "wiki": "Pull & Bear",
+  "q": "Pull & Bear",
+  "card": "Pull und Bear",
+  "nonfree": true,
+  "en": "Pull & Bear"
+ },
+ "mo_burberry": {
+  "wiki": "Burberry",
+  "q": "Burberry",
+  "card": "Burberry",
+  "nonfree": true,
+  "en": "Burberry"
+ },
+ "mo_fredperry": {
+  "wiki": "Fred Perry",
+  "q": "Fred Perry",
+  "card": "Fred Perry",
+  "nonfree": true,
+  "en": "Fred Perry"
+ },
+ "mo_superdry": {
+  "wiki": "Superdry",
+  "q": "Superdry",
+  "card": "Superdry",
+  "nonfree": true,
+  "en": "Superdry"
+ },
+ "mo_barbour": {
+  "wiki": "Barbour",
+  "q": "Barbour",
+  "card": "Barbour",
+  "nonfree": true,
+  "en": "Barbour"
+ },
+ "mo_gstar": {
+  "wiki": "G-Star Raw",
+  "q": "G-Star Raw",
+  "card": "G-Star Raw",
+  "nonfree": true,
+  "en": "G-Star Raw"
+ },
+ "mo_ca": {
+  "wiki": "C&A",
+  "q": "C&A",
+  "card": "C und A",
+  "nonfree": true,
+  "en": "C&A"
+ },
+ "mo_hunkemoeller": {
+  "wiki": "Hunkemöller",
+  "q": "Hunkemöller",
+  "card": "Hunkemöller",
+  "nonfree": true,
+  "en": "Hunkemöller"
+ },
+ "mo_ecco": {
+  "wiki": "Ecco (Unternehmen)",
+  "q": "Ecco (Unternehmen)",
+  "card": "Ecco",
+  "nonfree": true,
+  "en": "Ecco (Unternehmen)"
+ },
+ "mo_jackjones": {
+  "wiki": "Jack & Jones",
+  "q": "Jack & Jones",
+  "card": "Jack und Jones",
+  "nonfree": true,
+  "en": "Jack & Jones"
+ },
+ "mo_veromoda": {
+  "wiki": "Vero Moda",
+  "q": "Vero Moda",
+  "card": "Vero Moda",
+  "nonfree": true,
+  "en": "Vero Moda"
+ },
+ "mo_hm": {
+  "wiki": "Hennes & Mauritz",
+  "q": "Hennes & Mauritz",
+  "card": "H und M",
+  "nonfree": true,
+  "en": "Hennes & Mauritz"
+ },
+ "mo_fjallraven": {
+  "wiki": "Fjällräven",
+  "q": "Fjällräven",
+  "card": "Fjällräven",
+  "nonfree": true,
+  "en": "Fjällräven"
+ },
+ "mo_canadagoose": {
+  "wiki": "Canada Goose",
+  "q": "Canada Goose",
+  "card": "Canada Goose",
+  "nonfree": true,
+  "en": "Canada Goose"
+ },
+ "mo_lululemon": {
+  "wiki": "Lululemon Athletica",
+  "q": "Lululemon Athletica",
+  "card": "Lululemon",
+  "nonfree": true,
+  "en": "Lululemon Athletica"
+ },
+ "mo_nike": {
+  "wiki": "Nike",
+  "q": "Nike",
+  "card": "Nike",
+  "nonfree": true,
+  "en": "Nike"
+ },
+ "mo_levis": {
+  "wiki": "Levi Strauss & Co.",
+  "q": "Levi Strauss & Co.",
+  "card": "Levi's",
+  "nonfree": true,
+  "en": "Levi Strauss & Co."
+ },
+ "mo_ralphlauren": {
+  "wiki": "Ralph Lauren Corporation",
+  "q": "Ralph Lauren Corporation",
+  "card": "Ralph Lauren",
+  "nonfree": true,
+  "en": "Ralph Lauren Corporation"
+ },
+ "mo_tommy": {
+  "wiki": "Tommy Hilfiger",
+  "q": "Tommy Hilfiger",
+  "card": "Tommy Hilfiger",
+  "nonfree": true,
+  "en": "Tommy Hilfiger"
+ },
+ "mo_billabong": {
+  "wiki": "Billabong",
+  "q": "Billabong",
+  "card": "Billabong",
+  "nonfree": true,
+  "en": "Billabong"
+ },
+ "mo_quiksilver": {
+  "wiki": "Quiksilver",
+  "q": "Quiksilver",
+  "card": "Quiksilver",
+  "nonfree": true,
+  "en": "Quiksilver"
+ },
+ "mo_uniqlo": {
+  "wiki": "Uniqlo",
+  "q": "Uniqlo",
+  "card": "Uniqlo",
+  "nonfree": true,
+  "en": "Uniqlo"
+ },
+ "mo_asics": {
+  "wiki": "Asics",
+  "q": "Asics",
+  "card": "Asics",
+  "nonfree": true,
+  "en": "Asics"
+ },
+ "mo_bally": {
+  "wiki": "Bally (Unternehmen)",
+  "q": "Bally (Unternehmen)",
+  "card": "Bally",
+  "nonfree": true,
+  "en": "Bally (Unternehmen)"
+ },
+ "mo_freitag": {
+  "wiki": "Freitag (Unternehmen)",
+  "q": "Freitag (Unternehmen)",
+  "card": "Freitag",
+  "nonfree": true,
+  "en": "Freitag (Unternehmen)"
+ },
+ "mo_wolford": {
+  "wiki": "Wolford",
+  "q": "Wolford",
+  "card": "Wolford",
+  "nonfree": true,
+  "en": "Wolford"
+ },
+ "mo_palmers": {
+  "wiki": "Palmers (Unternehmen)",
+  "q": "Palmers (Unternehmen)",
+  "card": "Palmers",
+  "nonfree": true,
+  "en": "Palmers (Unternehmen)"
+ },
+ "mo_birkenstock": {
+  "wiki": "Birkenstock",
+  "q": "Birkenstock",
+  "card": "Birkenstock",
+  "nonfree": true,
+  "en": "Birkenstock"
+ },
+ "mo_jackwolfskin": {
+  "wiki": "Jack Wolfskin",
+  "q": "Jack Wolfskin",
+  "card": "Jack Wolfskin",
+  "nonfree": true,
+  "en": "Jack Wolfskin"
+ }
+}
