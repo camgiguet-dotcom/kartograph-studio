@@ -1,0 +1,310 @@
+{
+ "title": "Die berühmtesten Süßigkeiten jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Süßigkeit fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Süßigkeiten jedes Landes 🍫🌍 Welche Süßigkeit fehlt bei dir? Schreib es in die Kommentare 👇 #süßigkeiten #schokolade #naschen #weltweit #deutschland",
+ "oubli": {
+  "lieu": "Spanien",
+  "manque": "Chupa Chups"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die M und Ms",
+     "z_mms"
+    ],
+    [
+     "den Snickers",
+     "z_snickers"
+    ],
+    [
+     "die Oreos",
+     "z_oreo"
+    ],
+    [
+     "die Reeses",
+     "z2_reeses"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Turrón",
+     "z_turron"
+    ],
+    [
+     "die Churros",
+     "w_churros"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Macarons",
+     "z_macarons"
+    ],
+    [
+     "die Crêpes",
+     "w_crepe"
+    ],
+    [
+     "den Nougat aus Montélimar",
+     "z2_nougat"
+    ],
+    [
+     "den Carambar",
+     "z_carambar"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Cadbury",
+     "z_cadbury"
+    ],
+    [
+     "das KitKat",
+     "z3_kitkat"
+    ],
+    [
+     "die Maltesers",
+     "z_maltesers"
+    ],
+    [
+     "das Twix",
+     "z_twix"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Belgische Waffel",
+     "z3_waffel"
+    ],
+    [
+     "die Lotus Kekse",
+     "z2_lotus"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Stroopwafel",
+     "w_stroopwafel"
+    ],
+    [
+     "den Tony’s Chocolonely",
+     "z2_tonys"
+    ],
+    [
+     "die Poffertjes",
+     "w_poffertjes"
+    ],
+    [
+     "den Drop",
+     "z2_drop"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Toblerone",
+     "z_toblerone"
+    ],
+    [
+     "die Ricola Bonbons",
+     "z_ricola"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Sachertorte",
+     "w_sachertorte"
+    ],
+    [
+     "den Kaiserschmarrn",
+     "kaiserschmarrn"
+    ],
+    [
+     "die Mozartkugel",
+     "z_mozartkugel"
+    ],
+    [
+     "die Manner Schnitten",
+     "z2_manner"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Nutella",
+     "z_nutella"
+    ],
+    [
+     "den Ferrero Rocher",
+     "z_ferrero"
+    ],
+    [
+     "das Tiramisu",
+     "w_tiramisu"
+    ],
+    [
+     "den Kinder Bueno",
+     "z_kinderbueno"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Baklava",
+     "w_baklava"
+    ],
+    [
+     "das Lokum",
+     "z_lokum"
+    ]
+   ],
+   "geo": "Turkey",
+   "text": "Die Türkei"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Pocky",
+     "z_pocky"
+    ],
+    [
+     "die Mochi",
+     "z_mochi"
+    ],
+    [
+     "den Hi-Chew",
+     "z_hichew"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Tim Tam",
+     "z3_timtam"
+    ],
+    [
+     "den Lamington",
+     "z3_lamington"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Ahornsirup",
+     "z3_ahorn"
+    ],
+    [
+     "den Nanaimo Riegel",
+     "w_nanaimo"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Haribo Goldbären",
+     "z3_gummibaer"
+    ],
+    [
+     "den Ritter Sport",
+     "q_rittersport"
+    ],
+    [
+     "die Merci Schokolade",
+     "z_merci"
+    ],
+    [
+     "das Toffifee",
+     "z_toffifee"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

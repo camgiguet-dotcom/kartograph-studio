@@ -1,0 +1,305 @@
+{
+ "title": "Die berühmtesten Zeichentrickserien jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Serie fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Zeichentrickserien jedes Landes 📺🌍 Welche Serie fehlt bei dir? Schreib es in die Kommentare 👇 #zeichentrick #kindheit #cartoon #nostalgie #deutschland",
+ "oubli": {
+  "lieu": "Japan",
+  "manque": "Dragon Ball"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Simpsons",
+     "tv_simpsons"
+    ],
+    [
+     "SpongeBob",
+     "tv_spongebob"
+    ],
+    [
+     "Family Guy",
+     "tv_familyguy"
+    ],
+    [
+     "Tom und Jerry",
+     "tv_tomjerry"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Caillou",
+     "tv_caillou"
+    ],
+    [
+     "Franklin",
+     "tv_franklin"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Pokémon",
+     "tv_pokemon"
+    ],
+    [
+     "One Piece",
+     "tv_onepiece"
+    ],
+    [
+     "Naruto",
+     "tv_naruto"
+    ],
+    [
+     "Detektiv Conan",
+     "tv_conan"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Bluey",
+     "tv_bluey"
+    ],
+    [
+     "Blinky Bill",
+     "tv_blinky"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Mascha und der Bär",
+     "tv_mascha"
+    ],
+    [
+     "Nu Pogodi",
+     "tv_nupogodi"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Finnland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Mumins",
+     "tv_mumins"
+    ],
+    [
+     "Angry Birds Toons",
+     "tv_angrybirds"
+    ]
+   ],
+   "geo": "Finland"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Pippi Langstrumpf",
+     "tv_pippi2"
+    ],
+    [
+     "Wickie und die starken Männer",
+     "tv_wickie"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Der kleine Maulwurf",
+     "tv_maulwurf"
+    ],
+    [
+     "Pat und Mat",
+     "tv_patmat4"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Miffy",
+     "tv_miffy"
+    ],
+    [
+     "Alfred Jodocus Kwak",
+     "tv_kwak"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Schlümpfe",
+     "tv_schluempfe"
+    ],
+    [
+     "Lucky Luke",
+     "tv_luckyluke"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Asterix",
+     "tv_asterix"
+    ],
+    [
+     "Miraculous",
+     "tv_miraculous"
+    ],
+    [
+     "Oggy und die Kakerlaken",
+     "tv_oggy"
+    ],
+    [
+     "Barbapapa",
+     "tv_barbapapa"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Pocoyo",
+     "tv_pocoyo"
+    ],
+    [
+     "Mit Willy Fog um die Welt",
+     "tv_willyfog"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Pingu",
+     "tv_pingu"
+    ],
+    [
+     "Heidi",
+     "tv_heidi"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Peppa Wutz",
+     "tv_peppa"
+    ],
+    [
+     "Shaun das Schaf",
+     "tv_shaun"
+    ],
+    [
+     "Thomas die kleine Lokomotive",
+     "tv_thomas"
+    ],
+    [
+     "Wallace und Gromit",
+     "tv_wallace"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Die Sendung mit der Maus",
+     "tv_maus"
+    ],
+    [
+     "Biene Maja",
+     "tv_maja"
+    ],
+    [
+     "Benjamin Blümchen",
+     "tv_blumchen"
+    ],
+    [
+     "Pumuckl",
+     "tv_pumuckl"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

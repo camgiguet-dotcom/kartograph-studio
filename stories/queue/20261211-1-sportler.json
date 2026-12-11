@@ -1,0 +1,288 @@
+{
+ "title": "Die berühmtesten Sportler jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Sportler fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Sportler jedes Bundeslandes 🇩🇪🏆 Wer fehlt bei dir? Schreib es in die Kommentare 👇 #sportler #bundesländer #deutschland #fußball #heimat",
+ "oubli": {
+  "lieu": "Hessen",
+  "manque": "Sebastian Vettel"
+ },
+ "scenes": [
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Boris Becker",
+     "tn_becker"
+    ],
+    [
+     "Steffi Graf",
+     "tn_graf2"
+    ],
+    [
+     "Jürgen Klopp",
+     "p_jurgenklopp"
+    ],
+    [
+     "Joshua Kimmich",
+     "sp_kimmich"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Rudi Völler",
+     "sp_voeller"
+    ],
+    [
+     "Nico Rosberg",
+     "rf_rosberg"
+    ],
+    [
+     "Timo Boll",
+     "sp_boll"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Mario Basler",
+     "sp_basler"
+    ],
+    [
+     "André Schürrle",
+     "sp_schuerrle"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Michael Schumacher",
+     "p_michaelschumacher"
+    ],
+    [
+     "Manuel Neuer",
+     "f_neuer"
+    ],
+    [
+     "Mesut Özil",
+     "sp_oezil"
+    ],
+    [
+     "Marco Reus",
+     "sp_reus2"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Per Mertesacker",
+     "sp_mertesacker"
+    ],
+    [
+     "Dennis Schröder",
+     "sp_schroeder"
+    ],
+    [
+     "Niclas Füllkrug",
+     "sp_fuellkrug"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Angelique Kerber",
+     "tn_kerber"
+    ],
+    [
+     "Julian Brandt",
+     "sp_brandt"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Uwe Seeler",
+     "sp_seeler"
+    ],
+    [
+     "Alexander Zverev",
+     "tn_zverev"
+    ],
+    [
+     "Jonathan Tah",
+     "sp_tah"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Max Kruse",
+     "sp_kruse"
+    ],
+    [
+     "Julia Görges",
+     "sp_goerges"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Toni Kroos",
+     "p_tonikroos"
+    ],
+    [
+     "Jan Ullrich",
+     "sp_ullrich"
+    ],
+    [
+     "Thomas Doll",
+     "sp_doll"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Henry Maske",
+     "sp_maske"
+    ],
+    [
+     "Britta Steffen",
+     "sp_steffen"
+    ],
+    [
+     "Robert Harting",
+     "sp_harting"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Jérôme Boateng",
+     "sp_boateng"
+    ],
+    [
+     "Antonio Rüdiger",
+     "sp_ruediger"
+    ],
+    [
+     "Franziska van Almsick",
+     "sp_almsick"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Michael Ballack",
+     "p_michaelballack"
+    ],
+    [
+     "Matthias Sammer",
+     "sp_sammer"
+    ],
+    [
+     "Jens Weißflog",
+     "sp_weissflog"
+    ],
+    [
+     "Sven Hannawald",
+     "sp_hannawald"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Heike Drechsler",
+     "sp_drechsler"
+    ],
+    [
+     "Kati Wilhelm",
+     "sp_wilhelm"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Franz Beckenbauer",
+     "f_beckenbauer"
+    ],
+    [
+     "Thomas Müller",
+     "p_thomasmuller"
+    ],
+    [
+     "Bastian Schweinsteiger",
+     "sp_schweinsteiger"
+    ],
+    [
+     "Dirk Nowitzki",
+     "p_dirknowitzki"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
