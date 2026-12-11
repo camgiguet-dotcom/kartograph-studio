@@ -1,0 +1,58 @@
+{
+ "tv_tim2": {
+  "wiki": "Tim und Struppi",
+  "q": "Tim und Struppi",
+  "card": "Tim und Struppi",
+  "nonfree": true,
+  "en": "The Adventures of Tintin (TV series)"
+ },
+ "tv_findus2": {
+  "wiki": "Pettersson und Findus",
+  "q": "Pettersson und Findus",
+  "card": "Pettersson und Findus",
+  "nonfree": true,
+  "en": "Pettson and Findus"
+ },
+ "tv_karlsson": {
+  "wiki": "Karlsson vom Dach",
+  "q": "Karlsson vom Dach",
+  "card": "Karlsson vom Dach",
+  "nonfree": true,
+  "en": "Karlsson-on-the-Roof"
+ },
+ "tv_calimero4": {
+  "wiki": "Calimero",
+  "q": "Calimero",
+  "card": "Calimero",
+  "nonfree": true,
+  "en": "Calimero"
+ },
+ "tv_patmat4": {
+  "wiki": "Pat a Mat",
+  "q": "Pat a Mat",
+  "card": "Pat und Mat",
+  "nonfree": true,
+  "en": "Pat a Mat"
+ },
+ "tv_balthazar": {
+  "wiki": "Professor Balthazar",
+  "q": "Professor Balthazar",
+  "card": "Professor Balthazar",
+  "nonfree": true,
+  "en": "Professor Balthazar"
+ },
+ "tv_mausundelefant": {
+  "wiki": "Die Sendung mit dem Elefanten",
+  "q": "Die Sendung mit dem Elefanten",
+  "card": "Der Elefant",
+  "nonfree": true,
+  "en": "The Little Elephant"
+ },
+ "tv_pippi3": {
+  "wiki": "Pippi Langstrumpf",
+  "q": "Pippi Langstrumpf",
+  "card": "Pippi Langstrumpf",
+  "nonfree": true,
+  "en": "Pippi Longstocking"
+ }
+}
