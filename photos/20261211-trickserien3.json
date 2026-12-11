@@ -1,0 +1,72 @@
+{
+ "tv_patmat2": {
+  "wiki": "Pat & Mat",
+  "q": "Pat & Mat",
+  "card": "Pat und Mat",
+  "nonfree": true,
+  "en": "Pat & Mat"
+ },
+ "tv_teletubbies": {
+  "wiki": "Teletubbies",
+  "q": "Teletubbies",
+  "card": "Teletubbies",
+  "nonfree": true,
+  "en": "Teletubbies"
+ },
+ "tv_wallace": {
+  "wiki": "Wallace & Gromit",
+  "q": "Wallace & Gromit",
+  "card": "Wallace und Gromit",
+  "nonfree": true,
+  "en": "Wallace & Gromit"
+ },
+ "tv_bolek": {
+  "wiki": "Bolek und Lolek",
+  "q": "Bolek und Lolek",
+  "card": "Bolek und Lolek",
+  "nonfree": true,
+  "en": "Bolek and Lolek"
+ },
+ "tv_vuk": {
+  "wiki": "Vuk (Film)",
+  "q": "Vuk (Film)",
+  "card": "Vuk",
+  "nonfree": true,
+  "en": "Vuk (film)"
+ },
+ "tv_blinky": {
+  "wiki": "Blinky Bill",
+  "q": "Blinky Bill",
+  "card": "Blinky Bill",
+  "nonfree": true,
+  "en": "Blinky Bill"
+ },
+ "tv_mrbean": {
+  "wiki": "Mr. Bean – Die Cartoon-Serie",
+  "q": "Mr. Bean – Die Cartoon-Serie",
+  "card": "Mr. Bean",
+  "nonfree": true,
+  "en": "Mr. Bean: The Animated Series"
+ },
+ "tv_arthur": {
+  "wiki": "Arthur (Fernsehserie)",
+  "q": "Arthur (Fernsehserie)",
+  "card": "Arthur",
+  "nonfree": true,
+  "en": "Arthur (TV series)"
+ },
+ "tv_lilo": {
+  "wiki": "Lilo & Stitch",
+  "q": "Lilo & Stitch",
+  "card": "Lilo und Stitch",
+  "nonfree": true,
+  "en": "Lilo & Stitch"
+ },
+ "tv_futurama": {
+  "wiki": "Futurama",
+  "q": "Futurama",
+  "card": "Futurama",
+  "nonfree": true,
+  "en": "Futurama"
+ }
+}
