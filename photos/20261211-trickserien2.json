@@ -1,0 +1,128 @@
+{
+ "tv_pingu": {
+  "wiki": "Pingu",
+  "q": "Pingu",
+  "card": "Pingu",
+  "nonfree": true,
+  "en": "Pingu"
+ },
+ "tv_heidi": {
+  "wiki": "Heidi (Anime)",
+  "q": "Heidi (Anime)",
+  "card": "Heidi",
+  "nonfree": true,
+  "en": "Heidi, Girl of the Alps"
+ },
+ "tv_winx2": {
+  "wiki": "Winx Club",
+  "q": "Winx Club",
+  "card": "Winx Club",
+  "nonfree": true,
+  "en": "Winx Club"
+ },
+ "tv_maja": {
+  "wiki": "Biene Maja",
+  "q": "Biene Maja",
+  "card": "Die Biene Maja",
+  "nonfree": true,
+  "en": "Maya the Bee"
+ },
+ "tv_sandmann": {
+  "wiki": "Unser Sandmännchen",
+  "q": "Unser Sandmännchen",
+  "card": "Unser Sandmännchen",
+  "nonfree": true,
+  "en": "Sandmännchen"
+ },
+ "tv_wickie": {
+  "wiki": "Wickie und die starken Männer",
+  "q": "Wickie und die starken Männer",
+  "card": "Wickie und die starken Männer",
+  "nonfree": true,
+  "en": "Vicky the Viking"
+ },
+ "tv_sailormoon": {
+  "wiki": "Sailor Moon",
+  "q": "Sailor Moon",
+  "card": "Sailor Moon",
+  "nonfree": true,
+  "en": "Sailor Moon"
+ },
+ "tv_looney": {
+  "wiki": "Looney Tunes",
+  "q": "Looney Tunes",
+  "card": "Looney Tunes",
+  "nonfree": true,
+  "en": "Looney Tunes"
+ },
+ "tv_scooby": {
+  "wiki": "Scooby-Doo",
+  "q": "Scooby-Doo",
+  "card": "Scooby-Doo",
+  "nonfree": true,
+  "en": "Scooby-Doo"
+ },
+ "tv_micky": {
+  "wiki": "Micky Maus",
+  "q": "Micky Maus",
+  "card": "Micky Maus",
+  "nonfree": true,
+  "en": "Mickey Mouse"
+ },
+ "tv_calimero2": {
+  "wiki": "Calimero",
+  "q": "Calimero",
+  "card": "Calimero",
+  "nonfree": true,
+  "en": "Calimero"
+ },
+ "tv_lupo": {
+  "wiki": "Lupo Alberto",
+  "q": "Lupo Alberto",
+  "card": "Lupo Alberto",
+  "nonfree": true,
+  "en": "Lupo Alberto"
+ },
+ "tv_bumba": {
+  "wiki": "Bumba",
+  "q": "Bumba",
+  "card": "Bumba",
+  "nonfree": true,
+  "en": "Bumba"
+ },
+ "tv_tabaluga": {
+  "wiki": "Tabaluga",
+  "q": "Tabaluga",
+  "card": "Tabaluga",
+  "nonfree": true,
+  "en": "Tabaluga"
+ },
+ "tv_bambi": {
+  "wiki": "Heinzelmännchen",
+  "q": "Heinzelmännchen",
+  "card": "Heinzelmännchen",
+  "nonfree": true,
+  "en": "Heinzelmännchen"
+ },
+ "tv_dora": {
+  "wiki": "Dora",
+  "q": "Dora",
+  "card": "Dora",
+  "nonfree": true,
+  "en": "Dora the Explorer"
+ },
+ "tv_rickmorty": {
+  "wiki": "Rick und Morty",
+  "q": "Rick und Morty",
+  "card": "Rick und Morty",
+  "nonfree": true,
+  "en": "Rick and Morty"
+ },
+ "tv_southpark": {
+  "wiki": "South Park",
+  "q": "South Park",
+  "card": "South Park",
+  "nonfree": true,
+  "en": "South Park"
+ }
+}
