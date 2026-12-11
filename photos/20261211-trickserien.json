@@ -1,0 +1,310 @@
+{
+ "tv_simpsons": {
+  "wiki": "Die Simpsons",
+  "q": "Die Simpsons",
+  "card": "Die Simpsons",
+  "nonfree": true,
+  "en": "The Simpsons"
+ },
+ "tv_spongebob": {
+  "wiki": "SpongeBob Schwammkopf",
+  "q": "SpongeBob Schwammkopf",
+  "card": "SpongeBob Schwammkopf",
+  "nonfree": true,
+  "en": "SpongeBob SquarePants"
+ },
+ "tv_tomjerry": {
+  "wiki": "Tom und Jerry",
+  "q": "Tom und Jerry",
+  "card": "Tom und Jerry",
+  "nonfree": true,
+  "en": "Tom and Jerry"
+ },
+ "tv_familyguy": {
+  "wiki": "Family Guy",
+  "q": "Family Guy",
+  "card": "Family Guy",
+  "nonfree": true,
+  "en": "Family Guy"
+ },
+ "tv_caillou": {
+  "wiki": "Caillou",
+  "q": "Caillou",
+  "card": "Caillou",
+  "nonfree": true,
+  "en": "Caillou"
+ },
+ "tv_franklin": {
+  "wiki": "Franklin (Fernsehserie)",
+  "q": "Franklin (Fernsehserie)",
+  "card": "Franklin",
+  "nonfree": true,
+  "en": "Franklin (TV series)"
+ },
+ "tv_pokemon": {
+  "wiki": "Pokémon (Anime)",
+  "q": "Pokémon (Anime)",
+  "card": "Pokémon",
+  "nonfree": true,
+  "en": "Pokémon (TV series)"
+ },
+ "tv_dragonball": {
+  "wiki": "Dragon Ball",
+  "q": "Dragon Ball",
+  "card": "Dragon Ball",
+  "nonfree": true,
+  "en": "Dragon Ball"
+ },
+ "tv_onepiece": {
+  "wiki": "One Piece",
+  "q": "One Piece",
+  "card": "One Piece",
+  "nonfree": true,
+  "en": "One Piece"
+ },
+ "tv_naruto": {
+  "wiki": "Naruto",
+  "q": "Naruto",
+  "card": "Naruto",
+  "nonfree": true,
+  "en": "Naruto"
+ },
+ "tv_conan": {
+  "wiki": "Detektiv Conan",
+  "q": "Detektiv Conan",
+  "card": "Detektiv Conan",
+  "nonfree": true,
+  "en": "Case Closed"
+ },
+ "tv_mascha": {
+  "wiki": "Mascha und der Bär",
+  "q": "Mascha und der Bär",
+  "card": "Mascha und der Bär",
+  "nonfree": true,
+  "en": "Masha and the Bear"
+ },
+ "tv_nupogodi": {
+  "wiki": "Nu, pogodi!",
+  "q": "Nu, pogodi!",
+  "card": "Nu, pogodi!",
+  "nonfree": true,
+  "en": "Nu, pogodi!"
+ },
+ "tv_mumins": {
+  "wiki": "Mumins",
+  "q": "Mumins",
+  "card": "Mumins",
+  "nonfree": true,
+  "en": "Moomin"
+ },
+ "tv_angrybirds": {
+  "wiki": "Angry Birds Toons",
+  "q": "Angry Birds Toons",
+  "card": "Angry Birds Toons",
+  "nonfree": true,
+  "en": "Angry Birds Toons"
+ },
+ "tv_pippi": {
+  "wiki": "Pippi Langstrumpf",
+  "q": "Pippi Langstrumpf",
+  "card": "Pippi Langstrumpf",
+  "nonfree": true,
+  "en": "Pippi Longstocking"
+ },
+ "tv_findus": {
+  "wiki": "Pettersson und Findus",
+  "q": "Pettersson und Findus",
+  "card": "Pettersson und Findus",
+  "nonfree": true,
+  "en": "Pettersson and Findus"
+ },
+ "tv_peppa": {
+  "wiki": "Peppa Wutz",
+  "q": "Peppa Wutz",
+  "card": "Peppa Wutz",
+  "nonfree": true,
+  "en": "Peppa Pig"
+ },
+ "tv_shaun": {
+  "wiki": "Shaun das Schaf",
+  "q": "Shaun das Schaf",
+  "card": "Shaun das Schaf",
+  "nonfree": true,
+  "en": "Shaun the Sheep"
+ },
+ "tv_bob": {
+  "wiki": "Bob der Baumeister",
+  "q": "Bob der Baumeister",
+  "card": "Bob der Baumeister",
+  "nonfree": true,
+  "en": "Bob the Builder"
+ },
+ "tv_thomas": {
+  "wiki": "Thomas, die kleine Lokomotive",
+  "q": "Thomas, die kleine Lokomotive",
+  "card": "Thomas, die kleine Lokomotive",
+  "nonfree": true,
+  "en": "Thomas & Friends"
+ },
+ "tv_asterix": {
+  "wiki": "Asterix",
+  "q": "Asterix",
+  "card": "Asterix",
+  "nonfree": true,
+  "en": "Asterix"
+ },
+ "tv_miraculous": {
+  "wiki": "Miraculous – Geschichten von Ladybug und Cat Noir",
+  "q": "Miraculous – Geschichten von Ladybug und Cat Noir",
+  "card": "Miraculous – Geschichten von Ladybug und Cat Noir",
+  "nonfree": true,
+  "en": "Miraculous: Tales of Ladybug & Cat Noir"
+ },
+ "tv_oggy": {
+  "wiki": "Oggy und die Kakerlaken",
+  "q": "Oggy und die Kakerlaken",
+  "card": "Oggy und die Kakerlaken",
+  "nonfree": true,
+  "en": "Oggy and the Cockroaches"
+ },
+ "tv_barbapapa": {
+  "wiki": "Barbapapa",
+  "q": "Barbapapa",
+  "card": "Barbapapa",
+  "nonfree": true,
+  "en": "Barbapapa"
+ },
+ "tv_schluempfe": {
+  "wiki": "Die Schlümpfe",
+  "q": "Die Schlümpfe",
+  "card": "Die Schlümpfe",
+  "nonfree": true,
+  "en": "The Smurfs"
+ },
+ "tv_tim": {
+  "wiki": "Tim und Struppi",
+  "q": "Tim und Struppi",
+  "card": "Tim und Struppi",
+  "nonfree": true,
+  "en": "Tintin"
+ },
+ "tv_luckyluke": {
+  "wiki": "Lucky Luke",
+  "q": "Lucky Luke",
+  "card": "Lucky Luke",
+  "nonfree": true,
+  "en": "Lucky Luke"
+ },
+ "tv_kwak": {
+  "wiki": "Alfred J. Kwak",
+  "q": "Alfred J. Kwak",
+  "card": "Alfred J. Kwak",
+  "nonfree": true,
+  "en": "Alfred J. Kwak"
+ },
+ "tv_miffy": {
+  "wiki": "Miffy",
+  "q": "Miffy",
+  "card": "Miffy",
+  "nonfree": true,
+  "en": "Miffy"
+ },
+ "tv_pocoyo": {
+  "wiki": "Pocoyo",
+  "q": "Pocoyo",
+  "card": "Pocoyo",
+  "nonfree": true,
+  "en": "Pocoyo"
+ },
+ "tv_willyfog": {
+  "wiki": "Mit Willy Fog um die Welt",
+  "q": "Mit Willy Fog um die Welt",
+  "card": "Mit Willy Fog um die Welt",
+  "nonfree": true,
+  "en": "Around the World with Willy Fog"
+ },
+ "tv_calimero": {
+  "wiki": "Calimero",
+  "q": "Calimero",
+  "card": "Calimero",
+  "nonfree": true,
+  "en": "Calimero"
+ },
+ "tv_winx": {
+  "wiki": "Winx Club",
+  "q": "Winx Club",
+  "card": "Winx Club",
+  "nonfree": true,
+  "en": "Winx Club"
+ },
+ "tv_linea": {
+  "wiki": "La Linea",
+  "q": "La Linea",
+  "card": "La Linea",
+  "nonfree": true,
+  "en": "La Linea"
+ },
+ "tv_maulwurf": {
+  "wiki": "Der kleine Maulwurf",
+  "q": "Der kleine Maulwurf",
+  "card": "Der kleine Maulwurf",
+  "nonfree": true,
+  "en": "Krtek"
+ },
+ "tv_patmat": {
+  "wiki": "Pat und Mat",
+  "q": "Pat und Mat",
+  "card": "Pat und Mat",
+  "nonfree": true,
+  "en": "Pat & Mat"
+ },
+ "tv_maus": {
+  "wiki": "Die Sendung mit der Maus",
+  "q": "Die Sendung mit der Maus",
+  "card": "Die Sendung mit der Maus",
+  "nonfree": true,
+  "en": "Die Sendung mit der Maus"
+ },
+ "tv_blumchen": {
+  "wiki": "Benjamin Blümchen",
+  "q": "Benjamin Blümchen",
+  "card": "Benjamin Blümchen",
+  "nonfree": true,
+  "en": "Benjamin Blümchen"
+ },
+ "tv_bibi": {
+  "wiki": "Bibi Blocksberg",
+  "q": "Bibi Blocksberg",
+  "card": "Bibi Blocksberg",
+  "nonfree": true,
+  "en": "Bibi Blocksberg"
+ },
+ "tv_blaubaer": {
+  "wiki": "Käpt’n Blaubär",
+  "q": "Käpt’n Blaubär",
+  "card": "Käpt’n Blaubär",
+  "nonfree": true,
+  "en": "Captain Bluebear"
+ },
+ "tv_pumuckl": {
+  "wiki": "Pumuckl",
+  "q": "Pumuckl",
+  "card": "Pumuckl",
+  "nonfree": true,
+  "en": "Pumuckl"
+ },
+ "tv_bluey": {
+  "wiki": "Bluey",
+  "q": "Bluey",
+  "card": "Bluey",
+  "nonfree": true,
+  "en": "Bluey (TV series)"
+ },
+ "tv_pawpatrol": {
+  "wiki": "PAW Patrol",
+  "q": "PAW Patrol",
+  "card": "PAW Patrol",
+  "nonfree": true,
+  "en": "Paw Patrol"
+ }
+}
