@@ -1,0 +1,66 @@
+{
+ "fs_dekuip3": {
+  "wiki": "De Kuip",
+  "q": "Stadion Feijenoord De Kuip Rotterdam"
+ },
+ "fs_philips3": {
+  "wiki": "Philips Stadion",
+  "q": "Philips Stadion Eindhoven"
+ },
+ "fs_boudewijn": {
+  "wiki": "King-Baudouin-Stadion",
+  "q": "Stade Roi Baudouin Brussels"
+ },
+ "fs_breydel": {
+  "wiki": "Jan-Breydel-Stadion",
+  "q": "Jan Breydelstadion Brugge"
+ },
+ "fs_parken": {
+  "wiki": "Parken Stadion",
+  "q": "Parken Stadium Copenhagen"
+ },
+ "fs_narodowy": {
+  "wiki": "PGE Narodowy",
+  "q": "PGE Narodowy Warsaw stadium"
+ },
+ "fs_maksimir": {
+  "wiki": "Stadion Maksimir",
+  "q": "Stadion Maksimir Zagreb"
+ },
+ "fs_nissan": {
+  "wiki": "Nissan Stadium",
+  "q": "Nissan Stadium Yokohama"
+ },
+ "fs_saitama": {
+  "wiki": "Saitama Stadium 2002",
+  "q": "Saitama Stadium 2002"
+ },
+ "fs_seoulwc": {
+  "wiki": "Seoul World Cup Stadium",
+  "q": "Seoul World Cup Stadium"
+ },
+ "fs_olimpicoroma3": {
+  "wiki": "Stadio Olimpico (Rom)",
+  "q": "Stadio Olimpico Roma interno partita"
+ },
+ "fs_sansiro3": {
+  "wiki": "Giuseppe-Meazza-Stadion",
+  "q": "San Siro stadium Milan"
+ },
+ "fs_velodrome3": {
+  "wiki": "Stade Vélodrome",
+  "q": "Stade Vélodrome Marseille match"
+ },
+ "fs_campnou3": {
+  "wiki": "Camp Nou",
+  "q": "Camp Nou stadium interior"
+ },
+ "fs_allianzwien3": {
+  "wiki": "Allianz Stadion",
+  "q": "Allianz Stadion Wien Rapid"
+ },
+ "fs_stadionlight": {
+  "wiki": "Estádio do Dragão",
+  "q": "Estadio do Dragao Porto"
+ }
+}
