@@ -1,0 +1,30 @@
+{
+ "fs_rosebowl2": {
+  "wiki": "Rose Bowl Stadium",
+  "q": "Rose Bowl Stadium Pasadena"
+ },
+ "fs_sofi": {
+  "wiki": "SoFi Stadium",
+  "q": "SoFi Stadium"
+ },
+ "fs_morumbi": {
+  "wiki": "Estádio do Morumbi",
+  "q": "Estádio do Morumbi"
+ },
+ "fs_corinthians": {
+  "wiki": "Neo Química Arena",
+  "q": "Neo Química Arena"
+ },
+ "fs_juventus2": {
+  "wiki": "Juventus Stadium",
+  "q": "Juventus Stadium Turin"
+ },
+ "fs_sansirox": {
+  "wiki": "Stadio Giuseppe Meazza",
+  "q": "San Siro stadium"
+ },
+ "fs_allianzwien": {
+  "wiki": "Allianz Stadion",
+  "q": "Allianz Stadion Wien Hütteldorf"
+ }
+}
