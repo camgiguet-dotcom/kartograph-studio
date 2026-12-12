@@ -1,0 +1,317 @@
+{
+ "mm_gucci": {
+  "wiki": "Gucci",
+  "q": "Gucci",
+  "card": "Gucci",
+  "en": "Gucci",
+  "nonfree": true
+ },
+ "mm_prada": {
+  "wiki": "Prada",
+  "q": "Prada",
+  "card": "Prada",
+  "en": "Prada",
+  "nonfree": true
+ },
+ "mm_versace": {
+  "wiki": "Versace",
+  "q": "Versace",
+  "card": "Versace",
+  "en": "Versace",
+  "nonfree": true
+ },
+ "mm_armani": {
+  "wiki": "Armani",
+  "q": "Armani",
+  "card": "Armani",
+  "en": "Armani",
+  "nonfree": true
+ },
+ "mm_vuitton": {
+  "wiki": "Louis Vuitton",
+  "q": "Louis Vuitton",
+  "card": "Louis Vuitton",
+  "en": "Louis Vuitton",
+  "nonfree": true
+ },
+ "mm_dior": {
+  "wiki": "Dior",
+  "q": "Dior",
+  "card": "Dior",
+  "en": "Christian Dior SE",
+  "nonfree": true
+ },
+ "mm_hermes": {
+  "wiki": "Hermès",
+  "q": "Hermès",
+  "card": "Hermès",
+  "en": "Hermès",
+  "nonfree": true
+ },
+ "mm_lacoste": {
+  "wiki": "Lacoste",
+  "q": "Lacoste",
+  "card": "Lacoste",
+  "en": "Lacoste",
+  "nonfree": true
+ },
+ "mm_chanel": {
+  "wiki": "Chanel",
+  "q": "Chanel",
+  "card": "Chanel",
+  "en": "Chanel",
+  "nonfree": true
+ },
+ "mm_zara": {
+  "wiki": "Zara",
+  "q": "Zara",
+  "card": "Zara",
+  "en": "Zara (retailer)",
+  "nonfree": true
+ },
+ "mm_mango": {
+  "wiki": "Mango (Modeunternehmen)",
+  "q": "Mango (Modeunternehmen)",
+  "card": "Mango",
+  "en": "Mango (retailer)",
+  "nonfree": true
+ },
+ "mm_desigual": {
+  "wiki": "Desigual",
+  "q": "Desigual",
+  "card": "Desigual",
+  "en": "Desigual",
+  "nonfree": true
+ },
+ "mm_burberry": {
+  "wiki": "Burberry",
+  "q": "Burberry",
+  "card": "Burberry",
+  "en": "Burberry",
+  "nonfree": true
+ },
+ "mm_drmartens": {
+  "wiki": "Dr. Martens",
+  "q": "Dr. Martens",
+  "card": "Dr. Martens",
+  "en": "Dr. Martens",
+  "nonfree": true
+ },
+ "mm_barbour": {
+  "wiki": "Barbour",
+  "q": "Barbour",
+  "card": "Barbour",
+  "en": "Barbour",
+  "nonfree": true
+ },
+ "mm_gstar": {
+  "wiki": "G-Star RAW",
+  "q": "G-Star RAW",
+  "card": "G-Star RAW",
+  "en": "G-Star Raw",
+  "nonfree": true
+ },
+ "mm_canda": {
+  "wiki": "C&A",
+  "q": "C&A",
+  "card": "C&A",
+  "en": "C&A",
+  "nonfree": true
+ },
+ "mm_scotchsoda": {
+  "wiki": "Scotch & Soda",
+  "q": "Scotch & Soda",
+  "card": "Scotch & Soda",
+  "en": "Scotch & Soda",
+  "nonfree": true
+ },
+ "mm_jackjones": {
+  "wiki": "Jack & Jones",
+  "q": "Jack & Jones",
+  "card": "Jack & Jones",
+  "en": "Jack & Jones",
+  "nonfree": true
+ },
+ "mm_pandora": {
+  "wiki": "Pandora (Schmuckhersteller)",
+  "q": "Pandora (Schmuckhersteller)",
+  "card": "Pandora",
+  "en": "Pandora (jewelry)",
+  "nonfree": true
+ },
+ "mm_hm": {
+  "wiki": "H&M",
+  "q": "H&M",
+  "card": "H&M",
+  "en": "H&M",
+  "nonfree": true
+ },
+ "mm_fjallraven": {
+  "wiki": "Fjällräven",
+  "q": "Fjällräven",
+  "card": "Fjällräven",
+  "en": "Fjällräven",
+  "nonfree": true
+ },
+ "mm_on": {
+  "wiki": "On (Schuhhersteller)",
+  "q": "On (Schuhhersteller)",
+  "card": "On",
+  "en": "On (company)",
+  "nonfree": true
+ },
+ "mm_bally": {
+  "wiki": "Bally (Unternehmen)",
+  "q": "Bally (Unternehmen)",
+  "card": "Bally",
+  "en": "Bally (company)",
+  "nonfree": true
+ },
+ "mm_lcwaikiki": {
+  "wiki": "LC Waikiki",
+  "q": "LC Waikiki",
+  "card": "LC Waikiki",
+  "en": "LC Waikiki",
+  "nonfree": true
+ },
+ "mm_koton": {
+  "wiki": "Koton",
+  "q": "Koton",
+  "card": "Koton",
+  "en": "Koton",
+  "nonfree": true
+ },
+ "mm_shein": {
+  "wiki": "Shein",
+  "q": "Shein",
+  "card": "Shein",
+  "en": "Shein",
+  "nonfree": true
+ },
+ "mm_lining": {
+  "wiki": "Li-Ning",
+  "q": "Li-Ning",
+  "card": "Li-Ning",
+  "en": "Li-Ning",
+  "nonfree": true
+ },
+ "mm_anta": {
+  "wiki": "Anta Sports",
+  "q": "Anta Sports",
+  "card": "Anta",
+  "en": "Anta Sports",
+  "nonfree": true
+ },
+ "mm_uniqlo": {
+  "wiki": "Uniqlo",
+  "q": "Uniqlo",
+  "card": "Uniqlo",
+  "en": "Uniqlo",
+  "nonfree": true
+ },
+ "mm_onitsuka": {
+  "wiki": "Onitsuka Tiger",
+  "q": "Onitsuka Tiger",
+  "card": "Onitsuka Tiger",
+  "en": "Onitsuka Tiger",
+  "nonfree": true
+ },
+ "mm_asics": {
+  "wiki": "Asics",
+  "q": "Asics",
+  "card": "Asics",
+  "en": "Asics",
+  "nonfree": true
+ },
+ "mm_billabong": {
+  "wiki": "Billabong",
+  "q": "Billabong",
+  "card": "Billabong",
+  "en": "Billabong",
+  "nonfree": true
+ },
+ "mm_ripcurl": {
+  "wiki": "Rip Curl",
+  "q": "Rip Curl",
+  "card": "Rip Curl",
+  "en": "Rip Curl",
+  "nonfree": true
+ },
+ "mm_canadagoose": {
+  "wiki": "Canada Goose",
+  "q": "Canada Goose",
+  "card": "Canada Goose",
+  "en": "Canada Goose (clothing)",
+  "nonfree": true
+ },
+ "mm_lululemon": {
+  "wiki": "Lululemon Athletica",
+  "q": "Lululemon Athletica",
+  "card": "Lululemon",
+  "en": "Lululemon",
+  "nonfree": true
+ },
+ "mm_nike": {
+  "wiki": "Nike",
+  "q": "Nike",
+  "card": "Nike",
+  "en": "Nike, Inc.",
+  "nonfree": true
+ },
+ "mm_levis": {
+  "wiki": "Levi Strauss & Co.",
+  "q": "Levi Strauss & Co.",
+  "card": "Levi's",
+  "en": "Levi Strauss & Co.",
+  "nonfree": true
+ },
+ "mm_ralphlauren": {
+  "wiki": "Ralph Lauren Corporation",
+  "q": "Ralph Lauren Corporation",
+  "card": "Ralph Lauren",
+  "en": "Ralph Lauren Corporation",
+  "nonfree": true
+ },
+ "mm_tommy": {
+  "wiki": "Tommy Hilfiger",
+  "q": "Tommy Hilfiger",
+  "card": "Tommy Hilfiger",
+  "en": "Tommy Hilfiger (company)",
+  "nonfree": true
+ },
+ "mm_converse": {
+  "wiki": "Converse",
+  "q": "Converse",
+  "card": "Converse",
+  "en": "Converse (shoe company)",
+  "nonfree": true
+ },
+ "mm_northface": {
+  "wiki": "The North Face",
+  "q": "The North Face",
+  "card": "The North Face",
+  "en": "The North Face",
+  "nonfree": true
+ },
+ "mm_birkenstock": {
+  "wiki": "Birkenstock",
+  "q": "Birkenstock",
+  "card": "Birkenstock",
+  "en": "Birkenstock",
+  "nonfree": true
+ },
+ "mm_tomtailor": {
+  "wiki": "Tom Tailor",
+  "q": "Tom Tailor",
+  "card": "Tom Tailor",
+  "en": "Tom Tailor",
+  "nonfree": true
+ },
+ "mm_soliver": {
+  "wiki": "S.Oliver",
+  "q": "S.Oliver",
+  "card": "s.Oliver",
+  "en": "S.Oliver",
+  "nonfree": true
+ }
+}

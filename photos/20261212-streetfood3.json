@@ -1,0 +1,98 @@
+{
+ "sf_burger": {
+  "wiki": "Hamburger",
+  "q": "Hamburger"
+ },
+ "sf_churros": {
+  "wiki": "Churros",
+  "q": "Churros"
+ },
+ "sf_crepes": {
+  "wiki": "Crêpe",
+  "q": "Crêpe"
+ },
+ "sf_baguette": {
+  "wiki": "Baguette",
+  "q": "Baguette"
+ },
+ "sf_pommesfrites": {
+  "wiki": "Pommes frites",
+  "q": "Pommes frites"
+ },
+ "sf_waffel": {
+  "wiki": "Belgische Waffel",
+  "q": "Belgische Waffel"
+ },
+ "sf_stroopwafel": {
+  "wiki": "Stroopwafel",
+  "q": "Stroopwafel"
+ },
+ "sf_poffertjes": {
+  "wiki": "Poffertjes",
+  "q": "Poffertjes"
+ },
+ "sf_fishchips": {
+  "wiki": "Fish and Chips",
+  "q": "Fish and Chips"
+ },
+ "sf_langos": {
+  "wiki": "Langos",
+  "q": "Langos"
+ },
+ "sf_kaesekrainer": {
+  "wiki": "Käsekrainer",
+  "q": "Käsekrainer"
+ },
+ "sf_pizza": {
+  "wiki": "Pizza",
+  "q": "Pizza"
+ },
+ "sf_gyros": {
+  "wiki": "Gyros",
+  "q": "Gyros"
+ },
+ "sf_souvlaki": {
+  "wiki": "Souvlaki",
+  "q": "Souvlaki"
+ },
+ "sf_samosa": {
+  "wiki": "Samosa",
+  "q": "Samosa"
+ },
+ "sf_jiaozi": {
+  "wiki": "Jiaozi",
+  "q": "Jiaozi"
+ },
+ "sf_onigiri": {
+  "wiki": "Onigiri",
+  "q": "Onigiri"
+ },
+ "sf_yakitori": {
+  "wiki": "Yakitori",
+  "q": "Yakitori"
+ },
+ "sf_tteokbokki": {
+  "wiki": "Tteokbokki",
+  "q": "Tteokbokki"
+ },
+ "sf_fruehlingsrolle": {
+  "wiki": "Frühlingsrolle",
+  "q": "Frühlingsrolle"
+ },
+ "sf_taco": {
+  "wiki": "Taco",
+  "q": "Taco"
+ },
+ "sf_kaiserschmarrn2": {
+  "wiki": "Kaiserschmarrn",
+  "q": "Kaiserschmarrn"
+ },
+ "sf_doenerkebab": {
+  "wiki": "Döner Kebab",
+  "q": "Döner Kebab"
+ },
+ "sf_bratwurst2": {
+  "wiki": "Bratwurst",
+  "q": "Bratwurst"
+ }
+}
