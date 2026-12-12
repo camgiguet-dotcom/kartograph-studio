@@ -1,0 +1,90 @@
+{
+ "sf_arancini": {
+  "wiki": "Arancini",
+  "q": "Arancini"
+ },
+ "sf_panini": {
+  "wiki": "Panini",
+  "q": "Panini"
+ },
+ "sf_calzone": {
+  "wiki": "Calzone",
+  "q": "Calzone"
+ },
+ "sf_croquemonsieur": {
+  "wiki": "Croque Monsieur",
+  "q": "Croque Monsieur"
+ },
+ "sf_empanadas": {
+  "wiki": "Empanada",
+  "q": "Empanada"
+ },
+ "sf_patatasbravas": {
+  "wiki": "Patatas bravas",
+  "q": "Patatas bravas"
+ },
+ "sf_frikandel": {
+  "wiki": "Frikandel",
+  "q": "Frikandel"
+ },
+ "sf_cornishpasty": {
+  "wiki": "Cornish Pasty",
+  "q": "Cornish Pasty"
+ },
+ "sf_zapiekanka": {
+  "wiki": "Zapiekanka",
+  "q": "Zapiekanka"
+ },
+ "sf_pierogi": {
+  "wiki": "Piroggen",
+  "q": "Piroggen"
+ },
+ "sf_baumstriezel": {
+  "wiki": "Baumstriezel",
+  "q": "Baumstriezel"
+ },
+ "sf_simit": {
+  "wiki": "Simit",
+  "q": "Simit"
+ },
+ "sf_kumpir": {
+  "wiki": "Kumpir",
+  "q": "Kumpir"
+ },
+ "sf_panipuri": {
+  "wiki": "Pani Puri",
+  "q": "Pani Puri"
+ },
+ "sf_baozi": {
+  "wiki": "Baozi",
+  "q": "Baozi"
+ },
+ "sf_takoyaki": {
+  "wiki": "Takoyaki",
+  "q": "Takoyaki"
+ },
+ "sf_hotdog": {
+  "wiki": "Hotdog",
+  "q": "Hotdog"
+ },
+ "sf_donuts": {
+  "wiki": "Donut",
+  "q": "Donut"
+ },
+ "sf_quesadilla": {
+  "wiki": "Quesadilla",
+  "q": "Quesadilla"
+ },
+ "sf_gimbap": {
+  "wiki": "Gimbap",
+  "q": "Gimbap"
+ },
+ "sf_falafel": {
+  "wiki": "Falafel",
+  "q": "Falafel"
+ },
+ "sf_elote": {
+  "wiki": "Elote",
+  "q": "Elote"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "fs_bernabeu": {
+  "wiki": "Santiago-Bernabéu-Stadion",
+  "q": "Santiago-Bernabéu-Stadion"
+ },
+ "fs_campnou": {
+  "wiki": "Camp Nou",
+  "q": "Camp Nou"
+ },
+ "fs_metropolitano": {
+  "wiki": "Estadio Metropolitano",
+  "q": "Estadio Metropolitano"
+ },
+ "fs_mestalla": {
+  "wiki": "Estadio Mestalla",
+  "q": "Estadio Mestalla"
+ },
+ "fs_stadefrance": {
+  "wiki": "Stade de France",
+  "q": "Stade de France"
+ },
+ "fs_parcdesprinces": {
+  "wiki": "Parc des Princes",
+  "q": "Parc des Princes"
+ },
+ "fs_velodrome": {
+  "wiki": "Stade Vélodrome",
+  "q": "Stade Vélodrome"
+ },
+ "fs_olimpicoroma": {
+  "wiki": "Stadio Olimpico (Rom)",
+  "q": "Stadio Olimpico"
+ },
+ "fs_juventus": {
+  "wiki": "Allianz Stadium (Turin)",
+  "q": "Allianz Stadium"
+ },
+ "fs_maradona": {
+  "wiki": "Stadio Diego Armando Maradona",
+  "q": "Stadio Diego Armando Maradona"
+ },
+ "fs_stjakob": {
+  "wiki": "St. Jakob-Park",
+  "q": "St. Jakob-Park"
+ },
+ "fs_wankdorf": {
+  "wiki": "Wankdorfstadion",
+  "q": "Wankdorfstadion"
+ },
+ "fs_cruyffarena": {
+  "wiki": "Johan Cruyff Arena",
+  "q": "Johan Cruyff Arena"
+ },
+ "fs_dekuip": {
+  "wiki": "De Kuip",
+  "q": "De Kuip"
+ },
+ "fs_philips": {
+  "wiki": "Philips Stadion",
+  "q": "Philips Stadion"
+ },
+ "fs_wembley": {
+  "wiki": "Wembley-Stadion (2007)",
+  "q": "Wembley-Stadion"
+ },
+ "fs_oldtrafford": {
+  "wiki": "Old Trafford",
+  "q": "Old Trafford"
+ },
+ "fs_anfield": {
+  "wiki": "Anfield",
+  "q": "Anfield"
+ },
+ "fs_emirates": {
+  "wiki": "Emirates Stadium",
+  "q": "Emirates Stadium"
+ },
+ "fs_stamford": {
+  "wiki": "Stamford Bridge",
+  "q": "Stamford Bridge"
+ },
+ "fs_celticpark": {
+  "wiki": "Celtic Park",
+  "q": "Celtic Park"
+ },
+ "fs_ibrox": {
+  "wiki": "Ibrox Stadium",
+  "q": "Ibrox Stadium"
+ },
+ "fs_hampden": {
+  "wiki": "Hampden Park",
+  "q": "Hampden Park"
+ },
+ "fs_luz": {
+  "wiki": "Estádio da Luz",
+  "q": "Estádio da Luz"
+ },
+ "fs_dragao": {
+  "wiki": "Estádio do Dragão",
+  "q": "Estádio do Dragão"
+ },
+ "fs_alvalade": {
+  "wiki": "Estádio José Alvalade",
+  "q": "Estádio José Alvalade"
+ },
+ "fs_ataturk": {
+  "wiki": "Atatürk-Olympiastadion",
+  "q": "Atatürk-Olympiastadion"
+ },
+ "fs_ramspark": {
+  "wiki": "Rams Park",
+  "q": "Rams Park"
+ },
+ "fs_sukru": {
+  "wiki": "Şükrü-Saracoğlu-Stadion",
+  "q": "Şükrü-Saracoğlu-Stadion"
+ },
+ "fs_luzhniki": {
+  "wiki": "Luschniki-Stadion",
+  "q": "Luschniki-Stadion"
+ },
+ "fs_krestovsky": {
+  "wiki": "Krestowski-Stadion",
+  "q": "Krestowski-Stadion"
+ },
+ "fs_lusail": {
+  "wiki": "Lusail Stadium",
+  "q": "Lusail Stadium"
+ },
+ "fs_albayt": {
+  "wiki": "Al-Bayt-Stadion",
+  "q": "Al-Bayt-Stadion"
+ },
+ "fs_maracana": {
+  "wiki": "Maracanã",
+  "q": "Maracanã"
+ },
+ "fs_mineirao": {
+  "wiki": "Estádio Mineirão",
+  "q": "Estádio Mineirão"
+ },
+ "fs_bombonera": {
+  "wiki": "La Bombonera",
+  "q": "La Bombonera"
+ },
+ "fs_monumental": {
+  "wiki": "Estadio Monumental Antonio Vespucio Liberti",
+  "q": "Estadio Monumental Antonio Vespucio Liberti"
+ },
+ "fs_metlife": {
+  "wiki": "MetLife Stadium",
+  "q": "MetLife Stadium"
+ },
+ "fs_rosebowl": {
+  "wiki": "Rose Bowl (Stadion)",
+  "q": "Rose Bowl"
+ },
+ "fs_azteca": {
+  "wiki": "Estadio Azteca",
+  "q": "Estadio Azteca"
+ },
+ "fs_ernsthappel": {
+  "wiki": "Ernst-Happel-Stadion",
+  "q": "Ernst-Happel-Stadion"
+ }
+}
