@@ -1,0 +1,298 @@
+{
+ "title": "Die berühmtesten Fußballstadien jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Stadion fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Fußballstadien jedes Landes 🏟️⚽ Welches Stadion fehlt bei dir? Schreib es in die Kommentare 👇 #fußball #stadion #fußballstadion #weltweit #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "San Siro"
+ },
+ "scenes": [
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Camp Nou",
+     "fs_campnou"
+    ],
+    [
+     "das Santiago Bernabéu",
+     "fs_bernabeu"
+    ],
+    [
+     "das Metropolitano",
+     "fs_metropolitano"
+    ],
+    [
+     "das Mestalla",
+     "fs_mestalla"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Stade de France",
+     "fs_stadefrance"
+    ],
+    [
+     "den Parc des Princes",
+     "fs_parcdesprinces"
+    ],
+    [
+     "das Vélodrome",
+     "fs_velodrome"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Stadio Olimpico",
+     "fs_olimpicoroma"
+    ],
+    [
+     "das Stadio Maradona",
+     "fs_maradona"
+    ],
+    [
+     "das Juventus Stadium",
+     "fs_juventus2"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Sankt Jakob Park",
+     "fs_stjakob"
+    ],
+    [
+     "das Wankdorf",
+     "fs_wankdorf"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Johan Cruyff Arena",
+     "fs_cruyffarena"
+    ],
+    [
+     "das Stadion De Kuip",
+     "fs_dekuip"
+    ],
+    [
+     "das Philips Stadion",
+     "fs_philips"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Wembley",
+     "fs_wembley"
+    ],
+    [
+     "das Old Trafford",
+     "fs_oldtrafford"
+    ],
+    [
+     "das Anfield",
+     "fs_anfield"
+    ],
+    [
+     "das Emirates Stadium",
+     "fs_emirates"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Estádio da Luz",
+     "fs_luz"
+    ],
+    [
+     "das Estádio do Dragão",
+     "fs_dragao"
+    ],
+    [
+     "das Estádio José Alvalade",
+     "fs_alvalade"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Atatürk Olympiastadion",
+     "fs_ataturk"
+    ],
+    [
+     "den Rams Park",
+     "fs_ramspark"
+    ],
+    [
+     "das Şükrü Saracoğlu Stadion",
+     "fs_sukru"
+    ]
+   ],
+   "geo": "Turkey",
+   "text": "Die Türkei"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Luschniki Stadion",
+     "fs_luzhniki"
+    ],
+    [
+     "das Krestowski Stadion",
+     "fs_krestovsky"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Katar",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Lusail Stadion",
+     "fs_lusail"
+    ],
+    [
+     "das Al Bayt Stadion",
+     "fs_albayt"
+    ]
+   ],
+   "geo": "Qatar"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Maracanã",
+     "fs_maracana"
+    ],
+    [
+     "das Mineirão",
+     "fs_mineirao"
+    ],
+    [
+     "die Arena Corinthians",
+     "fs_corinthians"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Bombonera",
+     "fs_bombonera"
+    ],
+    [
+     "das Monumental",
+     "fs_monumental"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das MetLife Stadium",
+     "fs_metlife"
+    ],
+    [
+     "das Rose Bowl Stadium",
+     "fs_rosebowl2"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Allianz Arena",
+     "st_allianz"
+    ],
+    [
+     "den Signal Iduna Park",
+     "st_signal"
+    ],
+    [
+     "das Olympiastadion",
+     "st_olympia"
+    ],
+    [
+     "die Veltins Arena",
+     "st_veltins4"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

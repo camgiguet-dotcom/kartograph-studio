@@ -1,0 +1,357 @@
+{
+ "title": "Das berühmteste Streetfood jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Streetfood fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Das berühmteste Streetfood jedes Landes 🌭🌍 Welches Streetfood fehlt bei dir? Schreib es in die Kommentare 👇 #streetfood #essen #foodtok #weltweit #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Crêpe"
+ },
+ "scenes": [
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Pizza",
+     "w_pizza"
+    ],
+    [
+     "die Arancini",
+     "sf_arancini"
+    ],
+    [
+     "die Panini",
+     "sf_panini"
+    ],
+    [
+     "die Calzone",
+     "sf_calzone"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Baguette",
+     "w_baguette"
+    ],
+    [
+     "das Croissant",
+     "w_croissant"
+    ],
+    [
+     "den Croque Monsieur",
+     "sf_croquemonsieur"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Churros",
+     "w_churros"
+    ],
+    [
+     "die Empanadas",
+     "sf_empanadas"
+    ],
+    [
+     "die Patatas Bravas",
+     "sf_patatasbravas"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Pommes",
+     "w_pommes"
+    ],
+    [
+     "die Belgische Waffel",
+     "z3_waffel"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Stroopwafel",
+     "w_stroopwafel"
+    ],
+    [
+     "die Poffertjes",
+     "w_poffertjes"
+    ],
+    [
+     "die Frikandel",
+     "sf_frikandel"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Fish and Chips",
+     "w_fishchips"
+    ],
+    [
+     "die Cornish Pasty",
+     "sf_cornishpasty"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Zapiekanka",
+     "sf_zapiekanka"
+    ],
+    [
+     "die Pierogi",
+     "sf_pierogi"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Ungarn",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Langos",
+     "w_langos"
+    ],
+    [
+     "den Baumstriezel",
+     "sf_baumstriezel"
+    ]
+   ],
+   "geo": "Hungary"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Lahmacun",
+     "w_lahmacun"
+    ],
+    [
+     "den Simit",
+     "sf_simit"
+    ],
+    [
+     "den Kumpir",
+     "sf_kumpir"
+    ]
+   ],
+   "geo": "Turkey",
+   "text": "Die Türkei"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Gyros",
+     "w_gyros"
+    ],
+    [
+     "den Souvlaki",
+     "w_souvlaki"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Samosa",
+     "w_samosa"
+    ],
+    [
+     "die Pani Puri",
+     "sf_panipuri"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Dim Sum",
+     "w_dimsum"
+    ],
+    [
+     "die Baozi",
+     "sf_baozi"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Takoyaki",
+     "sf_takoyaki"
+    ],
+    [
+     "die Okonomiyaki",
+     "w_okonomiyaki"
+    ],
+    [
+     "die Gyoza",
+     "w_gyoza"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Thailand",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Pad Thai",
+     "w_padthai"
+    ],
+    [
+     "den Mango Sticky Rice",
+     "w_mangosticky"
+    ]
+   ],
+   "geo": "Thailand"
+  },
+  {
+   "land": "Vietnam",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Banh Mi",
+     "w_banhmi"
+    ],
+    [
+     "die Pho",
+     "w_pho"
+    ]
+   ],
+   "geo": "Vietnam"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Tacos",
+     "w_tacos"
+    ],
+    [
+     "die Quesadillas",
+     "sf_quesadilla"
+    ],
+    [
+     "den Elote",
+     "sf_elote"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Hamburger",
+     "w_hamburger"
+    ],
+    [
+     "den Hot Dog",
+     "sf_hotdog2"
+    ],
+    [
+     "die Donuts",
+     "sf_donuts"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Currywurst",
+     "currywurst"
+    ],
+    [
+     "den Döner",
+     "w_doener"
+    ],
+    [
+     "die Bratwurst",
+     "g_rostbratwurst"
+    ],
+    [
+     "das Fischbrötchen",
+     "fischbroetchen"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

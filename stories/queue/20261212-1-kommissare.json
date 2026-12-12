@@ -1,0 +1,291 @@
+{
+ "title": "Die berühmtesten Kommissare jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Kommissar fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Kommissare jedes Bundeslandes 🕵️🇩🇪 Welcher Kommissar fehlt bei dir? Schreib es in die Kommentare 👇 #tatort #polizeiruf #kommissare #bundesländer #krimi",
+ "oubli": {
+  "lieu": "Bremen",
+  "manque": "Sabine Postel"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Axel Prahl",
+     "kt_prahl"
+    ],
+    [
+     "Jan Josef Liefers",
+     "kt_liefers"
+    ],
+    [
+     "Klaus Behrendt",
+     "kt_behrendt"
+    ],
+    [
+     "Dietmar Bär",
+     "kt_baer"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Maria Furtwängler",
+     "kt_furtwaengler"
+    ],
+    [
+     "Florence Kasumba",
+     "kt_kasumba"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Oliver Mommsen",
+     "kt_mommsen"
+    ],
+    [
+     "Jasna Fritzi Bauer",
+     "kt_fritzibauer"
+    ],
+    [
+     "Luise Wolfram",
+     "kt_wolfram"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Til Schweiger",
+     "kt_schweiger"
+    ],
+    [
+     "Wotan Wilke Möhring",
+     "kt_moehring"
+    ],
+    [
+     "Franziska Weisz",
+     "kt_weisz"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Axel Milberg",
+     "kt_milberg"
+    ],
+    [
+     "Sibel Kekilli",
+     "kt_kekilli"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Charly Hübner",
+     "kt_huebner2"
+    ],
+    [
+     "Anneke Kim Sarnau",
+     "kt_sarnau"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Horst Krause",
+     "kt_krause"
+    ],
+    [
+     "Maria Simon",
+     "kt_simon"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Meret Becker",
+     "kt_becker"
+    ],
+    [
+     "Dominic Raacke",
+     "kt_raacke"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Claudia Michelsen",
+     "kt_michelsen"
+    ],
+    [
+     "Sylvester Groth",
+     "kt_groth"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Martin Wuttke",
+     "kt_wuttke"
+    ],
+    [
+     "Simone Thomalla",
+     "kt_thomalla"
+    ],
+    [
+     "Martin Brambach",
+     "kt_brambach"
+    ],
+    [
+     "Karin Hanczewski",
+     "kt_hanczewski2"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Nora Tschirner",
+     "kt_tschirner"
+    ],
+    [
+     "Christian Ulmen",
+     "kt_ulmen"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Ulrich Tukur",
+     "kt_tukur"
+    ],
+    [
+     "Margarita Broich",
+     "kt_broich"
+    ],
+    [
+     "Wolfram Koch",
+     "kt_koch"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Ulrike Folkerts",
+     "kt_folkerts"
+    ],
+    [
+     "Andreas Hoppe",
+     "kt_hoppe"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Richy Müller",
+     "kt_muellerr"
+    ],
+    [
+     "Felix Klare",
+     "kt_klare"
+    ],
+    [
+     "Eva Mattes",
+     "kt_mattes"
+    ],
+    [
+     "Eva Löbau",
+     "kt_loebau"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Miroslav Nemec",
+     "kt_nemec"
+    ],
+    [
+     "Udo Wachtveitl",
+     "kt_wachtveitl"
+    ],
+    [
+     "Fabian Hinrichs",
+     "kt_hinrichs"
+    ],
+    [
+     "Dagmar Manzel",
+     "kt_manzel"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
