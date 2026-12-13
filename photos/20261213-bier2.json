@@ -1,0 +1,122 @@
+{
+ "bb_veltins": {
+  "wiki": "Veltins",
+  "q": "Veltins Pils bottle"
+ },
+ "bb_gilde": {
+  "wiki": "Gilde Brauerei",
+  "q": "Gilde Pils Flasche"
+ },
+ "bb_herrenhaeuser": {
+  "wiki": "Herrenhäuser Brauerei",
+  "q": "Herrenhäuser Pilsener Flasche"
+ },
+ "bb_holsten": {
+  "wiki": "Holsten Pilsener",
+  "q": "Holsten Pilsener bottle"
+ },
+ "bb_ratsherrn": {
+  "wiki": "Ratsherrn Brauerei",
+  "q": "Ratsherrn Pilsner Flasche"
+ },
+ "bb_berlinerpilsner": {
+  "wiki": "Berliner Pilsner",
+  "q": "Berliner Pilsner Flasche"
+ },
+ "bb_schultheiss": {
+  "wiki": "Schultheiss-Brauerei",
+  "q": "Schultheiss Bier Flasche"
+ },
+ "bb_wernigeroeder": {
+  "wiki": "Wernigeröder Brauerei",
+  "q": "Wernigeröder Bier"
+ },
+ "bb_radeberger": {
+  "wiki": "Radeberger Pilsner",
+  "q": "Radeberger Pilsner bottle"
+ },
+ "bb_urkrostitzer": {
+  "wiki": "Krostitzer Brauerei",
+  "q": "Krostitzer Bier Flasche"
+ },
+ "bb_freiberger": {
+  "wiki": "Freiberger Brauhaus",
+  "q": "Freiberger Pils Flasche"
+ },
+ "bb_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding Lager bottle"
+ },
+ "bb_henninger": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger Bier Flasche"
+ },
+ "bb_koenigsbacher": {
+  "wiki": "Königsbacher Brauerei",
+  "q": "Königsbacher Pils Flasche"
+ },
+ "bb_beckers": {
+  "wiki": "Becker Bräu",
+  "q": "Becker Bräu St. Ingbert Flasche"
+ },
+ "bb_rothaus": {
+  "wiki": "Badische Staatsbrauerei Rothaus",
+  "q": "Rothaus Tannenzäpfle"
+ },
+ "bb_fuerstenberg": {
+  "wiki": "Fürstlich Fürstenbergische Brauerei",
+  "q": "Fürstenberg Pils Flasche"
+ },
+ "bb_augustiner": {
+  "wiki": "Augustiner-Bräu",
+  "q": "Augustiner Helles Flasche"
+ },
+ "bb_hofbraeu": {
+  "wiki": "Staatliches Hofbräuhaus in München",
+  "q": "Hofbräu München Helles Flasche"
+ },
+ "bb_erdinger": {
+  "wiki": "Erdinger Weißbräu",
+  "q": "Erdinger Weißbier Flasche"
+ },
+ "bb_eichbaum": {
+  "wiki": "Eichbaum-Brauerei",
+  "q": "Eichbaum Bier Flasche"
+ },
+ "bb_diebels": {
+  "wiki": "Diebels",
+  "q": "Diebels Alt Flasche"
+ },
+ "bb_luebzer": {
+  "wiki": "Lübzer Brauerei",
+  "q": "Lübzer Pils Flasche"
+ },
+ "bb_frueh": {
+  "wiki": "Früh Kölsch",
+  "q": "Früh Kölsch"
+ },
+ "bb_astra": {
+  "wiki": "Astra (Bier)",
+  "q": "Astra Urtyp Flasche"
+ },
+ "bb_krombacher2": {
+  "wiki": "Krombacher Brauerei",
+  "q": "Krombacher Pils Flasche"
+ },
+ "bb_sion": {
+  "wiki": "Sünner",
+  "q": "Sünner Kölsch"
+ },
+ "bb_ur": {
+  "wiki": "Ur-Krostitzer",
+  "q": "Ur-Krostitzer"
+ },
+ "bb_jever2": {
+  "wiki": "Jever (Bier)",
+  "q": "Jever Pilsener Flasche"
+ },
+ "bb_bitburger2": {
+  "wiki": "Bitburger",
+  "q": "Bitburger Pils Flasche"
+ }
+}

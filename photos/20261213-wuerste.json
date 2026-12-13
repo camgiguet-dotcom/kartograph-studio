@@ -1,0 +1,102 @@
+{
+ "ww_bockwurst": {
+  "wiki": "Bockwurst",
+  "q": "Bockwurst"
+ },
+ "ww_weisswurst": {
+  "wiki": "Weißwurst",
+  "q": "Weißwurst"
+ },
+ "ww_mettwurst": {
+  "wiki": "Mettwurst",
+  "q": "Mettwurst"
+ },
+ "ww_teewurst": {
+  "wiki": "Teewurst",
+  "q": "Teewurst"
+ },
+ "ww_leberwurst": {
+  "wiki": "Leberwurst",
+  "q": "Leberwurst"
+ },
+ "ww_braunschweiger": {
+  "wiki": "Braunschweiger Mettwurst",
+  "q": "Braunschweiger Mettwurst"
+ },
+ "ww_halberstaedter": {
+  "wiki": "Halberstädter Würstchen",
+  "q": "Halberstädter Würstchen"
+ },
+ "ww_eberswalder": {
+  "wiki": "Eberswalder Würstchen",
+  "q": "Eberswalder Würstchen"
+ },
+ "ww_ahlewurst": {
+  "wiki": "Ahle Wurscht",
+  "q": "Ahle Wurst"
+ },
+ "ww_regensburger": {
+  "wiki": "Regensburger Wurst",
+  "q": "Regensburger Wurst"
+ },
+ "ww_landjaeger": {
+  "wiki": "Landjäger",
+  "q": "Landjäger"
+ },
+ "ww_saitenwuerstle": {
+  "wiki": "Saitenwürstle",
+  "q": "Saitenwürstle"
+ },
+ "ww_thueringerrot": {
+  "wiki": "Rotwurst",
+  "q": "Thüringer Rotwurst"
+ },
+ "ww_bierwurst": {
+  "wiki": "Bierwurst",
+  "q": "Bierwurst"
+ },
+ "ww_floenz": {
+  "wiki": "Flönz",
+  "q": "Kölsche Flönz Blutwurst"
+ },
+ "ww_bregenwurst": {
+  "wiki": "Bregenwurst",
+  "q": "Bregenwurst"
+ },
+ "ww_fleischwurst": {
+  "wiki": "Fleischwurst",
+  "q": "Fleischwurst"
+ },
+ "ww_knackwurst": {
+  "wiki": "Knackwurst",
+  "q": "Knackwurst"
+ },
+ "ww_schinkenwurst": {
+  "wiki": "Pfälzer Leberwurst",
+  "q": "Pfälzer Leberwurst"
+ },
+ "ww_kielerwurst": {
+  "wiki": "Holsteiner Mettwurst",
+  "q": "Holsteiner Mettwurst"
+ },
+ "ww_schlackwurst": {
+  "wiki": "Schlackwurst",
+  "q": "Schlackwurst"
+ },
+ "ww_wiener": {
+  "wiki": "Wiener Würstchen",
+  "q": "Wiener Würstchen"
+ },
+ "ww_bratwurst": {
+  "wiki": "Bratwurst",
+  "q": "Bratwurst"
+ },
+ "ww_mecklenburger": {
+  "wiki": "Mettenden",
+  "q": "Mettenden"
+ },
+ "ww_zwiebelmett": {
+  "wiki": "Zwiebelmettwurst",
+  "q": "Zwiebelmettwurst"
+ }
+}
