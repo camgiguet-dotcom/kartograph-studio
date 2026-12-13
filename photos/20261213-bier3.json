@@ -1,0 +1,82 @@
+{
+ "b3_rotkaeppchen": {
+  "wiki": "Rotkäppchen-Mumm Sektkellereien",
+  "q": "Rotkäppchen Sekt Flasche"
+ },
+ "b3_pott": {
+  "wiki": "Pott (Rum)",
+  "q": "Pott Rum Flasche"
+ },
+ "b3_underberg": {
+  "wiki": "Underberg",
+  "q": "Underberg Flasche"
+ },
+ "b3_asbach": {
+  "wiki": "Asbach Uralt",
+  "q": "Asbach Uralt Flasche"
+ },
+ "b3_kupferberg": {
+  "wiki": "Kupferberg (Sekt)",
+  "q": "Kupferberg Sekt Flasche"
+ },
+ "b3_gerolsteiner": {
+  "wiki": "Gerolsteiner Brunnen",
+  "q": "Gerolsteiner Flasche"
+ },
+ "b3_henkell": {
+  "wiki": "Henkell",
+  "q": "Henkell Trocken Flasche"
+ },
+ "b3_doornkaat": {
+  "wiki": "Doornkaat",
+  "q": "Doornkaat Flasche"
+ },
+ "b3_fritzkola": {
+  "wiki": "Fritz-Kola",
+  "q": "Fritz-Kola Flasche"
+ },
+ "b3_schladerer": {
+  "wiki": "Schladerer",
+  "q": "Schladerer Kirschwasser"
+ },
+ "b3_uerige": {
+  "wiki": "Uerige",
+  "q": "Uerige Altbier"
+ },
+ "b3_sinalco": {
+  "wiki": "Sinalco",
+  "q": "Sinalco Flasche"
+ },
+ "b3_wolters": {
+  "wiki": "Wolters (Brauerei)",
+  "q": "Wolters Pils Flasche"
+ },
+ "b3_berlinerweisse": {
+  "wiki": "Berliner Weiße",
+  "q": "Berliner Weisse Himbeere"
+ },
+ "b3_fassbrause": {
+  "wiki": "Fassbrause",
+  "q": "Fassbrause Flasche"
+ },
+ "b3_mumm": {
+  "wiki": "Mumm (Sekt)",
+  "q": "Mumm Sekt Flasche"
+ },
+ "b3_bionade2": {
+  "wiki": "Bionade",
+  "q": "Bionade Flasche"
+ },
+ "b3_schwarzenbach": {
+  "wiki": "Spezi",
+  "q": "Paulaner Spezi Flasche"
+ },
+ "b3_apfelschorle": {
+  "wiki": "Apfelschorle",
+  "q": "Apfelschorle Flasche"
+ },
+ "b3_sektkupf": {
+  "wiki": "Söhnlein Brillant",
+  "q": "Söhnlein Sekt"
+ }
+}
