@@ -1,0 +1,247 @@
+{
+ "bm_veltins": {
+  "wiki": "Veltins",
+  "q": "Veltins",
+  "card": "Veltins",
+  "nonfree": true,
+  "en": "Veltins (brewery)"
+ },
+ "bm_gaffel": {
+  "wiki": "Gaffel Kölsch",
+  "q": "Gaffel Kölsch",
+  "card": "Gaffel",
+  "nonfree": true,
+  "en": "Gaffel Kölsch"
+ },
+ "bm_herrenhaeuser": {
+  "wiki": "Herrenhäuser Brauerei",
+  "q": "Herrenhäuser Brauerei",
+  "card": "Herrenhäuser",
+  "nonfree": true,
+  "en": "Herrenhäuser Brewery"
+ },
+ "bm_einbecker": {
+  "wiki": "Einbecker Brauhaus",
+  "q": "Einbecker Brauhaus",
+  "card": "Einbecker",
+  "nonfree": true,
+  "en": "Einbecker Brauhaus"
+ },
+ "bm_gilde": {
+  "wiki": "Gilde Brauerei",
+  "q": "Gilde Brauerei",
+  "card": "Gilde",
+  "nonfree": true,
+  "en": "Gilde Brauerei"
+ },
+ "bm_haakebeck": {
+  "wiki": "Haake-Beck",
+  "q": "Haake-Beck",
+  "card": "Haake-Beck",
+  "nonfree": true,
+  "en": "Haake-Beck"
+ },
+ "bm_hemelinger": {
+  "wiki": "Brauerei Hemelingen",
+  "q": "Brauerei Hemelingen",
+  "card": "Hemelinger",
+  "nonfree": true,
+  "en": "Hemelinger"
+ },
+ "bm_astra": {
+  "wiki": "Astra (Bier)",
+  "q": "Astra (Bier)",
+  "card": "Astra",
+  "nonfree": true,
+  "en": "Astra (beer)"
+ },
+ "bm_holsten": {
+  "wiki": "Holsten-Brauerei",
+  "q": "Holsten-Brauerei",
+  "card": "Holsten",
+  "nonfree": true,
+  "en": "Holsten Brewery"
+ },
+ "bm_ratsherrn": {
+  "wiki": "Ratsherrn Brauerei",
+  "q": "Ratsherrn Brauerei",
+  "card": "Ratsherrn",
+  "nonfree": true,
+  "en": "Ratsherrn"
+ },
+ "bm_luebzer": {
+  "wiki": "Lübzer Brauerei",
+  "q": "Lübzer Brauerei",
+  "card": "Lübzer",
+  "nonfree": true,
+  "en": "Lübzer"
+ },
+ "bm_rostocker": {
+  "wiki": "Rostocker Brauerei",
+  "q": "Rostocker Brauerei",
+  "card": "Rostocker",
+  "nonfree": true,
+  "en": "Rostocker"
+ },
+ "bm_stoertebeker": {
+  "wiki": "Störtebeker Braumanufaktur",
+  "q": "Störtebeker Braumanufaktur",
+  "card": "Störtebeker",
+  "nonfree": true,
+  "en": "Störtebeker Braumanufaktur"
+ },
+ "bm_berlinerpilsner": {
+  "wiki": "Berliner Pilsner",
+  "q": "Berliner Pilsner",
+  "card": "Berliner Pilsner",
+  "nonfree": true,
+  "en": "Berliner Pilsner"
+ },
+ "bm_schultheiss": {
+  "wiki": "Schultheiss-Brauerei",
+  "q": "Schultheiss-Brauerei",
+  "card": "Schultheiss",
+  "nonfree": true,
+  "en": "Schultheiss Brewery"
+ },
+ "bm_wernigeroeder": {
+  "wiki": "Wernigeröder Brauerei",
+  "q": "Wernigeröder Brauerei",
+  "card": "Wernigeröder",
+  "nonfree": true,
+  "en": "Wernigeröder"
+ },
+ "bm_radeberger": {
+  "wiki": "Radeberger Exportbierbrauerei",
+  "q": "Radeberger Exportbierbrauerei",
+  "card": "Radeberger",
+  "nonfree": true,
+  "en": "Radeberger Brewery"
+ },
+ "bm_urkrostitzer": {
+  "wiki": "Krostitzer Brauerei",
+  "q": "Krostitzer Brauerei",
+  "card": "Ur-Krostitzer",
+  "nonfree": true,
+  "en": "Krostitzer"
+ },
+ "bm_freiberger": {
+  "wiki": "Freiberger Brauhaus",
+  "q": "Freiberger Brauhaus",
+  "card": "Freiberger",
+  "nonfree": true,
+  "en": "Freiberger Brauhaus"
+ },
+ "bm_altenburger": {
+  "wiki": "Altenburger Brauerei",
+  "q": "Altenburger Brauerei",
+  "card": "Altenburger",
+  "nonfree": true,
+  "en": "Altenburger Brauerei"
+ },
+ "bm_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding-Brauerei",
+  "card": "Binding",
+  "nonfree": true,
+  "en": "Binding Brewery"
+ },
+ "bm_licher": {
+  "wiki": "Licher Privatbrauerei",
+  "q": "Licher Privatbrauerei",
+  "card": "Licher",
+  "nonfree": true,
+  "en": "Licher"
+ },
+ "bm_henninger": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger-Bräu",
+  "card": "Henninger",
+  "nonfree": true,
+  "en": "Henninger"
+ },
+ "bm_koenigsbacher": {
+  "wiki": "Königsbacher Brauerei",
+  "q": "Königsbacher Brauerei",
+  "card": "Königsbacher",
+  "nonfree": true,
+  "en": "Königsbacher"
+ },
+ "bm_beckers": {
+  "wiki": "Becker Bräu",
+  "q": "Becker Bräu",
+  "card": "Becker’s Bräu",
+  "nonfree": true,
+  "en": "Becker Bräu"
+ },
+ "bm_rothaus": {
+  "wiki": "Badische Staatsbrauerei Rothaus",
+  "q": "Badische Staatsbrauerei Rothaus",
+  "card": "Rothaus",
+  "nonfree": true,
+  "en": "Rothaus Brewery"
+ },
+ "bm_fuerstenberg": {
+  "wiki": "Fürstlich Fürstenbergische Brauerei",
+  "q": "Fürstlich Fürstenbergische Brauerei",
+  "card": "Fürstenberg",
+  "nonfree": true,
+  "en": "Fürstenberg Brewery"
+ },
+ "bm_dinkelacker": {
+  "wiki": "Dinkelacker",
+  "q": "Dinkelacker",
+  "card": "Dinkelacker",
+  "nonfree": true,
+  "en": "Dinkelacker"
+ },
+ "bm_eichbaum": {
+  "wiki": "Eichbaum-Brauerei",
+  "q": "Eichbaum-Brauerei",
+  "card": "Eichbaum",
+  "nonfree": true,
+  "en": "Eichbaum"
+ },
+ "bm_augustiner": {
+  "wiki": "Augustiner-Bräu",
+  "q": "Augustiner-Bräu",
+  "card": "Augustiner",
+  "nonfree": true,
+  "en": "Augustiner-Bräu"
+ },
+ "bm_hofbraeu": {
+  "wiki": "Staatliches Hofbräuhaus in München",
+  "q": "Staatliches Hofbräuhaus in München",
+  "card": "Hofbräu",
+  "nonfree": true,
+  "en": "Hofbräuhaus München"
+ },
+ "bm_erdinger": {
+  "wiki": "Erdinger Weißbräu",
+  "q": "Erdinger Weißbräu",
+  "card": "Erdinger",
+  "nonfree": true,
+  "en": "Erdinger"
+ },
+ "bm_weihenstephan": {
+  "wiki": "Bayerische Staatsbrauerei Weihenstephan",
+  "q": "Bayerische Staatsbrauerei Weihenstephan",
+  "card": "Weihenstephan",
+  "nonfree": true,
+  "en": "Weihenstephan Brewery"
+ },
+ "bm_diebels": {
+  "wiki": "Diebels",
+  "q": "Diebels",
+  "card": "Diebels",
+  "nonfree": true,
+  "en": "Diebels"
+ },
+ "bm_schloesser": {
+  "wiki": "Schlösser Alt",
+  "q": "Schlösser Alt",
+  "card": "Schlösser",
+  "nonfree": true,
+  "en": "Schlösser Brewery"
+ }
+}

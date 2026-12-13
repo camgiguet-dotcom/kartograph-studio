@@ -1,0 +1,146 @@
+{
+ "bw_painauchocolat": {
+  "wiki": "Pain au chocolat",
+  "q": "Pain au chocolat"
+ },
+ "bw_brioche": {
+  "wiki": "Brioche",
+  "q": "Brioche"
+ },
+ "bw_focaccia": {
+  "wiki": "Focaccia",
+  "q": "Focaccia"
+ },
+ "bw_panettone": {
+  "wiki": "Panettone",
+  "q": "Panettone"
+ },
+ "bw_grissini": {
+  "wiki": "Grissini",
+  "q": "Grissini"
+ },
+ "bw_pitabrot": {
+  "wiki": "Pita (Brot)",
+  "q": "pita bread"
+ },
+ "bw_spanakopita": {
+  "wiki": "Spanakopita",
+  "q": "Spanakopita"
+ },
+ "bw_koulouri": {
+  "wiki": "Koulouri",
+  "q": "Koulouri Thessalonikis"
+ },
+ "bw_simit": {
+  "wiki": "Simit",
+  "q": "Simit"
+ },
+ "bw_pide": {
+  "wiki": "Pide",
+  "q": "Pide"
+ },
+ "bw_boerek": {
+  "wiki": "Börek",
+  "q": "Börek"
+ },
+ "bw_chapati": {
+  "wiki": "Chapati",
+  "q": "Chapati"
+ },
+ "bw_paratha": {
+  "wiki": "Paratha",
+  "q": "Paratha"
+ },
+ "bw_taiyaki": {
+  "wiki": "Taiyaki",
+  "q": "Taiyaki"
+ },
+ "bw_melonpan": {
+  "wiki": "Melonpan",
+  "q": "Melonpan"
+ },
+ "bw_dorayaki": {
+  "wiki": "Dorayaki",
+  "q": "Dorayaki"
+ },
+ "bw_donut": {
+  "wiki": "Donut",
+  "q": "Donut"
+ },
+ "bw_brownie": {
+  "wiki": "Brownie",
+  "q": "Brownie"
+ },
+ "bw_cookie": {
+  "wiki": "Cookie",
+  "q": "Cookie"
+ },
+ "bw_scones": {
+  "wiki": "Scone",
+  "q": "scone"
+ },
+ "bw_crumpets": {
+  "wiki": "Crumpet",
+  "q": "crumpet"
+ },
+ "bw_shortbread": {
+  "wiki": "Shortbread",
+  "q": "Shortbread"
+ },
+ "bw_oliebollen": {
+  "wiki": "Oliebol",
+  "q": "oliebollen"
+ },
+ "bw_wienerbroed": {
+  "wiki": "Plundergebäck",
+  "q": "Wienerbrød"
+ },
+ "bw_rugbroed": {
+  "wiki": "Rugbrød",
+  "q": "Rugbrød"
+ },
+ "bw_knaeckebrot": {
+  "wiki": "Knäckebrot",
+  "q": "Knäckebrot"
+ },
+ "bw_zopf": {
+  "wiki": "Zopf (Gebäck)",
+  "q": "Zopf Brot"
+ },
+ "bw_gipfeli": {
+  "wiki": "Gipfeli",
+  "q": "Gipfeli"
+ },
+ "bw_laeckerli": {
+  "wiki": "Basler Läckerli",
+  "q": "Basler Läckerli"
+ },
+ "bw_apfelstrudel": {
+  "wiki": "Apfelstrudel",
+  "q": "Apfelstrudel"
+ },
+ "bw_kaisersemmel": {
+  "wiki": "Kaisersemmel",
+  "q": "Kaisersemmel"
+ },
+ "bw_kipferl": {
+  "wiki": "Kipferl",
+  "q": "Kipferl"
+ },
+ "bw_broetchen": {
+  "wiki": "Brötchen",
+  "q": "Brötchen"
+ },
+ "bw_ciabatta": {
+  "wiki": "Ciabatta",
+  "q": "Ciabatta"
+ },
+ "bw_bagel": {
+  "wiki": "Bagel",
+  "q": "Bagel"
+ },
+ "bw_tortilla": {
+  "wiki": "Tortilla",
+  "q": "Tortilla"
+ }
+}
