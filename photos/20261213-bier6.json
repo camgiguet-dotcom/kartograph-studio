@@ -1,0 +1,90 @@
+{
+ "b6_jaeger": {
+  "wiki": "Jägermeister",
+  "q": "Jägermeister Flasche"
+ },
+ "b6_vita": {
+  "wiki": "Vita Cola",
+  "q": "Vita Cola Flasche"
+ },
+ "b6_asbach": {
+  "wiki": "Asbach Uralt",
+  "q": "Asbach Uralt Flasche"
+ },
+ "b6_henkell": {
+  "wiki": "Henkell",
+  "q": "Henkell Trocken Flasche"
+ },
+ "b6_apfelwein": {
+  "wiki": "Apfelwein",
+  "q": "Bembel Apfelwein Gerippte"
+ },
+ "b6_kupferberg": {
+  "wiki": "Kupferberg (Sekt)",
+  "q": "Kupferberg Sekt Flasche"
+ },
+ "b6_gerolsteiner": {
+  "wiki": "Gerolsteiner Brunnen",
+  "q": "Gerolsteiner Mineralwasser Flasche"
+ },
+ "b6_schierker": {
+  "wiki": "Schierker Feuerstein",
+  "q": "Schierker Feuerstein Flasche"
+ },
+ "b6_clubmate": {
+  "wiki": "Club-Mate",
+  "q": "Club-Mate Flasche"
+ },
+ "b6_fritz": {
+  "wiki": "Fritz-Kola",
+  "q": "Fritz-Kola Flasche"
+ },
+ "b6_sinalco": {
+  "wiki": "Sinalco",
+  "q": "Sinalco Flasche"
+ },
+ "b6_wolters": {
+  "wiki": "Wolters Brauerei",
+  "q": "Wolters Pilsener Flasche"
+ },
+ "b6_schultheiss": {
+  "wiki": "Schultheiss",
+  "q": "Schultheiss Bier Flasche"
+ },
+ "b6_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding Lager Flasche"
+ },
+ "b6_schoefferhofer": {
+  "wiki": "Schöfferhofer",
+  "q": "Schöfferhofer Weizen Flasche"
+ },
+ "b6_kroenenbourg": {
+  "wiki": "Spreequell",
+  "q": "Spreequell Mineralwasser"
+ },
+ "b6_sektrot": {
+  "wiki": "Rotkäppchen-Mumm",
+  "q": "Rotkäppchen Sekt Flasche"
+ },
+ "b6_fuerst": {
+  "wiki": "Fürst von Metternich",
+  "q": "Fürst von Metternich Sekt"
+ },
+ "b6_apollinaris": {
+  "wiki": "Apollinaris",
+  "q": "Apollinaris Flasche"
+ },
+ "b6_ratsherrn": {
+  "wiki": "Ratsherrn Brauerei",
+  "q": "Ratsherrn Pilsner Flasche"
+ },
+ "b6_pott": {
+  "wiki": "Pott (Rum)",
+  "q": "Pott Rum Flasche"
+ },
+ "b6_goldkehlchen": {
+  "wiki": "Wein",
+  "q": "Rheingau Riesling Flasche"
+ }
+}
