@@ -1,0 +1,308 @@
+{
+ "title": "Die berühmtesten Biere und Würste jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsbier fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Biere und Würste jedes Bundeslandes 🍺🌭 Was fehlt bei dir? Schreib es in die Kommentare 👇 #bier #wurst #bundesländer #deutschland #brotzeit",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Jever"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Krombacher",
+     "bb_krombacher2"
+    ],
+    [
+     "das Veltins",
+     "bb_veltins"
+    ],
+    [
+     "das Warsteiner",
+     "r_warsteiner"
+    ],
+    [
+     "das Früh Kölsch",
+     "bb_frueh"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Jägermeister",
+     "r_jaegermeister"
+    ],
+    [
+     "die Braunschweiger Mettwurst",
+     "ww_braunschweiger"
+    ],
+    [
+     "das Einbecker",
+     "bm_einbecker"
+    ],
+    [
+     "die Bregenwurst",
+     "ww_bregenwurst"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Becks",
+     "r_becksbottle"
+    ],
+    [
+     "den Pinkel",
+     "g_pinkel"
+    ],
+    [
+     "den Knipp",
+     "g_knipp"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Astra",
+     "bb_astra"
+    ],
+    [
+     "das Holsten",
+     "bb_holsten"
+    ],
+    [
+     "die Fritz-Kola",
+     "b5_fritzkola2"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Lübzer",
+     "bb_luebzer"
+    ],
+    [
+     "das Rostocker",
+     "bm_rostocker"
+    ],
+    [
+     "das Störtebeker",
+     "bm_stoertebeker"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Currywurst",
+     "currywurst"
+    ],
+    [
+     "die Bockwurst",
+     "ww_bockwurst"
+    ],
+    [
+     "das Berliner Kindl",
+     "q_berlinerkindl"
+    ],
+    [
+     "das Berliner Pilsner",
+     "bb_berlinerpilsner"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Hasseröder",
+     "q_hasseroeder"
+    ],
+    [
+     "den Rotkäppchen Sekt",
+     "b3_rotkaeppchen"
+    ],
+    [
+     "den Schierker Feuerstein",
+     "b6_schierker"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Radeberger",
+     "bb_radeberger"
+    ],
+    [
+     "das Wernesgrüner",
+     "r_wernesgruener"
+    ],
+    [
+     "das Ur-Krostitzer",
+     "bb_ur"
+    ],
+    [
+     "das Freiberger",
+     "bm_freiberger"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Thüringer Rostbratwurst",
+     "g_rostbratwurst"
+    ],
+    [
+     "die Thüringer Rotwurst",
+     "ww_thueringerrot"
+    ],
+    [
+     "das Köstritzer",
+     "q_koestritzer"
+    ],
+    [
+     "die Vita Cola",
+     "q_vitacola"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Frankfurter Würstchen",
+     "frankfurter"
+    ],
+    [
+     "die Ahle Wurst",
+     "ww_ahlewurst"
+    ],
+    [
+     "den Apfelwein",
+     "b6_apfelwein"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Bitburger",
+     "bb_bitburger2"
+    ],
+    [
+     "den Saumagen",
+     "g_saumagen"
+    ],
+    [
+     "die Pfälzer Leberwurst",
+     "ww_schinkenwurst"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Lyoner",
+     "g_lyoner"
+    ],
+    [
+     "das Karlsberg",
+     "b5_karlsberg2"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Rothaus",
+     "bb_rothaus"
+    ],
+    [
+     "die Saitenwürstle",
+     "ww_saitenwuerstle"
+    ],
+    [
+     "den Landjäger",
+     "ww_landjaeger"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Weißwurst",
+     "ww_weisswurst"
+    ],
+    [
+     "das Paulaner",
+     "r_paulaner"
+    ],
+    [
+     "das Hofbräu",
+     "bm_hofbraeu"
+    ],
+    [
+     "die Nürnberger Rostbratwurst",
+     "g_nuernberger"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
