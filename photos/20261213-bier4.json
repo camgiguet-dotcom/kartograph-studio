@@ -1,0 +1,52 @@
+{
+ "b4_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding",
+  "card": "Binding"
+ },
+ "b4_henninger": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger-Bräu",
+  "card": "Henninger"
+ },
+ "b4_koenigsbacher": {
+  "wiki": "Königsbacher Brauerei",
+  "q": "Königsbacher",
+  "card": "Königsbacher"
+ },
+ "b4_fuerstenberg": {
+  "wiki": "Fürstenberg Brauerei",
+  "q": "Fürstenberg",
+  "card": "Fürstenberg"
+ },
+ "b4_eichbaum": {
+  "wiki": "Eichbaum-Brauereien",
+  "q": "Eichbaumen",
+  "card": "Eichbaumen"
+ },
+ "b4_wernigeroeder": {
+  "wiki": "Wernigeröder Brauerei",
+  "q": "Wernigeröder",
+  "card": "Wernigeröder"
+ },
+ "b4_mainzer": {
+  "wiki": "Mainzer Aktien-Bierbrauerei",
+  "q": "Mainzer Aktien-Bierbrauerei",
+  "card": "Mainzer"
+ },
+ "b4_rathenower": {
+  "wiki": "Brauerei Rathenow",
+  "q": "Brauerei Rathenow",
+  "card": "Brauerei"
+ },
+ "b4_landskron": {
+  "wiki": "Landskron Brauerei",
+  "q": "Landskron",
+  "card": "Landskron"
+ },
+ "b4_nordbrand": {
+  "wiki": "Nordbrand Nordhausen",
+  "q": "Nordbrand Nordhausen",
+  "card": "Nordbrand"
+ }
+}
