@@ -1,0 +1,296 @@
+{
+ "title": "Die berühmtesten Schauspielerinnen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Schauspielerin fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Schauspielerinnen jedes Landes 🎬🌍 Welche Schauspielerin fehlt? Schreib es in die Kommentare 👇 #schauspielerinnen #hollywood #kino #film #deutschland",
+ "oubli": {
+  "lieu": "Spanien",
+  "manque": "Penélope Cruz"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Angelina Jolie",
+     "sa_jolie"
+    ],
+    [
+     "Julia Roberts",
+     "sa_roberts"
+    ],
+    [
+     "Scarlett Johansson",
+     "sa_johansson"
+    ],
+    [
+     "Marilyn Monroe",
+     "sa_monroe"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Salma Hayek",
+     "sa_hayek"
+    ],
+    [
+     "Eiza González",
+     "sa_eiza"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Úrsula Corberó",
+     "sa_corbero"
+    ],
+    [
+     "Paz Vega",
+     "sa_pazvega"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Brigitte Bardot",
+     "sa_bardot"
+    ],
+    [
+     "Marion Cotillard",
+     "sa_cotillard"
+    ],
+    [
+     "Audrey Tautou",
+     "sa_tautou"
+    ],
+    [
+     "Léa Seydoux",
+     "sa_seydoux"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Audrey Hepburn",
+     "sa_hepburn"
+    ],
+    [
+     "Virginie Efira",
+     "sa_efira"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Carice van Houten",
+     "sa_carice"
+    ],
+    [
+     "Famke Janssen",
+     "sa_famkejanssen"
+    ],
+    [
+     "Sylvia Kristel",
+     "sa_kristel"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Kate Winslet",
+     "sa_winslet"
+    ],
+    [
+     "Keira Knightley",
+     "sa_knightley"
+    ],
+    [
+     "Judi Dench",
+     "sa_dench"
+    ],
+    [
+     "Emma Thompson",
+     "sa_thompson"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Pamela Anderson",
+     "sa_pamelaanderson"
+    ],
+    [
+     "Rachel McAdams",
+     "sa_mcadams"
+    ],
+    [
+     "Sandra Oh",
+     "sa_sandraoh"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Cate Blanchett",
+     "sa_blanchett"
+    ],
+    [
+     "Rebel Wilson",
+     "sa_rebelwilson"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Connie Nielsen",
+     "sa_connienielsen"
+    ],
+    [
+     "Sidse Babett Knudsen",
+     "sa_sidse"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Greta Garbo",
+     "sa_garbo"
+    ],
+    [
+     "Alicia Vikander",
+     "sa_vikander"
+    ],
+    [
+     "Noomi Rapace",
+     "sa_rapace"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Sophia Loren",
+     "sa_loren"
+    ],
+    [
+     "Gina Lollobrigida",
+     "sa_lollo2"
+    ],
+    [
+     "Ornella Muti",
+     "sa_muti"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Romy Schneider",
+     "sa_schneider"
+    ],
+    [
+     "Hedy Lamarr",
+     "sa_lamarr"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Marlene Dietrich",
+     "sa_dietrich"
+    ],
+    [
+     "Diane Kruger",
+     "sa_kruger"
+    ],
+    [
+     "Franka Potente",
+     "sa_potente"
+    ],
+    [
+     "Sandra Hüller",
+     "sa_hueller"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

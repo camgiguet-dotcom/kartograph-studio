@@ -1,0 +1,290 @@
+{
+ "title": "Die berühmtesten Backwaren jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Backware fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Backwaren jedes Landes 🥐🌍 Welche Backware fehlt? Schreib es in die Kommentare 👇 #backwaren #bäckerei #gebäck #weltweit #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Ciabatta"
+ },
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Baguette",
+     "w_baguette"
+    ],
+    [
+     "das Croissant",
+     "w_croissant"
+    ],
+    [
+     "das Pain au Chocolat",
+     "bw_painauchocolat"
+    ],
+    [
+     "die Brioche",
+     "bw_brioche"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Pizza",
+     "w_pizza"
+    ],
+    [
+     "die Focaccia",
+     "bw_focaccia"
+    ],
+    [
+     "den Panettone",
+     "bw_panettone"
+    ],
+    [
+     "die Grissini",
+     "bw_grissini"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Churros",
+     "w_churros"
+    ],
+    [
+     "die Empanadas",
+     "sf_empanadas"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Crumpets",
+     "bw_crumpets"
+    ],
+    [
+     "das Shortbread",
+     "bw_shortbread"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Stroopwafel",
+     "w_stroopwafel"
+    ],
+    [
+     "die Oliebollen",
+     "bw_oliebollen"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Wienerbrød",
+     "bw_wienerbroed"
+    ],
+    [
+     "das Rugbrød",
+     "bw_rugbroed"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Zimtschnecke",
+     "w_zimtschnecke"
+    ],
+    [
+     "das Knäckebrot",
+     "bw_knaeckebrot"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Baklava",
+     "w_baklava"
+    ],
+    [
+     "den Simit",
+     "bw_simit"
+    ],
+    [
+     "die Pide",
+     "bw_pide"
+    ],
+    [
+     "den Börek",
+     "bw_boerek"
+    ]
+   ],
+   "geo": "Turkey",
+   "text": "Die Türkei"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Mochi",
+     "z_mochi"
+    ],
+    [
+     "den Taiyaki",
+     "bw_taiyaki"
+    ],
+    [
+     "das Melonpan",
+     "bw_melonpan"
+    ],
+    [
+     "den Dorayaki",
+     "bw_dorayaki"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Donut",
+     "bw_donut"
+    ],
+    [
+     "den Bagel",
+     "bw_bagel"
+    ],
+    [
+     "den Cookie",
+     "bw_cookie"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Zopf",
+     "bw_zopf"
+    ],
+    [
+     "das Gipfeli",
+     "bw_gipfeli"
+    ],
+    [
+     "die Basler Läckerli",
+     "bw_laeckerli"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Apfelstrudel",
+     "bw_apfelstrudel"
+    ],
+    [
+     "die Sachertorte",
+     "w_sachertorte"
+    ],
+    [
+     "die Kaisersemmel",
+     "bw_kaisersemmel"
+    ],
+    [
+     "das Kipferl",
+     "bw_kipferl"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Brezel",
+     "brezel"
+    ],
+    [
+     "das Brötchen",
+     "bw_broetchen"
+    ],
+    [
+     "den Stollen",
+     "stollen"
+    ],
+    [
+     "die Lebkuchen",
+     "lebkuchen"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
