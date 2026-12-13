@@ -1,0 +1,198 @@
+{
+ "fe_dom": {
+  "wiki": "Hamburger Dom",
+  "q": "Hamburger Dom"
+ },
+ "fe_hafengeb": {
+  "wiki": "Hafengeburtstag Hamburg",
+  "q": "Hafengeburtstag Hamburg"
+ },
+ "fe_reeperbahn": {
+  "wiki": "Reeperbahn Festival",
+  "q": "Reeperbahn Festival"
+ },
+ "fe_schlagermove": {
+  "wiki": "Schlagermove",
+  "q": "Schlagermove"
+ },
+ "fe_kielerwoche": {
+  "wiki": "Kieler Woche",
+  "q": "Kieler Woche"
+ },
+ "fe_travemuender": {
+  "wiki": "Travemünder Woche",
+  "q": "Travemünder Woche"
+ },
+ "fe_wacken": {
+  "wiki": "Wacken Open Air",
+  "q": "Wacken Open Air"
+ },
+ "fe_hansesail": {
+  "wiki": "Hanse Sail",
+  "q": "Hanse Sail"
+ },
+ "fe_fusion": {
+  "wiki": "Fusion Festival",
+  "q": "Fusion Festival"
+ },
+ "fe_warnemuender": {
+  "wiki": "Warnemünder Woche",
+  "q": "Warnemünder Woche"
+ },
+ "fe_schloessernacht": {
+  "wiki": "Potsdamer Schlössernacht",
+  "q": "Potsdamer Schlössernacht"
+ },
+ "fe_baumbluete": {
+  "wiki": "Baumblütenfest",
+  "q": "Baumblütenfest"
+ },
+ "fe_berlinale": {
+  "wiki": "Internationale Filmfestspiele Berlin",
+  "q": "Internationale Filmfestspiele Berlin"
+ },
+ "fe_karnevalkulturen": {
+  "wiki": "Karneval der Kulturen (Berlin)",
+  "q": "Karneval der Kulturen (Berlin)"
+ },
+ "fe_loveparade": {
+  "wiki": "Loveparade",
+  "q": "Loveparade"
+ },
+ "fe_lolla": {
+  "wiki": "Lollapalooza Berlin",
+  "q": "Lollapalooza Berlin"
+ },
+ "fe_splash": {
+  "wiki": "Splash! (Festival)",
+  "q": "Splash! (Festival)"
+ },
+ "fe_luthershochzeit": {
+  "wiki": "Luthers Hochzeit",
+  "q": "Luthers Hochzeit"
+ },
+ "fe_wavegotik": {
+  "wiki": "Wave-Gotik-Treffen",
+  "q": "Wave-Gotik-Treffen"
+ },
+ "fe_stadtfestdd": {
+  "wiki": "Dresdner Stadtfest",
+  "q": "Dresdner Stadtfest"
+ },
+ "fe_lichtfest": {
+  "wiki": "Lichtfest Leipzig",
+  "q": "Lichtfest Leipzig"
+ },
+ "fe_zwiebelmarkt": {
+  "wiki": "Weimarer Zwiebelmarkt",
+  "q": "Weimarer Zwiebelmarkt"
+ },
+ "fe_highfield": {
+  "wiki": "Highfield Festival",
+  "q": "Highfield Festival"
+ },
+ "fe_rudolstadt": {
+  "wiki": "Rudolstadt-Festival",
+  "q": "Rudolstadt-Festival"
+ },
+ "fe_schuetzenfest": {
+  "wiki": "Schützenfest Hannover",
+  "q": "Schützenfest Hannover"
+ },
+ "fe_hurricane": {
+  "wiki": "Hurricane Festival",
+  "q": "Hurricane Festival"
+ },
+ "fe_maschsee": {
+  "wiki": "Maschseefest",
+  "q": "Maschseefest"
+ },
+ "fe_kramermarkt": {
+  "wiki": "Oldenburger Kramermarkt",
+  "q": "Oldenburger Kramermarkt"
+ },
+ "fe_freimarkt": {
+  "wiki": "Bremer Freimarkt",
+  "q": "Bremer Freimarkt"
+ },
+ "fe_osterwiese": {
+  "wiki": "Osterwiese",
+  "q": "Osterwiese"
+ },
+ "fe_breminale": {
+  "wiki": "Breminale",
+  "q": "Breminale"
+ },
+ "fe_koelnkarneval": {
+  "wiki": "Kölner Karneval",
+  "q": "Kölner Karneval"
+ },
+ "fe_cranger": {
+  "wiki": "Cranger Kirmes",
+  "q": "Cranger Kirmes"
+ },
+ "fe_japantag": {
+  "wiki": "Japan-Tag Düsseldorf",
+  "q": "Japan-Tag Düsseldorf"
+ },
+ "fe_naturone": {
+  "wiki": "Nature One",
+  "q": "Nature One"
+ },
+ "fe_dippemess": {
+  "wiki": "Dippemess",
+  "q": "Dippemess"
+ },
+ "fe_hessentag": {
+  "wiki": "Hessentag",
+  "q": "Hessentag"
+ },
+ "fe_waeldchestag": {
+  "wiki": "Wäldchestag",
+  "q": "Wäldchestag"
+ },
+ "fe_fastnachtmainz": {
+  "wiki": "Mainzer Fastnacht",
+  "q": "Mainzer Fastnacht"
+ },
+ "fe_wurstmarkt": {
+  "wiki": "Dürkheimer Wurstmarkt",
+  "q": "Dürkheimer Wurstmarkt"
+ },
+ "fe_rockamring": {
+  "wiki": "Rock am Ring",
+  "q": "Rock am Ring"
+ },
+ "fe_rheinflammen": {
+  "wiki": "Rhein in Flammen",
+  "q": "Rhein in Flammen"
+ },
+ "fe_wasen": {
+  "wiki": "Cannstatter Volksfest",
+  "q": "Cannstatter Volksfest"
+ },
+ "fe_southside": {
+  "wiki": "Southside Festival",
+  "q": "Southside Festival"
+ },
+ "fe_narrensprung": {
+  "wiki": "Rottweiler Narrensprung",
+  "q": "Rottweiler Narrensprung"
+ },
+ "fe_wiesn": {
+  "wiki": "Oktoberfest",
+  "q": "Oktoberfest"
+ },
+ "fe_rockimpark": {
+  "wiki": "Rock im Park",
+  "q": "Rock im Park"
+ },
+ "fe_gaeuboden": {
+  "wiki": "Gäubodenvolksfest",
+  "q": "Gäubodenvolksfest"
+ },
+ "fe_starkbier": {
+  "wiki": "Starkbierfest",
+  "q": "Starkbierfest"
+ }
+}
