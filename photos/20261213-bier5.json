@@ -1,0 +1,66 @@
+{
+ "b5_riesling": {
+  "wiki": "Riesling",
+  "q": "Riesling Weinflasche"
+ },
+ "b5_trollinger": {
+  "wiki": "Trollinger",
+  "q": "Trollinger Wein Flasche"
+ },
+ "b5_spezi": {
+  "wiki": "Spezi",
+  "q": "Spezi Cola Mix Glas"
+ },
+ "b5_fritzkola2": {
+  "wiki": "Fritz-Kola",
+  "q": "Fritz Kola bottle"
+ },
+ "b5_licher2": {
+  "wiki": "Licher Privatbrauerei",
+  "q": "Licher Pils Flasche"
+ },
+ "b5_haakebeck2": {
+  "wiki": "Haake-Beck",
+  "q": "Haake-Beck Pils bottle"
+ },
+ "b5_dinkelacker2": {
+  "wiki": "Dinkelacker",
+  "q": "Dinkelacker Pils Flasche"
+ },
+ "b5_henninger2": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger Kaiser Pilsner"
+ },
+ "b5_karlsberg2": {
+  "wiki": "Karlsberg Brauerei",
+  "q": "Karlsberg Urpils Flasche"
+ },
+ "b5_schwarzwald": {
+  "wiki": "Schwarzwälder Kirschwasser",
+  "q": "Kirschwasser Flasche"
+ },
+ "b5_pfaelzer": {
+  "wiki": "Pfälzer Wein",
+  "q": "Pfälzer Wein Flasche"
+ },
+ "b5_rhoen": {
+  "wiki": "Bionade",
+  "q": "Bionade Holunder"
+ },
+ "b5_kindl2": {
+  "wiki": "Berliner Kindl",
+  "q": "Berliner Kindl Flasche"
+ },
+ "b5_rathenower": {
+  "wiki": "Rathenower Brauerei",
+  "q": "Rathenower Pils Flasche"
+ },
+ "b5_sylt": {
+  "wiki": "Flensburger Pilsener",
+  "q": "Flensburger Gold Flasche"
+ },
+ "b5_mainzer2": {
+  "wiki": "Mainzer Aktien-Bierbrauerei",
+  "q": "Mainzer Bier Flasche"
+ }
+}
