@@ -1,0 +1,52 @@
+{
+ "sa_loren": {
+  "wiki": "Sophia Loren",
+  "q": "Sophia Loren",
+  "card": "Sophia Loren"
+ },
+ "sa_cotillard": {
+  "wiki": "Marion Cotillard",
+  "q": "Marion Cotillard",
+  "card": "Marion Cotillard"
+ },
+ "sa_andress": {
+  "wiki": "Ursula Andress",
+  "q": "Ursula Andress",
+  "card": "Ursula Andress"
+ },
+ "sa_hayek": {
+  "wiki": "Salma Hayek",
+  "q": "Salma Hayek",
+  "card": "Salma Hayek"
+ },
+ "sa_robbie": {
+  "wiki": "Margot Robbie",
+  "q": "Margot Robbie",
+  "card": "Margot Robbie"
+ },
+ "sa_dietrich": {
+  "wiki": "Marlene Dietrich",
+  "q": "Marlene Dietrich",
+  "card": "Marlene Dietrich"
+ },
+ "sa_kinski": {
+  "wiki": "Nastassja Kinski",
+  "q": "Nastassja Kinski",
+  "card": "Nastassja Kinski"
+ },
+ "sa_ferres": {
+  "wiki": "Veronica Ferres",
+  "q": "Veronica Ferres",
+  "card": "Veronica Ferres"
+ },
+ "sa_berben": {
+  "wiki": "Iris Berben",
+  "q": "Iris Berben",
+  "card": "Iris Berben"
+ },
+ "sa_schneider": {
+  "wiki": "Romy Schneider",
+  "q": "Romy Schneider",
+  "card": "Romy Schneider"
+ }
+}
