@@ -1,0 +1,277 @@
+{
+ "title": "Die berühmtesten Fußballstars jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Fußballstar fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Fußballstars jedes Bundeslandes 🇩🇪⚽ Wer fehlt bei dir? Schreib es in die Kommentare 👇 #fußball #bundesländer #deutschland #dfb #heimat",
+ "oubli": {
+  "lieu": "Nordrhein-Westfalen",
+  "manque": "Manuel Neuer"
+ },
+ "scenes": [
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Joshua Kimmich",
+     "sp_kimmich"
+    ],
+    [
+     "Jamal Musiala",
+     "f_musiala"
+    ],
+    [
+     "Oliver Kahn",
+     "f_kahn"
+    ],
+    [
+     "Jürgen Klinsmann",
+     "pf_klinsmann"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "André Schürrle",
+     "sp_schuerrle"
+    ],
+    [
+     "Mario Basler",
+     "sp_basler"
+    ],
+    [
+     "Hans-Peter Briegel",
+     "pf_briegel"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Mesut Özil",
+     "sp_oezil"
+    ],
+    [
+     "Marco Reus",
+     "sp_reus2"
+    ],
+    [
+     "Ilkay Gündogan",
+     "pf_guendogan"
+    ],
+    [
+     "Florian Wirtz",
+     "pf_wirtz"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Per Mertesacker",
+     "sp_mertesacker"
+    ],
+    [
+     "Niclas Füllkrug",
+     "sp_fuellkrug"
+    ],
+    [
+     "Aaron Hunt",
+     "pf_hunt"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Uwe Seeler",
+     "sp_seeler"
+    ],
+    [
+     "Jonathan Tah",
+     "sp_tah"
+    ],
+    [
+     "Felix Nmecha",
+     "pf_nmecha"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Max Kruse",
+     "sp_kruse"
+    ],
+    [
+     "Jann-Fiete Arp",
+     "pf_arp2"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Toni Kroos",
+     "p_tonikroos"
+    ],
+    [
+     "Thomas Doll",
+     "sp_doll"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Robert Andrich",
+     "pf_andrich"
+    ],
+    [
+     "Maximilian Beier",
+     "pf_beier"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jérôme Boateng",
+     "sp_boateng"
+    ],
+    [
+     "Antonio Rüdiger",
+     "sp_ruediger"
+    ],
+    [
+     "Pierre Littbarski",
+     "pf_littbarski"
+    ],
+    [
+     "Kevin-Prince Boateng",
+     "pf_kpboateng"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Marcel Schmelzer",
+     "sp_schmelzer"
+    ],
+    [
+     "Nils Petersen",
+     "pf_petersen"
+    ],
+    [
+     "Jürgen Sparwasser",
+     "pf_sparwasser2"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Michael Ballack",
+     "p_michaelballack"
+    ],
+    [
+     "Matthias Sammer",
+     "sp_sammer"
+    ],
+    [
+     "Anja Mittag",
+     "pf_mittag"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Rudi Völler",
+     "sp_voeller"
+    ],
+    [
+     "Andreas Möller",
+     "pf_moeller"
+    ],
+    [
+     "Birgit Prinz",
+     "pf_prinz"
+    ],
+    [
+     "Sebastian Kehl",
+     "pf_kehl"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Franz Beckenbauer",
+     "f_beckenbauer"
+    ],
+    [
+     "Thomas Müller",
+     "p_thomasmuller"
+    ],
+    [
+     "Philipp Lahm",
+     "f_lahm"
+    ],
+    [
+     "Bastian Schweinsteiger",
+     "sp_schweinsteiger"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

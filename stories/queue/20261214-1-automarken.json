@@ -1,0 +1,295 @@
+{
+ "title": "Die berühmtesten Automarken jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Automarke fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Automarken jedes Landes 🚗🌍 Welche Automarke fehlt? Schreib es in die Kommentare 👇 #automarken #autos #cars #carsoftiktok #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Renault"
+ },
+ "scenes": [
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Ferrari",
+     "a_ferrari"
+    ],
+    [
+     "den Lamborghini",
+     "a_lamborghini"
+    ],
+    [
+     "den Maserati",
+     "am_maserati"
+    ],
+    [
+     "den Alfa Romeo",
+     "a_alfagiulia"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Peugeot",
+     "am_peugeot"
+    ],
+    [
+     "den Citroën",
+     "a_ente"
+    ],
+    [
+     "den Bugatti",
+     "a_veyron"
+    ],
+    [
+     "den Alpine",
+     "am_alpine"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Seat",
+     "a_ibiza"
+    ],
+    [
+     "den Cupra",
+     "a_formentor"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Rolls-Royce",
+     "a_rollsroyce"
+    ],
+    [
+     "den Aston Martin",
+     "a_astonmartin"
+    ],
+    [
+     "den Jaguar",
+     "am_jaguar"
+    ],
+    [
+     "den Bentley",
+     "am_bentley"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Volvo",
+     "a_volvo"
+    ],
+    [
+     "den Saab",
+     "a_saab"
+    ],
+    [
+     "den Koenigsegg",
+     "a_koenigsegg"
+    ],
+    [
+     "den Polestar",
+     "a_polestar"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Škoda",
+     "a_octavia"
+    ],
+    [
+     "den Tatra",
+     "am_tatra"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Lada",
+     "am_lada"
+    ],
+    [
+     "den Moskwitsch",
+     "am_moskwitsch"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Tata",
+     "am_tata"
+    ],
+    [
+     "den Mahindra",
+     "am_mahindra"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den BYD",
+     "a_byd"
+    ],
+    [
+     "den Nio",
+     "a_nio"
+    ],
+    [
+     "den Xiaomi",
+     "a_xiaomi"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Kia",
+     "a_ceed"
+    ],
+    [
+     "den Hyundai",
+     "a_tucson"
+    ],
+    [
+     "den Daewoo",
+     "am_daewoo"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Toyota",
+     "a_supra"
+    ],
+    [
+     "den Honda",
+     "a_civic"
+    ],
+    [
+     "den Nissan",
+     "a_skyline"
+    ],
+    [
+     "den Mazda",
+     "am_mazda"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Ford",
+     "a_mustang"
+    ],
+    [
+     "den Tesla",
+     "a_tesla"
+    ],
+    [
+     "den Chevrolet",
+     "a_corvette"
+    ],
+    [
+     "den Jeep",
+     "am_jeep"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Volkswagen",
+     "a_golf"
+    ],
+    [
+     "den Mercedes",
+     "a_gklasse"
+    ],
+    [
+     "den BMW",
+     "am_bmw"
+    ],
+    [
+     "den Porsche",
+     "a_elfer"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "title": "Die berühmtesten Weihnachtsessen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Weihnachtsessen fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Weihnachtsessen jedes Landes 🎄🌍 Welches Weihnachtsessen fehlt? Schreib es in die Kommentare 👇 #weihnachten #weihnachtsessen #weihnachtszeit #christmas #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Panettone"
+ },
+ "scenes": [
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Truthahn",
+     "we_truthahn"
+    ],
+    [
+     "den Christmas Pudding",
+     "we_pudding"
+    ],
+    [
+     "die Mince Pie",
+     "we_mincepie"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Bûche de Noël",
+     "we_buche"
+    ],
+    [
+     "die Foie gras",
+     "we_foiegras"
+    ],
+    [
+     "die Austern",
+     "we_austern"
+    ],
+    [
+     "die Marrons glacés",
+     "we_marron"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Pandoro",
+     "we_pandoro"
+    ],
+    [
+     "den Cotechino",
+     "we_cotechino"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Turrón",
+     "we_turron"
+    ],
+    [
+     "den Roscón de Reyes",
+     "we_roscon"
+    ],
+    [
+     "den Polvorón",
+     "we_polvoron"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Bacalhau",
+     "we_bacalhau"
+    ],
+    [
+     "die Rabanadas",
+     "we_rabanadas"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Speculaas",
+     "we_speculaas"
+    ],
+    [
+     "die Pepernoten",
+     "we_pepernoten"
+    ],
+    [
+     "die Oliebollen",
+     "bw_oliebollen"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Risalamande",
+     "we_risalamande"
+    ],
+    [
+     "die Æbleskiver",
+     "we_aebleskiver"
+    ],
+    [
+     "den Flæskesteg",
+     "we_flaeskesteg"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Julskinka",
+     "we_julskinka"
+    ],
+    [
+     "die Lussekatter",
+     "we_lussekatter"
+    ],
+    [
+     "den Glögg",
+     "we_gloegg"
+    ],
+    [
+     "die Pepparkakor",
+     "we_pepparkakor"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Pierogi",
+     "sf_pierogi"
+    ],
+    [
+     "den Barszcz",
+     "we_barszcz"
+    ],
+    [
+     "den Makowiec",
+     "we_makowiec"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Karpfen",
+     "we_karpfen"
+    ],
+    [
+     "die Vánočka",
+     "we_vanocka"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Vanillekipferl",
+     "we_vanillekipferl"
+    ],
+    [
+     "das Kletzenbrot",
+     "we_kletzenbrot"
+    ],
+    [
+     "die Linzer Augen",
+     "we_linzer"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Basler Läckerli",
+     "bw_laeckerli"
+    ],
+    [
+     "das Birnbrot",
+     "we_birnbrot"
+    ]
+   ],
+   "geo": "Switzerland",
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Eggnog",
+     "we_eggnog"
+    ],
+    [
+     "die Zuckerstange",
+     "we_candycane"
+    ],
+    [
+     "die Weihnachtsplätzchen",
+     "we_cookies"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Christstollen",
+     "stollen"
+    ],
+    [
+     "den Lebkuchen",
+     "lebkuchen"
+    ],
+    [
+     "die Weihnachtsgans",
+     "we_gans"
+    ],
+    [
+     "den Glühwein",
+     "we_gluehwein"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
