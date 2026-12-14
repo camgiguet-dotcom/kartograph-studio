@@ -1,0 +1,66 @@
+{
+ "am_maserati": {
+  "wiki": "Maserati GranTurismo",
+  "q": "Maserati GranTurismo"
+ },
+ "am_alpine": {
+  "wiki": "Alpine A110",
+  "q": "Alpine A110"
+ },
+ "am_tatra": {
+  "wiki": "Tatra 603",
+  "q": "Tatra 603"
+ },
+ "am_lada": {
+  "wiki": "Lada Niva",
+  "q": "Lada Niva"
+ },
+ "am_moskwitsch": {
+  "wiki": "Moskwitsch 408",
+  "q": "Moskvitch 412"
+ },
+ "am_geely": {
+  "wiki": "Geely Automobile",
+  "q": "Geely car"
+ },
+ "am_daewoo": {
+  "wiki": "Daewoo Matiz",
+  "q": "Daewoo Matiz"
+ },
+ "am_mazda": {
+  "wiki": "Mazda MX-5",
+  "q": "Mazda MX-5"
+ },
+ "am_jeep": {
+  "wiki": "Jeep Wrangler",
+  "q": "Jeep Wrangler"
+ },
+ "am_tata": {
+  "wiki": "Tata Nano",
+  "q": "Tata Nano"
+ },
+ "am_mahindra": {
+  "wiki": "Mahindra Thar",
+  "q": "Mahindra Thar"
+ },
+ "am_peugeot": {
+  "wiki": "Peugeot 208",
+  "q": "Peugeot 208"
+ },
+ "am_jaguar": {
+  "wiki": "Jaguar E-Type",
+  "q": "Jaguar E-Type"
+ },
+ "am_bentley": {
+  "wiki": "Bentley Continental GT",
+  "q": "Bentley Continental GT"
+ },
+ "am_subaru": {
+  "wiki": "Subaru Impreza",
+  "q": "Subaru Impreza"
+ },
+ "am_lexus": {
+  "wiki": "Lexus LS",
+  "q": "Lexus LS"
+ }
+}

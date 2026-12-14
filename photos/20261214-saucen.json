@@ -1,0 +1,194 @@
+{
+ "sa_ketchup": {
+  "wiki": "Ketchup",
+  "q": "Ketchup"
+ },
+ "sa_bbq": {
+  "wiki": "Barbecuesauce",
+  "q": "Barbecuesauce"
+ },
+ "sa_tabasco": {
+  "wiki": "Tabasco",
+  "q": "Tabasco"
+ },
+ "sa_ranch": {
+  "wiki": "Ranch-Dressing",
+  "q": "Ranch-Dressing"
+ },
+ "sa_salsa": {
+  "wiki": "Salsa",
+  "q": "Salsa"
+ },
+ "sa_mole": {
+  "wiki": "Mole (Sauce)",
+  "q": "Mole (Sauce)"
+ },
+ "sa_chipotle": {
+  "wiki": "Chipotle",
+  "q": "Chipotle"
+ },
+ "sa_worcester": {
+  "wiki": "Worcestersauce",
+  "q": "Worcestersauce"
+ },
+ "sa_mint": {
+  "wiki": "Minzsauce",
+  "q": "Minzsauce"
+ },
+ "sa_hp": {
+  "wiki": "HP Sauce",
+  "q": "HP Sauce"
+ },
+ "sa_bechamel": {
+  "wiki": "Béchamelsauce",
+  "q": "Béchamelsauce"
+ },
+ "sa_bearnaise": {
+  "wiki": "Sauce béarnaise",
+  "q": "Sauce béarnaise"
+ },
+ "sa_dijon": {
+  "wiki": "Dijon-Senf",
+  "q": "Dijon-Senf"
+ },
+ "sa_hollandaise": {
+  "wiki": "Sauce hollandaise",
+  "q": "Sauce hollandaise"
+ },
+ "sa_andalouse": {
+  "wiki": "Sauce Andalouse",
+  "q": "Sauce Andalouse"
+ },
+ "sa_samurai": {
+  "wiki": "Samurai-Sauce",
+  "q": "Samurai-Sauce"
+ },
+ "sa_aioli": {
+  "wiki": "Aioli",
+  "q": "Aioli"
+ },
+ "sa_romesco": {
+  "wiki": "Romesco",
+  "q": "Romesco"
+ },
+ "sa_pesto": {
+  "wiki": "Pesto",
+  "q": "Pesto"
+ },
+ "sa_bolognese": {
+  "wiki": "Ragù alla bolognese",
+  "q": "Ragù alla bolognese"
+ },
+ "sa_carbonara": {
+  "wiki": "Spaghetti alla carbonara",
+  "q": "Spaghetti alla carbonara"
+ },
+ "sa_arrabbiata": {
+  "wiki": "Penne all’arrabbiata",
+  "q": "Penne all’arrabbiata"
+ },
+ "sa_hummus": {
+  "wiki": "Hummus",
+  "q": "Hummus"
+ },
+ "sa_tahin": {
+  "wiki": "Tahin",
+  "q": "Tahin"
+ },
+ "sa_chutney": {
+  "wiki": "Chutney",
+  "q": "Chutney"
+ },
+ "sa_tikka": {
+  "wiki": "Chicken Tikka Masala",
+  "q": "Chicken Tikka Masala"
+ },
+ "sa_raita": {
+  "wiki": "Raita",
+  "q": "Raita"
+ },
+ "sa_sriracha": {
+  "wiki": "Sriracha",
+  "q": "Sriracha"
+ },
+ "sa_sweetchili": {
+  "wiki": "Sweet-Chili-Sauce",
+  "q": "Sweet-Chili-Sauce"
+ },
+ "sa_fischsauce": {
+  "wiki": "Fischsauce",
+  "q": "Fischsauce"
+ },
+ "sa_hoisin": {
+  "wiki": "Hoisinsauce",
+  "q": "Hoisinsauce"
+ },
+ "sa_suesssauer": {
+  "wiki": "Süßsauer",
+  "q": "Süßsauer"
+ },
+ "sa_soja": {
+  "wiki": "Sojasauce",
+  "q": "Sojasauce"
+ },
+ "sa_teriyaki": {
+  "wiki": "Teriyaki",
+  "q": "Teriyaki"
+ },
+ "sa_wasabi": {
+  "wiki": "Wasabi",
+  "q": "Wasabi"
+ },
+ "sa_jaeger": {
+  "wiki": "Jägersauce",
+  "q": "Jägersauce"
+ },
+ "sa_senf": {
+  "wiki": "Senf",
+  "q": "Senf"
+ },
+ "sa_curryketchup": {
+  "wiki": "Curryketchup",
+  "q": "Curryketchup"
+ },
+ "sa_meerrettich": {
+  "wiki": "Meerrettich",
+  "q": "Meerrettich"
+ },
+ "sa_tzatziki": {
+  "wiki": "Tzatziki",
+  "q": "Tzatziki"
+ },
+ "sa_ajvar": {
+  "wiki": "Ajvar",
+  "q": "Ajvar"
+ },
+ "sa_chimichurri": {
+  "wiki": "Chimichurri",
+  "q": "Chimichurri"
+ },
+ "sa_remoulade": {
+  "wiki": "Remouladensauce",
+  "q": "Remouladensauce"
+ },
+ "sa_guacamole2": {
+  "wiki": "Guacamole",
+  "q": "Guacamole"
+ },
+ "sa_currysauce": {
+  "wiki": "Currysauce",
+  "q": "Currysauce"
+ },
+ "sa_ponzu": {
+  "wiki": "Ponzu",
+  "q": "Ponzu"
+ },
+ "sa_gochujang": {
+  "wiki": "Gochujang",
+  "q": "Gochujang"
+ },
+ "sa_satay": {
+  "wiki": "Satay-Sauce",
+  "q": "Satay-Sauce"
+ }
+}
