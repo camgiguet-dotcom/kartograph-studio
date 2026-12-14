@@ -1,0 +1,50 @@
+{
+ "sa2_ranch": {
+  "wiki": "Ranch-Dressing",
+  "q": "ranch dressing bowl"
+ },
+ "sa2_salsa": {
+  "wiki": "Salsa (Sauce)",
+  "q": "salsa roja sauce bowl"
+ },
+ "sa2_mint": {
+  "wiki": "Mint sauce",
+  "q": "mint sauce jar lamb"
+ },
+ "sa2_raita": {
+  "wiki": "Raita",
+  "q": "raita yogurt bowl"
+ },
+ "sa2_hoisin": {
+  "wiki": "Hoisin sauce",
+  "q": "hoisin sauce bottle"
+ },
+ "sa2_wasabi": {
+  "wiki": "Wasabi",
+  "q": "wasabi paste tube"
+ },
+ "sa2_sambal": {
+  "wiki": "Sambal",
+  "q": "sambal oelek jar"
+ },
+ "sa2_ssamjang": {
+  "wiki": "Ssamjang",
+  "q": "ssamjang paste"
+ },
+ "sa2_tabasco": {
+  "wiki": "Tabasco",
+  "q": "Tabasco pepper sauce bottle"
+ },
+ "sa2_ketchup2": {
+  "wiki": "Tomatenketchup",
+  "q": "tomato ketchup bottle Heinz"
+ },
+ "sa2_mayo": {
+  "wiki": "Mayonnaise",
+  "q": "mayonnaise jar"
+ },
+ "sa2_peanut": {
+  "wiki": "Satay",
+  "q": "peanut sauce satay bowl"
+ }
+}
