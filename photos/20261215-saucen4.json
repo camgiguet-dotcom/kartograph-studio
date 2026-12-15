@@ -1,8 +1,6 @@
 {
- "sa4_salsa": {"wiki": "Salsa (Sauce)", "q": "salsa roja bowl tomato"},
- "sa4_guacamole": {"wiki": "Guacamole", "q": "Guacamole bowl"},
- "sa4_raita": {"wiki": "Raita", "q": "raita yogurt bowl"},
- "sa4_remoulade": {"wiki": "Remoulade", "q": "Sauce rémoulade"},
- "sa4_meerrettich": {"wiki": "Meerrettich", "q": "Meerrettich Wurzel"},
- "sa4_hoisin": {"wiki": "Hoisinsauce", "q": "hoisin sauce"}
+ "sa4_salsa": {
+  "wiki": "Salsa (Sauce)",
+  "q": "salsa roja bowl tomato"
+ }
 }
