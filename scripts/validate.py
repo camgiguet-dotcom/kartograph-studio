@@ -12,6 +12,8 @@ for p in sys.argv[1:]:
     if world and S[-1].get('geo')!='Germany':e.append('monde : Deutschland en DERNIER')
     import re as _r
     if _r.search(r'schlösser|burgen|wahrzeichen|monumente|naturorte|tiere jedes',d.get('title','').lower()):e.append('sujet interdit (voir GUIDE)')
+    # flops mesurés le 2026-12-15 (~200 vues Instagram) : ne plus les refaire
+    if _r.search(r'käse|backwaren|streetfood|saucen|weihnachtsessen|tennis|torhüter|sänger|promis jedes',d.get('title','').lower()):e.append('sujet flop (stats 2026-12-15, voir GUIDE)')
     # OUBLI VOLONTAIRE (règle Camille 2026-12-07) : sur le 2e ou 3e lieu, il manque un élément évident
     o=d.get('oubli') or {}
     if not o.get('lieu') or not o.get('manque'):e.append('manque "oubli": {"lieu":..., "manque":...} (oubli volontaire sur le 2e ou 3e lieu)')
@@ -20,7 +22,10 @@ for p in sys.argv[1:]:
         if not pos or pos[0] not in (1,2):e.append('oubli : le lieu doit être le 2e ou le 3e de la vidéo')
         elif any(o['manque'].lower() in t.lower() for t,k in S[pos[0]]['items']):e.append('oubli : "'+o['manque']+'" ne doit PAS être dans la liste de '+o['lieu'])
     # jamais deux fois la MÊME vidéo (même mot-sujet) ; un thème déjà fait peut revenir sous un autre angle
-    def sujet(t):return t.lower().split(' jedes')[0].split()[-1] if ' jedes' in t.lower() else t.lower()
+    # mot-sujet + échelle (Land/Bundesland) + « Teil N » : une suite « Teil 2 » d'un sujet qui a cartonné est permise (stats 2026-12-15)
+    def sujet(t):
+        t=t.lower();m=_r.search(r'teil (\w+)',t);w=t.split(' jedes')[0].split()[-1] if ' jedes' in t else t
+        return (w,'bundesland' in t,m.group(1) if m else '1')
     if not p.startswith('stories/done'):
         for q in os.listdir('stories/done'):
             try:dt=json.load(open('stories/done/'+q))['title']
