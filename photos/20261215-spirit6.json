@@ -1,0 +1,26 @@
+{
+ "sh_cuervo": {
+  "wiki": "José Cuervo",
+  "q": "Jose Cuervo tequila bottle"
+ },
+ "sh_patron": {
+  "wiki": "Patrón (Tequila)",
+  "q": "Patron tequila bottle"
+ },
+ "sh_mezcal": {
+  "wiki": "Mezcal",
+  "q": "Mezcal bottle"
+ },
+ "sh_havana": {
+  "wiki": "Havana Club",
+  "q": "Havana Club rum bottle"
+ },
+ "sh_bacardi": {
+  "wiki": "Bacardi",
+  "q": "Bacardi rum bottle"
+ },
+ "sh_pitu": {
+  "wiki": "Pitú",
+  "q": "Pitu cachaca bottle"
+ }
+}

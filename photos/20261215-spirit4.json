@@ -1,0 +1,26 @@
+{
+ "sh_limoncello": {
+  "wiki": "Limoncello",
+  "q": "Limoncello bottle"
+ },
+ "sh_ouzo": {
+  "wiki": "Ouzo",
+  "q": "Ouzo bottle"
+ },
+ "sh_metaxa": {
+  "wiki": "Metaxa",
+  "q": "Metaxa bottle"
+ },
+ "sh_unicum": {
+  "wiki": "Unicum",
+  "q": "Unicum bottle"
+ },
+ "sh_palinka": {
+  "wiki": "Pálinka",
+  "q": "Palinka bottle"
+ },
+ "sh_absolut": {
+  "wiki": "Absolut Vodka",
+  "q": "Absolut Vodka bottle"
+ }
+}
