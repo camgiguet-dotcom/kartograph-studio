@@ -48,13 +48,6 @@
   "nonfree": true,
   "en": "Bershka"
  },
- "mo_zara": {
-  "wiki": "Zara (Unternehmen)",
-  "q": "Zara (Unternehmen)",
-  "card": "Zara",
-  "nonfree": true,
-  "en": "Zara (retailer)"
- },
  "mo_gucci": {
   "wiki": "Gucci",
   "q": "Gucci",
@@ -82,34 +75,6 @@
   "card": "Armani",
   "nonfree": true,
   "en": "Armani"
- },
- "mo_benetton": {
-  "wiki": "Benetton",
-  "q": "Benetton",
-  "card": "Benetton",
-  "nonfree": true,
-  "en": "Benetton Group"
- },
- "mo_diesel": {
-  "wiki": "Diesel (Unternehmen)",
-  "q": "Diesel (Unternehmen)",
-  "card": "Diesel",
-  "nonfree": true,
-  "en": "Diesel (brand)"
- },
- "mo_mavi": {
-  "wiki": "Mavi (Unternehmen)",
-  "q": "Mavi (Unternehmen)",
-  "card": "Mavi",
-  "nonfree": true,
-  "en": "Mavi (clothing)"
- },
- "mo_lcw": {
-  "wiki": "LC Waikiki",
-  "q": "LC Waikiki",
-  "card": "LC Waikiki",
-  "nonfree": true,
-  "en": "LC Waikiki"
  },
  "mo_on": {
   "wiki": "On (Schuhmarke)",
@@ -299,26 +264,5 @@
   "card": "Birkenstock",
   "nonfree": true,
   "en": "Birkenstock"
- },
- "mo_converse": {
-  "wiki": "Converse (Unternehmen)",
-  "q": "Converse (Unternehmen)",
-  "card": "Converse",
-  "nonfree": true,
-  "en": "Converse (shoe company)"
- },
- "mo_shein": {
-  "wiki": "Shein",
-  "q": "Shein",
-  "card": "Shein",
-  "nonfree": true,
-  "en": "Shein"
- },
- "mo_havaianas": {
-  "wiki": "Havaianas",
-  "q": "Havaianas",
-  "card": "Havaianas",
-  "nonfree": true,
-  "en": "Havaianas"
  }
 }
