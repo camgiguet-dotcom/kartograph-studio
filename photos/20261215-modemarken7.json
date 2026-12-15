@@ -1,0 +1,23 @@
+{
+ "mo_jackwolf": {
+  "wiki": "Jack Wolfskin",
+  "q": "Jack Wolfskin",
+  "card": "Jack Wolfskin",
+  "nonfree": true,
+  "en": "Jack Wolfskin"
+ },
+ "mo_soliver": {
+  "wiki": "S.Oliver",
+  "q": "S.Oliver",
+  "card": "s.Oliver",
+  "nonfree": true,
+  "en": "S.Oliver"
+ },
+ "mo_tomtailor": {
+  "wiki": "Tom Tailor",
+  "q": "Tom Tailor",
+  "card": "Tom Tailor",
+  "nonfree": true,
+  "en": "Tom Tailor"
+ }
+}

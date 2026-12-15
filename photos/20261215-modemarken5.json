@@ -1,0 +1,44 @@
+{
+ "mo_ralph": {
+  "wiki": "Ralph Lauren Corporation",
+  "q": "Ralph Lauren Corporation",
+  "card": "Ralph Lauren",
+  "nonfree": true,
+  "en": "Ralph Lauren Corporation"
+ },
+ "mo_tommy": {
+  "wiki": "Tommy Hilfiger",
+  "q": "Tommy Hilfiger",
+  "card": "Tommy Hilfiger",
+  "nonfree": true,
+  "en": "Tommy Hilfiger (company)"
+ },
+ "mo_ugg": {
+  "wiki": "Ugg (Marke)",
+  "q": "Ugg (Marke)",
+  "card": "Ugg",
+  "nonfree": true,
+  "en": "UGG (brand)"
+ },
+ "mo_billabong": {
+  "wiki": "Billabong",
+  "q": "Billabong",
+  "card": "Billabong",
+  "nonfree": true,
+  "en": "Billabong"
+ },
+ "mo_uniqlo": {
+  "wiki": "Uniqlo",
+  "q": "Uniqlo",
+  "card": "Uniqlo",
+  "nonfree": true,
+  "en": "Uniqlo"
+ },
+ "mo_asics": {
+  "wiki": "Asics",
+  "q": "Asics",
+  "card": "Asics",
+  "nonfree": true,
+  "en": "Asics"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "mo_pandora": {
+  "wiki": "Pandora (Unternehmen)",
+  "q": "Pandora (Unternehmen)",
+  "card": "Pandora",
+  "nonfree": true,
+  "en": "Pandora (jewelry)"
+ },
+ "mo_ecco": {
+  "wiki": "Ecco (Unternehmen)",
+  "q": "Ecco (Unternehmen)",
+  "card": "Ecco",
+  "nonfree": true,
+  "en": "Ecco (shoe company)"
+ },
+ "mo_jackjones": {
+  "wiki": "Jack & Jones",
+  "q": "Jack & Jones",
+  "card": "Jack & Jones",
+  "nonfree": true,
+  "en": "Jack & Jones"
+ },
+ "mo_hm": {
+  "wiki": "Hennes & Mauritz",
+  "q": "Hennes & Mauritz",
+  "card": "H&M",
+  "nonfree": true,
+  "en": "H&M"
+ },
+ "mo_fjall": {
+  "wiki": "Fjällräven",
+  "q": "Fjällräven",
+  "card": "Fjällräven",
+  "nonfree": true,
+  "en": "Fjällräven"
+ },
+ "mo_burberry": {
+  "wiki": "Burberry",
+  "q": "Burberry",
+  "card": "Burberry",
+  "nonfree": true,
+  "en": "Burberry"
+ }
+}

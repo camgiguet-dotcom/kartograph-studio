@@ -1,0 +1,44 @@
+{
+ "mo_martens": {
+  "wiki": "Dr. Martens",
+  "q": "Dr. Martens",
+  "card": "Dr. Martens",
+  "nonfree": true,
+  "en": "Dr. Martens"
+ },
+ "mo_superdry": {
+  "wiki": "Superdry",
+  "q": "Superdry",
+  "card": "Superdry",
+  "nonfree": true,
+  "en": "Superdry"
+ },
+ "mo_goose": {
+  "wiki": "Canada Goose",
+  "q": "Canada Goose",
+  "card": "Canada Goose",
+  "nonfree": true,
+  "en": "Canada Goose (clothing)"
+ },
+ "mo_lulu": {
+  "wiki": "Lululemon Athletica",
+  "q": "Lululemon Athletica",
+  "card": "Lululemon",
+  "nonfree": true,
+  "en": "Lululemon"
+ },
+ "mo_nike": {
+  "wiki": "Nike",
+  "q": "Nike",
+  "card": "Nike",
+  "nonfree": true,
+  "en": "Nike, Inc."
+ },
+ "mo_levis": {
+  "wiki": "Levi Strauss & Co.",
+  "q": "Levi Strauss & Co.",
+  "card": "Levi's",
+  "nonfree": true,
+  "en": "Levi Strauss & Co."
+ }
+}

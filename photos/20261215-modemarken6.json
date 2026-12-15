@@ -1,0 +1,42 @@
+{
+ "mo_onitsuka": {
+  "wiki": "Onitsuka Tiger",
+  "q": "Onitsuka Tiger",
+  "card": "Onitsuka Tiger",
+  "nonfree": true,
+  "en": "Onitsuka Tiger"
+ },
+ "mo_birkenstock": {
+  "wiki": "Birkenstock",
+  "q": "Birkenstock",
+  "card": "Birkenstock",
+  "nonfree": true,
+  "en": "Birkenstock"
+ },
+ "mo_mango2": {
+  "wiki": "Mango (Unternehmen)",
+  "q": "Mango Modegeschäft Filiale",
+  "card": "Mango"
+ },
+ "mo_adidas": {
+  "wiki": "Adidas",
+  "q": "Adidas",
+  "card": "Adidas",
+  "nonfree": true,
+  "en": "Adidas"
+ },
+ "mo_puma": {
+  "wiki": "Puma (Unternehmen)",
+  "q": "Puma (Unternehmen)",
+  "card": "Puma",
+  "nonfree": true,
+  "en": "Puma (brand)"
+ },
+ "mo_boss": {
+  "wiki": "Hugo Boss",
+  "q": "Hugo Boss",
+  "card": "Hugo Boss",
+  "nonfree": true,
+  "en": "Hugo Boss"
+ }
+}

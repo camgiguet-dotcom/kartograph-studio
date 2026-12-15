@@ -1,0 +1,44 @@
+{
+ "mo_on": {
+  "wiki": "On (Schuhmarke)",
+  "q": "On (Schuhmarke)",
+  "card": "On",
+  "nonfree": true,
+  "en": "On (company)"
+ },
+ "mo_bally": {
+  "wiki": "Bally (Unternehmen)",
+  "q": "Bally (Unternehmen)",
+  "card": "Bally",
+  "nonfree": true,
+  "en": "Bally (company)"
+ },
+ "mo_swarovski": {
+  "wiki": "Swarovski",
+  "q": "Swarovski",
+  "card": "Swarovski",
+  "nonfree": true,
+  "en": "Swarovski"
+ },
+ "mo_wolford": {
+  "wiki": "Wolford",
+  "q": "Wolford",
+  "card": "Wolford",
+  "nonfree": true,
+  "en": "Wolford (company)"
+ },
+ "mo_gstar": {
+  "wiki": "G-Star RAW",
+  "q": "G-Star RAW",
+  "card": "G-Star",
+  "nonfree": true,
+  "en": "G-Star Raw"
+ },
+ "mo_scotch": {
+  "wiki": "Scotch & Soda",
+  "q": "Scotch & Soda",
+  "card": "Scotch & Soda",
+  "nonfree": true,
+  "en": "Scotch & Soda"
+ }
+}
