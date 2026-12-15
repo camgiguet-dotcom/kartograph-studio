@@ -1,26 +1,26 @@
 {
- "sh_jackd": {
-  "wiki": "Jack Daniel’s",
-  "q": "Jack Daniels bottle"
- },
- "sh_jimbeam": {
-  "wiki": "Jim Beam",
-  "q": "Jim Beam bottle"
- },
- "sh_socomfort": {
-  "wiki": "Southern Comfort",
-  "q": "Southern Comfort bottle"
- },
- "sh_makers": {
-  "wiki": "Maker’s Mark",
-  "q": "Makers Mark bourbon bottle"
- },
- "sh_gordons": {
-  "wiki": "Gordon’s Gin",
-  "q": "Gordon's Gin bottle"
- },
- "sh_tanqueray": {
-  "wiki": "Tanqueray",
-  "q": "Tanqueray gin bottle"
- }
+  "sh_jackd": {
+    "wiki": "Jack Daniel’s",
+    "q": "Jack Daniels bottle"
+  },
+  "sh_jimbeam": {
+    "wiki": "Jim Beam",
+    "q": "Jim Beam bottle"
+  },
+  "sh_socomfort": {
+    "wiki": "Southern Comfort",
+    "q": "Southern Comfort bottle"
+  },
+  "sh_makers": {
+    "wiki": "Maker’s Mark",
+    "q": "Makers Mark bourbon bottle"
+  },
+  "sh_gordons": {
+    "wiki": "Gordon’s Gin",
+    "q": "Gordon's Gin bottle"
+  },
+  "sh_tanqueray": {
+    "wiki": "Tanqueray",
+    "q": "Tanqueray gin bottle"
+  }
 }
