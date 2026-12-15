@@ -44,5 +44,51 @@
    "url": "https://commons.wikimedia.org/wiki/File:2234Mario_Barth_2.JPG",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2234Mario_Barth_2.JPG/1280px-2234Mario_Barth_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "pr_kroemer": [
+  {
+   "title": "File:Grimme-Preis 2011 - Kurt Krömer (cropped).JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "JCS",
+   "url": "https://commons.wikimedia.org/wiki/File:Grimme-Preis_2011_-_Kurt_Kr%C3%B6mer_(cropped).JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Grimme-Preis_2011_-_Kurt_Kr%C3%B6mer_%28cropped%29.JPG/1280px-Grimme-Preis_2011_-_Kurt_Kr%C3%B6mer_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Kurt Kroemer.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "This photograph was taken with a Panasonic Lumix DMC-FX100 by Jed",
+   "url": "https://commons.wikimedia.org/wiki/File:Kurt_Kroemer.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kurt_Kroemer.jpg/1280px-Kurt_Kroemer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Kurt Krömer.png",
+   "lic": "CC BY 3.0",
+   "artist": "Berliner Nachrichten",
+   "url": "https://commons.wikimedia.org/wiki/File:Kurt_Kr%C3%B6mer.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Kurt_Kr%C3%B6mer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "pr_peterfox": [
+  {
+   "title": "File:Cllr Peter Fox.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Monmouthshire County Council",
+   "url": "https://commons.wikimedia.org/wiki/File:Cllr_Peter_Fox.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cllr_Peter_Fox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Das Fest 2024 (Peter Fox).jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Carolus requiescat",
+   "url": "https://commons.wikimedia.org/wiki/File:Das_Fest_2024_(Peter_Fox).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Das_Fest_2024_%28Peter_Fox%29.jpg/1280px-Das_Fest_2024_%28Peter_Fox%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Cllr Peter Fox (cropped).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Monmouthshire County Council",
+   "url": "https://commons.wikimedia.org/wiki/File:Cllr_Peter_Fox_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cllr_Peter_Fox_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
  ]
 }
