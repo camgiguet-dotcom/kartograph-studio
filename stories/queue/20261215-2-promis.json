@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Promis jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Promi fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Promis jedes Bundeslandes 🎤🇩🇪 Wer fehlt? Schreib es in die Kommentare 👇 #promis #bundesland #deutschland #berühmt #tv",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Dieter Bohlen"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Günther Jauch",
+     "pr_jauch"
+    ],
+    [
+     "Stefan Raab",
+     "pr_raab"
+    ],
+    [
+     "Hape Kerkeling",
+     "pr_kerkeling"
+    ],
+    [
+     "Heidi Klum",
+     "pr_klum"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Oliver Pocher",
+     "pr_pocher"
+    ],
+    [
+     "Lena Meyer Landrut",
+     "pr_lena"
+    ],
+    [
+     "Ina Müller",
+     "pr_ina"
+    ],
+    [
+     "Herbert Grönemeyer",
+     "pr_groenemeyer"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jan Böhmermann",
+     "pr_boehmermann"
+    ],
+    [
+     "Klaas Heufer Umlauf",
+     "pr_klaas"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Collien Fernandes",
+     "pr_fernandes"
+    ],
+    [
+     "Jan Delay",
+     "pr_janDelay"
+    ],
+    [
+     "Lotto King Karl",
+     "pr_lotto"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Robert Habeck",
+     "pr_habeck"
+    ],
+    [
+     "Tim Mälzer",
+     "pr_maelzer"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Matthias Schweighöfer",
+     "pr_schweig"
+    ],
+    [
+     "Marteria",
+     "pr_marteria"
+    ],
+    [
+     "Joachim Gauck",
+     "pr_gauck"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mario Barth",
+     "pr_barth"
+    ],
+    [
+     "Kurt Krömer",
+     "pr_kroemer"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Dieter Hallervorden",
+     "pr_hallervorden"
+    ],
+    [
+     "Kai Pflaume",
+     "pr_pflaume"
+    ],
+    [
+     "Tokio Hotel",
+     "pr_tokiohotel"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Michael Ballack",
+     "pr_ballack"
+    ],
+    [
+     "Uwe Steimle",
+     "pr_steimle"
+    ],
+    [
+     "Olaf Schubert",
+     "pr_schubert"
+    ],
+    [
+     "Trettmann",
+     "pr_trettmann"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Olli Dittrich",
+     "pr_dittrich"
+    ],
+    [
+     "Kaya Yanar",
+     "pr_yanar"
+    ],
+    [
+     "Eckart von Hirschhausen",
+     "pr_hirschhausen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Daniela Katzenberger",
+     "pr_katzenberger"
+    ],
+    [
+     "Apache zweihundertsieben",
+     "pr_apache"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Nicole",
+     "pr_nicole"
+    ],
+    [
+     "Heiko Maas",
+     "pr_maas"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Cro",
+     "pr_cro"
+    ],
+    [
+     "Pietro Lombardi",
+     "pr_lombardi"
+    ],
+    [
+     "Joachim Löw",
+     "pr_loew"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Thomas Gottschalk",
+     "pr_gottschalk"
+    ],
+    [
+     "Michael Bully Herbig",
+     "pr_bully"
+    ],
+    [
+     "Florian Silbereisen",
+     "pr_silbereisen"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

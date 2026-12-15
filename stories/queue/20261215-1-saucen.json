@@ -1,0 +1,299 @@
+{
+ "title": "Die berühmtesten Saucen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Sauce fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Saucen jedes Landes 🌍🍝 Welche Sauce fehlt? Schreib es in die Kommentare 👇 #saucen #essen #kochen #lieblingssauce #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Mayonnaise"
+ },
+ "scenes": [
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Pesto",
+     "sa_pesto"
+    ],
+    [
+     "die Bolognese",
+     "sa_bolognese"
+    ],
+    [
+     "die Carbonara",
+     "sa_carbonara"
+    ],
+    [
+     "die Arrabbiata",
+     "sa_arrabbiata"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Hollandaise",
+     "sa_hollandaise"
+    ],
+    [
+     "die Béchamel",
+     "sa_bechamel"
+    ],
+    [
+     "die Béarnaise",
+     "sa_bearnaise"
+    ],
+    [
+     "den Dijon Senf",
+     "sa_dijon"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Romesco",
+     "sa_romesco"
+    ],
+    [
+     "die Mojo",
+     "sa3_mojo"
+    ],
+    [
+     "das Aioli",
+     "sa_aioli"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Andalouse",
+     "sa_andalouse"
+    ],
+    [
+     "die Samurai Sauce",
+     "sa_samurai"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Worcestersauce",
+     "sa_worcester"
+    ],
+    [
+     "die HP Sauce",
+     "sa_hp"
+    ],
+    [
+     "die Minzsauce",
+     "sa2_mint"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Ketchup",
+     "sa2_ketchup2"
+    ],
+    [
+     "die Barbecuesauce",
+     "sa_bbq"
+    ],
+    [
+     "das Ranch Dressing",
+     "sa2_ranch"
+    ],
+    [
+     "den Tabasco",
+     "sa2_tabasco"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Mole",
+     "sa_mole"
+    ],
+    [
+     "die Chipotle",
+     "sa_chipotle"
+    ],
+    [
+     "die Salsa",
+     "sa4_salsa"
+    ],
+    [
+     "die Guacamole",
+     "w_guacamole"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Chutney",
+     "sa_chutney"
+    ],
+    [
+     "das Raita",
+     "sa4_raita"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "Thailand",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Sriracha",
+     "sa_sriracha"
+    ],
+    [
+     "die Sweet Chili Sauce",
+     "sa_sweetchili"
+    ],
+    [
+     "die Fischsauce",
+     "sa_fischsauce"
+    ]
+   ],
+   "geo": "Thailand"
+  },
+  {
+   "land": "Indonesien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Sambal",
+     "sa2_sambal"
+    ],
+    [
+     "die Satay Sauce",
+     "sa_satay"
+    ]
+   ],
+   "geo": "Indonesia"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Sojasauce",
+     "sa_soja"
+    ],
+    [
+     "die Süßsauer Sauce",
+     "sa_suesssauer"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Gochujang",
+     "sa_gochujang"
+    ],
+    [
+     "die Ssamjang",
+     "sa2_ssamjang"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Teriyaki Sauce",
+     "sa_teriyaki"
+    ],
+    [
+     "den Wasabi",
+     "sa2_wasabi"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Curryketchup",
+     "sa_curryketchup"
+    ],
+    [
+     "die Currysauce",
+     "sa_currysauce"
+    ],
+    [
+     "den Senf",
+     "sa_senf"
+    ],
+    [
+     "die Jägersauce",
+     "sa_jaeger"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

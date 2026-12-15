@@ -1,0 +1,328 @@
+{
+ "title": "Die berühmtesten Nachspeisen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Nachspeise fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Nachspeisen jedes Landes 🍰🌍 Welche Nachspeise fehlt? Schreib es in die Kommentare 👇 #nachspeisen #dessert #kuchen #süßes #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Tiramisu"
+ },
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Macarons",
+     "z_macarons"
+    ],
+    [
+     "die Crêpes",
+     "w_crepe"
+    ],
+    [
+     "den Nougat aus Montélimar",
+     "z2_nougat"
+    ],
+    [
+     "die Bûche de Noël",
+     "we_buche"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Churros",
+     "w_churros"
+    ],
+    [
+     "den Turrón",
+     "z_turron"
+    ],
+    [
+     "die Ensaimada",
+     "bw_ensaimada"
+    ],
+    [
+     "den Roscón de Reyes",
+     "we_roscon"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Panettone",
+     "bw_panettone"
+    ],
+    [
+     "den Pandoro",
+     "we_pandoro"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Sachertorte",
+     "w_sachertorte"
+    ],
+    [
+     "den Kaiserschmarrn",
+     "kaiserschmarrn"
+    ],
+    [
+     "den Apfelstrudel",
+     "bw_apfelstrudel"
+    ],
+    [
+     "die Mozartkugel",
+     "z_mozartkugel"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Paczki",
+     "bw_paczki"
+    ],
+    [
+     "den Makowiec",
+     "we_makowiec"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Zimtschnecke",
+     "w_zimtschnecke"
+    ],
+    [
+     "die Lussekatter",
+     "we_lussekatter"
+    ],
+    [
+     "die Pepparkakor",
+     "we_pepparkakor"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Æbleskiver",
+     "we_aebleskiver"
+    ],
+    [
+     "den Risalamande",
+     "we_risalamande"
+    ],
+    [
+     "das Wienerbrød",
+     "bw_wienerbroed"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Stroopwafel",
+     "w_stroopwafel"
+    ],
+    [
+     "die Poffertjes",
+     "w_poffertjes"
+    ],
+    [
+     "die Oliebollen",
+     "bw_oliebollen"
+    ],
+    [
+     "den Speculaas",
+     "we_speculaas"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Belgische Waffel",
+     "z3_waffel"
+    ],
+    [
+     "die Lotus Kekse",
+     "z2_lotus"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Scones",
+     "bw_scones2"
+    ],
+    [
+     "das Shortbread",
+     "bw_shortbread"
+    ],
+    [
+     "den Christmas Pudding",
+     "we_pudding"
+    ],
+    [
+     "die Mince Pie",
+     "we_mincepie"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Apple Pie",
+     "w_applepie"
+    ],
+    [
+     "den Donut",
+     "bw_donut"
+    ],
+    [
+     "den Cookie",
+     "bw_cookie"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Nanaimo Riegel",
+     "w_nanaimo"
+    ],
+    [
+     "den Ahornsirup",
+     "z3_ahorn"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Mochi",
+     "z_mochi"
+    ],
+    [
+     "den Taiyaki",
+     "bw_taiyaki"
+    ],
+    [
+     "den Dorayaki",
+     "bw_dorayaki"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Baklava",
+     "w_baklava"
+    ],
+    [
+     "das Lokum",
+     "z_lokum"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Schwarzwälder Kirschtorte",
+     "kirschtorte"
+    ],
+    [
+     "den Berliner",
+     "berliner"
+    ],
+    [
+     "den Stollen",
+     "stollen"
+    ],
+    [
+     "den Bienenstich",
+     "bienenstich"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
