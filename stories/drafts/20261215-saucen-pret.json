@@ -1,0 +1,307 @@
+{
+ "title": "Die berühmtesten Saucen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingssoße fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Saucen jedes Landes 🌍🥫 Welche Soße fehlt? Schreib es in die Kommentare 👇 #saucen #essen #ketchup #foodtiktok #deutschland",
+ "oubli": {
+  "lieu": "Mexiko",
+  "manque": "Salsa"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Ketchup",
+     "sa_ketchup"
+    ],
+    [
+     "die Barbecuesoße",
+     "sa_bbq"
+    ],
+    [
+     "das Ranch Dressing",
+     "sa2_ranch"
+    ],
+    [
+     "die Tabasco Soße",
+     "sa_tabasco"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Guacamole",
+     "w_guacamole"
+    ],
+    [
+     "den Mole",
+     "sa_mole"
+    ],
+    [
+     "die Chipotle Soße",
+     "sa_chipotle"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Teriyaki Soße",
+     "sa_teriyaki"
+    ],
+    [
+     "den Wasabi",
+     "sa2_wasabi"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Gochujang Paste",
+     "sa_gochujang"
+    ],
+    [
+     "die Ssamjang Paste",
+     "sa2_ssamjang"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Sojasoße",
+     "sa_soja"
+    ],
+    [
+     "die Süßsauer Soße",
+     "sa_suesssauer"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Thailand",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Sriracha Soße",
+     "sa_sriracha"
+    ],
+    [
+     "die Sweet Chili Soße",
+     "sa_sweetchili"
+    ],
+    [
+     "die Fischsoße",
+     "sa_fischsauce"
+    ]
+   ],
+   "geo": "Thailand"
+  },
+  {
+   "land": "Indonesien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Sambal",
+     "sa2_sambal"
+    ],
+    [
+     "die Erdnusssoße",
+     "sa_satay"
+    ]
+   ],
+   "geo": "Indonesia"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Chutney",
+     "sa_chutney"
+    ],
+    [
+     "die Tikka Masala Soße",
+     "sa_tikka"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "Libanon",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Hummus",
+     "sa_hummus"
+    ],
+    [
+     "die Tahin Soße",
+     "sa_tahin"
+    ]
+   ],
+   "geo": "Lebanon"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Bolognese",
+     "sa_bolognese"
+    ],
+    [
+     "die Carbonara",
+     "sa_carbonara"
+    ],
+    [
+     "das Pesto",
+     "sa_pesto"
+    ],
+    [
+     "die Arrabbiata",
+     "sa_arrabbiata"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Aioli",
+     "sa_aioli"
+    ],
+    [
+     "den Mojo",
+     "sa3_mojo"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Sauce Hollandaise",
+     "sa_hollandaise"
+    ],
+    [
+     "die Béchamel",
+     "sa_bechamel"
+    ],
+    [
+     "die Sauce Béarnaise",
+     "sa_bearnaise"
+    ],
+    [
+     "den Dijon Senf",
+     "sa_dijon"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Andalouse",
+     "sa_andalouse"
+    ],
+    [
+     "die Samurai Soße",
+     "sa_samurai"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Worcestersoße",
+     "sa_worcester"
+    ],
+    [
+     "die HP Soße",
+     "sa_hp"
+    ],
+    [
+     "die Minzsoße",
+     "sa2_mint"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Curryketchup",
+     "sa_curryketchup"
+    ],
+    [
+     "die Jägersoße",
+     "sa_jaeger"
+    ],
+    [
+     "die Grüne Soße",
+     "gruenesosse"
+    ],
+    [
+     "den Senf",
+     "r_bautzner"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
