@@ -1,0 +1,13 @@
+name: channel-stats
+# Lecture seule : stats YouTube + Instagram de toutes les vidéos -> artefact channel_stats.
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  s:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}", IG_TOKEN: "${{ secrets.IG_TOKEN }}", IG_USER_ID: "${{ secrets.IG_USER_ID }}", IG_DEFAULT: "17841440409004828"}
+        run: python3 scripts/channel_stats.py
+      - uses: actions/upload-artifact@v4
+        with: {name: channel_stats, path: out/channel_stats.json}
