@@ -1,0 +1,295 @@
+{
+ "title": "Das Essen jedes Bundeslandes Teil 2",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Bundesland fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Das Essen jedes Bundeslandes Teil 2 🍽️🇩🇪 Welches Gericht fehlt? Schreib es in die Kommentare 👇 #essen #deutschland #bundesländer #heimat #spezialitäten",
+ "oubli": {
+  "lieu": "Brandenburg",
+  "manque": "Spreewaldgurken"
+ },
+ "scenes": [
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Eisbein",
+     "te_eisbein"
+    ],
+    [
+     "die Königsberger Klopse",
+     "te_koenigsberger"
+    ],
+    [
+     "die Bulette",
+     "g_bulette"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Teltower Rübchen",
+     "g_teltoerruebchen"
+    ],
+    [
+     "die Plinsen",
+     "x_pfannkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Leipziger Allerlei",
+     "te_leipzigerallerlei"
+    ],
+    [
+     "die Leipziger Lerche",
+     "te_lerche"
+    ],
+    [
+     "den Bautzner Senf",
+     "r_bautzner"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Harzer Käse",
+     "g_harzerkaese"
+    ],
+    [
+     "die Halloren Kugeln",
+     "q_halloren"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Rostbratwurst",
+     "g_rostbratwurst"
+    ],
+    [
+     "die Thüringer Klöße",
+     "g_kloesse"
+    ],
+    [
+     "die Thüringer Rotwurst",
+     "ww_thueringerrot"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Braunschweiger Mettwurst",
+     "ww_braunschweiger"
+    ],
+    [
+     "die Bregenwurst",
+     "ww_bregenwurst"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Matjes",
+     "g_matjes"
+    ],
+    [
+     "das Holsteiner Schnitzel",
+     "g_holsteinerschnitzel"
+    ],
+    [
+     "die Rote Grütze",
+     "te_rotegruetze"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Hamburger Aalsuppe",
+     "te_aalsuppe"
+    ],
+    [
+     "Birnen Bohnen und Speck",
+     "g_birnenbohnen"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Pinkel",
+     "g_pinkel"
+    ],
+    [
+     "den Knipp",
+     "g_knipp"
+    ],
+    [
+     "den Bremer Klaben",
+     "x_klaben"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Reibekuchen",
+     "g_kartoffelpuffer"
+    ],
+    [
+     "Himmel un Ääd",
+     "g_himmelunaeaed"
+    ],
+    [
+     "den Rheinischen Sauerbraten",
+     "g_sauerbraten"
+    ],
+    [
+     "den Pumpernickel",
+     "g_pumpernickel"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Ahle Wurst",
+     "ww_ahlewurst"
+    ],
+    [
+     "die Frankfurter Brenten",
+     "x_brenten2"
+    ],
+    [
+     "die Bethmännchen",
+     "te_bethmaennchen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Saumagen",
+     "g_saumagen"
+    ],
+    [
+     "den Spundekäs",
+     "g_spundekaes"
+    ],
+    [
+     "den Zwiebelkuchen",
+     "g_zwiebelkuchen"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Lyoner",
+     "g_lyoner"
+    ],
+    [
+     "den Dibbelabbes",
+     "g_dibbelabbes"
+    ],
+    [
+     "die Gefillde",
+     "g_gefillde"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Linsen mit Spätzle",
+     "g_linsenspaetzle"
+    ],
+    [
+     "den Zwiebelrostbraten",
+     "g_zwiebelrostbraten"
+    ],
+    [
+     "die Saitenwürstle",
+     "ww_saitenwuerstle"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Leberkäse",
+     "g_leberkaese"
+    ],
+    [
+     "die Nürnberger Würstchen",
+     "g_nuernberger"
+    ],
+    [
+     "den Schweinebraten",
+     "te_schweinebraten"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "title": "Die berühmtesten Stars jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Star fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Stars jedes Bundeslandes 🌟🇩🇪 Wer fehlt? Schreib es in die Kommentare 👇 #stars #bundesländer #deutschland #berühmt #heimat",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Lena Meyer-Landrut"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Günther Jauch",
+     "pr_jauch"
+    ],
+    [
+     "Stefan Raab",
+     "pr_raab"
+    ],
+    [
+     "Hape Kerkeling",
+     "pr_kerkeling"
+    ],
+    [
+     "Mesut Özil",
+     "sp_oezil"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Oliver Pocher",
+     "pr_pocher"
+    ],
+    [
+     "Per Mertesacker",
+     "sp_mertesacker"
+    ],
+    [
+     "Niclas Füllkrug",
+     "sp_fuellkrug"
+    ],
+    [
+     "Dennis Schröder",
+     "sp_schroeder"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jan Böhmermann",
+     "pr_boehmermann"
+    ],
+    [
+     "Julian Brandt",
+     "sp_brandt"
+    ],
+    [
+     "Angelique Kerber",
+     "tn_kerber"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Uwe Seeler",
+     "sp_seeler"
+    ],
+    [
+     "Jan Delay",
+     "pr_janDelay"
+    ],
+    [
+     "Jonathan Tah",
+     "sp_tah"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Robert Habeck",
+     "pr_habeck"
+    ],
+    [
+     "Tim Mälzer",
+     "pr_maelzer"
+    ],
+    [
+     "Axel Milberg",
+     "kt_milberg"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Matthias Schweighöfer",
+     "pr_schweig"
+    ],
+    [
+     "Jan Ullrich",
+     "sp_ullrich"
+    ],
+    [
+     "Marteria",
+     "pr_marteria"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Henry Maske",
+     "sp_maske"
+    ],
+    [
+     "Britta Steffen",
+     "sp_steffen"
+    ],
+    [
+     "Robert Harting",
+     "sp_harting"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Mario Barth",
+     "pr_barth"
+    ],
+    [
+     "Antonio Rüdiger",
+     "sp_ruediger"
+    ],
+    [
+     "Franziska van Almsick",
+     "sp_almsick"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Dieter Hallervorden",
+     "pr_hallervorden"
+    ],
+    [
+     "Kai Pflaume",
+     "pr_pflaume"
+    ],
+    [
+     "Tokio Hotel",
+     "pr_tokiohotel"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Matthias Sammer",
+     "sp_sammer"
+    ],
+    [
+     "Jens Weißflog",
+     "sp_weissflog"
+    ],
+    [
+     "Uwe Steimle",
+     "pr_steimle"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Heike Drechsler",
+     "sp_drechsler"
+    ],
+    [
+     "Kati Wilhelm",
+     "sp_wilhelm"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Rudi Völler",
+     "sp_voeller"
+    ],
+    [
+     "Timo Boll",
+     "sp_boll"
+    ],
+    [
+     "Kaya Yanar",
+     "pr_yanar"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mario Basler",
+     "sp_basler"
+    ],
+    [
+     "André Schürrle",
+     "sp_schuerrle"
+    ],
+    [
+     "Daniela Katzenberger",
+     "pr_katzenberger"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Nicole",
+     "pr_nicole"
+    ],
+    [
+     "Heiko Maas",
+     "pr_maas"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Boris Becker",
+     "tn_becker"
+    ],
+    [
+     "Steffi Graf",
+     "tn_graf2"
+    ],
+    [
+     "Joshua Kimmich",
+     "sp_kimmich"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Franz Beckenbauer",
+     "f_beckenbauer"
+    ],
+    [
+     "Bastian Schweinsteiger",
+     "sp_schweinsteiger"
+    ],
+    [
+     "Philipp Lahm",
+     "f_lahm"
+    ],
+    [
+     "Thomas Gottschalk",
+     "pr_gottschalk"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

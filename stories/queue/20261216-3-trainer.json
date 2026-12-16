@@ -1,0 +1,323 @@
+{
+ "title": "Die berühmtesten Fußballtrainer jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "pause": 0,
+ "lead": "",
+ "outro": [
+  "Dein Trainer fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Fußballtrainer jedes Landes ⚽🌍 Welcher Trainer fehlt? Schreib es in die Kommentare 👇 #fußball #trainer #bundesliga #weltfussball #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Arsène Wenger"
+ },
+ "scenes": [
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Pep Guardiola",
+     "tr_guardiola"
+    ],
+    [
+     "Luis Enrique",
+     "tr_luisenrique"
+    ],
+    [
+     "Unai Emery",
+     "tr_emery"
+    ],
+    [
+     "Xavi",
+     "tr_xavihernandez"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "José Mourinho",
+     "tr_mourinho"
+    ],
+    [
+     "Rúben Amorim",
+     "tr_amorim"
+    ],
+    [
+     "Fernando Santos",
+     "tr_fernandosantos"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Didier Deschamps",
+     "tr_deschamps"
+    ],
+    [
+     "Zinédine Zidane",
+     "tr_zidanen"
+    ],
+    [
+     "Laurent Blanc",
+     "tr_blanc"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Carlo Ancelotti",
+     "tr_ancelotti"
+    ],
+    [
+     "Antonio Conte",
+     "tr_conte"
+    ],
+    [
+     "Roberto Mancini",
+     "tr_mancini"
+    ],
+    [
+     "Massimiliano Allegri",
+     "tr_allegri"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Ernst Happel",
+     "tr_happeln"
+    ],
+    [
+     "Peter Stöger",
+     "tr_stoeger"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Kroatien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Zlatko Dalić",
+     "tr_dalic"
+    ],
+    [
+     "Slaven Bilić",
+     "tr_bilic"
+    ]
+   ],
+   "geo": "Croatia"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Fatih Terim",
+     "tr_terim"
+    ],
+    [
+     "Şenol Güneş",
+     "tr_guenes"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Sven-Göran Eriksson",
+     "tr_eriksson"
+    ],
+    [
+     "Lars Lagerbäck",
+     "tr_lagerbaeck"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Kasper Hjulmand",
+     "tr_hjulmandn"
+    ],
+    [
+     "Morten Olsen",
+     "tr_olsen"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Louis van Gaal",
+     "tr_vangaal"
+    ],
+    [
+     "Arne Slot",
+     "tr_slot"
+    ],
+    [
+     "Erik ten Hag",
+     "tr_tenhag"
+    ],
+    [
+     "Ronald Koeman",
+     "tr_koeman"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Vincent Kompany",
+     "tr_kompany"
+    ],
+    [
+     "Marc Wilmots",
+     "tr_wilmots"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Alex Ferguson",
+     "tr_ferguson"
+    ],
+    [
+     "Gareth Southgate",
+     "tr_southgaten"
+    ],
+    [
+     "Roy Hodgson",
+     "tr_hodgson"
+    ],
+    [
+     "David Moyes",
+     "tr_moyes"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Luiz Felipe Scolari",
+     "tr_scolari"
+    ],
+    [
+     "Tite",
+     "tr_tite"
+    ],
+    [
+     "Mário Zagallo",
+     "tr_zagallo"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Diego Simeone",
+     "tr_simeone"
+    ],
+    [
+     "Mauricio Pochettino",
+     "tr_pochettino"
+    ],
+    [
+     "Marcelo Bielsa",
+     "tr_bielsa"
+    ],
+    [
+     "Lionel Scaloni",
+     "tr_scaloni"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jürgen Klopp",
+     "tr_klopp"
+    ],
+    [
+     "Hansi Flick",
+     "tr_flick"
+    ],
+    [
+     "Julian Nagelsmann",
+     "tr_nagelsmann"
+    ],
+    [
+     "Thomas Tuchel",
+     "tr_tuchel"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
