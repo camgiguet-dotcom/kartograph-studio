@@ -1,0 +1,82 @@
+{
+ "ge_haakebeck": {
+  "wiki": "Haake-Beck",
+  "q": "Haake Beck Bier"
+ },
+ "ge_herrenhaeuser": {
+  "wiki": "Herrenhäuser Brauerei",
+  "q": "Herrenhäuser Bier"
+ },
+ "ge_berlinerweisse": {
+  "wiki": "Berliner Weisse",
+  "q": "Berliner Weisse Himbeere"
+ },
+ "ge_asbach": {
+  "wiki": "Asbach Uralt",
+  "q": "Asbach Uralt"
+ },
+ "ge_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding Bier"
+ },
+ "ge_riesling": {
+  "wiki": "Riesling",
+  "q": "Riesling Wein"
+ },
+ "ge_kupferberg": {
+  "wiki": "Kupferberg (Sekt)",
+  "q": "Kupferberg Sekt"
+ },
+ "ge_mixery": {
+  "wiki": "Mixery",
+  "q": "Karlsberg Mixery"
+ },
+ "ge_fuerstenberg": {
+  "wiki": "Fürstenberg Brauerei",
+  "q": "Fürstenberg Bier"
+ },
+ "ge_dinkelacker": {
+  "wiki": "Dinkelacker",
+  "q": "Dinkelacker Bier"
+ },
+ "ge_augustiner": {
+  "wiki": "Augustiner-Bräu",
+  "q": "Augustiner Bier"
+ },
+ "ge_henninger": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger Bier"
+ },
+ "ge_licher": {
+  "wiki": "Licher Privatbrauerei",
+  "q": "Licher Bier"
+ },
+ "ge_schultheiss": {
+  "wiki": "Schultheiss-Brauerei",
+  "q": "Schultheiss Bier"
+ },
+ "ge_sternburg": {
+  "wiki": "Sternburg Bier",
+  "q": "Sternburg Export"
+ },
+ "ge_feldschloesschen": {
+  "wiki": "Feldschlößchen (Dresden)",
+  "q": "Feldschlößchen"
+ },
+ "ge_wolters": {
+  "wiki": "Wolters Brauerei",
+  "q": "Wolters Bier"
+ },
+ "ge_ratsherrn": {
+  "wiki": "Ratsherrn Brauerei",
+  "q": "Ratsherrn Bier"
+ },
+ "ge_landskron": {
+  "wiki": "Landskron Brauerei",
+  "q": "Landskron Bier"
+ },
+ "ge_hanfbrause": {
+  "wiki": "Fritz-Kola",
+  "q": "Fritz Kola"
+ }
+}
