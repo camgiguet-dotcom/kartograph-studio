@@ -1,0 +1,324 @@
+{
+ "m2_apple": {
+  "wiki": "Apple",
+  "q": "Apple",
+  "card": "Apple",
+  "nonfree": true,
+  "en": "Apple Inc."
+ },
+ "m2_nike": {
+  "wiki": "Nike",
+  "q": "Nike",
+  "card": "Nike",
+  "nonfree": true,
+  "en": "Nike, Inc."
+ },
+ "m2_mcdonalds": {
+  "wiki": "McDonald's",
+  "q": "McDonald's",
+  "card": "McDonald's",
+  "nonfree": true,
+  "en": "McDonald's"
+ },
+ "m2_nintendo": {
+  "wiki": "Nintendo",
+  "q": "Nintendo",
+  "card": "Nintendo",
+  "nonfree": true,
+  "en": "Nintendo"
+ },
+ "m2_toyota": {
+  "wiki": "Toyota",
+  "q": "Toyota",
+  "card": "Toyota",
+  "nonfree": true,
+  "en": "Toyota"
+ },
+ "m2_uniqlo": {
+  "wiki": "Uniqlo",
+  "q": "Uniqlo",
+  "card": "Uniqlo",
+  "nonfree": true,
+  "en": "Uniqlo"
+ },
+ "m2_samsung": {
+  "wiki": "Samsung",
+  "q": "Samsung",
+  "card": "Samsung",
+  "nonfree": true,
+  "en": "Samsung"
+ },
+ "m2_hyundai": {
+  "wiki": "Hyundai Motor Company",
+  "q": "Hyundai Motor Company",
+  "card": "Hyundai",
+  "nonfree": true,
+  "en": "Hyundai Motor Company"
+ },
+ "m2_lg": {
+  "wiki": "LG Electronics",
+  "q": "LG Electronics",
+  "card": "LG",
+  "nonfree": true,
+  "en": "LG Electronics"
+ },
+ "m2_huawei": {
+  "wiki": "Huawei",
+  "q": "Huawei",
+  "card": "Huawei",
+  "nonfree": true,
+  "en": "Huawei"
+ },
+ "m2_tiktok": {
+  "wiki": "TikTok",
+  "q": "TikTok",
+  "card": "TikTok",
+  "nonfree": true,
+  "en": "TikTok"
+ },
+ "m2_xiaomi": {
+  "wiki": "Xiaomi",
+  "q": "Xiaomi",
+  "card": "Xiaomi",
+  "nonfree": true,
+  "en": "Xiaomi"
+ },
+ "m2_ikea": {
+  "wiki": "IKEA",
+  "q": "IKEA",
+  "card": "IKEA",
+  "nonfree": true,
+  "en": "IKEA"
+ },
+ "m2_hm": {
+  "wiki": "Hennes & Mauritz",
+  "q": "Hennes & Mauritz",
+  "card": "H und M",
+  "nonfree": true,
+  "en": "H&M"
+ },
+ "m2_spotify": {
+  "wiki": "Spotify",
+  "q": "Spotify",
+  "card": "Spotify",
+  "nonfree": true,
+  "en": "Spotify"
+ },
+ "m2_lego": {
+  "wiki": "Lego",
+  "q": "Lego",
+  "card": "Lego",
+  "nonfree": true,
+  "en": "Lego"
+ },
+ "m2_carlsberg": {
+  "wiki": "Carlsberg",
+  "q": "Carlsberg",
+  "card": "Carlsberg",
+  "nonfree": true,
+  "en": "Carlsberg Group"
+ },
+ "m2_pandora": {
+  "wiki": "Pandora (Schmuck)",
+  "q": "Pandora (Schmuck)",
+  "card": "Pandora",
+  "nonfree": true,
+  "en": "Pandora (jewelry)"
+ },
+ "m2_philips": {
+  "wiki": "Philips",
+  "q": "Philips",
+  "card": "Philips",
+  "nonfree": true,
+  "en": "Philips"
+ },
+ "m2_heineken": {
+  "wiki": "Heineken",
+  "q": "Heineken",
+  "card": "Heineken",
+  "nonfree": true,
+  "en": "Heineken"
+ },
+ "m2_burberry": {
+  "wiki": "Burberry",
+  "q": "Burberry",
+  "card": "Burberry",
+  "nonfree": true,
+  "en": "Burberry"
+ },
+ "m2_rollsroyce": {
+  "wiki": "Rolls-Royce Motor Cars",
+  "q": "Rolls-Royce Motor Cars",
+  "card": "Rolls-Royce",
+  "nonfree": true,
+  "en": "Rolls-Royce Motor Cars"
+ },
+ "m2_dyson": {
+  "wiki": "Dyson (Unternehmen)",
+  "q": "Dyson (Unternehmen)",
+  "card": "Dyson",
+  "nonfree": true,
+  "en": "Dyson (company)"
+ },
+ "m2_vuitton": {
+  "wiki": "Louis Vuitton",
+  "q": "Louis Vuitton",
+  "card": "Louis Vuitton",
+  "nonfree": true,
+  "en": "Louis Vuitton"
+ },
+ "m2_chanel": {
+  "wiki": "Chanel",
+  "q": "Chanel",
+  "card": "Chanel",
+  "nonfree": true,
+  "en": "Chanel"
+ },
+ "m2_lacoste": {
+  "wiki": "Lacoste",
+  "q": "Lacoste",
+  "card": "Lacoste",
+  "nonfree": true,
+  "en": "Lacoste"
+ },
+ "m2_evian": {
+  "wiki": "Evian",
+  "q": "Evian",
+  "card": "Evian",
+  "nonfree": true,
+  "en": "Evian"
+ },
+ "m2_zara": {
+  "wiki": "Zara (Modeunternehmen)",
+  "q": "Zara (Modeunternehmen)",
+  "card": "Zara",
+  "nonfree": true,
+  "en": "Zara (retailer)"
+ },
+ "m2_mango": {
+  "wiki": "Mango (Unternehmen)",
+  "q": "Mango (Unternehmen)",
+  "card": "Mango",
+  "nonfree": true,
+  "en": "Mango (retailer)"
+ },
+ "m2_chupa": {
+  "wiki": "Chupa Chups",
+  "q": "Chupa Chups",
+  "card": "Chupa Chups",
+  "nonfree": true,
+  "en": "Chupa Chups"
+ },
+ "m2_ferrari": {
+  "wiki": "Ferrari",
+  "q": "Ferrari",
+  "card": "Ferrari",
+  "nonfree": true,
+  "en": "Ferrari"
+ },
+ "m2_gucci": {
+  "wiki": "Gucci",
+  "q": "Gucci",
+  "card": "Gucci",
+  "nonfree": true,
+  "en": "Gucci"
+ },
+ "m2_prada": {
+  "wiki": "Prada",
+  "q": "Prada",
+  "card": "Prada",
+  "nonfree": true,
+  "en": "Prada"
+ },
+ "m2_barilla": {
+  "wiki": "Barilla",
+  "q": "Barilla",
+  "card": "Barilla",
+  "nonfree": true,
+  "en": "Barilla Group"
+ },
+ "m2_rolex": {
+  "wiki": "Rolex",
+  "q": "Rolex",
+  "card": "Rolex",
+  "nonfree": true,
+  "en": "Rolex"
+ },
+ "m2_nestle": {
+  "wiki": "Nestlé",
+  "q": "Nestlé",
+  "card": "Nestlé",
+  "nonfree": true,
+  "en": "Nestlé"
+ },
+ "m2_swatch": {
+  "wiki": "Swatch",
+  "q": "Swatch",
+  "card": "Swatch",
+  "nonfree": true,
+  "en": "Swatch"
+ },
+ "m2_redbull": {
+  "wiki": "Red Bull",
+  "q": "Red Bull",
+  "card": "Red Bull",
+  "nonfree": true,
+  "en": "Red Bull"
+ },
+ "m2_swarovski": {
+  "wiki": "Swarovski",
+  "q": "Swarovski",
+  "card": "Swarovski",
+  "nonfree": true,
+  "en": "Swarovski"
+ },
+ "m2_ktm": {
+  "wiki": "KTM",
+  "q": "KTM",
+  "card": "KTM",
+  "nonfree": true,
+  "en": "KTM"
+ },
+ "m2_sony": {
+  "wiki": "Sony",
+  "q": "Sony",
+  "card": "Sony",
+  "nonfree": true,
+  "en": "Sony"
+ },
+ "m2_lindt": {
+  "wiki": "Lindt & Sprüngli",
+  "q": "Lindt & Sprüngli",
+  "card": "Lindt",
+  "nonfree": true,
+  "en": "Lindt & Sprüngli"
+ },
+ "m2_victorinox": {
+  "wiki": "Victorinox",
+  "q": "Victorinox",
+  "card": "Victorinox",
+  "nonfree": true,
+  "en": "Victorinox"
+ },
+ "m2_volvo": {
+  "wiki": "Volvo",
+  "q": "Volvo",
+  "card": "Volvo",
+  "nonfree": true,
+  "en": "Volvo"
+ },
+ "m2_canon": {
+  "wiki": "Canon",
+  "q": "Canon",
+  "card": "Canon",
+  "nonfree": true,
+  "en": "Canon Inc."
+ },
+ "m2_google": {
+  "wiki": "Google",
+  "q": "Google",
+  "card": "Google",
+  "nonfree": true,
+  "en": "Google"
+ }
+}

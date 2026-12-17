@@ -1,0 +1,352 @@
+{
+ "c2_gladbach": {
+  "wiki": "Borussia Mönchengladbach",
+  "q": "Borussia Mönchengladbach",
+  "card": "Gladbach",
+  "nonfree": true,
+  "en": "Borussia Mönchengladbach"
+ },
+ "c2_bochum": {
+  "wiki": "VfL Bochum",
+  "q": "VfL Bochum",
+  "card": "VfL Bochum",
+  "nonfree": true,
+  "en": "VfL Bochum"
+ },
+ "c2_fortuna": {
+  "wiki": "Fortuna Düsseldorf",
+  "q": "Fortuna Düsseldorf",
+  "card": "Fortuna Düsseldorf",
+  "nonfree": true,
+  "en": "Fortuna Düsseldorf"
+ },
+ "c2_bielefeld": {
+  "wiki": "Arminia Bielefeld",
+  "q": "Arminia Bielefeld",
+  "card": "Arminia Bielefeld",
+  "nonfree": true,
+  "en": "Arminia Bielefeld"
+ },
+ "c2_duisburg": {
+  "wiki": "MSV Duisburg",
+  "q": "MSV Duisburg",
+  "card": "MSV Duisburg",
+  "nonfree": true,
+  "en": "MSV Duisburg"
+ },
+ "c2_rwe": {
+  "wiki": "Rot-Weiss Essen",
+  "q": "Rot-Weiss Essen",
+  "card": "Rot-Weiss Essen",
+  "nonfree": true,
+  "en": "Rot-Weiss Essen"
+ },
+ "c2_aachen": {
+  "wiki": "Alemannia Aachen",
+  "q": "Alemannia Aachen",
+  "card": "Alemannia Aachen",
+  "nonfree": true,
+  "en": "Alemannia Aachen"
+ },
+ "c2_paderborn": {
+  "wiki": "SC Paderborn 07",
+  "q": "SC Paderborn 07",
+  "card": "SC Paderborn",
+  "nonfree": true,
+  "en": "SC Paderborn 07"
+ },
+ "c2_meppen": {
+  "wiki": "SV Meppen",
+  "q": "SV Meppen",
+  "card": "SV Meppen",
+  "nonfree": true,
+  "en": "SV Meppen"
+ },
+ "c2_emden": {
+  "wiki": "Kickers Emden",
+  "q": "Kickers Emden",
+  "card": "Kickers Emden",
+  "nonfree": true,
+  "en": "Kickers Emden"
+ },
+ "c2_oldenburg": {
+  "wiki": "VfB Oldenburg",
+  "q": "VfB Oldenburg",
+  "card": "VfB Oldenburg",
+  "nonfree": true,
+  "en": "VfB Oldenburg"
+ },
+ "c2_osnabrueck": {
+  "wiki": "VfL Osnabrück",
+  "q": "VfL Osnabrück",
+  "card": "VfL Osnabrück",
+  "nonfree": true,
+  "en": "VfL Osnabrück"
+ },
+ "c2_werder": {
+  "wiki": "Werder Bremen",
+  "q": "Werder Bremen",
+  "card": "Werder Bremen",
+  "nonfree": true,
+  "en": "SV Werder Bremen"
+ },
+ "c2_bremersv": {
+  "wiki": "Bremer SV",
+  "q": "Bremer SV",
+  "card": "Bremer SV",
+  "nonfree": true,
+  "en": "Bremer SV"
+ },
+ "c2_altona": {
+  "wiki": "Altonaer FC von 1893",
+  "q": "Altonaer FC von 1893",
+  "card": "Altona 93",
+  "nonfree": true,
+  "en": "Altonaer FC von 1893"
+ },
+ "c2_victoria": {
+  "wiki": "SC Victoria Hamburg",
+  "q": "SC Victoria Hamburg",
+  "card": "Victoria Hamburg",
+  "nonfree": true,
+  "en": "SC Victoria Hamburg"
+ },
+ "c2_weiche": {
+  "wiki": "SC Weiche Flensburg 08",
+  "q": "SC Weiche Flensburg 08",
+  "card": "Weiche Flensburg",
+  "nonfree": true,
+  "en": "SC Weiche Flensburg 08"
+ },
+ "c2_norderstedt": {
+  "wiki": "Eintracht Norderstedt",
+  "q": "Eintracht Norderstedt",
+  "card": "Eintracht Norderstedt",
+  "nonfree": true,
+  "en": "Eintracht Norderstedt"
+ },
+ "c2_phoenix": {
+  "wiki": "Phönix Lübeck",
+  "q": "Phönix Lübeck",
+  "card": "Phönix Lübeck",
+  "nonfree": true,
+  "en": "Phönix Lübeck"
+ },
+ "c2_hansa": {
+  "wiki": "FC Hansa Rostock",
+  "q": "FC Hansa Rostock",
+  "card": "Hansa Rostock",
+  "nonfree": true,
+  "en": "F.C. Hansa Rostock"
+ },
+ "c2_greifswald": {
+  "wiki": "Greifswalder FC",
+  "q": "Greifswalder FC",
+  "card": "Greifswalder FC",
+  "nonfree": true,
+  "en": "Greifswalder FC"
+ },
+ "c2_neubrandenburg": {
+  "wiki": "1. FC Neubrandenburg 04",
+  "q": "1. FC Neubrandenburg 04",
+  "card": "Neubrandenburg",
+  "nonfree": true,
+  "en": "1. FC Neubrandenburg 04"
+ },
+ "c2_hertha": {
+  "wiki": "Hertha BSC",
+  "q": "Hertha BSC",
+  "card": "Hertha BSC",
+  "nonfree": true,
+  "en": "Hertha BSC"
+ },
+ "c2_tebe": {
+  "wiki": "Tennis Borussia Berlin",
+  "q": "Tennis Borussia Berlin",
+  "card": "Tennis Borussia",
+  "nonfree": true,
+  "en": "Tennis Borussia Berlin"
+ },
+ "c2_viktoria": {
+  "wiki": "FC Viktoria 1889 Berlin",
+  "q": "FC Viktoria 1889 Berlin",
+  "card": "Viktoria Berlin",
+  "nonfree": true,
+  "en": "FC Viktoria 1889 Berlin"
+ },
+ "c2_tasmania": {
+  "wiki": "SV Tasmania Berlin",
+  "q": "SV Tasmania Berlin",
+  "card": "Tasmania Berlin",
+  "nonfree": true,
+  "en": "SV Tasmania Berlin"
+ },
+ "c2_zwickau": {
+  "wiki": "FSV Zwickau",
+  "q": "FSV Zwickau",
+  "card": "FSV Zwickau",
+  "nonfree": true,
+  "en": "FSV Zwickau"
+ },
+ "c2_loklpz": {
+  "wiki": "1. FC Lokomotive Leipzig",
+  "q": "1. FC Lokomotive Leipzig",
+  "card": "Lok Leipzig",
+  "nonfree": true,
+  "en": "1. FC Lokomotive Leipzig"
+ },
+ "c2_chemie": {
+  "wiki": "BSG Chemie Leipzig",
+  "q": "BSG Chemie Leipzig",
+  "card": "Chemie Leipzig",
+  "nonfree": true,
+  "en": "BSG Chemie Leipzig"
+ },
+ "c2_nordhausen": {
+  "wiki": "FSV Wacker 90 Nordhausen",
+  "q": "FSV Wacker 90 Nordhausen",
+  "card": "Wacker Nordhausen",
+  "nonfree": true,
+  "en": "FSV Wacker 90 Nordhausen"
+ },
+ "c2_meuselwitz": {
+  "wiki": "ZFC Meuselwitz",
+  "q": "ZFC Meuselwitz",
+  "card": "ZFC Meuselwitz",
+  "nonfree": true,
+  "en": "ZFC Meuselwitz"
+ },
+ "c2_kassel": {
+  "wiki": "KSV Hessen Kassel",
+  "q": "KSV Hessen Kassel",
+  "card": "Hessen Kassel",
+  "nonfree": true,
+  "en": "KSV Hessen Kassel"
+ },
+ "c2_fsv": {
+  "wiki": "FSV Frankfurt",
+  "q": "FSV Frankfurt",
+  "card": "FSV Frankfurt",
+  "nonfree": true,
+  "en": "FSV Frankfurt"
+ },
+ "c2_trier": {
+  "wiki": "SV Eintracht Trier 05",
+  "q": "SV Eintracht Trier 05",
+  "card": "Eintracht Trier",
+  "nonfree": true,
+  "en": "SV Eintracht Trier 05"
+ },
+ "c2_koblenz": {
+  "wiki": "TuS Rot-Weiß Koblenz",
+  "q": "TuS Rot-Weiß Koblenz",
+  "card": "TuS Koblenz",
+  "nonfree": true,
+  "en": "TuS Rot-Weiß Koblenz"
+ },
+ "c2_worms": {
+  "wiki": "VfR Wormatia Worms",
+  "q": "VfR Wormatia Worms",
+  "card": "Wormatia Worms",
+  "nonfree": true,
+  "en": "Wormatia Worms"
+ },
+ "c2_pirmasens": {
+  "wiki": "FK Pirmasens",
+  "q": "FK Pirmasens",
+  "card": "FK Pirmasens",
+  "nonfree": true,
+  "en": "FK Pirmasens"
+ },
+ "c2_neunkirchen": {
+  "wiki": "Borussia Neunkirchen",
+  "q": "Borussia Neunkirchen",
+  "card": "Borussia Neunkirchen",
+  "nonfree": true,
+  "en": "Borussia Neunkirchen"
+ },
+ "c2_voelklingen": {
+  "wiki": "SV Röchling Völklingen",
+  "q": "SV Röchling Völklingen",
+  "card": "Röchling Völklingen",
+  "nonfree": true,
+  "en": "SV Röchling Völklingen"
+ },
+ "c2_ksc": {
+  "wiki": "Karlsruher SC",
+  "q": "Karlsruher SC",
+  "card": "Karlsruher SC",
+  "nonfree": true,
+  "en": "Karlsruher SC"
+ },
+ "c2_sandhausen": {
+  "wiki": "SV Sandhausen",
+  "q": "SV Sandhausen",
+  "card": "SV Sandhausen",
+  "nonfree": true,
+  "en": "SV Sandhausen"
+ },
+ "c2_waldhof": {
+  "wiki": "SV Waldhof Mannheim",
+  "q": "SV Waldhof Mannheim",
+  "card": "Waldhof Mannheim",
+  "nonfree": true,
+  "en": "SV Waldhof Mannheim"
+ },
+ "c2_kickers": {
+  "wiki": "Stuttgarter Kickers",
+  "q": "Stuttgarter Kickers",
+  "card": "Stuttgarter Kickers",
+  "nonfree": true,
+  "en": "Stuttgarter Kickers"
+ },
+ "c2_ulm": {
+  "wiki": "SSV Ulm 1846",
+  "q": "SSV Ulm 1846",
+  "card": "SSV Ulm",
+  "nonfree": true,
+  "en": "SSV Ulm 1846"
+ },
+ "c2_fuerth": {
+  "wiki": "SpVgg Greuther Fürth",
+  "q": "SpVgg Greuther Fürth",
+  "card": "Greuther Fürth",
+  "nonfree": true,
+  "en": "SpVgg Greuther Fürth"
+ },
+ "c2_regensburg": {
+  "wiki": "SSV Jahn Regensburg",
+  "q": "SSV Jahn Regensburg",
+  "card": "Jahn Regensburg",
+  "nonfree": true,
+  "en": "SSV Jahn Regensburg"
+ },
+ "c2_ingolstadt": {
+  "wiki": "FC Ingolstadt 04",
+  "q": "FC Ingolstadt 04",
+  "card": "FC Ingolstadt",
+  "nonfree": true,
+  "en": "FC Ingolstadt 04"
+ },
+ "c2_unterhaching": {
+  "wiki": "SpVgg Unterhaching",
+  "q": "SpVgg Unterhaching",
+  "card": "Unterhaching",
+  "nonfree": true,
+  "en": "SpVgg Unterhaching"
+ },
+ "c2_wuerzburg": {
+  "wiki": "Würzburger Kickers",
+  "q": "Würzburger Kickers",
+  "card": "Würzburger Kickers",
+  "nonfree": true,
+  "en": "Würzburger Kickers"
+ },
+ "c2_muenster": {
+  "wiki": "Preußen Münster",
+  "q": "Preußen Münster",
+  "card": "Preußen Münster",
+  "nonfree": true,
+  "en": "SC Preußen Münster"
+ }
+}
