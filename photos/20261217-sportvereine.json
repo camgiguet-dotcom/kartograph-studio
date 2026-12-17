@@ -1,98 +1,366 @@
 {
  "sv_thw": {
   "wiki": "THW Kiel",
+  "q": "THW Kiel",
   "card": "THW Kiel",
   "nonfree": true,
   "en": "THW Kiel"
  },
  "sv_flens": {
   "wiki": "SG Flensburg-Handewitt",
+  "q": "SG Flensburg-Handewitt",
   "card": "SG Flensburg-Handewitt",
   "nonfree": true,
   "en": "SG Flensburg-Handewitt"
  },
- "sv_eisbaeren": {
-  "wiki": "Eisbären Berlin",
-  "card": "Eisbären Berlin",
+ "sv_freezers": {
+  "wiki": "Hamburg Freezers",
+  "q": "Hamburg Freezers",
+  "card": "Hamburg Freezers",
   "nonfree": true,
-  "en": "Eisbären Berlin"
+  "en": "Hamburg Freezers"
  },
- "sv_alba": {
-  "wiki": "Alba Berlin",
-  "card": "Alba Berlin",
+ "sv_towers": {
+  "wiki": "Hamburg Towers",
+  "q": "Hamburg Towers",
+  "card": "Hamburg Towers",
   "nonfree": true,
-  "en": "Alba Berlin"
+  "en": "Hamburg Towers"
  },
- "sv_fuechse": {
-  "wiki": "Füchse Berlin",
-  "card": "Füchse Berlin",
+ "sv_hsvhb": {
+  "wiki": "Handball Sport Verein Hamburg",
+  "q": "Handball Sport Verein Hamburg",
+  "card": "HSV Hamburg",
   "nonfree": true,
-  "en": "Füchse Berlin"
+  "en": "HSV Hamburg (handball)"
  },
- "sv_adler": {
-  "wiki": "Adler Mannheim",
-  "card": "Adler Mannheim",
+ "sv_pinguins": {
+  "wiki": "Fischtown Pinguins Bremerhaven",
+  "q": "Fischtown Pinguins Bremerhaven",
+  "card": "Fischtown Pinguins",
   "nonfree": true,
-  "en": "Adler Mannheim"
+  "en": "Fischtown Pinguins"
  },
- "sv_loewen": {
-  "wiki": "Rhein-Neckar Löwen",
-  "card": "Rhein-Neckar Löwen",
+ "sv_eisbbrh": {
+  "wiki": "Eisbären Bremerhaven",
+  "q": "Eisbären Bremerhaven",
+  "card": "Eisbären Bremerhaven",
   "nonfree": true,
-  "en": "Rhein-Neckar Löwen"
+  "en": "Eisbären Bremerhaven"
+ },
+ "sv_grizzlys": {
+  "wiki": "Grizzlys Wolfsburg",
+  "q": "Grizzlys Wolfsburg",
+  "card": "Grizzlys Wolfsburg",
+  "nonfree": true,
+  "en": "Grizzlys Wolfsburg"
+ },
+ "sv_hannoverburg": {
+  "wiki": "TSV Hannover-Burgdorf",
+  "q": "TSV Hannover-Burgdorf",
+  "card": "Hannover-Burgdorf",
+  "nonfree": true,
+  "en": "TSV Hannover-Burgdorf"
+ },
+ "sv_oldenburg": {
+  "wiki": "EWE Baskets Oldenburg",
+  "q": "EWE Baskets Oldenburg",
+  "card": "Baskets Oldenburg",
+  "nonfree": true,
+  "en": "EWE Baskets Oldenburg"
  },
  "sv_haie": {
   "wiki": "Kölner Haie",
+  "q": "Kölner Haie",
   "card": "Kölner Haie",
   "nonfree": true,
   "en": "Kölner Haie"
  },
  "sv_deg": {
   "wiki": "Düsseldorfer EG",
+  "q": "Düsseldorfer EG",
   "card": "Düsseldorfer EG",
   "nonfree": true,
   "en": "Düsseldorfer EG"
  },
- "sv_baskets": {
+ "sv_bonn": {
   "wiki": "Telekom Baskets Bonn",
-  "card": "Telekom Baskets Bonn",
+  "q": "Telekom Baskets Bonn",
+  "card": "Baskets Bonn",
   "nonfree": true,
   "en": "Telekom Baskets Bonn"
  },
- "sv_magdeburg": {
-  "wiki": "SC Magdeburg",
-  "card": "SC Magdeburg",
+ "sv_gummersbach": {
+  "wiki": "VfL Gummersbach",
+  "q": "VfL Gummersbach",
+  "card": "VfL Gummersbach",
   "nonfree": true,
-  "en": "SC Magdeburg"
+  "en": "VfL Gummersbach"
  },
- "sv_fcbbasket": {
-  "wiki": "FC Bayern München Basketball",
-  "card": "Bayern Basketball",
+ "sv_lemgo": {
+  "wiki": "TBV Lemgo Lippe",
+  "q": "TBV Lemgo Lippe",
+  "card": "TBV Lemgo",
   "nonfree": true,
-  "en": "FC Bayern Munich (basketball)"
+  "en": "TBV Lemgo Lippe"
+ },
+ "sv_krefeld": {
+  "wiki": "Krefeld Pinguine",
+  "q": "Krefeld Pinguine",
+  "card": "Krefeld Pinguine",
+  "nonfree": true,
+  "en": "Krefeld Pinguine"
+ },
+ "sv_iserlohn": {
+  "wiki": "Iserlohn Roosters",
+  "q": "Iserlohn Roosters",
+  "card": "Iserlohn Roosters",
+  "nonfree": true,
+  "en": "Iserlohn Roosters"
+ },
+ "sv_loewenffm": {
+  "wiki": "Löwen Frankfurt",
+  "q": "Löwen Frankfurt",
+  "card": "Löwen Frankfurt",
+  "nonfree": true,
+  "en": "Löwen Frankfurt"
+ },
+ "sv_skyliners": {
+  "wiki": "Fraport Skyliners",
+  "q": "Fraport Skyliners",
+  "card": "Skyliners Frankfurt",
+  "nonfree": true,
+  "en": "Fraport Skyliners"
+ },
+ "sv_melsungen": {
+  "wiki": "MT Melsungen",
+  "q": "MT Melsungen",
+  "card": "MT Melsungen",
+  "nonfree": true,
+  "en": "MT Melsungen"
+ },
+ "sv_gladiators": {
+  "wiki": "Gladiators Trier",
+  "q": "Gladiators Trier",
+  "card": "Gladiators Trier",
+  "nonfree": true,
+  "en": "Gladiators Trier"
+ },
+ "sv_rnl": {
+  "wiki": "Rhein-Neckar Löwen",
+  "q": "Rhein-Neckar Löwen",
+  "card": "Rhein-Neckar Löwen",
+  "nonfree": true,
+  "en": "Rhein-Neckar Löwen"
+ },
+ "sv_adler": {
+  "wiki": "Adler Mannheim",
+  "q": "Adler Mannheim",
+  "card": "Adler Mannheim",
+  "nonfree": true,
+  "en": "Adler Mannheim"
+ },
+ "sv_goeppingen": {
+  "wiki": "Frisch Auf Göppingen",
+  "q": "Frisch Auf Göppingen",
+  "card": "Frisch Auf Göppingen",
+  "nonfree": true,
+  "en": "Frisch Auf Göppingen"
+ },
+ "sv_ulm": {
+  "wiki": "Ratiopharm Ulm",
+  "q": "Ratiopharm Ulm",
+  "card": "Ratiopharm Ulm",
+  "nonfree": true,
+  "en": "Ratiopharm Ulm"
+ },
+ "sv_riesen": {
+  "wiki": "MHP Riesen Ludwigsburg",
+  "q": "MHP Riesen Ludwigsburg",
+  "card": "Riesen Ludwigsburg",
+  "nonfree": true,
+  "en": "MHP Riesen Ludwigsburg"
+ },
+ "sv_vfbfn": {
+  "wiki": "VfB Friedrichshafen",
+  "q": "VfB Friedrichshafen",
+  "card": "VfB Friedrichshafen",
+  "nonfree": true,
+  "en": "VfB Friedrichshafen"
+ },
+ "sv_wildwings": {
+  "wiki": "Schwenninger Wild Wings",
+  "q": "Schwenninger Wild Wings",
+  "card": "Wild Wings",
+  "nonfree": true,
+  "en": "Schwenninger Wild Wings"
  },
  "sv_redbull": {
   "wiki": "EHC Red Bull München",
+  "q": "EHC Red Bull München",
   "card": "Red Bull München",
   "nonfree": true,
   "en": "EHC Red Bull München"
  },
- "sv_skyliners": {
-  "wiki": "Fraport Skyliners",
-  "card": "Fraport Skyliners",
+ "sv_fcbbasket": {
+  "wiki": "FC Bayern München (Basketball)",
+  "q": "FC Bayern München (Basketball)",
+  "card": "FC Bayern Basketball",
   "nonfree": true,
-  "en": "Skyliners Frankfurt"
+  "en": "FC Bayern Munich (basketball)"
  },
- "sv_pinguins": {
-  "wiki": "Fischtown Pinguins Bremerhaven",
-  "card": "Fischtown Pinguins",
+ "sv_bamberg": {
+  "wiki": "Brose Bamberg",
+  "q": "Brose Bamberg",
+  "card": "Brose Bamberg",
   "nonfree": true,
-  "en": "Fischtown Pinguins"
+  "en": "Brose Bamberg"
  },
- "sv_grizzlys": {
-  "wiki": "Grizzlys Wolfsburg",
-  "card": "Grizzlys Wolfsburg",
+ "sv_ingolstadt": {
+  "wiki": "ERC Ingolstadt",
+  "q": "ERC Ingolstadt",
+  "card": "ERC Ingolstadt",
   "nonfree": true,
-  "en": "Grizzlys Wolfsburg"
+  "en": "ERC Ingolstadt"
+ },
+ "sv_icetigers": {
+  "wiki": "Nürnberg Ice Tigers",
+  "q": "Nürnberg Ice Tigers",
+  "card": "Nürnberg Ice Tigers",
+  "nonfree": true,
+  "en": "Nürnberg Ice Tigers"
+ },
+ "sv_straubing": {
+  "wiki": "Straubing Tigers",
+  "q": "Straubing Tigers",
+  "card": "Straubing Tigers",
+  "nonfree": true,
+  "en": "Straubing Tigers"
+ },
+ "sv_panther": {
+  "wiki": "Augsburger Panther",
+  "q": "Augsburger Panther",
+  "card": "Augsburger Panther",
+  "nonfree": true,
+  "en": "Augsburger Panther"
+ },
+ "sv_wuerzburgbb": {
+  "wiki": "Würzburg Baskets",
+  "q": "Würzburg Baskets",
+  "card": "Würzburg Baskets",
+  "nonfree": true,
+  "en": "Würzburg Baskets"
+ },
+ "sv_eisbaeren": {
+  "wiki": "Eisbären Berlin",
+  "q": "Eisbären Berlin",
+  "card": "Eisbären Berlin",
+  "nonfree": true,
+  "en": "Eisbären Berlin"
+ },
+ "sv_alba": {
+  "wiki": "Alba Berlin",
+  "q": "Alba Berlin",
+  "card": "Alba Berlin",
+  "nonfree": true,
+  "en": "Alba Berlin"
+ },
+ "sv_fuechse": {
+  "wiki": "Füchse Berlin",
+  "q": "Füchse Berlin",
+  "card": "Füchse Berlin",
+  "nonfree": true,
+  "en": "Füchse Berlin"
+ },
+ "sv_volleys": {
+  "wiki": "Berlin Recycling Volleys",
+  "q": "Berlin Recycling Volleys",
+  "card": "Berlin Recycling Volleys",
+  "nonfree": true,
+  "en": "Berlin Recycling Volleys"
+ },
+ "sv_seawolves": {
+  "wiki": "Rostock Seawolves",
+  "q": "Rostock Seawolves",
+  "card": "Rostock Seawolves",
+  "nonfree": true,
+  "en": "Rostock Seawolves"
+ },
+ "sv_empor": {
+  "wiki": "HC Empor Rostock",
+  "q": "HC Empor Rostock",
+  "card": "Empor Rostock",
+  "nonfree": true,
+  "en": "HC Empor Rostock"
+ },
+ "sv_schwerin": {
+  "wiki": "SSC Palmberg Schwerin",
+  "q": "SSC Palmberg Schwerin",
+  "card": "SSC Schwerin",
+  "nonfree": true,
+  "en": "SSC Palmberg Schwerin"
+ },
+ "sv_magdeburg": {
+  "wiki": "SC Magdeburg",
+  "q": "SC Magdeburg",
+  "card": "SC Magdeburg",
+  "nonfree": true,
+  "en": "SC Magdeburg"
+ },
+ "sv_halle": {
+  "wiki": "Halle Lions",
+  "q": "Halle Lions",
+  "card": "Halle Lions",
+  "nonfree": true,
+  "en": "SV Halle Lions"
+ },
+ "sv_dhfk": {
+  "wiki": "SC DHfK Leipzig",
+  "q": "SC DHfK Leipzig",
+  "card": "SC DHfK Leipzig",
+  "nonfree": true,
+  "en": "SC DHfK Leipzig"
+ },
+ "sv_eisloewen": {
+  "wiki": "Dresdner Eislöwen",
+  "q": "Dresdner Eislöwen",
+  "card": "Dresdner Eislöwen",
+  "nonfree": true,
+  "en": "Dresdner Eislöwen"
+ },
+ "sv_niners": {
+  "wiki": "Niners Chemnitz",
+  "q": "Niners Chemnitz",
+  "card": "Niners Chemnitz",
+  "nonfree": true,
+  "en": "Niners Chemnitz"
+ },
+ "sv_crimmitschau": {
+  "wiki": "Eispiraten Crimmitschau",
+  "q": "Eispiraten Crimmitschau",
+  "card": "Eispiraten Crimmitschau",
+  "nonfree": true,
+  "en": "Eispiraten Crimmitschau"
+ },
+ "sv_dsc": {
+  "wiki": "Dresdner SC",
+  "q": "Dresdner SC",
+  "card": "Dresdner SC",
+  "nonfree": true,
+  "en": "Dresdner SC"
+ },
+ "sv_jena": {
+  "wiki": "Science City Jena",
+  "q": "Science City Jena",
+  "card": "Science City Jena",
+  "nonfree": true,
+  "en": "Science City Jena"
+ },
+ "sv_eisenach": {
+  "wiki": "ThSV Eisenach",
+  "q": "ThSV Eisenach",
+  "card": "ThSV Eisenach",
+  "nonfree": true,
+  "en": "ThSV Eisenach"
  }
 }
