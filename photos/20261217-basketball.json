@@ -1,0 +1,242 @@
+{
+ "bb2_jordan": {
+  "wiki": "Michael Jordan",
+  "q": "Michael Jordan basketball",
+  "card": "Michael Jordan"
+ },
+ "bb2_lebron": {
+  "wiki": "LeBron James",
+  "q": "LeBron James basketball",
+  "card": "LeBron James"
+ },
+ "bb2_kobe": {
+  "wiki": "Kobe Bryant",
+  "q": "Kobe Bryant basketball",
+  "card": "Kobe Bryant"
+ },
+ "bb2_curry": {
+  "wiki": "Stephen Curry",
+  "q": "Stephen Curry basketball",
+  "card": "Stephen Curry"
+ },
+ "bb2_shaq": {
+  "wiki": "Shaquille O'Neal",
+  "q": "Shaquille O'Neal basketball",
+  "card": "Shaquille O'Neal"
+ },
+ "bb2_marcgasol": {
+  "wiki": "Marc Gasol",
+  "q": "Marc Gasol basketball",
+  "card": "Marc Gasol"
+ },
+ "bb2_rubio": {
+  "wiki": "Ricky Rubio",
+  "q": "Ricky Rubio basketball",
+  "card": "Ricky Rubio"
+ },
+ "bb2_wemby": {
+  "wiki": "Victor Wembanyama",
+  "q": "Victor Wembanyama basketball",
+  "card": "Victor Wembanyama"
+ },
+ "bb2_gobert": {
+  "wiki": "Rudy Gobert",
+  "q": "Rudy Gobert basketball",
+  "card": "Rudy Gobert"
+ },
+ "bb2_batum": {
+  "wiki": "Nicolas Batum",
+  "q": "Nicolas Batum basketball",
+  "card": "Nicolas Batum"
+ },
+ "bb2_gallinari": {
+  "wiki": "Danilo Gallinari",
+  "q": "Danilo Gallinari basketball",
+  "card": "Danilo Gallinari"
+ },
+ "bb2_belinelli": {
+  "wiki": "Marco Belinelli",
+  "q": "Marco Belinelli basketball",
+  "card": "Marco Belinelli"
+ },
+ "bb2_doncic": {
+  "wiki": "Luka Dončić",
+  "q": "Luka Dončić basketball",
+  "card": "Luka Dončić"
+ },
+ "bb2_dragic": {
+  "wiki": "Goran Dragić",
+  "q": "Goran Dragić basketball",
+  "card": "Goran Dragić"
+ },
+ "bb2_petrovic": {
+  "wiki": "Dražen Petrović",
+  "q": "Dražen Petrović basketball",
+  "card": "Dražen Petrović"
+ },
+ "bb2_kukoc": {
+  "wiki": "Toni Kukoč",
+  "q": "Toni Kukoč basketball",
+  "card": "Toni Kukoč"
+ },
+ "bb2_radja": {
+  "wiki": "Dino Rađa",
+  "q": "Dino Rađa basketball",
+  "card": "Dino Rađa"
+ },
+ "bb2_jokic": {
+  "wiki": "Nikola Jokić",
+  "q": "Nikola Jokić basketball",
+  "card": "Nikola Jokić"
+ },
+ "bb2_bogdanovic": {
+  "wiki": "Bogdan Bogdanović",
+  "q": "Bogdan Bogdanović basketball",
+  "card": "Bogdan Bogdanović"
+ },
+ "bb2_divac": {
+  "wiki": "Vlade Divac",
+  "q": "Vlade Divac basketball",
+  "card": "Vlade Divac"
+ },
+ "bb2_giannis": {
+  "wiki": "Giannis Antetokounmpo",
+  "q": "Giannis Antetokounmpo basketball",
+  "card": "Giannis Antetokounmpo"
+ },
+ "bb2_thanasis": {
+  "wiki": "Thanasis Antetokounmpo",
+  "q": "Thanasis Antetokounmpo basketball",
+  "card": "Thanasis Antetokounmpo"
+ },
+ "bb2_turkoglu": {
+  "wiki": "Hedo Türkoğlu",
+  "q": "Hedo Türkoğlu basketball",
+  "card": "Hedo Türkoğlu"
+ },
+ "bb2_sengun": {
+  "wiki": "Alperen Şengün",
+  "q": "Alperen Şengün basketball",
+  "card": "Alperen Şengün"
+ },
+ "bb2_porzingis": {
+  "wiki": "Kristaps Porziņģis",
+  "q": "Kristaps Porziņģis basketball",
+  "card": "Kristaps Porziņģis"
+ },
+ "bb2_bertans": {
+  "wiki": "Dāvis Bertāns",
+  "q": "Dāvis Bertāns basketball",
+  "card": "Dāvis Bertāns"
+ },
+ "bb2_sabonis": {
+  "wiki": "Arvydas Sabonis",
+  "q": "Arvydas Sabonis basketball",
+  "card": "Arvydas Sabonis"
+ },
+ "bb2_domantas": {
+  "wiki": "Domantas Sabonis",
+  "q": "Domantas Sabonis basketball",
+  "card": "Domantas Sabonis"
+ },
+ "bb2_valanciunas": {
+  "wiki": "Jonas Valančiūnas",
+  "q": "Jonas Valančiūnas basketball",
+  "card": "Jonas Valančiūnas"
+ },
+ "bb2_yao": {
+  "wiki": "Yao Ming",
+  "q": "Yao Ming basketball",
+  "card": "Yao Ming"
+ },
+ "bb2_yi": {
+  "wiki": "Yi Jianlian",
+  "q": "Yi Jianlian basketball",
+  "card": "Yi Jianlian"
+ },
+ "bb2_simmons": {
+  "wiki": "Ben Simmons",
+  "q": "Ben Simmons basketball",
+  "card": "Ben Simmons"
+ },
+ "bb2_mills": {
+  "wiki": "Patty Mills",
+  "q": "Patty Mills basketball",
+  "card": "Patty Mills"
+ },
+ "bb2_ingles": {
+  "wiki": "Joe Ingles",
+  "q": "Joe Ingles basketball",
+  "card": "Joe Ingles"
+ },
+ "bb2_nene": {
+  "wiki": "Nenê",
+  "q": "Nenê basketball",
+  "card": "Nenê"
+ },
+ "bb2_barbosa": {
+  "wiki": "Leandro Barbosa",
+  "q": "Leandro Barbosa basketball",
+  "card": "Leandro Barbosa"
+ },
+ "bb2_ginobili": {
+  "wiki": "Manu Ginóbili",
+  "q": "Manu Ginóbili basketball",
+  "card": "Manu Ginóbili"
+ },
+ "bb2_scola": {
+  "wiki": "Luis Scola",
+  "q": "Luis Scola basketball",
+  "card": "Luis Scola"
+ },
+ "bb2_campazzo": {
+  "wiki": "Facundo Campazzo",
+  "q": "Facundo Campazzo basketball",
+  "card": "Facundo Campazzo"
+ },
+ "bb2_sga": {
+  "wiki": "Shai Gilgeous-Alexander",
+  "q": "Shai Gilgeous-Alexander basketball",
+  "card": "Shai Gilgeous-Alexander"
+ },
+ "bb2_murray": {
+  "wiki": "Jamal Murray",
+  "q": "Jamal Murray basketball",
+  "card": "Jamal Murray"
+ },
+ "bb2_wiggins": {
+  "wiki": "Andrew Wiggins",
+  "q": "Andrew Wiggins basketball",
+  "card": "Andrew Wiggins"
+ },
+ "bb2_fwagner": {
+  "wiki": "Franz Wagner",
+  "q": "Franz Wagner basketball",
+  "card": "Franz Wagner"
+ },
+ "bb2_mwagner": {
+  "wiki": "Moritz Wagner",
+  "q": "Moritz Wagner basketball",
+  "card": "Moritz Wagner"
+ },
+ "bb2_kleber": {
+  "wiki": "Maximilian Kleber",
+  "q": "Maximilian Kleber basketball",
+  "card": "Maximilian Kleber"
+ },
+ "bb2_theis": {
+  "wiki": "Daniel Theis",
+  "q": "Daniel Theis basketball",
+  "card": "Daniel Theis"
+ },
+ "bb2_pau": {
+  "wiki": "Pau Gasol",
+  "q": "Pau Gasol basketball",
+  "card": "Pau Gasol"
+ },
+ "bb2_kd": {
+  "wiki": "Kevin Durant",
+  "q": "Kevin Durant basketball",
+  "card": "Kevin Durant"
+ }
+}
