@@ -1,182 +1,156 @@
 {
  "g2_koenig": {
   "wiki": "König Pilsener",
-  "q": "König Pilsener",
   "card": "König Pilsener",
   "nonfree": true,
   "en": "König Pilsener"
  },
  "g2_herrenhaeuser": {
   "wiki": "Herrenhäuser Brauerei",
-  "q": "Herrenhäuser Brauerei",
   "card": "Herrenhäuser",
   "nonfree": true,
   "en": "Herrenhäuser Brauerei"
  },
  "g2_haakebeck": {
   "wiki": "Haake-Beck",
-  "q": "Haake-Beck",
   "card": "Haake Beck",
   "nonfree": true,
   "en": "Haake-Beck"
  },
  "g2_feigling": {
   "wiki": "Kleiner Feigling",
-  "q": "Kleiner Feigling",
   "card": "Kleiner Feigling",
   "nonfree": true,
   "en": "Kleiner Feigling"
  },
  "g2_weisse": {
   "wiki": "Berliner Weisse",
-  "q": "Berliner Weisse",
   "card": "Berliner Weisse",
   "nonfree": true,
   "en": "Berliner Weisse"
  },
  "g2_schultheiss": {
   "wiki": "Schultheiss",
-  "q": "Schultheiss",
   "card": "Schultheiss",
   "nonfree": true,
   "en": "Schultheiss"
  },
  "g2_binding": {
   "wiki": "Binding-Brauerei",
-  "q": "Binding-Brauerei",
   "card": "Binding",
   "nonfree": true,
   "en": "Binding Brewery"
  },
  "g2_henninger": {
   "wiki": "Henninger-Bräu",
-  "q": "Henninger-Bräu",
   "card": "Henninger",
   "nonfree": true,
   "en": "Henninger Brewery"
  },
  "g2_gerolsteiner": {
   "wiki": "Gerolsteiner Brunnen",
-  "q": "Gerolsteiner Brunnen",
   "card": "Gerolsteiner",
   "nonfree": true,
   "en": "Gerolsteiner Brunnen"
  },
  "g2_apollinaris": {
   "wiki": "Apollinaris",
-  "q": "Apollinaris",
   "card": "Apollinaris",
   "nonfree": true,
   "en": "Apollinaris"
  },
  "g2_dinkelacker": {
   "wiki": "Dinkelacker",
-  "q": "Dinkelacker",
   "card": "Dinkelacker",
   "nonfree": true,
   "en": "Dinkelacker"
  },
  "g2_fuerstenberg": {
   "wiki": "Fürstenberg Brauerei",
-  "q": "Fürstenberg Brauerei",
   "card": "Fürstenberg",
   "nonfree": true,
   "en": "Fürstenberg Brewery"
  },
  "g2_augustiner": {
   "wiki": "Augustiner-Bräu",
-  "q": "Augustiner-Bräu",
   "card": "Augustiner",
   "nonfree": true,
   "en": "Augustiner-Bräu"
  },
  "g2_brambacher": {
   "wiki": "Bad Brambacher",
-  "q": "Bad Brambacher",
   "card": "Bad Brambacher",
   "nonfree": true,
   "en": "Bad Brambacher"
  },
  "g2_mampe": {
   "wiki": "Mampe",
-  "q": "Mampe",
   "card": "Mampe Halb und Halb",
   "nonfree": true,
   "en": "Mampe"
  },
  "g2_jaeger": {
   "wiki": "Jägermeister",
-  "q": "Jägermeister",
   "card": "Jägermeister",
   "nonfree": true,
   "en": "Jägermeister"
  },
  "g2_bommerlunder": {
   "wiki": "Bommerlunder",
-  "q": "Bommerlunder",
   "card": "Bommerlunder",
   "nonfree": true,
   "en": "Bommerlunder"
  },
  "g2_selters": {
   "wiki": "Selters (Mineralwasser)",
-  "q": "Selters (Mineralwasser)",
   "card": "Selters",
   "nonfree": true,
   "en": "Selters"
  },
  "g2_krombacher": {
   "wiki": "Krombacher Brauerei",
-  "q": "Krombacher Brauerei",
   "card": "Krombacher",
   "nonfree": true,
   "en": "Krombacher Brewery"
  },
  "g2_eibauer": {
   "wiki": "Eibauer Brauerei",
-  "q": "Eibauer Brauerei",
   "card": "Eibauer",
   "nonfree": true,
   "en": "Eibauer"
  },
  "g2_bionade": {
   "wiki": "Bionade",
-  "q": "Bionade",
   "card": "Bionade",
   "nonfree": true,
   "en": "Bionade"
  },
  "g2_spezi": {
   "wiki": "Paulaner Spezi",
-  "q": "Paulaner Spezi",
   "card": "Spezi",
   "nonfree": true,
   "en": "Paulaner Spezi"
  },
  "g2_alsterwasser": {
   "wiki": "Radler",
-  "q": "Radler",
   "card": "Alsterwasser",
   "nonfree": true,
   "en": "Radler"
  },
  "g2_ratsherrn": {
   "wiki": "Ratsherrn Brauerei",
-  "q": "Ratsherrn Brauerei",
   "card": "Ratsherrn",
   "nonfree": true,
   "en": "Ratsherrn Brewery"
  },
  "g2_neuzelle": {
   "wiki": "Brauerei Neuzelle",
-  "q": "Brauerei Neuzelle",
   "card": "Kloster Neuzelle",
   "nonfree": true,
   "en": "Kloster Neuzelle"
  },
  "g2_rhoen": {
   "wiki": "Rhönsprudel",
-  "q": "Rhönsprudel",
   "card": "Rhönsprudel",
   "nonfree": true,
   "en": "Rhönsprudel"
