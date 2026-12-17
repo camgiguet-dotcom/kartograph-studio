@@ -1,0 +1,303 @@
+{
+ "title": "Die berühmtesten Basketballer jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Basketballer fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Basketballer jedes Landes 🏀🌍 Welcher Spieler fehlt? Schreib es in die Kommentare 👇 #basketball #nba #dirknowitzki #weltmeister #deutschland",
+ "oubli": {
+  "lieu": "Spanien",
+  "manque": "Pau Gasol"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Michael Jordan",
+     "bb2_jordan"
+    ],
+    [
+     "LeBron James",
+     "bb2_lebron"
+    ],
+    [
+     "Kobe Bryant",
+     "bb2_kobe"
+    ],
+    [
+     "Stephen Curry",
+     "bb2_curry"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Marc Gasol",
+     "bb2_marcgasol"
+    ],
+    [
+     "Ricky Rubio",
+     "bb2_rubio"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Victor Wembanyama",
+     "bb2_wemby"
+    ],
+    [
+     "Rudy Gobert",
+     "bb2_gobert"
+    ],
+    [
+     "Nicolas Batum",
+     "bb2_batum"
+    ],
+    [
+     "Evan Fournier",
+     "bb2_fournier"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Danilo Gallinari",
+     "bb2_gallinari"
+    ],
+    [
+     "Marco Belinelli",
+     "bb2_belinelli"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Slowenien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Luka Dončić",
+     "bb2_doncic"
+    ],
+    [
+     "Goran Dragić",
+     "bb2_dragic"
+    ]
+   ],
+   "geo": "Slovenia"
+  },
+  {
+   "land": "Kroatien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Toni Kukoč",
+     "bb2_kukoc"
+    ],
+    [
+     "Dario Šarić",
+     "bb2_saric"
+    ],
+    [
+     "Mario Hezonja",
+     "bb2_hezonja"
+    ]
+   ],
+   "geo": "Croatia"
+  },
+  {
+   "land": "Serbien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Nikola Jokić",
+     "bb2_jokic"
+    ],
+    [
+     "Vlade Divac",
+     "bb2_divac"
+    ]
+   ],
+   "geo": "Republic of Serbia"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Giannis Antetokounmpo",
+     "bb2_giannis"
+    ],
+    [
+     "Thanasis Antetokounmpo",
+     "bb2_thanasis"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Lettland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Kristaps Porziņģis",
+     "bb2_porzingis"
+    ],
+    [
+     "Dāvis Bertāns",
+     "bb2_bertans"
+    ]
+   ],
+   "geo": "Latvia"
+  },
+  {
+   "land": "Litauen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Domantas Sabonis",
+     "bb2_domantas"
+    ],
+    [
+     "Jonas Valančiūnas",
+     "bb2_valanciunas"
+    ]
+   ],
+   "geo": "Lithuania"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Nenê",
+     "bb2_nene"
+    ],
+    [
+     "Tiago Splitter",
+     "bb2_splitter"
+    ],
+    [
+     "Anderson Varejão",
+     "bb2_varejao"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Manu Ginóbili",
+     "bb2_ginobili"
+    ],
+    [
+     "Luis Scola",
+     "bb2_scola"
+    ],
+    [
+     "Facundo Campazzo",
+     "bb2_campazzo"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Shai Gilgeous-Alexander",
+     "bb2_sga"
+    ],
+    [
+     "Jamal Murray",
+     "bb2_murray"
+    ],
+    [
+     "Andrew Wiggins",
+     "bb2_wiggins"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Ben Simmons",
+     "bb2_simmons"
+    ],
+    [
+     "Joe Ingles",
+     "bb2_ingles"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Dirk Nowitzki",
+     "p_dirknowitzki"
+    ],
+    [
+     "Dennis Schröder",
+     "sp_schroeder"
+    ],
+    [
+     "Franz Wagner",
+     "bb2_fwagner"
+    ],
+    [
+     "Daniel Theis",
+     "bb2_theis"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

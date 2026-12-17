@@ -1,0 +1,330 @@
+{
+ "title": "Die berühmtesten Persönlichkeiten jedes Bundeslandes Teil 2",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Persönlichkeit fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil drei!"
+ ],
+ "caption": "Die berühmtesten Persönlichkeiten jedes Bundeslandes Teil 2 🇩🇪✨ Wer fehlt bei dir? Schreib es in die Kommentare 👇 #persönlichkeiten #bundesländer #deutschland #geschichte #heimat",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Olaf Scholz"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Konrad Adenauer",
+     "p_konradadenauer"
+    ],
+    [
+     "Hape Kerkeling",
+     "pr_kerkeling"
+    ],
+    [
+     "Heinrich Heine",
+     "pt2_heine"
+    ],
+    [
+     "Friedrich Engels",
+     "pt2_engels"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Wilhelm Busch",
+     "p_wilhelmbusch2"
+    ],
+    [
+     "Herbert Grönemeyer",
+     "pr_groenemeyer"
+    ],
+    [
+     "Annalena Baerbock",
+     "pt2_baerbock"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jan Böhmermann",
+     "pr_boehmermann"
+    ],
+    [
+     "Klaas Heufer-Umlauf",
+     "pr_klaas"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Felix Mendelssohn",
+     "pt2_mendelssohn"
+    ],
+    [
+     "Heinrich Hertz",
+     "p_heinrichhertz"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Robert Habeck",
+     "pr_habeck"
+    ],
+    [
+     "Theodor Storm",
+     "p_theodorstorm"
+    ],
+    [
+     "Axel Milberg",
+     "kt_milberg"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Otto Lilienthal",
+     "p_ottolilienthal"
+    ],
+    [
+     "Joachim Gauck",
+     "pr_gauck"
+    ],
+    [
+     "Matthias Schweighöfer",
+     "a_schweighoefer"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Karl Friedrich Schinkel",
+     "p_karlfriedrichschinkel"
+    ],
+    [
+     "Henry Maske",
+     "sp_maske"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Friedrich der Große",
+     "pt2_friedrich"
+    ],
+    [
+     "Sido",
+     "s_sido"
+    ],
+    [
+     "Mario Barth",
+     "pr_barth"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Dieter Hallervorden",
+     "pr_hallervorden"
+    ],
+    [
+     "Kai Pflaume",
+     "pr_pflaume"
+    ],
+    [
+     "Otto von Guericke",
+     "pt2_guericke"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Gottfried Wilhelm Leibniz",
+     "pt2_leibniz"
+    ],
+    [
+     "Robert Schumann",
+     "p_robertschumann"
+    ],
+    [
+     "Jan Josef Liefers",
+     "kt_liefers"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Carl Zeiss",
+     "pt2_zeiss"
+    ],
+    [
+     "Sandra Hüller",
+     "pt2_huller"
+    ],
+    [
+     "Friedrich Fröbel",
+     "p_friedrichfroebel"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Die Brüder Grimm",
+     "p_brudergrimm"
+    ],
+    [
+     "Anne Frank",
+     "pt2_annefrank"
+    ],
+    [
+     "Sebastian Vettel",
+     "rf_vettel2"
+    ],
+    [
+     "Kaya Yanar",
+     "pr_yanar"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Hildegard von Bingen",
+     "pt2_hildegard"
+    ],
+    [
+     "Daniela Katzenberger",
+     "pr_katzenberger"
+    ],
+    [
+     "Apache zweihundertsieben",
+     "pr_apache"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Nicole",
+     "pr_nicole"
+    ],
+    [
+     "Heiko Maas",
+     "pr_maas"
+    ],
+    [
+     "Oskar Lafontaine",
+     "pt2_lafontaine"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Carl Benz",
+     "pt2_benz"
+    ],
+    [
+     "Gottlieb Daimler",
+     "pt2_daimler"
+    ],
+    [
+     "Joachim Löw",
+     "pr_loew"
+    ],
+    [
+     "Cro",
+     "pr_cro"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Ludwig der Zweite",
+     "pt2_ludwig2"
+    ],
+    [
+     "Papst Benedikt der Sechzehnte",
+     "pt2_benedikt"
+    ],
+    [
+     "Bertolt Brecht",
+     "pt2_brecht"
+    ],
+    [
+     "Gerd Müller",
+     "pt2_gerdmueller"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

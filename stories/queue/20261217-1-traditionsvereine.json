@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Traditionsvereine jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Verein fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Traditionsvereine jedes Bundeslandes ⚽🇩🇪 Welcher Verein fehlt bei dir? Schreib es in die Kommentare 👇 #fußball #bundesländer #deutschland #verein #heimat",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "VfL Osnabrück"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Borussia Mönchengladbach",
+     "c2_gladbach"
+    ],
+    [
+     "den VfL Bochum",
+     "c2_bochum"
+    ],
+    [
+     "Fortuna Düsseldorf",
+     "c2_fortuna"
+    ],
+    [
+     "Arminia Bielefeld",
+     "c2_bielefeld"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den SV Meppen",
+     "c2_meppen"
+    ],
+    [
+     "Kickers Emden",
+     "c2_emden"
+    ],
+    [
+     "den VfB Oldenburg",
+     "c2_oldenburg"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Werder Bremen",
+     "c2_werder"
+    ],
+    [
+     "den Bremer SV",
+     "c2_bremersv"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Altona Dreiundneunzig",
+     "c2_altona"
+    ],
+    [
+     "Victoria Hamburg",
+     "c2_victoria"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Weiche Flensburg",
+     "c2_weiche"
+    ],
+    [
+     "Eintracht Norderstedt",
+     "c2_norderstedt"
+    ],
+    [
+     "Phönix Lübeck",
+     "c2_phoenix"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Hansa Rostock",
+     "c2_hansa"
+    ],
+    [
+     "den Greifswalder FC",
+     "c2_greifswald"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Hertha BSC",
+     "c2_hertha"
+    ],
+    [
+     "Tennis Borussia Berlin",
+     "c2_tebe"
+    ],
+    [
+     "Viktoria Berlin",
+     "c2_viktoria"
+    ],
+    [
+     "Tasmania Berlin",
+     "c2_tasmania"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den FSV Zwickau",
+     "c2_zwickau"
+    ],
+    [
+     "Lok Leipzig",
+     "c2_loklpz"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Wacker Nordhausen",
+     "c2_nordhausen"
+    ],
+    [
+     "ZFC Meuselwitz",
+     "c2_meuselwitz"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Hessen Kassel",
+     "c2_kassel"
+    ],
+    [
+     "den FSV Frankfurt",
+     "c2_fsv"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Eintracht Trier",
+     "c2_trier"
+    ],
+    [
+     "die TuS Koblenz",
+     "c2_koblenz"
+    ],
+    [
+     "Wormatia Worms",
+     "c2_worms"
+    ],
+    [
+     "den FK Pirmasens",
+     "c2_pirmasens"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Borussia Neunkirchen",
+     "c2_neunkirchen"
+    ],
+    [
+     "Röchling Völklingen",
+     "c2_voelklingen"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Karlsruher SC",
+     "c2_ksc"
+    ],
+    [
+     "Waldhof Mannheim",
+     "c2_waldhof"
+    ],
+    [
+     "die Stuttgarter Kickers",
+     "c2_kickers"
+    ],
+    [
+     "den SSV Ulm",
+     "c2_ulm"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Greuther Fürth",
+     "c2_fuerth"
+    ],
+    [
+     "Jahn Regensburg",
+     "c2_regensburg"
+    ],
+    [
+     "den FC Ingolstadt",
+     "c2_ingolstadt"
+    ],
+    [
+     "Unterhaching",
+     "c2_unterhaching"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
