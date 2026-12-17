@@ -1,0 +1,98 @@
+{
+ "sv_thw": {
+  "wiki": "THW Kiel",
+  "card": "THW Kiel",
+  "nonfree": true,
+  "en": "THW Kiel"
+ },
+ "sv_flens": {
+  "wiki": "SG Flensburg-Handewitt",
+  "card": "SG Flensburg-Handewitt",
+  "nonfree": true,
+  "en": "SG Flensburg-Handewitt"
+ },
+ "sv_eisbaeren": {
+  "wiki": "Eisbären Berlin",
+  "card": "Eisbären Berlin",
+  "nonfree": true,
+  "en": "Eisbären Berlin"
+ },
+ "sv_alba": {
+  "wiki": "Alba Berlin",
+  "card": "Alba Berlin",
+  "nonfree": true,
+  "en": "Alba Berlin"
+ },
+ "sv_fuechse": {
+  "wiki": "Füchse Berlin",
+  "card": "Füchse Berlin",
+  "nonfree": true,
+  "en": "Füchse Berlin"
+ },
+ "sv_adler": {
+  "wiki": "Adler Mannheim",
+  "card": "Adler Mannheim",
+  "nonfree": true,
+  "en": "Adler Mannheim"
+ },
+ "sv_loewen": {
+  "wiki": "Rhein-Neckar Löwen",
+  "card": "Rhein-Neckar Löwen",
+  "nonfree": true,
+  "en": "Rhein-Neckar Löwen"
+ },
+ "sv_haie": {
+  "wiki": "Kölner Haie",
+  "card": "Kölner Haie",
+  "nonfree": true,
+  "en": "Kölner Haie"
+ },
+ "sv_deg": {
+  "wiki": "Düsseldorfer EG",
+  "card": "Düsseldorfer EG",
+  "nonfree": true,
+  "en": "Düsseldorfer EG"
+ },
+ "sv_baskets": {
+  "wiki": "Telekom Baskets Bonn",
+  "card": "Telekom Baskets Bonn",
+  "nonfree": true,
+  "en": "Telekom Baskets Bonn"
+ },
+ "sv_magdeburg": {
+  "wiki": "SC Magdeburg",
+  "card": "SC Magdeburg",
+  "nonfree": true,
+  "en": "SC Magdeburg"
+ },
+ "sv_fcbbasket": {
+  "wiki": "FC Bayern München Basketball",
+  "card": "Bayern Basketball",
+  "nonfree": true,
+  "en": "FC Bayern Munich (basketball)"
+ },
+ "sv_redbull": {
+  "wiki": "EHC Red Bull München",
+  "card": "Red Bull München",
+  "nonfree": true,
+  "en": "EHC Red Bull München"
+ },
+ "sv_skyliners": {
+  "wiki": "Fraport Skyliners",
+  "card": "Fraport Skyliners",
+  "nonfree": true,
+  "en": "Skyliners Frankfurt"
+ },
+ "sv_pinguins": {
+  "wiki": "Fischtown Pinguins Bremerhaven",
+  "card": "Fischtown Pinguins",
+  "nonfree": true,
+  "en": "Fischtown Pinguins"
+ },
+ "sv_grizzlys": {
+  "wiki": "Grizzlys Wolfsburg",
+  "card": "Grizzlys Wolfsburg",
+  "nonfree": true,
+  "en": "Grizzlys Wolfsburg"
+ }
+}
