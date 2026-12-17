@@ -1,0 +1,422 @@
+{
+ "fi_telekom": {
+  "wiki": "Deutsche Telekom",
+  "q": "Telekom Logo",
+  "card": "Telekom",
+  "nonfree": true,
+  "en": "Deutsche Telekom"
+ },
+ "fi_bayer": {
+  "wiki": "Bayer",
+  "q": "Bayer Logo",
+  "card": "Bayer",
+  "nonfree": true,
+  "en": "Bayer"
+ },
+ "fi_oetker": {
+  "wiki": "Dr. Oetker",
+  "q": "Dr. Oetker Logo",
+  "card": "Dr. Oetker",
+  "nonfree": true,
+  "en": "Dr. Oetker"
+ },
+ "fi_henkel": {
+  "wiki": "Henkel",
+  "q": "Henkel Logo",
+  "card": "Henkel",
+  "nonfree": true,
+  "en": "Henkel"
+ },
+ "fi_rewe": {
+  "wiki": "Rewe Group",
+  "q": "Rewe Logo",
+  "card": "Rewe",
+  "nonfree": true,
+  "en": "Rewe Group"
+ },
+ "fi_lufthansa": {
+  "wiki": "Deutsche Lufthansa",
+  "q": "Lufthansa Logo",
+  "card": "Lufthansa",
+  "nonfree": true,
+  "en": "Lufthansa"
+ },
+ "fi_dhl": {
+  "wiki": "DHL",
+  "q": "DHL Logo",
+  "card": "DHL",
+  "nonfree": true,
+  "en": "DHL"
+ },
+ "fi_katjes": {
+  "wiki": "Katjes International",
+  "q": "Katjes Logo",
+  "card": "Katjes",
+  "nonfree": true,
+  "en": "Katjes International"
+ },
+ "fi_conti": {
+  "wiki": "Continental AG",
+  "q": "Continental Logo",
+  "card": "Continental",
+  "nonfree": true,
+  "en": "Continental AG"
+ },
+ "fi_bahlsen": {
+  "wiki": "Bahlsen",
+  "q": "Bahlsen Logo",
+  "card": "Bahlsen",
+  "nonfree": true,
+  "en": "Bahlsen"
+ },
+ "fi_tui": {
+  "wiki": "TUI Group",
+  "q": "TUI Logo",
+  "card": "TUI",
+  "nonfree": true,
+  "en": "TUI Group"
+ },
+ "fi_sennheiser": {
+  "wiki": "Sennheiser",
+  "q": "Sennheiser Logo",
+  "card": "Sennheiser",
+  "nonfree": true,
+  "en": "Sennheiser"
+ },
+ "fi_hachez": {
+  "wiki": "Hachez",
+  "q": "Hachez Logo",
+  "card": "Hachez",
+  "nonfree": true,
+  "en": "Hachez"
+ },
+ "fi_nordsee": {
+  "wiki": "Nordsee (Unternehmen)",
+  "q": "Nordsee Logo",
+  "card": "Nordsee",
+  "nonfree": true,
+  "en": "Nordsee (restaurant chain)"
+ },
+ "fi_jacobs": {
+  "wiki": "Jacobs Kaffee",
+  "q": "Jacobs Logo",
+  "card": "Jacobs",
+  "nonfree": true,
+  "en": "Jacobs Kaffee"
+ },
+ "fi_montblanc": {
+  "wiki": "Montblanc",
+  "q": "Montblanc Logo",
+  "card": "Montblanc",
+  "nonfree": true,
+  "en": "Montblanc (company)"
+ },
+ "fi_fielmann": {
+  "wiki": "Fielmann",
+  "q": "Fielmann Logo",
+  "card": "Fielmann",
+  "nonfree": true,
+  "en": "Fielmann"
+ },
+ "fi_hapag": {
+  "wiki": "Hapag-Lloyd",
+  "q": "Hapag-Lloyd Logo",
+  "card": "Hapag-Lloyd",
+  "nonfree": true,
+  "en": "Hapag-Lloyd"
+ },
+ "fi_spiegel": {
+  "wiki": "Der Spiegel",
+  "q": "Der Spiegel Logo",
+  "card": "Der Spiegel",
+  "nonfree": true,
+  "en": "Der Spiegel"
+ },
+ "fi_draeger": {
+  "wiki": "Drägerwerk",
+  "q": "Dräger Logo",
+  "card": "Dräger",
+  "nonfree": true,
+  "en": "Drägerwerk"
+ },
+ "fi_edding": {
+  "wiki": "Edding",
+  "q": "Edding Logo",
+  "card": "Edding",
+  "nonfree": true,
+  "en": "Edding"
+ },
+ "fi_schwartau": {
+  "wiki": "Schwartauer Werke",
+  "q": "Schwartau Logo",
+  "card": "Schwartau",
+  "nonfree": true,
+  "en": "Schwartauer Werke"
+ },
+ "fi_sarotti": {
+  "wiki": "Sarotti",
+  "q": "Sarotti Logo",
+  "card": "Sarotti",
+  "nonfree": true,
+  "en": "Sarotti"
+ },
+ "fi_soundcloud": {
+  "wiki": "SoundCloud",
+  "q": "SoundCloud Logo",
+  "card": "SoundCloud",
+  "nonfree": true,
+  "en": "SoundCloud"
+ },
+ "fi_deliveryhero": {
+  "wiki": "Delivery Hero",
+  "q": "Delivery Hero Logo",
+  "card": "Delivery Hero",
+  "nonfree": true,
+  "en": "Delivery Hero"
+ },
+ "fi_rotkaeppchen": {
+  "wiki": "Rotkäppchen-Mumm",
+  "q": "Rotkäppchen Logo",
+  "card": "Rotkäppchen",
+  "nonfree": true,
+  "en": "Rotkäppchen-Mumm"
+ },
+ "fi_kathi": {
+  "wiki": "Kathi Rainer Thiele",
+  "q": "Kathi Logo",
+  "card": "Kathi",
+  "nonfree": true,
+  "en": "Kathi"
+ },
+ "fi_burger": {
+  "wiki": "Burger Knäckebrot",
+  "q": "Burger Knäcke Logo",
+  "card": "Burger Knäcke",
+  "nonfree": true,
+  "en": "Burger Knäckebrot"
+ },
+ "fi_meissen": {
+  "wiki": "Meissener Porzellan",
+  "q": "Meissen Logo",
+  "card": "Meissen",
+  "nonfree": true,
+  "en": "Meissen porcelain"
+ },
+ "fi_glashuette": {
+  "wiki": "Glashütte Original",
+  "q": "Glashütte Original Logo",
+  "card": "Glashütte Original",
+  "nonfree": true,
+  "en": "Glashütte Original"
+ },
+ "fi_lange": {
+  "wiki": "A. Lange & Söhne",
+  "q": "A. Lange und Söhne Logo",
+  "card": "A. Lange und Söhne",
+  "nonfree": true,
+  "en": "A. Lange & Söhne"
+ },
+ "fi_nudossi": {
+  "wiki": "Nudossi",
+  "q": "Nudossi Logo",
+  "card": "Nudossi",
+  "nonfree": true,
+  "en": "Nudossi"
+ },
+ "fi_zeiss": {
+  "wiki": "Carl Zeiss AG",
+  "q": "Zeiss Logo",
+  "card": "Zeiss",
+  "nonfree": true,
+  "en": "Carl Zeiss AG"
+ },
+ "fi_jenoptik": {
+  "wiki": "Jenoptik",
+  "q": "Jenoptik Logo",
+  "card": "Jenoptik",
+  "nonfree": true,
+  "en": "Jenoptik"
+ },
+ "fi_goldhelm": {
+  "wiki": "Goldhelm Schokolade",
+  "q": "Goldhelm Logo",
+  "card": "Goldhelm",
+  "nonfree": true,
+  "en": "Goldhelm"
+ },
+ "fi_deutschebank": {
+  "wiki": "Deutsche Bank",
+  "q": "Deutsche Bank Logo",
+  "card": "Deutsche Bank",
+  "nonfree": true,
+  "en": "Deutsche Bank"
+ },
+ "fi_braun": {
+  "wiki": "Braun (Unternehmen)",
+  "q": "Braun Logo",
+  "card": "Braun",
+  "nonfree": true,
+  "en": "Braun (company)"
+ },
+ "fi_leica": {
+  "wiki": "Leica Camera",
+  "q": "Leica Logo",
+  "card": "Leica",
+  "nonfree": true,
+  "en": "Leica Camera"
+ },
+ "fi_merck": {
+  "wiki": "Merck KGaA",
+  "q": "Merck Logo",
+  "card": "Merck",
+  "nonfree": true,
+  "en": "Merck Group"
+ },
+ "fi_viessmann": {
+  "wiki": "Viessmann",
+  "q": "Viessmann Logo",
+  "card": "Viessmann",
+  "nonfree": true,
+  "en": "Viessmann"
+ },
+ "fi_basf": {
+  "wiki": "BASF",
+  "q": "BASF Logo",
+  "card": "BASF",
+  "nonfree": true,
+  "en": "BASF"
+ },
+ "fi_zdf": {
+  "wiki": "Zweites Deutsches Fernsehen",
+  "q": "ZDF Logo",
+  "card": "ZDF",
+  "nonfree": true,
+  "en": "ZDF"
+ },
+ "fi_boehringer": {
+  "wiki": "Boehringer Ingelheim",
+  "q": "Boehringer Ingelheim Logo",
+  "card": "Boehringer Ingelheim",
+  "nonfree": true,
+  "en": "Boehringer Ingelheim"
+ },
+ "fi_schott": {
+  "wiki": "Schott AG",
+  "q": "Schott Logo",
+  "card": "Schott",
+  "nonfree": true,
+  "en": "Schott AG"
+ },
+ "fi_globus": {
+  "wiki": "Globus (Handelskette)",
+  "q": "Globus Logo",
+  "card": "Globus",
+  "nonfree": true,
+  "en": "Globus (retailer)"
+ },
+ "fi_hager": {
+  "wiki": "Hager Group",
+  "q": "Hager Logo",
+  "card": "Hager",
+  "nonfree": true,
+  "en": "Hager Group"
+ },
+ "fi_saarstahl": {
+  "wiki": "Saarstahl",
+  "q": "Saarstahl Logo",
+  "card": "Saarstahl",
+  "nonfree": true,
+  "en": "Saarstahl"
+ },
+ "fi_bosch": {
+  "wiki": "Robert Bosch GmbH",
+  "q": "Bosch Logo",
+  "card": "Bosch",
+  "nonfree": true,
+  "en": "Robert Bosch GmbH"
+ },
+ "fi_sap": {
+  "wiki": "SAP",
+  "q": "SAP Logo",
+  "card": "SAP",
+  "nonfree": true,
+  "en": "SAP"
+ },
+ "fi_lidl": {
+  "wiki": "Lidl",
+  "q": "Lidl Logo",
+  "card": "Lidl",
+  "nonfree": true,
+  "en": "Lidl"
+ },
+ "fi_maerklin": {
+  "wiki": "Märklin",
+  "q": "Märklin Logo",
+  "card": "Märklin",
+  "nonfree": true,
+  "en": "Märklin"
+ },
+ "fi_steiff": {
+  "wiki": "Steiff",
+  "q": "Steiff Logo",
+  "card": "Steiff",
+  "nonfree": true,
+  "en": "Steiff"
+ },
+ "fi_ravensburger": {
+  "wiki": "Ravensburger",
+  "q": "Ravensburger Logo",
+  "card": "Ravensburger",
+  "nonfree": true,
+  "en": "Ravensburger"
+ },
+ "fi_stihl": {
+  "wiki": "Stihl",
+  "q": "Stihl Logo",
+  "card": "Stihl",
+  "nonfree": true,
+  "en": "Stihl"
+ },
+ "fi_audi": {
+  "wiki": "Audi",
+  "q": "Audi Logo",
+  "card": "Audi",
+  "nonfree": true,
+  "en": "Audi"
+ },
+ "fi_siemens": {
+  "wiki": "Siemens",
+  "q": "Siemens Logo",
+  "card": "Siemens",
+  "nonfree": true,
+  "en": "Siemens"
+ },
+ "fi_allianz": {
+  "wiki": "Allianz",
+  "q": "Allianz Logo",
+  "card": "Allianz",
+  "nonfree": true,
+  "en": "Allianz"
+ },
+ "fi_staedtler": {
+  "wiki": "Staedtler",
+  "q": "Staedtler Logo",
+  "card": "Staedtler",
+  "nonfree": true,
+  "en": "Staedtler"
+ },
+ "fi_fabercastell": {
+  "wiki": "Faber-Castell",
+  "q": "Faber-Castell Logo",
+  "card": "Faber-Castell",
+  "nonfree": true,
+  "en": "Faber-Castell"
+ },
+ "fi_uvex": {
+  "wiki": "Uvex",
+  "q": "Uvex Logo",
+  "card": "Uvex",
+  "nonfree": true,
+  "en": "Uvex"
+ }
+}
