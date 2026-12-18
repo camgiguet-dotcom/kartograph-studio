@@ -29,21 +29,21 @@
  },
  "se_sherlock": {
   "wiki": "Sherlock (Fernsehserie)",
-  "q": "Sherlock (TV series)",
+  "q": "Sherlock  TV series",
   "card": "Sherlock",
   "nonfree": true,
   "en": "Sherlock (TV series)"
  },
  "se_peaky": {
   "wiki": "Peaky Blinders – Gangs of Birmingham",
-  "q": "Peaky Blinders (TV series)",
+  "q": "Peaky Blinders  TV series",
   "card": "Peaky Blinders",
   "nonfree": true,
   "en": "Peaky Blinders (TV series)"
  },
  "se_crown": {
   "wiki": "The Crown (Fernsehserie)",
-  "q": "The Crown (TV series)",
+  "q": "The Crown  TV series",
   "card": "The Crown",
   "nonfree": true,
   "en": "The Crown (TV series)"
@@ -64,35 +64,35 @@
  },
  "se_vikings": {
   "wiki": "Vikings (Fernsehserie)",
-  "q": "Vikings (2013 TV series)",
+  "q": "Vikings  2013 TV series",
   "card": "Vikings",
   "nonfree": true,
   "en": "Vikings (2013 TV series)"
  },
  "se_normalpeople": {
   "wiki": "Normal People (Fernsehserie)",
-  "q": "Normal People (TV series)",
+  "q": "Normal People  TV series",
   "card": "Normal People",
   "nonfree": true,
   "en": "Normal People (TV series)"
  },
  "se_lupin": {
   "wiki": "Lupin (Fernsehserie)",
-  "q": "Lupin (TV series)",
+  "q": "Lupin  TV series",
   "card": "Lupin",
   "nonfree": true,
   "en": "Lupin (TV series)"
  },
  "se_callmyagent": {
   "wiki": "Call My Agent – Dix pour cent",
-  "q": "Call My Agent!",
+  "q": "Call My Agent",
   "card": "Call My Agent",
   "nonfree": true,
   "en": "Call My Agent!"
  },
  "se_revenants": {
   "wiki": "Les Revenants (Fernsehserie)",
-  "q": "The Returned (French TV series)",
+  "q": "The Returned  French TV series",
   "card": "Les Revenants",
   "nonfree": true,
   "en": "The Returned (French TV series)"
@@ -106,7 +106,7 @@
  },
  "se_elite": {
   "wiki": "Élite (Fernsehserie)",
-  "q": "Elite (TV series)",
+  "q": "Elite  TV series",
   "card": "Elite",
   "nonfree": true,
   "en": "Elite (TV series)"
@@ -120,14 +120,14 @@
  },
  "se_gomorra": {
   "wiki": "Gomorrha – Die Serie",
-  "q": "Gomorrah (TV series)",
+  "q": "Gomorrah  TV series",
   "card": "Gomorrha",
   "nonfree": true,
   "en": "Gomorrah (TV series)"
  },
  "se_suburra": {
   "wiki": "Suburra – Die Serie",
-  "q": "Suburra: Blood on Rome",
+  "q": "Suburra  Blood on Rome",
   "card": "Suburra",
   "nonfree": true,
   "en": "Suburra: Blood on Rome"
@@ -141,21 +141,21 @@
  },
  "se_borgen": {
   "wiki": "Borgen – Gefährliche Seilschaften",
-  "q": "Borgen (TV series)",
+  "q": "Borgen  TV series",
   "card": "Borgen",
   "nonfree": true,
   "en": "Borgen (TV series)"
  },
  "se_rain": {
   "wiki": "The Rain (Fernsehserie)",
-  "q": "The Rain (TV series)",
+  "q": "The Rain  TV series",
   "card": "The Rain",
   "nonfree": true,
   "en": "The Rain (TV series)"
  },
  "se_bron": {
   "wiki": "Die Brücke – Transit in den Tod",
-  "q": "The Bridge (2011 TV series)",
+  "q": "The Bridge  2011 TV series",
   "card": "Die Brücke",
   "nonfree": true,
   "en": "The Bridge (2011 TV series)"
@@ -169,14 +169,14 @@
  },
  "se_skam": {
   "wiki": "Skam (Fernsehserie)",
-  "q": "Skam (TV series)",
+  "q": "Skam  TV series",
   "card": "Skam",
   "nonfree": true,
   "en": "Skam (TV series)"
  },
  "se_ragnarok": {
   "wiki": "Ragnarök (Fernsehserie)",
-  "q": "Ragnarok (TV series)",
+  "q": "Ragnarok  TV series",
   "card": "Ragnarök",
   "nonfree": true,
   "en": "Ragnarok (TV series)"
@@ -239,7 +239,7 @@
  },
  "se_midnightdiner": {
   "wiki": "Midnight Diner",
-  "q": "Midnight Diner (TV series)",
+  "q": "Midnight Diner  TV series",
   "card": "Midnight Diner",
   "nonfree": true,
   "en": "Midnight Diner (TV series)"
@@ -260,14 +260,14 @@
  },
  "se_heartbreak": {
   "wiki": "Heartbreak High (Fernsehserie, 2022)",
-  "q": "Heartbreak High (2022 TV series)",
+  "q": "Heartbreak High  2022 TV series",
   "card": "Heartbreak High",
   "nonfree": true,
   "en": "Heartbreak High (2022 TV series)"
  },
  "se_dark": {
   "wiki": "Dark (Fernsehserie)",
-  "q": "Dark (TV series)",
+  "q": "Dark  TV series",
   "card": "Dark",
   "nonfree": true,
   "en": "Dark (TV series)"
@@ -288,7 +288,7 @@
  },
  "se_dasboot": {
   "wiki": "Das Boot (Fernsehserie)",
-  "q": "Das Boot (TV series)",
+  "q": "Das Boot  TV series",
   "card": "Das Boot",
   "nonfree": true,
   "en": "Das Boot (TV series)"
@@ -330,7 +330,7 @@
  },
  "se_twd": {
   "wiki": "The Walking Dead (Fernsehserie)",
-  "q": "The Walking Dead (TV series)",
+  "q": "The Walking Dead  TV series",
   "card": "The Walking Dead",
   "nonfree": true,
   "en": "The Walking Dead (TV series)"

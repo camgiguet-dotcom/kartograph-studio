@@ -8,7 +8,7 @@
  },
  "sv_flens": {
   "wiki": "SG Flensburg-Handewitt",
-  "q": "SG Flensburg-Handewitt",
+  "q": "SG Flensburg Handewitt",
   "card": "SG Flensburg-Handewitt",
   "nonfree": true,
   "en": "SG Flensburg-Handewitt"
@@ -57,7 +57,7 @@
  },
  "sv_hannoverburg": {
   "wiki": "TSV Hannover-Burgdorf",
-  "q": "TSV Hannover-Burgdorf",
+  "q": "TSV Hannover Burgdorf",
   "card": "Hannover-Burgdorf",
   "nonfree": true,
   "en": "TSV Hannover-Burgdorf"
@@ -127,7 +127,7 @@
  },
  "sv_rnl": {
   "wiki": "Rhein-Neckar Löwen",
-  "q": "Rhein-Neckar Löwen",
+  "q": "Rhein Neckar Löwen",
   "card": "Rhein-Neckar Löwen",
   "nonfree": true,
   "en": "Rhein-Neckar Löwen"
@@ -260,7 +260,7 @@
  },
  "sv_fcbbasket": {
   "wiki": "FC Bayern München (Basketball)",
-  "q": "FC Bayern München (Basketball)",
+  "q": "FC Bayern München  Basketball",
   "card": "FC Bayern Basketball",
   "nonfree": true,
   "en": "FC Bayern Munich (basketball)"
@@ -274,7 +274,7 @@
  },
  "sv_turbine": {
   "wiki": "1. FFC Turbine Potsdam",
-  "q": "1. FFC Turbine Potsdam",
+  "q": "1  FFC Turbine Potsdam",
   "card": "Turbine Potsdam",
   "nonfree": true,
   "en": "1. FFC Turbine Potsdam"
