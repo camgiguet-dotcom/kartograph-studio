@@ -44,5 +44,71 @@
    "url": "https://commons.wikimedia.org/wiki/File:Berliner_Weisse_mit_Strohhalm.jpg",
    "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Berliner_Weisse_mit_Strohhalm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
- ]
+ ],
+ "gt_berlinerluft": [],
+ "gt_riesling": [
+  {
+   "title": "File:Riesling grapes leaves.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "No machine-readable author provided. T.o.m.~commonswiki assumed (based on copyright claims).",
+   "url": "https://commons.wikimedia.org/wiki/File:Riesling_grapes_leaves.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Riesling_grapes_leaves.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "gt_kirschwasser": [
+  {
+   "title": "File:Kirschen.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Jophi",
+   "url": "https://commons.wikimedia.org/wiki/File:Kirschen.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kirschen.jpg/1280px-Kirschen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "gt_dinkelacker": [
+  {
+   "title": "File:Dinkel Acker beer mug Cannstatter Volksfest.jpg",
+   "lic": "Public domain",
+   "artist": "de:Benutzer:Ackerboy",
+   "url": "https://commons.wikimedia.org/wiki/File:Dinkel_Acker_beer_mug_Cannstatter_Volksfest.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Dinkel_Acker_beer_mug_Cannstatter_Volksfest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "gt_augustiner": [
+  {
+   "title": "File:Augustiner-Bräu 0004.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Elisa.rolle",
+   "url": "https://commons.wikimedia.org/wiki/File:Augustiner-Br%C3%A4u_0004.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Augustiner-Br%C3%A4u_0004.jpg/1280px-Augustiner-Br%C3%A4u_0004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "gt_sinalco": [
+  {
+   "title": "File:Sinalco logo.svg",
+   "lic": "Public domain",
+   "artist": "Deutsche Sinalco GmbH Markengetränke &amp; Co. KG",
+   "url": "https://commons.wikimedia.org/wiki/File:Sinalco_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sinalco_logo.svg/1280px-Sinalco_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "gt_mezzomix": [],
+ "gt_jever2": [
+  {
+   "title": "File:Friesischesbrauhauszujever.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Christoph Wilhelms (Christoph73)",
+   "url": "https://commons.wikimedia.org/wiki/File:Friesischesbrauhauszujever.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Friesischesbrauhauszujever.jpg/1280px-Friesischesbrauhauszujever.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "gt_gerolsteiner": [
+  {
+   "title": "File:Gerolstein Bewingen, Industriegebiet 001x.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Wolkenkratzer",
+   "url": "https://commons.wikimedia.org/wiki/File:Gerolstein_Bewingen,_Industriegebiet_001x.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gerolstein_Bewingen%2C_Industriegebiet_001x.jpg/1280px-Gerolstein_Bewingen%2C_Industriegebiet_001x.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "gt_henkell": []
 }
