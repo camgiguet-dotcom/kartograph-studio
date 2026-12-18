@@ -1,0 +1,86 @@
+{
+ "gt_pharisaeer": {
+  "wiki": "Pharisäer",
+  "q": "Pharisäer",
+  "card": "Pharisäer",
+  "nonfree": true,
+  "en": "Pharisäer"
+ },
+ "gt_berlinerweisse": {
+  "wiki": "Berliner Weisse",
+  "q": "Berliner Weisse",
+  "card": "Berliner Weiße",
+  "nonfree": true,
+  "en": "Berliner Weisse"
+ },
+ "gt_berlinerluft": {
+  "wiki": "Berliner Luft (Likör)",
+  "q": "Berliner Luft (Likör)",
+  "card": "Berliner Luft",
+  "nonfree": true,
+  "en": "Berliner Luft (Likör)"
+ },
+ "gt_riesling": {
+  "wiki": "Riesling",
+  "q": "Riesling",
+  "card": "Riesling",
+  "nonfree": true,
+  "en": "Riesling"
+ },
+ "gt_kirschwasser": {
+  "wiki": "Kirschwasser",
+  "q": "Kirschwasser",
+  "card": "Kirschwasser",
+  "nonfree": true,
+  "en": "Kirschwasser"
+ },
+ "gt_dinkelacker": {
+  "wiki": "Dinkelacker",
+  "q": "Dinkelacker",
+  "card": "Dinkelacker",
+  "nonfree": true,
+  "en": "Dinkelacker"
+ },
+ "gt_augustiner": {
+  "wiki": "Augustiner-Bräu",
+  "q": "Augustiner-Bräu",
+  "card": "Augustiner",
+  "nonfree": true,
+  "en": "Augustiner-Bräu"
+ },
+ "gt_sinalco": {
+  "wiki": "Sinalco",
+  "q": "Sinalco",
+  "card": "Sinalco",
+  "nonfree": true,
+  "en": "Sinalco"
+ },
+ "gt_mezzomix": {
+  "wiki": "Mezzomix",
+  "q": "Mezzomix",
+  "card": "Mezzomix",
+  "nonfree": true,
+  "en": "Mezzomix"
+ },
+ "gt_jever2": {
+  "wiki": "Jever",
+  "q": "Jever",
+  "card": "Jever",
+  "nonfree": true,
+  "en": "Jever"
+ },
+ "gt_gerolsteiner": {
+  "wiki": "Gerolsteiner Brunnen",
+  "q": "Gerolsteiner Brunnen",
+  "card": "Gerolsteiner",
+  "nonfree": true,
+  "en": "Gerolsteiner Brunnen"
+ },
+ "gt_henkell": {
+  "wiki": "Henkell",
+  "q": "Henkell",
+  "card": "Henkell",
+  "nonfree": true,
+  "en": "Henkell"
+ }
+}
