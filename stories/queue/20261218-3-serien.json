@@ -1,0 +1,295 @@
+{
+ "title": "Die berühmtesten Serien jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Serie fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Serien jedes Landes 📺🌍 Welche Serie fehlt? Schreib es in die Kommentare 👇 #serien #netflix #tatort #dark #deutschland",
+ "oubli": {
+  "lieu": "Großbritannien",
+  "manque": "Downton Abbey"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Breaking Bad",
+     "se_breakingbad"
+    ],
+    [
+     "Game of Thrones",
+     "se_got"
+    ],
+    [
+     "Friends",
+     "se_friends"
+    ],
+    [
+     "Stranger Things",
+     "se_strangerthings"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Schitts Creek",
+     "se_schitts"
+    ],
+    [
+     "Orphan Black",
+     "se_orphan"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Sherlock",
+     "se_sherlock"
+    ],
+    [
+     "Peaky Blinders",
+     "se_peaky"
+    ],
+    [
+     "Black Mirror",
+     "se_blackmirror"
+    ],
+    [
+     "Sex Education",
+     "se_sexed"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Normal People",
+     "se_normalpeople"
+    ],
+    [
+     "Vikings",
+     "se_vikings2"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Haus des Geldes",
+     "se_moneyheist"
+    ],
+    [
+     "Elite",
+     "se_elite"
+    ],
+    [
+     "Cable Girls",
+     "se_cablegirls"
+    ],
+    [
+     "Sky Rojo",
+     "se_skyrojo"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Gomorrha",
+     "se_gomorra"
+    ],
+    [
+     "Suburra",
+     "se_suburra"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Das Wunderbare Jahrhundert",
+     "se_muhtesem"
+    ],
+    [
+     "Kara Sevda",
+     "se_karasevda"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Israel",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Fauda",
+     "se_fauda"
+    ],
+    [
+     "Shtisel",
+     "se_shtisel"
+    ]
+   ],
+   "geo": "Israel"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Squid Game",
+     "se_squidgame"
+    ],
+    [
+     "Crash Landing on You",
+     "se_crashlanding"
+    ],
+    [
+     "Itaewon Class",
+     "se_itaewon"
+    ],
+    [
+     "All of Us Are Dead",
+     "se_allofus"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Neighbours",
+     "se_neighbours"
+    ],
+    [
+     "Home and Away",
+     "se_homeandaway"
+    ],
+    [
+     "Heartbreak High",
+     "se_heartbreak"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Skam",
+     "se_skam"
+    ],
+    [
+     "Ragnarök",
+     "se_ragnarok"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Die Brücke",
+     "se_bron"
+    ],
+    [
+     "Young Royals",
+     "se_youngroyals"
+    ],
+    [
+     "Quicksand",
+     "se_quicksand"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Borgen",
+     "se_borgen"
+    ],
+    [
+     "The Rain",
+     "se_rain"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Dark",
+     "se_dark"
+    ],
+    [
+     "Babylon Berlin",
+     "se_babylon"
+    ],
+    [
+     "Tatort",
+     "se_tatort"
+    ],
+    [
+     "Das Boot",
+     "se_dasboot"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

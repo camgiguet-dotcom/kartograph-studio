@@ -1,0 +1,291 @@
+{
+ "title": "Die berühmtesten Sportvereine jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Verein fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Sportvereine jedes Bundeslandes ⚽🇩🇪 Welcher Verein fehlt bei dir? Schreib es in die Kommentare 👇 #sport #fußball #handball #bundesländer #deutschland",
+ "oubli": {
+  "lieu": "Schleswig-Holstein",
+  "manque": "THW Kiel"
+ },
+ "scenes": [
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den HSV",
+     "c_hsv"
+    ],
+    [
+     "den FC St Pauli",
+     "c_stpauli"
+    ],
+    [
+     "Hamburg Towers",
+     "sv_towers"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Holstein Kiel",
+     "c_kiel"
+    ],
+    [
+     "VfB Lübeck",
+     "c_luebeck"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Hansa Rostock",
+     "c2_hansa"
+    ],
+    [
+     "den Greifswalder FC",
+     "c2_greifswald"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Union Berlin",
+     "c_union"
+    ],
+    [
+     "Eisbären Berlin",
+     "sv_eisbaeren"
+    ],
+    [
+     "Alba Berlin",
+     "sv_alba"
+    ],
+    [
+     "Füchse Berlin",
+     "sv_fuechse"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Energie Cottbus",
+     "c_cottbus"
+    ],
+    [
+     "Turbine Potsdam",
+     "sv_turbine"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den FC Magdeburg",
+     "c_magdeburg"
+    ],
+    [
+     "den SC Magdeburg",
+     "sv_magdeburg"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "RB Leipzig",
+     "c_leipzig"
+    ],
+    [
+     "Dynamo Dresden",
+     "c_dresden"
+    ],
+    [
+     "den Dresdner SC",
+     "sv_dsc"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Carl Zeiss Jena",
+     "c_jena"
+    ],
+    [
+     "Rot-Weiß Erfurt",
+     "c_erfurt"
+    ],
+    [
+     "den ThSV Eisenach",
+     "sv_eisenach"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den VfL Wolfsburg",
+     "c_wolfsburg"
+    ],
+    [
+     "Hannover Sechsundneunzig",
+     "c_hannover"
+    ],
+    [
+     "TSV Hannover-Burgdorf",
+     "sv_hannoverburg"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Werder Bremen",
+     "c2_werder"
+    ],
+    [
+     "Eisbären Bremerhaven",
+     "sv_eisbbrh"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Borussia Dortmund",
+     "c_bvb"
+    ],
+    [
+     "Telekom Baskets Bonn",
+     "sv_bonn"
+    ],
+    [
+     "den VfL Gummersbach",
+     "sv_gummersbach"
+    ],
+    [
+     "den TBV Lemgo",
+     "sv_lemgo"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Eintracht Frankfurt",
+     "c_frankfurt"
+    ],
+    [
+     "Darmstadt Achtundneunzig",
+     "c_darmstadt"
+    ],
+    [
+     "MT Melsungen",
+     "sv_melsungen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mainz Null Fünf",
+     "c_mainz"
+    ],
+    [
+     "den FC Kaiserslautern",
+     "c_fck"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den VfB Stuttgart",
+     "c_stuttgart"
+    ],
+    [
+     "Rhein-Neckar Löwen",
+     "sv_rnl"
+    ],
+    [
+     "Adler Mannheim",
+     "sv_adler"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den FC Bayern",
+     "c_bayern"
+    ],
+    [
+     "Sechzig München",
+     "c_sechzig"
+    ],
+    [
+     "Brose Bamberg",
+     "sv_bamberg"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
