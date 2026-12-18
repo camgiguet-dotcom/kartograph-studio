@@ -1,0 +1,345 @@
+{
+ "se_breakingbad": {
+  "wiki": "Breaking Bad",
+  "q": "Breaking Bad",
+  "card": "Breaking Bad",
+  "nonfree": true,
+  "en": "Breaking Bad"
+ },
+ "se_got": {
+  "wiki": "Game of Thrones",
+  "q": "Game of Thrones",
+  "card": "Game of Thrones",
+  "nonfree": true,
+  "en": "Game of Thrones"
+ },
+ "se_friends": {
+  "wiki": "Friends",
+  "q": "Friends",
+  "card": "Friends",
+  "nonfree": true,
+  "en": "Friends"
+ },
+ "se_strangerthings": {
+  "wiki": "Stranger Things",
+  "q": "Stranger Things",
+  "card": "Stranger Things",
+  "nonfree": true,
+  "en": "Stranger Things"
+ },
+ "se_sherlock": {
+  "wiki": "Sherlock (Fernsehserie)",
+  "q": "Sherlock (TV series)",
+  "card": "Sherlock",
+  "nonfree": true,
+  "en": "Sherlock (TV series)"
+ },
+ "se_peaky": {
+  "wiki": "Peaky Blinders – Gangs of Birmingham",
+  "q": "Peaky Blinders (TV series)",
+  "card": "Peaky Blinders",
+  "nonfree": true,
+  "en": "Peaky Blinders (TV series)"
+ },
+ "se_crown": {
+  "wiki": "The Crown (Fernsehserie)",
+  "q": "The Crown (TV series)",
+  "card": "The Crown",
+  "nonfree": true,
+  "en": "The Crown (TV series)"
+ },
+ "se_blackmirror": {
+  "wiki": "Black Mirror",
+  "q": "Black Mirror",
+  "card": "Black Mirror",
+  "nonfree": true,
+  "en": "Black Mirror"
+ },
+ "se_downton": {
+  "wiki": "Downton Abbey",
+  "q": "Downton Abbey",
+  "card": "Downton Abbey",
+  "nonfree": true,
+  "en": "Downton Abbey"
+ },
+ "se_vikings": {
+  "wiki": "Vikings (Fernsehserie)",
+  "q": "Vikings (2013 TV series)",
+  "card": "Vikings",
+  "nonfree": true,
+  "en": "Vikings (2013 TV series)"
+ },
+ "se_normalpeople": {
+  "wiki": "Normal People (Fernsehserie)",
+  "q": "Normal People (TV series)",
+  "card": "Normal People",
+  "nonfree": true,
+  "en": "Normal People (TV series)"
+ },
+ "se_lupin": {
+  "wiki": "Lupin (Fernsehserie)",
+  "q": "Lupin (TV series)",
+  "card": "Lupin",
+  "nonfree": true,
+  "en": "Lupin (TV series)"
+ },
+ "se_callmyagent": {
+  "wiki": "Call My Agent – Dix pour cent",
+  "q": "Call My Agent!",
+  "card": "Call My Agent",
+  "nonfree": true,
+  "en": "Call My Agent!"
+ },
+ "se_revenants": {
+  "wiki": "Les Revenants (Fernsehserie)",
+  "q": "The Returned (French TV series)",
+  "card": "Les Revenants",
+  "nonfree": true,
+  "en": "The Returned (French TV series)"
+ },
+ "se_moneyheist": {
+  "wiki": "Haus des Geldes",
+  "q": "Money Heist",
+  "card": "Haus des Geldes",
+  "nonfree": true,
+  "en": "Money Heist"
+ },
+ "se_elite": {
+  "wiki": "Élite (Fernsehserie)",
+  "q": "Elite (TV series)",
+  "card": "Elite",
+  "nonfree": true,
+  "en": "Elite (TV series)"
+ },
+ "se_cablegirls": {
+  "wiki": "Las chicas del cable",
+  "q": "Cable Girls",
+  "card": "Cable Girls",
+  "nonfree": true,
+  "en": "Cable Girls"
+ },
+ "se_gomorra": {
+  "wiki": "Gomorrha – Die Serie",
+  "q": "Gomorrah (TV series)",
+  "card": "Gomorrha",
+  "nonfree": true,
+  "en": "Gomorrah (TV series)"
+ },
+ "se_suburra": {
+  "wiki": "Suburra – Die Serie",
+  "q": "Suburra: Blood on Rome",
+  "card": "Suburra",
+  "nonfree": true,
+  "en": "Suburra: Blood on Rome"
+ },
+ "se_marefuori": {
+  "wiki": "Mare fuori",
+  "q": "Mare Fuori",
+  "card": "Mare Fuori",
+  "nonfree": true,
+  "en": "Mare Fuori"
+ },
+ "se_borgen": {
+  "wiki": "Borgen – Gefährliche Seilschaften",
+  "q": "Borgen (TV series)",
+  "card": "Borgen",
+  "nonfree": true,
+  "en": "Borgen (TV series)"
+ },
+ "se_rain": {
+  "wiki": "The Rain (Fernsehserie)",
+  "q": "The Rain (TV series)",
+  "card": "The Rain",
+  "nonfree": true,
+  "en": "The Rain (TV series)"
+ },
+ "se_bron": {
+  "wiki": "Die Brücke – Transit in den Tod",
+  "q": "The Bridge (2011 TV series)",
+  "card": "Die Brücke",
+  "nonfree": true,
+  "en": "The Bridge (2011 TV series)"
+ },
+ "se_youngroyals": {
+  "wiki": "Young Royals",
+  "q": "Young Royals",
+  "card": "Young Royals",
+  "nonfree": true,
+  "en": "Young Royals"
+ },
+ "se_skam": {
+  "wiki": "Skam (Fernsehserie)",
+  "q": "Skam (TV series)",
+  "card": "Skam",
+  "nonfree": true,
+  "en": "Skam (TV series)"
+ },
+ "se_ragnarok": {
+  "wiki": "Ragnarök (Fernsehserie)",
+  "q": "Ragnarok (TV series)",
+  "card": "Ragnarök",
+  "nonfree": true,
+  "en": "Ragnarok (TV series)"
+ },
+ "se_lilyhammer": {
+  "wiki": "Lilyhammer",
+  "q": "Lilyhammer",
+  "card": "Lilyhammer",
+  "nonfree": true,
+  "en": "Lilyhammer"
+ },
+ "se_fauda": {
+  "wiki": "Fauda",
+  "q": "Fauda",
+  "card": "Fauda",
+  "nonfree": true,
+  "en": "Fauda"
+ },
+ "se_shtisel": {
+  "wiki": "Shtisel",
+  "q": "Shtisel",
+  "card": "Shtisel",
+  "nonfree": true,
+  "en": "Shtisel"
+ },
+ "se_squidgame": {
+  "wiki": "Squid Game",
+  "q": "Squid Game",
+  "card": "Squid Game",
+  "nonfree": true,
+  "en": "Squid Game"
+ },
+ "se_crashlanding": {
+  "wiki": "Crash Landing on You",
+  "q": "Crash Landing on You",
+  "card": "Crash Landing on You",
+  "nonfree": true,
+  "en": "Crash Landing on You"
+ },
+ "se_itaewon": {
+  "wiki": "Itaewon Class",
+  "q": "Itaewon Class",
+  "card": "Itaewon Class",
+  "nonfree": true,
+  "en": "Itaewon Class"
+ },
+ "se_alicebl": {
+  "wiki": "Alice in Borderland",
+  "q": "Alice in Borderland",
+  "card": "Alice in Borderland",
+  "nonfree": true,
+  "en": "Alice in Borderland"
+ },
+ "se_terrace": {
+  "wiki": "Terrace House",
+  "q": "Terrace House",
+  "card": "Terrace House",
+  "nonfree": true,
+  "en": "Terrace House"
+ },
+ "se_midnightdiner": {
+  "wiki": "Midnight Diner",
+  "q": "Midnight Diner (TV series)",
+  "card": "Midnight Diner",
+  "nonfree": true,
+  "en": "Midnight Diner (TV series)"
+ },
+ "se_neighbours": {
+  "wiki": "Nachbarn (Fernsehserie)",
+  "q": "Neighbours",
+  "card": "Neighbours",
+  "nonfree": true,
+  "en": "Neighbours"
+ },
+ "se_homeandaway": {
+  "wiki": "Home and Away",
+  "q": "Home and Away",
+  "card": "Home and Away",
+  "nonfree": true,
+  "en": "Home and Away"
+ },
+ "se_heartbreak": {
+  "wiki": "Heartbreak High (Fernsehserie, 2022)",
+  "q": "Heartbreak High (2022 TV series)",
+  "card": "Heartbreak High",
+  "nonfree": true,
+  "en": "Heartbreak High (2022 TV series)"
+ },
+ "se_dark": {
+  "wiki": "Dark (Fernsehserie)",
+  "q": "Dark (TV series)",
+  "card": "Dark",
+  "nonfree": true,
+  "en": "Dark (TV series)"
+ },
+ "se_babylon": {
+  "wiki": "Babylon Berlin",
+  "q": "Babylon Berlin",
+  "card": "Babylon Berlin",
+  "nonfree": true,
+  "en": "Babylon Berlin"
+ },
+ "se_tatort": {
+  "wiki": "Tatort",
+  "q": "Tatort",
+  "card": "Tatort",
+  "nonfree": true,
+  "en": "Tatort"
+ },
+ "se_dasboot": {
+  "wiki": "Das Boot (Fernsehserie)",
+  "q": "Das Boot (TV series)",
+  "card": "Das Boot",
+  "nonfree": true,
+  "en": "Das Boot (TV series)"
+ },
+ "se_dogs": {
+  "wiki": "Dogs of Berlin",
+  "q": "Dogs of Berlin",
+  "card": "Dogs of Berlin",
+  "nonfree": true,
+  "en": "Dogs of Berlin"
+ },
+ "se_lindenstrasse": {
+  "wiki": "Lindenstraße",
+  "q": "Lindenstraße",
+  "card": "Lindenstraße",
+  "nonfree": true,
+  "en": "Lindenstraße"
+ },
+ "se_schwarzwald": {
+  "wiki": "Die Schwarzwaldklinik",
+  "q": "The Black Forest Clinic",
+  "card": "Schwarzwaldklinik",
+  "nonfree": true,
+  "en": "The Black Forest Clinic"
+ },
+ "se_emily": {
+  "wiki": "Emily in Paris",
+  "q": "Emily in Paris",
+  "card": "Emily in Paris",
+  "nonfree": true,
+  "en": "Emily in Paris"
+ },
+ "se_narcos": {
+  "wiki": "Narcos",
+  "q": "Narcos",
+  "card": "Narcos",
+  "nonfree": true,
+  "en": "Narcos"
+ },
+ "se_twd": {
+  "wiki": "The Walking Dead (Fernsehserie)",
+  "q": "The Walking Dead (TV series)",
+  "card": "The Walking Dead",
+  "nonfree": true,
+  "en": "The Walking Dead (TV series)"
+ },
+ "se_simpsons2": {
+  "wiki": "Die Simpsons",
+  "q": "The Simpsons",
+  "card": "Simpsons",
+  "nonfree": true,
+  "en": "The Simpsons"
+ }
+}
