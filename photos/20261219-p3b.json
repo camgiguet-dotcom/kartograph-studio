@@ -1,117 +1,94 @@
 {
  "p3b_carstens": {
   "wiki": "Karl Carstens",
-  "q": "Karl Carstens",
   "card": "Karl Carstens"
  },
  "p3b_fallada": {
   "wiki": "Hans Fallada",
-  "q": "Hans Fallada",
   "card": "Hans Fallada"
  },
  "p3b_fischer": {
   "wiki": "Joschka Fischer",
-  "q": "Joschka Fischer",
   "card": "Joschka Fischer"
  },
  "p3b_zuse": {
   "wiki": "Konrad Zuse",
-  "q": "Konrad Zuse",
   "card": "Konrad Zuse"
  },
  "p3b_genscher": {
   "wiki": "Hans-Dietrich Genscher",
-  "q": "Hans-Dietrich Genscher",
   "card": "Hans-Dietrich Genscher"
  },
  "p3b_sophiescholl": {
   "wiki": "Sophie Scholl",
-  "q": "Sophie Scholl",
   "card": "Sophie Scholl"
  },
  "p3b_strauss": {
   "wiki": "Franz Josef Strauß",
-  "q": "Franz Josef Strauss",
   "card": "Franz Josef Strauß"
  },
  "p3b_valentin": {
   "wiki": "Karl Valentin",
-  "q": "Karl Valentin",
   "card": "Karl Valentin"
  },
  "p3b_ophuels": {
   "wiki": "Max Ophüls",
-  "q": "Max Ophuls",
   "card": "Max Ophüls"
  },
  "p3b_bechstein": {
   "wiki": "Carl Bechstein",
-  "q": "Carl Bechstein",
   "card": "Carl Bechstein"
  },
  "p3b_goetze": {
   "wiki": "Mario Götze",
-  "q": "Mario Gotze",
   "card": "Mario Götze"
  },
  "p3b_connor": {
   "wiki": "Sarah Connor (Sängerin)",
-  "q": "Sarah Connor singer",
   "card": "Sarah Connor"
  },
  "p3b_postel": {
   "wiki": "Sabine Postel",
-  "q": "Sabine Postel",
   "card": "Sabine Postel"
  },
  "p3b_striesow": {
   "wiki": "Devid Striesow",
-  "q": "Devid Striesow",
   "card": "Devid Striesow"
  },
  "p3b_schiffer": {
   "wiki": "Claudia Schiffer",
-  "q": "Claudia Schiffer",
   "card": "Claudia Schiffer"
  },
  "p3b_kinski": {
   "wiki": "Nastassja Kinski",
-  "q": "Nastassja Kinski",
   "card": "Nastassja Kinski"
  },
  "p3b_george": {
   "wiki": "Götz George",
-  "q": "Gotz George",
   "card": "Götz George"
  },
  "p3b_till": {
   "wiki": "Till Lindemann",
-  "q": "Till Lindemann",
   "card": "Till Lindemann"
  },
  "p3b_kaulitz": {
   "wiki": "Bill Kaulitz",
-  "q": "Bill Kaulitz",
   "card": "Bill Kaulitz"
  },
  "p3b_forster": {
   "wiki": "Mark Forster",
-  "q": "Mark Forster",
   "card": "Mark Forster"
  },
  "p3b_giesinger": {
   "wiki": "Max Giesinger",
-  "q": "Max Giesinger",
   "card": "Max Giesinger"
  },
  "p3b_giffey": {
   "wiki": "Franziska Giffey",
-  "q": "Franziska Giffey",
   "card": "Franziska Giffey"
  },
  "p3b_bohm": {
   "wiki": "Hark Bohm",
-  "q": "Hark Bohm",
   "card": "Hark Bohm"
  }
 }
