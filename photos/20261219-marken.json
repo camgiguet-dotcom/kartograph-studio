@@ -197,14 +197,12 @@
  },
  "mk_astonmartin": {
   "wiki": "Aston Martin",
-  "q": "Aston Martin",
   "card": "Aston Martin",
   "nonfree": true,
   "en": "Aston Martin"
  },
  "mk_dyson": {
   "wiki": "Dyson (Unternehmen)",
-  "q": "Dyson (Unternehmen)",
   "card": "Dyson",
   "nonfree": true,
   "en": "Dyson (company)"
@@ -350,4 +348,3 @@
   "en": "Mercedes-Benz"
  }
 }
-
