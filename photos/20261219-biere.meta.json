@@ -109,5 +109,67 @@
    "url": "https://commons.wikimedia.org/wiki/File:6er-zug-henninger-br%C3%A4u-ffm001.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/6er-zug-henninger-br%C3%A4u-ffm001.jpg/1280px-6er-zug-henninger-br%C3%A4u-ffm001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
- ]
+ ],
+ "bl_hachenburger": [
+  {
+   "title": "File:Luftaufnahme Westerwald-Brauerei, Hachenburg (2024).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Westerwald-Brauerei,_Hachenburg_(2024).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Luftaufnahme_Westerwald-Brauerei%2C_Hachenburg_%282024%29.jpg/1280px-Luftaufnahme_Westerwald-Brauerei%2C_Hachenburg_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bl_fuerstenberg": [
+  {
+   "title": "File:Donaueschingen Haldenstraße 6.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Ymblanter",
+   "url": "https://commons.wikimedia.org/wiki/File:Donaueschingen_Haldenstra%C3%9Fe_6.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Donaueschingen_Haldenstra%C3%9Fe_6.jpg/1280px-Donaueschingen_Haldenstra%C3%9Fe_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bl_augustiner": [
+  {
+   "title": "File:Augustiner-Bräu 0004.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Elisa.rolle",
+   "url": "https://commons.wikimedia.org/wiki/File:Augustiner-Br%C3%A4u_0004.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Augustiner-Br%C3%A4u_0004.jpg/1280px-Augustiner-Br%C3%A4u_0004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bl_loewenbraeu": [
+  {
+   "title": "File:Loewenbraeukeller Muenchen-1.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Rufus46",
+   "url": "https://commons.wikimedia.org/wiki/File:Loewenbraeukeller_Muenchen-1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Loewenbraeukeller_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "bl_oettinger": [
+  {
+   "title": "File:Oettingen in Bayern 008, Oettinger Brauerei.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Wolkenkratzer",
+   "url": "https://commons.wikimedia.org/wiki/File:Oettingen_in_Bayern_008,_Oettinger_Brauerei.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oettingen_in_Bayern_008%2C_Oettinger_Brauerei.jpg/1280px-Oettingen_in_Bayern_008%2C_Oettinger_Brauerei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:2022-09-23 04.55.23e.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Wikityper101",
+   "url": "https://commons.wikimedia.org/wiki/File:2022-09-23_04.55.23e.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2022-09-23_04.55.23e.jpg/1280px-2022-09-23_04.55.23e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bl_schoefferhofer": [
+  {
+   "title": "File:Logo dab dortmund.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Logo_dab_dortmund.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Logo_dab_dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "bl_koenigsbacher": []
 }
