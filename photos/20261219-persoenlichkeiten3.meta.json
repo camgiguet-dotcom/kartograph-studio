@@ -113,5 +113,44 @@
    "url": "https://commons.wikimedia.org/wiki/File:MJK_67610_Karl_Lauterbach_(Bundestag_2020).jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/MJK_67610_Karl_Lauterbach_%28Bundestag_2020%29.jpg/1280px-MJK_67610_Karl_Lauterbach_%28Bundestag_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "p3_muenchhausen": [
+  {
+   "title": "File:Bruckner - Münchhausen.jpg",
+   "lic": "Public domain",
+   "artist": "G. Bruckner",
+   "url": "https://commons.wikimedia.org/wiki/File:Bruckner_-_M%C3%BCnchhausen.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bruckner_-_M%C3%BCnchhausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Munchausen by Gustave Dore (31030896).jpg",
+   "lic": "Public domain",
+   "artist": "Gustave Doré",
+   "url": "https://commons.wikimedia.org/wiki/File:Munchausen_by_Gustave_Dore_(31030896).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Munchausen_by_Gustave_Dore_%2831030896%29.jpg/1280px-Munchausen_by_Gustave_Dore_%2831030896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "p3_koch": [
+  {
+   "title": "File:Robert Koch.jpg",
+   "lic": "Public domain",
+   "artist": "Wilhelm Fechner",
+   "url": "https://commons.wikimedia.org/wiki/File:Robert_Koch.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Robert_Koch.jpg/1280px-Robert_Koch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:RobertKoch cropped.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:RobertKoch_cropped.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/RobertKoch_cropped.jpg/1280px-RobertKoch_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Koch, Robert – Rechtliche Natur des Trödelvertrages, 1892 – BEIC 12416233.jpg",
+   "lic": "Public domain",
+   "artist": "Robert Koch",
+   "url": "https://commons.wikimedia.org/wiki/File:Koch,_Robert_%E2%80%93_Rechtliche_Natur_des_Tr%C3%B6delvertrages,_1892_%E2%80%93_BEIC_12416233.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Koch%2C_Robert_%E2%80%93_Rechtliche_Natur_des_Tr%C3%B6delvertrages%2C_1892_%E2%80%93_BEIC_12416233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
  ]
 }
