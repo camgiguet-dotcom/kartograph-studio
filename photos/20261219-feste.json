@@ -1,0 +1,198 @@
+{
+ "fe_mainz": {
+  "wiki": "Mainzer Fastnacht",
+  "card": "Mainzer Fastnacht"
+ },
+ "fe_ring": {
+  "wiki": "Rock am Ring und Rock im Park",
+  "card": "Rock am Ring"
+ },
+ "fe_wurstmarkt": {
+  "wiki": "Dürkheimer Wurstmarkt",
+  "card": "Wurstmarkt"
+ },
+ "fe_rheinkirmes": {
+  "wiki": "Düsseldorfer Rheinkirmes",
+  "card": "Rheinkirmes"
+ },
+ "fe_cranger": {
+  "wiki": "Cranger Kirmes",
+  "card": "Cranger Kirmes"
+ },
+ "fe_karneval": {
+  "wiki": "Kölner Karneval",
+  "card": "Kölner Karneval"
+ },
+ "fe_kramermarkt": {
+  "wiki": "Oldenburger Kramermarkt",
+  "card": "Kramermarkt"
+ },
+ "fe_schuetzenfest": {
+  "wiki": "Schützenfest Hannover",
+  "card": "Schützenfest"
+ },
+ "fe_maschsee": {
+  "wiki": "Maschseefest",
+  "card": "Maschseefest"
+ },
+ "fe_freimarkt": {
+  "wiki": "Bremer Freimarkt",
+  "card": "Freimarkt"
+ },
+ "fe_osterwiese": {
+  "wiki": "Osterwiese (Bremen)",
+  "card": "Osterwiese"
+ },
+ "fe_breminale": {
+  "wiki": "Breminale",
+  "card": "Breminale"
+ },
+ "fe_dom": {
+  "wiki": "Hamburger DOM",
+  "card": "Hamburger Dom"
+ },
+ "fe_hafengeburtstag": {
+  "wiki": "Hamburger Hafengeburtstag",
+  "card": "Hafengeburtstag"
+ },
+ "fe_schlagermove": {
+  "wiki": "Schlagermove",
+  "card": "Schlagermove"
+ },
+ "fe_kielerwoche": {
+  "wiki": "Kieler Woche",
+  "card": "Kieler Woche"
+ },
+ "fe_wacken": {
+  "wiki": "Wacken Open Air",
+  "card": "Wacken"
+ },
+ "fe_travemuende": {
+  "wiki": "Travemünder Woche",
+  "card": "Travemünder Woche"
+ },
+ "fe_hansesail": {
+  "wiki": "Hanse Sail",
+  "card": "Hanse Sail"
+ },
+ "fe_warnemuende": {
+  "wiki": "Warnemünder Woche",
+  "card": "Warnemünder Woche"
+ },
+ "fe_stoertebeker": {
+  "wiki": "Störtebeker Festspiele",
+  "card": "Störtebeker"
+ },
+ "fe_fusion": {
+  "wiki": "Fusion Festival",
+  "card": "Fusion Festival"
+ },
+ "fe_baumbluete": {
+  "wiki": "Baumblütenfest",
+  "card": "Baumblütenfest"
+ },
+ "fe_schloessernacht": {
+  "wiki": "Potsdamer Schlössernacht",
+  "card": "Schlössernacht"
+ },
+ "fe_spargel": {
+  "wiki": "Beelitzer Spargel",
+  "card": "Spargelfest"
+ },
+ "fe_kdk": {
+  "wiki": "Karneval der Kulturen (Berlin)",
+  "card": "Karneval der Kulturen"
+ },
+ "fe_berlinale": {
+  "wiki": "Internationale Filmfestspiele Berlin",
+  "card": "Berlinale"
+ },
+ "fe_lights": {
+  "wiki": "Festival of Lights (Berlin)",
+  "card": "Festival of Lights"
+ },
+ "fe_haendel": {
+  "wiki": "Händel-Festspiele Halle",
+  "card": "Händel Festspiele"
+ },
+ "fe_laternenfest": {
+  "wiki": "Laternenfest (Halle)",
+  "card": "Laternenfest"
+ },
+ "fe_walpurgis": {
+  "wiki": "Walpurgisnacht",
+  "card": "Walpurgisnacht"
+ },
+ "fe_wgt": {
+  "wiki": "Wave-Gotik-Treffen",
+  "card": "Wave Gotik Treffen"
+ },
+ "fe_buchmesseleipzig": {
+  "wiki": "Leipziger Buchmesse",
+  "card": "Leipziger Buchmesse"
+ },
+ "fe_karlmay": {
+  "wiki": "Karl-May-Festtage",
+  "card": "Karl May Festtage"
+ },
+ "fe_stadtfestdresden": {
+  "wiki": "Dresdner Stadtfest",
+  "card": "Dresdner Stadtfest"
+ },
+ "fe_rudolstadt": {
+  "wiki": "Rudolstadt-Festival",
+  "card": "Rudolstadt Festival"
+ },
+ "fe_kraemerbruecke": {
+  "wiki": "Krämerbrückenfest",
+  "card": "Krämerbrückenfest"
+ },
+ "fe_zwiebelmarkt": {
+  "wiki": "Weimarer Zwiebelmarkt",
+  "card": "Zwiebelmarkt"
+ },
+ "fe_buchmesse": {
+  "wiki": "Frankfurter Buchmesse",
+  "card": "Frankfurter Buchmesse"
+ },
+ "fe_hessentag": {
+  "wiki": "Hessentag",
+  "card": "Hessentag"
+ },
+ "fe_dippemess": {
+  "wiki": "Dippemess",
+  "card": "Dippemess"
+ },
+ "fe_wasen": {
+  "wiki": "Cannstatter Volksfest",
+  "card": "Cannstatter Wasen"
+ },
+ "fe_fasnet": {
+  "wiki": "Schwäbisch-alemannische Fastnacht",
+  "card": "Fasnet"
+ },
+ "fe_weindorf": {
+  "wiki": "Stuttgarter Weindorf",
+  "card": "Stuttgarter Weindorf"
+ },
+ "fe_dasfest": {
+  "wiki": "Das Fest (Karlsruhe)",
+  "card": "Das Fest"
+ },
+ "fe_oktoberfest": {
+  "wiki": "Oktoberfest",
+  "card": "Oktoberfest"
+ },
+ "fe_gaeuboden": {
+  "wiki": "Gäubodenvolksfest",
+  "card": "Gäubodenvolksfest"
+ },
+ "fe_kirchweih": {
+  "wiki": "Fürther Kirchweih",
+  "card": "Fürther Kirchweih"
+ },
+ "fe_gillamoos": {
+  "wiki": "Gillamoos",
+  "card": "Gillamoos"
+ }
+}
