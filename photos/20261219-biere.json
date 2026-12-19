@@ -1,0 +1,100 @@
+{
+ "bl_haakebeck": {
+  "wiki": "Haake-Beck",
+  "q": "Haake-Beck",
+  "card": "Haake-Beck",
+  "nonfree": true,
+  "en": "Haake-Beck"
+ },
+ "bl_herrenhaeuser": {
+  "wiki": "Herrenhäuser Brauerei",
+  "q": "Herrenhäuser Brauerei",
+  "card": "Herrenhäuser",
+  "nonfree": true,
+  "en": "Herrenhäuser Brewery"
+ },
+ "bl_ratsherrn": {
+  "wiki": "Ratsherrn Brauerei",
+  "q": "Ratsherrn Brauerei",
+  "card": "Ratsherrn",
+  "nonfree": true,
+  "en": "Ratsherrn Brauerei"
+ },
+ "bl_schultheiss": {
+  "wiki": "Schultheiss",
+  "q": "Schultheiss",
+  "card": "Schultheiss",
+  "nonfree": true,
+  "en": "Schultheiss Brewery"
+ },
+ "bl_wernigeroeder": {
+  "wiki": "Wernigeröder Brauerei",
+  "q": "Wernigeröder Brauerei",
+  "card": "Wernigeröder",
+  "nonfree": true,
+  "en": "Wernigeröder Brauerei"
+ },
+ "bl_binding": {
+  "wiki": "Binding-Brauerei",
+  "q": "Binding-Brauerei",
+  "card": "Binding",
+  "nonfree": true,
+  "en": "Binding Brewery"
+ },
+ "bl_henninger": {
+  "wiki": "Henninger-Bräu",
+  "q": "Henninger-Bräu",
+  "card": "Henninger",
+  "nonfree": true,
+  "en": "Henninger Brewery"
+ },
+ "bl_hachenburger": {
+  "wiki": "Westerwald-Brauerei",
+  "q": "Westerwald-Brauerei",
+  "card": "Hachenburger",
+  "nonfree": true,
+  "en": "Westerwald-Brauerei"
+ },
+ "bl_fuerstenberg": {
+  "wiki": "Fürstenberg Brauerei",
+  "q": "Fürstenberg Brauerei",
+  "card": "Fürstenberg",
+  "nonfree": true,
+  "en": "Fürstenberg Brewery"
+ },
+ "bl_augustiner": {
+  "wiki": "Augustiner-Bräu",
+  "q": "Augustiner-Bräu",
+  "card": "Augustiner",
+  "nonfree": true,
+  "en": "Augustiner-Bräu"
+ },
+ "bl_loewenbraeu": {
+  "wiki": "Löwenbräu",
+  "q": "Löwenbräu",
+  "card": "Löwenbräu",
+  "nonfree": true,
+  "en": "Löwenbräu"
+ },
+ "bl_oettinger": {
+  "wiki": "Oettinger Brauerei",
+  "q": "Oettinger Brauerei",
+  "card": "Oettinger",
+  "nonfree": true,
+  "en": "Oettinger Brewery"
+ },
+ "bl_schoefferhofer": {
+  "wiki": "Schöfferhofer",
+  "q": "Schöfferhofer",
+  "card": "Schöfferhofer",
+  "nonfree": true,
+  "en": "Schöfferhofer"
+ },
+ "bl_koenigsbacher": {
+  "wiki": "Königsbacher Brauerei",
+  "q": "Königsbacher Brauerei",
+  "card": "Königsbacher",
+  "nonfree": true,
+  "en": "Königsbacher"
+ }
+}

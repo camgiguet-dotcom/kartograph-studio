@@ -1,0 +1,227 @@
+{
+ "p3_heino": {
+  "wiki": "Heino",
+  "q": "Heino",
+  "card": "Heino"
+ },
+ "p3_schwarzer": {
+  "wiki": "Alice Schwarzer",
+  "q": "Alice Schwarzer",
+  "card": "Alice Schwarzer"
+ },
+ "p3_boell": {
+  "wiki": "Heinrich Böll",
+  "q": "Heinrich Böll",
+  "card": "Heinrich Böll"
+ },
+ "p3_offenbach": {
+  "wiki": "Jacques Offenbach",
+  "q": "Jacques Offenbach",
+  "card": "Jacques Offenbach"
+ },
+ "p3_lauterbach": {
+  "wiki": "Karl Lauterbach",
+  "q": "Karl Lauterbach",
+  "card": "Karl Lauterbach"
+ },
+ "p3_muenchhausen": {
+  "wiki": "Hieronymus Carl Friedrich von Münchhausen",
+  "q": "Hieronymus Carl Friedrich von Münchhausen",
+  "card": "Baron Münchhausen"
+ },
+ "p3_koch": {
+  "wiki": "Robert Koch",
+  "q": "Robert Koch",
+  "card": "Robert Koch"
+ },
+ "p3_scorpions": {
+  "wiki": "Scorpions",
+  "q": "Scorpions",
+  "card": "Scorpions"
+ },
+ "p3_kulenkampff": {
+  "wiki": "Hans-Joachim Kulenkampff",
+  "q": "Hans-Joachim Kulenkampff",
+  "card": "Hans-Joachim Kulenkampff"
+ },
+ "p3_carstens": {
+  "wiki": "Karl Carstens",
+  "q": "Karl Carstens",
+  "card": "Karl Carstens"
+ },
+ "p3_albers": {
+  "wiki": "Hans Albers",
+  "q": "Hans Albers",
+  "card": "Hans Albers"
+ },
+ "p3_fedder": {
+  "wiki": "Jan Fedder",
+  "q": "Jan Fedder",
+  "card": "Jan Fedder"
+ },
+ "p3_hagenbeck": {
+  "wiki": "Carl Hagenbeck",
+  "q": "Carl Hagenbeck",
+  "card": "Carl Hagenbeck"
+ },
+ "p3_mommsen": {
+  "wiki": "Theodor Mommsen",
+  "q": "Theodor Mommsen",
+  "card": "Theodor Mommsen"
+ },
+ "p3_maelzer": {
+  "wiki": "Tim Mälzer",
+  "q": "Tim Mälzer",
+  "card": "Tim Mälzer"
+ },
+ "p3_fallada": {
+  "wiki": "Hans Fallada",
+  "q": "Hans Fallada",
+  "card": "Hans Fallada"
+ },
+ "p3_bluecher": {
+  "wiki": "Gebhard Leberecht von Blücher",
+  "q": "Gebhard Leberecht von Blücher",
+  "card": "Blücher"
+ },
+ "p3_kleist": {
+  "wiki": "Heinrich von Kleist",
+  "q": "Heinrich von Kleist",
+  "card": "Heinrich von Kleist"
+ },
+ "p3_fischer": {
+  "wiki": "Birgit Fischer",
+  "q": "Birgit Fischer",
+  "card": "Birgit Fischer"
+ },
+ "p3_zuse": {
+  "wiki": "Konrad Zuse",
+  "q": "Konrad Zuse",
+  "card": "Konrad Zuse"
+ },
+ "p3_juhnke": {
+  "wiki": "Harald Juhnke",
+  "q": "Harald Juhnke",
+  "card": "Harald Juhnke"
+ },
+ "p3_tucholsky": {
+  "wiki": "Kurt Tucholsky",
+  "q": "Kurt Tucholsky",
+  "card": "Kurt Tucholsky"
+ },
+ "p3_genscher": {
+  "wiki": "Hans-Dietrich Genscher",
+  "q": "Hans-Dietrich Genscher",
+  "card": "Hans-Dietrich Genscher"
+ },
+ "p3_muentzer": {
+  "wiki": "Thomas Müntzer",
+  "q": "Thomas Müntzer",
+  "card": "Thomas Müntzer"
+ },
+ "p3_richter": {
+  "wiki": "Gerhard Richter",
+  "q": "Gerhard Richter",
+  "card": "Gerhard Richter"
+ },
+ "p3_claraschumann": {
+  "wiki": "Clara Schumann",
+  "q": "Clara Schumann",
+  "card": "Clara Schumann"
+ },
+ "p3_abbe": {
+  "wiki": "Ernst Abbe",
+  "q": "Ernst Abbe",
+  "card": "Ernst Abbe"
+ },
+ "p3_bechstein": {
+  "wiki": "Ludwig Bechstein",
+  "q": "Ludwig Bechstein",
+  "card": "Ludwig Bechstein"
+ },
+ "p3_buechner": {
+  "wiki": "Georg Büchner",
+  "q": "Georg Büchner",
+  "card": "Georg Büchner"
+ },
+ "p3_scheidemann": {
+  "wiki": "Philipp Scheidemann",
+  "q": "Philipp Scheidemann",
+  "card": "Philipp Scheidemann"
+ },
+ "p3_raiffeisen": {
+  "wiki": "Friedrich Wilhelm Raiffeisen",
+  "q": "Friedrich Wilhelm Raiffeisen",
+  "card": "Friedrich Wilhelm Raiffeisen"
+ },
+ "p3_zuckmayer": {
+  "wiki": "Carl Zuckmayer",
+  "q": "Carl Zuckmayer",
+  "card": "Carl Zuckmayer"
+ },
+ "p3_ophuels": {
+  "wiki": "Max Ophüls",
+  "q": "Max Ophüls",
+  "card": "Max Ophüls"
+ },
+ "p3_altmaier": {
+  "wiki": "Peter Altmaier",
+  "q": "Peter Altmaier",
+  "card": "Peter Altmaier"
+ },
+ "p3_sophiescholl": {
+  "wiki": "Sophie Scholl",
+  "q": "Sophie Scholl",
+  "card": "Sophie Scholl"
+ },
+ "p3_bosch": {
+  "wiki": "Robert Bosch",
+  "q": "Robert Bosch",
+  "card": "Robert Bosch"
+ },
+ "p3_kepler": {
+  "wiki": "Johannes Kepler",
+  "q": "Johannes Kepler",
+  "card": "Johannes Kepler"
+ },
+ "p3_hoelderlin": {
+  "wiki": "Friedrich Hölderlin",
+  "q": "Friedrich Hölderlin",
+  "card": "Friedrich Hölderlin"
+ },
+ "p3_hegel": {
+  "wiki": "Georg Wilhelm Friedrich Hegel",
+  "q": "Georg Wilhelm Friedrich Hegel",
+  "card": "Hegel"
+ },
+ "p3_sisi": {
+  "wiki": "Elisabeth von Österreich-Ungarn",
+  "q": "Elisabeth von Österreich-Ungarn",
+  "card": "Sisi"
+ },
+ "p3_strauss": {
+  "wiki": "Franz Josef Strauß",
+  "q": "Franz Josef Strauß",
+  "card": "Franz Josef Strauß"
+ },
+ "p3_gottschalk": {
+  "wiki": "Thomas Gottschalk",
+  "q": "Thomas Gottschalk",
+  "card": "Thomas Gottschalk"
+ },
+ "p3_erhard": {
+  "wiki": "Ludwig Erhard",
+  "q": "Ludwig Erhard",
+  "card": "Ludwig Erhard"
+ },
+ "p3_valentin": {
+  "wiki": "Karl Valentin",
+  "q": "Karl Valentin",
+  "card": "Karl Valentin"
+ },
+ "p3_heisenberg": {
+  "wiki": "Werner Heisenberg",
+  "q": "Werner Heisenberg",
+  "card": "Werner Heisenberg"
+ }
+}
