@@ -209,140 +209,120 @@
  },
  "mk_louisvuitton": {
   "wiki": "Louis Vuitton",
-  "q": "Louis Vuitton",
   "card": "Louis Vuitton",
   "nonfree": true,
   "en": "Louis Vuitton"
  },
  "mk_chanel": {
   "wiki": "Chanel",
-  "q": "Chanel",
   "card": "Chanel",
   "nonfree": true,
   "en": "Chanel"
  },
  "mk_renault": {
   "wiki": "Renault",
-  "q": "Renault",
   "card": "Renault",
   "nonfree": true,
   "en": "Renault"
  },
  "mk_lacoste": {
   "wiki": "Lacoste",
-  "q": "Lacoste",
   "card": "Lacoste",
   "nonfree": true,
   "en": "Lacoste"
  },
  "mk_zara": {
   "wiki": "Zara (Unternehmen)",
-  "q": "Zara (Unternehmen)",
   "card": "Zara",
   "nonfree": true,
   "en": "Zara (retailer)"
  },
  "mk_chupachups": {
   "wiki": "Chupa Chups",
-  "q": "Chupa Chups",
   "card": "Chupa Chups",
   "nonfree": true,
   "en": "Chupa Chups"
  },
  "mk_mango": {
   "wiki": "Mango (Unternehmen)",
-  "q": "Mango (Unternehmen)",
   "card": "Mango",
   "nonfree": true,
   "en": "Mango (clothing)"
  },
  "mk_ferrari": {
   "wiki": "Ferrari",
-  "q": "Ferrari",
   "card": "Ferrari",
   "nonfree": true,
   "en": "Ferrari"
  },
  "mk_gucci": {
   "wiki": "Gucci",
-  "q": "Gucci",
   "card": "Gucci",
   "nonfree": true,
   "en": "Gucci"
  },
  "mk_nutella": {
   "wiki": "Nutella",
-  "q": "Nutella",
   "card": "Nutella",
   "nonfree": true,
   "en": "Nutella"
  },
  "mk_barilla": {
   "wiki": "Barilla",
-  "q": "Barilla",
   "card": "Barilla",
   "nonfree": true,
   "en": "Barilla Group"
  },
  "mk_prada": {
   "wiki": "Prada",
-  "q": "Prada",
   "card": "Prada",
   "nonfree": true,
   "en": "Prada"
  },
  "mk_nestle": {
   "wiki": "Nestlé",
-  "q": "Nestlé",
   "card": "Nestlé",
   "nonfree": true,
   "en": "Nestlé"
  },
  "mk_rolex": {
   "wiki": "Rolex",
-  "q": "Rolex",
   "card": "Rolex",
   "nonfree": true,
   "en": "Rolex"
  },
  "mk_lindt": {
   "wiki": "Lindt & Sprüngli",
-  "q": "Lindt & Sprüngli",
   "card": "Lindt",
   "nonfree": true,
   "en": "Lindt & Sprüngli"
  },
  "mk_swatch": {
   "wiki": "Swatch",
-  "q": "Swatch",
   "card": "Swatch",
   "nonfree": true,
   "en": "Swatch"
  },
  "mk_redbull": {
   "wiki": "Red Bull",
-  "q": "Red Bull",
   "card": "Red Bull",
   "nonfree": true,
   "en": "Red Bull"
  },
  "mk_swarovski": {
   "wiki": "Swarovski",
-  "q": "Swarovski",
   "card": "Swarovski",
   "nonfree": true,
   "en": "Swarovski"
  },
  "mk_manner": {
   "wiki": "Manner",
-  "q": "Manner",
   "card": "Manner",
   "nonfree": true,
   "en": "Manner (company)"
  },
  "mk_mercedes": {
   "wiki": "Mercedes-Benz",
-  "q": "Mercedes-Benz",
   "card": "Mercedes",
   "nonfree": true,
   "en": "Mercedes-Benz"

@@ -49,49 +49,42 @@
  },
  "bl_hachenburger": {
   "wiki": "Westerwald-Brauerei",
-  "q": "Westerwald-Brauerei",
   "card": "Hachenburger",
   "nonfree": true,
   "en": "Westerwald-Brauerei"
  },
  "bl_fuerstenberg": {
   "wiki": "Fürstenberg Brauerei",
-  "q": "Fürstenberg Brauerei",
   "card": "Fürstenberg",
   "nonfree": true,
   "en": "Fürstenberg Brewery"
  },
  "bl_augustiner": {
   "wiki": "Augustiner-Bräu",
-  "q": "Augustiner-Bräu",
   "card": "Augustiner",
   "nonfree": true,
   "en": "Augustiner-Bräu"
  },
  "bl_loewenbraeu": {
   "wiki": "Löwenbräu",
-  "q": "Löwenbräu",
   "card": "Löwenbräu",
   "nonfree": true,
   "en": "Löwenbräu"
  },
  "bl_oettinger": {
   "wiki": "Oettinger Brauerei",
-  "q": "Oettinger Brauerei",
   "card": "Oettinger",
   "nonfree": true,
   "en": "Oettinger Brewery"
  },
  "bl_schoefferhofer": {
   "wiki": "Schöfferhofer",
-  "q": "Schöfferhofer",
   "card": "Schöfferhofer",
   "nonfree": true,
   "en": "Schöfferhofer"
  },
  "bl_koenigsbacher": {
   "wiki": "Königsbacher Brauerei",
-  "q": "Königsbacher Brauerei",
   "card": "Königsbacher",
   "nonfree": true,
   "en": "Königsbacher"
