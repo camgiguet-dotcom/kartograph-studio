@@ -1,0 +1,321 @@
+{
+ "title": "Die berühmtesten Marken jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingsmarke fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Marken jedes Landes 🌍🛍️ Welche Marke fehlt? Schreib es in die Kommentare 👇 #marken #länder #deutschland #mode #autos",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Ferrari"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "geo": "United States of America",
+   "items": [
+    [
+     "die Coca-Cola",
+     "mk_cocacola"
+    ],
+    [
+     "das McDonald’s",
+     "mk_mcdonalds"
+    ],
+    [
+     "den Tesla",
+     "a_tesla"
+    ],
+    [
+     "die Oreos",
+     "z_oreo"
+    ]
+   ],
+   "text": "Die USA"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Italy",
+   "items": [
+    [
+     "den Lamborghini",
+     "a_lamborghini"
+    ],
+    [
+     "die Nutella",
+     "mk_nutella"
+    ],
+    [
+     "die Marke Gucci",
+     "mk_gucci"
+    ],
+    [
+     "den Maserati",
+     "am_maserati"
+    ]
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "France",
+   "items": [
+    [
+     "die Marke Louis Vuitton",
+     "mk_louisvuitton"
+    ],
+    [
+     "die Marke Chanel",
+     "mk_chanel"
+    ],
+    [
+     "die Marke Lacoste",
+     "mk_lacoste"
+    ],
+    [
+     "den Peugeot",
+     "am_peugeot"
+    ]
+   ]
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Spain",
+   "items": [
+    [
+     "die Marke Zara",
+     "mk_zara"
+    ],
+    [
+     "den Seat Ibiza",
+     "a_ibiza"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "den Rolls-Royce",
+     "mk_rollsroyce"
+    ],
+    [
+     "den Aston Martin",
+     "a_astonmartin"
+    ],
+    [
+     "den Mini",
+     "a_mini"
+    ]
+   ]
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Ireland",
+   "items": [
+    [
+     "das Guinness",
+     "d_guinness"
+    ],
+    [
+     "den Jameson",
+     "d_jameson"
+    ],
+    [
+     "den Baileys",
+     "d_baileys"
+    ]
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "geo": "Netherlands",
+   "items": [
+    [
+     "das Heineken",
+     "mk_heineken"
+    ],
+    [
+     "den Tony’s Chocolonely",
+     "z2_tonys"
+    ],
+    [
+     "das Amstel",
+     "d_amstel"
+    ]
+   ],
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Belgium",
+   "items": [
+    [
+     "das Stella Artois",
+     "d_stella"
+    ],
+    [
+     "das Leffe",
+     "b_leffe"
+    ],
+    [
+     "das Duvel",
+     "d_duvel"
+    ]
+   ]
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Denmark",
+   "items": [
+    [
+     "das Lego",
+     "mk_lego"
+    ],
+    [
+     "das Carlsberg",
+     "b_carlsberg2"
+    ],
+    [
+     "das Tuborg",
+     "b_tuborg"
+    ]
+   ]
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Sweden",
+   "items": [
+    [
+     "den Volvo",
+     "mk_volvo"
+    ],
+    [
+     "das Spotify",
+     "mk_spotify"
+    ],
+    [
+     "die Marke H und M",
+     "mk_hm"
+    ],
+    [
+     "den Saab",
+     "a_saab"
+    ]
+   ]
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Japan",
+   "items": [
+    [
+     "die Pokémon",
+     "v_pokemon"
+    ],
+    [
+     "die Pocky",
+     "z_pocky"
+    ],
+    [
+     "den Mazda",
+     "am_mazda"
+    ]
+   ]
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Austria",
+   "items": [
+    [
+     "den Red Bull",
+     "mk_redbull"
+    ],
+    [
+     "den Almdudler",
+     "d_almdudler"
+    ],
+    [
+     "die Manner Schnitten",
+     "z2_manner"
+    ]
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Switzerland",
+   "items": [
+    [
+     "den Toblerone",
+     "z_toblerone"
+    ],
+    [
+     "die Ricola Bonbons",
+     "z_ricola"
+    ],
+    [
+     "das Rivella",
+     "d_rivella"
+    ]
+   ],
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Germany",
+   "items": [
+    [
+     "den Mercedes",
+     "q_mercedes"
+    ],
+    [
+     "den BMW",
+     "q_bmw"
+    ],
+    [
+     "die Adidas Schuhe",
+     "q_adidas"
+    ],
+    [
+     "die Haribo Goldbären",
+     "q_haribo"
+    ]
+   ]
+  }
+ ]
+}

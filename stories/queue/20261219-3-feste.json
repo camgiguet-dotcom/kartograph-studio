@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Feste jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsfest fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Feste jedes Bundeslandes 🎡🇩🇪 Welches Fest fehlt? Schreib es in die Kommentare 👇 #feste #bundesländer #deutschland #volksfest #karneval",
+ "oubli": {
+  "lieu": "Rheinland-Pfalz",
+  "manque": "Mainzer Fastnacht"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Kölner Karneval",
+     "fe_karneval"
+    ],
+    [
+     "die Rheinkirmes",
+     "fe_rheinkirmes"
+    ],
+    [
+     "die Cranger Kirmes",
+     "fe_cranger"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Dürkheimer Wurstmarkt",
+     "fe_wurstmarkt"
+    ],
+    [
+     "das Rhein in Flammen",
+     "fe2_rheinflammen"
+    ],
+    [
+     "das Deutsche Weinlesefest",
+     "fe2_weinlese"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Hessentag",
+     "fe_hessentag"
+    ],
+    [
+     "das Museumsuferfest",
+     "fe2_museumsufer"
+    ],
+    [
+     "die Rheingauer Weinwoche",
+     "fe2_rheingau"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Rudolstadt Festival",
+     "fe_rudolstadt"
+    ],
+    [
+     "die Kulturarena",
+     "fe2_kulturarena"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Wave Gotik Treffen",
+     "fe_wgt"
+    ],
+    [
+     "das Lichtfest",
+     "fe2_lichtfest"
+    ],
+    [
+     "das Elbhangfest",
+     "fe2_elbhang"
+    ],
+    [
+     "die Leipziger Buchmesse",
+     "fe_buchmesseleipzig"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Berlinale",
+     "fe_berlinale"
+    ],
+    [
+     "das Festival of Lights",
+     "fe_lights"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Baumblütenfest",
+     "fe_baumbluete"
+    ],
+    [
+     "die Schlössernacht",
+     "fe_schloessernacht"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Hanse Sail",
+     "fe_hansesail"
+    ],
+    [
+     "die Störtebeker Festspiele",
+     "fe_stoertebeker"
+    ],
+    [
+     "die Fusion",
+     "fe_fusion"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Kieler Woche",
+     "fe_kielerwoche"
+    ],
+    [
+     "das Wacken Festival",
+     "fe_wacken"
+    ],
+    [
+     "die Karl May Spiele",
+     "fe2_karlmayspiele"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Hamburger Dom",
+     "fe_dom"
+    ],
+    [
+     "den Schlagermove",
+     "fe_schlagermove"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Bremer Freimarkt",
+     "fe_freimarkt"
+    ],
+    [
+     "die Breminale",
+     "fe_breminale"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Schützenfest Hannover",
+     "fe_schuetzenfest"
+    ],
+    [
+     "das Maschseefest",
+     "fe_maschsee"
+    ],
+    [
+     "den Schoduvel",
+     "fe2_schoduvel"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Cannstatter Wasen",
+     "fe_wasen"
+    ],
+    [
+     "die Fasnet",
+     "fe_fasnet"
+    ],
+    [
+     "das Stuttgarter Weindorf",
+     "fe_weindorf"
+    ],
+    [
+     "das Fest in Karlsruhe",
+     "fe_dasfest"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Oktoberfest",
+     "fe_oktoberfest"
+    ],
+    [
+     "das Gäubodenvolksfest",
+     "fe_gaeuboden"
+    ],
+    [
+     "den Gillamoos",
+     "fe_gillamoos"
+    ],
+    [
+     "das Bardentreffen",
+     "fe2_bardentreffen"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

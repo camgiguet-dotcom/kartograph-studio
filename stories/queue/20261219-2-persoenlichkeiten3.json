@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Persönlichkeiten jedes Bundeslandes Teil 3",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Persönlichkeit fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil vier!"
+ ],
+ "caption": "Die berühmtesten Persönlichkeiten jedes Bundeslandes Teil 3 🇩🇪✨ Wer fehlt bei dir? Schreib es in die Kommentare 👇 #persönlichkeiten #bundesländer #deutschland #geschichte #heimat",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Baron Münchhausen"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Heino",
+     "p3_heino"
+    ],
+    [
+     "Claudia Schiffer",
+     "p_claudiaschiffer"
+    ],
+    [
+     "Karl Lauterbach",
+     "p3_lauterbach"
+    ],
+    [
+     "Alice Schwarzer",
+     "p3_schwarzer"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Robert Koch",
+     "p3_koch"
+    ],
+    [
+     "Sarah Connor",
+     "s_sarahconnor"
+    ],
+    [
+     "Sabine Postel",
+     "p3b_postel"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jan Fedder",
+     "p3_fedder"
+    ],
+    [
+     "Carl Hagenbeck",
+     "p3_hagenbeck"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Tim Mälzer",
+     "p3_maelzer"
+    ],
+    [
+     "Theodor Mommsen",
+     "p3_mommsen"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Devid Striesow",
+     "p3b_striesow"
+    ],
+    [
+     "Blücher",
+     "p3_bluecher"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Heinrich von Kleist",
+     "p3_kleist"
+    ],
+    [
+     "Franziska Giffey",
+     "p3b_giffey"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Götz George",
+     "p3b_george"
+    ],
+    [
+     "Harald Juhnke",
+     "p3_juhnke"
+    ],
+    [
+     "Nastassja Kinski",
+     "sa_kinski"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Till Lindemann",
+     "p3b_till"
+    ],
+    [
+     "Bill Kaulitz",
+     "p3b_kaulitz"
+    ],
+    [
+     "Gerhard Richter",
+     "p3_richter"
+    ],
+    [
+     "Clara Schumann",
+     "p3_claraschumann"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Ernst Abbe",
+     "p3_abbe"
+    ],
+    [
+     "Carl Bechstein",
+     "p3b_bechstein"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Georg Büchner",
+     "p3_buechner"
+    ],
+    [
+     "Philipp Scheidemann",
+     "p3_scheidemann"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Mario Basler",
+     "sp_basler"
+    ],
+    [
+     "Mark Forster",
+     "p3b_forster"
+    ],
+    [
+     "Carl Zuckmayer",
+     "p3_zuckmayer"
+    ],
+    [
+     "Friedrich Wilhelm Raiffeisen",
+     "p3_raiffeisen"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Peter Altmaier",
+     "p3_altmaier"
+    ],
+    [
+     "Max Ophüls",
+     "p3b_ophuels"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Joschka Fischer",
+     "p3b_fischer"
+    ],
+    [
+     "Robert Bosch",
+     "p3_bosch"
+    ],
+    [
+     "Johannes Kepler",
+     "p3_kepler"
+    ],
+    [
+     "Hegel",
+     "p3_hegel"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Thomas Gottschalk",
+     "p3_gottschalk"
+    ],
+    [
+     "Mario Götze",
+     "p3b_goetze"
+    ],
+    [
+     "Sisi",
+     "p3_sisi"
+    ],
+    [
+     "Franz Josef Strauß",
+     "p3b_strauss"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
