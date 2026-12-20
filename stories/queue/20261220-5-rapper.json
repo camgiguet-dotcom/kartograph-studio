@@ -1,0 +1,296 @@
+{
+ "title": "Die berühmtesten Rapper jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsrapper fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Rapper jedes Bundeslandes 🎤🇩🇪 Welcher Rapper fehlt bei dir? Schreib es in die Kommentare 👇 #deutschrap #rapper #bundesländer #deutschland #hiphop",
+ "oubli": {
+  "lieu": "Nordrhein-Westfalen",
+  "manque": "Farid Bang"
+ },
+ "scenes": [
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Samy Deluxe",
+     "rq_samy"
+    ],
+    [
+     "Shirin David",
+     "rq_shirin"
+    ],
+    [
+     "Jan Delay",
+     "pr_janDelay"
+    ],
+    [
+     "Bonez MC",
+     "rq_bonez"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Alligatoah",
+     "rq_alliga"
+    ],
+    [
+     "MC Fitti",
+     "rq_fitti"
+    ],
+    [
+     "Sierra Kidd",
+     "rq_sierra"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Kool Savas",
+     "rq_savas"
+    ],
+    [
+     "Casper",
+     "rq_casper"
+    ],
+    [
+     "Eko Fresh",
+     "rq_eko"
+    ],
+    [
+     "Summer Cem",
+     "rq_summercem"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Haftbefehl",
+     "rq_haft"
+    ],
+    [
+     "Azad",
+     "rq_azad"
+    ],
+    [
+     "Sabrina Setlur",
+     "rq_setlur"
+    ],
+    [
+     "Moses Pelham",
+     "rq_moses"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Apache zweihundertsieben",
+     "pr_apache"
+    ],
+    [
+     "Massiv",
+     "rq_massiv"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Bausa",
+     "rq_bausa"
+    ],
+    [
+     "Genetikk",
+     "rr_genetikk"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Cro",
+     "rq_cro"
+    ],
+    [
+     "Shindy",
+     "rq_shindy"
+    ],
+    [
+     "Kay One",
+     "rq_kayone"
+    ],
+    [
+     "Dardan",
+     "rq_dardan"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Ali As",
+     "rq_alias"
+    ],
+    [
+     "Fatoni",
+     "rq_fatoni"
+    ],
+    [
+     "Tream",
+     "rq_tream"
+    ],
+    [
+     "Roger Rekless",
+     "rq_rekless"
+    ]
+   ],
+   "say": "Bayern,"
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Trettmann",
+     "pr_trettmann"
+    ],
+    [
+     "Katja Krasavice",
+     "rq_katja"
+    ],
+    [
+     "Felix Kummer",
+     "rq_kummer"
+    ],
+    [
+     "Luciano",
+     "rq_luciano"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Ferris MC",
+     "rq_ferris"
+    ],
+    [
+     "Shiml",
+     "rq_shiml"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Nina Chuba",
+     "rq_nina"
+    ],
+    [
+     "Cora E",
+     "rq_corae"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Marteria",
+     "pr_marteria"
+    ],
+    [
+     "Pyranja",
+     "rq_pyranja"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Finch",
+     "rq_finch"
+    ],
+    [
+     "Badmómzjay",
+     "rq_badmo"
+    ],
+    [
+     "Bürger Lars Dietrich",
+     "rq_dietrich"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Sido",
+     "s_sido"
+    ],
+    [
+     "Capital Bra",
+     "s_capitalbra"
+    ],
+    [
+     "Kontra K",
+     "rq_kontrak"
+    ],
+    [
+     "Ski Aggu",
+     "rq_skiaggu"
+    ]
+   ]
+  }
+ ]
+}
