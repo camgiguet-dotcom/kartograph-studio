@@ -1,0 +1,300 @@
+{
+ "title": "Die berühmtesten Spezialeinheiten jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Welche Einheit fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Spezialeinheiten jedes Landes 🌍🎖️ Welche Einheit fehlt? Schreib es in die Kommentare 👇 #spezialeinheiten #länder #bundeswehr #polizei #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "GIGN"
+ },
+ "scenes": [
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den SAS",
+     "sk3_sas"
+    ],
+    [
+     "den SBS",
+     "sk3_sbs"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die RAID",
+     "sk3_raid"
+    ],
+    [
+     "die BRI",
+     "sk3_bri"
+    ],
+    [
+     "die Commandos Marine",
+     "sk3_cmarine"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die GEO",
+     "sk3_geo"
+    ],
+    [
+     "die UEI",
+     "sk3_uei"
+    ],
+    [
+     "das MOE",
+     "sk3_moe"
+    ],
+    [
+     "die FGNE",
+     "sk3_fgne"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das COMSUBIN",
+     "sk3_comsubin"
+    ],
+    [
+     "die GIS",
+     "sk3_gis"
+    ],
+    [
+     "das Regiment Col Moschin",
+     "sk3_moschin"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Black Cats",
+     "sk3_nsgl"
+    ],
+    [
+     "die MARCOS",
+     "sk3_marcos"
+    ],
+    [
+     "die Para SF",
+     "sk3_para"
+    ],
+    [
+     "die Garud Kommandos",
+     "sk3_garud"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das SAT",
+     "sk3_jsat"
+    ],
+    [
+     "die Special Forces Group",
+     "sk3_jsfg"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das SASR",
+     "sk3_sasr"
+    ],
+    [
+     "das zweite Kommandoregiment",
+     "sk3_cdo"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Navy Seals",
+     "sk3_seals"
+    ],
+    [
+     "die Delta Force",
+     "sk3_delta"
+    ],
+    [
+     "die Green Berets",
+     "sk3_greenb"
+    ],
+    [
+     "die Army Rangers",
+     "sk3_rangers"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das FSK",
+     "sk3_fsk"
+    ],
+    [
+     "das MJK",
+     "sk3_mjk"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Jägerkorps",
+     "sk3_jaeger"
+    ],
+    [
+     "das Froschmannkorps",
+     "sk3_froemand"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Korps Commandotroepen",
+     "sk3_kct"
+    ],
+    [
+     "die NLMARSOF",
+     "sk3_marsof"
+    ],
+    [
+     "die DSI",
+     "sk3_dsi"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die GROM",
+     "sk3_grom"
+    ],
+    [
+     "die Formoza",
+     "sk3_formoza"
+    ],
+    [
+     "die JWK",
+     "sk3_jwk"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Cobra",
+     "sk3_cobra"
+    ],
+    [
+     "das Jagdkommando",
+     "sk3_jagdk"
+    ],
+    [
+     "die WEGA",
+     "sk3_wega"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das KSK",
+     "sk3_ksk"
+    ],
+    [
+     "die GSG neun",
+     "sk3_gsg"
+    ],
+    [
+     "die Kampfschwimmer",
+     "sk3_ksm"
+    ],
+    [
+     "das SEK",
+     "sk3_sek"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
