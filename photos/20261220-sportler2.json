@@ -1,72 +1,58 @@
 {
-  "sq_khedira": {
-    "wiki": "Sami Khedira",
-    "q": "Sami Khedira",
-    "card": "Sami Khedira"
-  },
-  "sq_gomez": {
-    "wiki": "Mario Gómez",
-    "q": "Mario Gómez",
-    "card": "Mario Gómez"
-  },
-  "sq_walter": {
-    "wiki": "Fritz Walter",
-    "q": "Fritz Walter",
-    "card": "Fritz Walter"
-  },
-  "sq_hildebrand": {
-    "wiki": "Timo Hildebrand",
-    "q": "Timo Hildebrand",
-    "card": "Timo Hildebrand"
-  },
-  "sq_bode": {
-    "wiki": "Marco Bode",
-    "q": "Marco Bode",
-    "card": "Marco Bode"
-  },
-  "sq_eilts": {
-    "wiki": "Dieter Eilts",
-    "q": "Dieter Eilts",
-    "card": "Dieter Eilts"
-  },
-  "sq_brehme": {
-    "wiki": "Andreas Brehme",
-    "q": "Andreas Brehme",
-    "card": "Andreas Brehme"
-  },
-  "sq_kovac": {
-    "wiki": "Niko Kovač",
-    "q": "Niko Kovač",
-    "card": "Niko Kovač"
-  },
-  "sq_kirsten": {
-    "wiki": "Ulf Kirsten",
-    "q": "Ulf Kirsten",
-    "card": "Ulf Kirsten"
-  },
-  "sq_otto": {
-    "wiki": "Kristin Otto",
-    "q": "Kristin Otto",
-    "card": "Kristin Otto"
-  },
-  "sq_henkel": {
-    "wiki": "Heike Henkel",
-    "q": "Heike Henkel",
-    "card": "Heike Henkel"
-  },
-  "sq_fischer": {
-    "wiki": "Sven Fischer",
-    "q": "Sven Fischer",
-    "card": "Sven Fischer"
-  },
-  "sq_luck": {
-    "wiki": "Frank Luck",
-    "q": "Frank Luck",
-    "card": "Frank Luck"
-  },
-  "sq_goretzka": {
-    "wiki": "Leon Goretzka",
-    "q": "Leon Goretzka",
-    "card": "Leon Goretzka"
-  }
+ "sq_khedira": {
+  "wiki": "Sami Khedira",
+  "card": "Sami Khedira"
+ },
+ "sq_gomez": {
+  "wiki": "Mario Gómez",
+  "card": "Mario Gómez"
+ },
+ "sq_walter": {
+  "wiki": "Fritz Walter",
+  "card": "Fritz Walter"
+ },
+ "sq_hildebrand": {
+  "wiki": "Timo Hildebrand",
+  "card": "Timo Hildebrand"
+ },
+ "sq_bode": {
+  "wiki": "Marco Bode",
+  "card": "Marco Bode"
+ },
+ "sq_eilts": {
+  "wiki": "Dieter Eilts",
+  "card": "Dieter Eilts"
+ },
+ "sq_brehme": {
+  "wiki": "Andreas Brehme",
+  "card": "Andreas Brehme"
+ },
+ "sq_kovac": {
+  "wiki": "Niko Kovač",
+  "card": "Niko Kovač"
+ },
+ "sq_kirsten": {
+  "wiki": "Ulf Kirsten",
+  "card": "Ulf Kirsten"
+ },
+ "sq_otto": {
+  "wiki": "Kristin Otto",
+  "card": "Kristin Otto"
+ },
+ "sq_henkel": {
+  "wiki": "Heike Henkel",
+  "card": "Heike Henkel"
+ },
+ "sq_fischer": {
+  "wiki": "Sven Fischer",
+  "card": "Sven Fischer"
+ },
+ "sq_luck": {
+  "wiki": "Frank Luck",
+  "card": "Frank Luck"
+ },
+ "sq_goretzka": {
+  "wiki": "Leon Goretzka",
+  "card": "Leon Goretzka"
+ }
 }
