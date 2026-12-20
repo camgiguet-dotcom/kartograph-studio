@@ -8,5 +8,50 @@
    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Schriftzug_Herrenhaeuser_Brauerei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
  ],
- "bn_haakebeck": []
+ "bn_haakebeck": [],
+ "bn_ratsherrn": [
+  {
+   "title": "File:Ratsherrn Brauerei.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "PiaHonolulu",
+   "url": "https://commons.wikimedia.org/wiki/File:Ratsherrn_Brauerei.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ratsherrn_Brauerei.jpg/1280px-Ratsherrn_Brauerei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bn_wernigeroeder": [],
+ "bn_apoldaer": [
+  {
+   "title": "File:Apoldaer Bier.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Giorno2",
+   "url": "https://commons.wikimedia.org/wiki/File:Apoldaer_Bier.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Apoldaer_Bier.jpg/1280px-Apoldaer_Bier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:UmpferstedtBier.JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Jwaller",
+   "url": "https://commons.wikimedia.org/wiki/File:UmpferstedtBier.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/UmpferstedtBier.JPG/1280px-UmpferstedtBier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bn_binding": [
+  {
+   "title": "File:Binding.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Binding.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Binding.jpg/1280px-Binding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bn_koenigsbacher": [],
+ "bn_fuerstenberg": [
+  {
+   "title": "File:Donaueschingen Fürstenberg Brauerei 2.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Flominator",
+   "url": "https://commons.wikimedia.org/wiki/File:Donaueschingen_F%C3%BCrstenberg_Brauerei_2.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Donaueschingen_F%C3%BCrstenberg_Brauerei_2.jpg/1280px-Donaueschingen_F%C3%BCrstenberg_Brauerei_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
 }
