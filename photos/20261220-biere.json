@@ -1,62 +1,62 @@
 {
- "bn_herrenhaeuser": {
-  "wiki": "Herrenhäuser Brauerei",
-  "q": "Herrenhäuser Pilsener Flasche"
- },
- "bn_haakebeck": {
-  "wiki": "Haake-Beck",
-  "q": "Haake-Beck Bier Flasche"
- },
- "bn_ratsherrn": {
-  "wiki": "Ratsherrn Brauerei",
-  "q": "Ratsherrn Pilsner Flasche"
- },
- "bn_wernigeroeder": {
-  "wiki": "Wernigeröder Brauerei",
-  "q": "Wernigeröder Bier Flasche"
- },
- "bn_apoldaer": {
-  "wiki": "Apoldaer Brauerei",
-  "q": "Apoldaer Bier"
- },
- "bn_binding": {
-  "wiki": "Binding-Brauerei",
-  "q": "Binding Bier Flasche"
- },
- "bn_koenigsbacher": {
-  "wiki": "Königsbacher Brauerei",
-  "q": "Königsbacher Pils Flasche"
- },
- "bn_fuerstenberg": {
-  "wiki": "Fürstenberg Brauerei",
-  "q": "Fürstenberg Pils Flasche"
- },
- "bn_augustiner": {
-  "wiki": "Augustiner-Bräu",
-  "q": "Augustiner Helles Flasche"
- },
- "bn_goldochsen": {
-  "wiki": "Gold Ochsen",
-  "q": "Gold Ochsen Bier Flasche"
- },
- "bn_hannen": {
-  "wiki": "Hannen Alt",
-  "q": "Hannen Alt Flasche"
- },
- "bn_koenigpils": {
-  "wiki": "König Pilsener",
-  "q": "König Pilsener Flasche"
- },
- "bn_dab": {
-  "wiki": "Dortmunder Actien-Brauerei",
-  "q": "DAB Dortmunder Bier"
- },
- "bn_landskron": {
-  "wiki": "Landskron Brauerei",
-  "q": "Landskron Bier Flasche"
- },
- "bn_schultheiss": {
-  "wiki": "Schultheiss-Brauerei",
-  "q": "Schultheiss Bier Flasche"
- }
+  "bn_herrenhaeuser": {
+    "wiki": "Herrenhäuser Brauerei",
+    "q": "Herrenhäuser Pilsener Flasche"
+  },
+  "bn_haakebeck": {
+    "wiki": "Haake-Beck",
+    "q": "Haake-Beck Bier Flasche"
+  },
+  "bn_ratsherrn": {
+    "wiki": "Ratsherrn Brauerei",
+    "q": "Ratsherrn Pilsner Flasche"
+  },
+  "bn_wernigeroeder": {
+    "wiki": "Wernigeröder Brauerei",
+    "q": "Wernigeröder Bier Flasche"
+  },
+  "bn_apoldaer": {
+    "wiki": "Apoldaer Brauerei",
+    "q": "Apoldaer Bier"
+  },
+  "bn_binding": {
+    "wiki": "Binding-Brauerei",
+    "q": "Binding Bier Flasche"
+  },
+  "bn_koenigsbacher": {
+    "wiki": "Königsbacher Brauerei",
+    "q": "Königsbacher Pils Flasche"
+  },
+  "bn_fuerstenberg": {
+    "wiki": "Fürstenberg Brauerei",
+    "q": "Fürstenberg Pils Flasche"
+  },
+  "bn_augustiner": {
+    "wiki": "Augustiner-Bräu",
+    "q": "Augustiner Helles Flasche"
+  },
+  "bn_goldochsen": {
+    "wiki": "Gold Ochsen",
+    "q": "Gold Ochsen Bier Flasche"
+  },
+  "bn_hannen": {
+    "wiki": "Hannen Alt",
+    "q": "Hannen Alt Flasche"
+  },
+  "bn_koenigpils": {
+    "wiki": "König Pilsener",
+    "q": "König Pilsener Flasche"
+  },
+  "bn_dab": {
+    "wiki": "Dortmunder Actien-Brauerei",
+    "q": "DAB Dortmunder Bier"
+  },
+  "bn_landskron": {
+    "wiki": "Landskron Brauerei",
+    "q": "Landskron Bier Flasche"
+  },
+  "bn_schultheiss": {
+    "wiki": "Schultheiss-Brauerei",
+    "q": "Schultheiss Bier Flasche"
+  }
 }
