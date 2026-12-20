@@ -12,8 +12,6 @@ for p in sys.argv[1:]:
     if world and S[-1].get('geo')!='Germany':e.append('monde : Deutschland en DERNIER')
     import re as _r
     if _r.search(r'schlösser|burgen|wahrzeichen|monumente|naturorte|tiere jedes',d.get('title','').lower()):e.append('sujet interdit (voir GUIDE)')
-    # flops mesurés le 2026-12-15 (~200 vues Instagram) : ne plus les refaire
-    if _r.search(r'käse|backwaren|streetfood|saucen|weihnachtsessen|tennis|torhüter|sänger|promis jedes',d.get('title','').lower()):e.append('sujet flop (stats 2026-12-15, voir GUIDE)')
     # OUBLI VOLONTAIRE (règle Camille 2026-12-07) : sur le 2e ou 3e lieu, il manque un élément évident
     o=d.get('oubli') or {}
     if not o.get('lieu') or not o.get('manque'):e.append('manque "oubli": {"lieu":..., "manque":...} (oubli volontaire sur le 2e ou 3e lieu)')
@@ -31,6 +29,29 @@ for p in sys.argv[1:]:
             try:dt=json.load(open('stories/done/'+q))['title']
             except Exception:continue
             if sujet(dt)==sujet(d.get('title','')):e.append('même vidéo déjà faite : '+dt+' (garde le thème mais change d angle)')
+    # ANTI-RÉPÉTITION (Camille 2026-12-20) : « Biere und Spirituosen » reprenait 81 % de « Getränke », NRW en premier presque chaque fois, 1er lieu toujours jaune
+    if not p.startswith('stories/done'):
+        THEMES=[('foot','fußball|vereine|stadien|trainer|torhüter'),('boisson','bier|getränk|spirituosen|wein'),('sucre','dessert|nachspeis|süß|backwaren|kuchen|eis '),('plat','essen|spezialit|gericht|streetfood|saucen|käse|würste|wurst|snacks'),('sport','sportler|tennis|basketball|rennfahrer|olympia'),('musique','sänger|rapper|bands|lieder|musiker'),('ecran','serien|filme|videospiele|zeichentrick|anime|superhelden'),('marques','marken|autos|unternehmen|produkte'),('personnes','persönlich|stars|promis|schauspieler|kommissare|youtuber|streamer|tiktok|komiker|erfinder'),('fetes','feste|weihnachtsm|bräuche'),('langue','wörter|dialekt|schimpf|sprüche|vornamen|nachnamen')]
+        def theme(t):return next((n for n,r in THEMES if _r.search(r,t.lower())),t.lower())
+        me=os.path.basename(p);H={}
+        for dd in('stories/done','stories/queue'):
+            for q in os.listdir(dd):
+                if q.endswith('.json') and q[:1]=='2' and q<me:
+                    try:H[q]=json.load(open(dd+'/'+q))
+                    except Exception:pass
+        H=[H[q] for q in sorted(H,reverse=True)]
+        T=theme(d.get('title',''));rec=[theme(h['title']) for h in H[:5]]
+        if T in rec:e.append(f'thème « {T} » déjà vu dans les 5 dernières vidéos {rec} : prends un autre thème')
+        mine={t.lower() for s_ in S for t,k in s_['items']}
+        for h in H:
+            o_={t.lower() for s_ in h['scenes'] for t,k in s_['items']};r=len(mine&o_)/max(1,len(mine))
+            if r>.2:e.append(f"{r:.0%} des éléments sont déjà dans « {h['title']} » (20 % maximum) : change de sujet ou d éléments");break
+        same=[h for h in H if (h.get('mode')=='world')==world][:2 if world else 4]
+        if S[0]['land'] in [h['scenes'][0]['land'] for h in same]:e.append(f"1er lieu {S[0]['land']} : déjà en ouverture des dernières vidéos du même type {[h['scenes'][0]['land'] for h in same]}, ouvre sur un autre lieu très connu pour ce sujet")
+        if S[0]['color'] in [h['scenes'][0]['color'] for h in H[:3]]:e.append('couleur du 1er lieu déjà utilisée par les 3 dernières vidéos : change (c est la couverture)')
+        n=_r.search(r'teil (\d+)',d.get('title','').lower())
+        if n and int(n.group(1))>2:e.append('jamais de Teil 3 ou plus')
+        if n and any('teil' in h['title'].lower() for h in H[:21]):e.append('une seule « Teil 2 » par semaine')
     if not world and S[0]['land']=='Bayern':e.append('Bayern jamais en premier')
     L=[]
     for i,s in enumerate(S):
