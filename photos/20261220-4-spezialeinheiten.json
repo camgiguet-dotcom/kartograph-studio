@@ -1,0 +1,168 @@
+{
+ "sk_sas": {
+  "wiki": "Special Air Service"
+ },
+ "sk_sbs": {
+  "wiki": "Special Boat Service"
+ },
+ "sk_rm": {
+  "wiki": "Royal Marines"
+ },
+ "sk_bri": {
+  "wiki": "Brigade de recherche et d’intervention"
+ },
+ "sk_cmarine": {
+  "wiki": "Commandos Marine"
+ },
+ "sk_legion": {
+  "wiki": "Fremdenlegion"
+ },
+ "sk_rpima": {
+  "wiki": "1er RPIMa"
+ },
+ "sk_geo": {
+  "wiki": "Grupo Especial de Operaciones"
+ },
+ "sk_uei": {
+  "wiki": "Unidad Especial de Intervención (Spanien)"
+ },
+ "sk_moe": {
+  "wiki": "Mando de Operaciones Especiales"
+ },
+ "sk_fgne": {
+  "wiki": "Fuerza de Guerra Naval Especial"
+ },
+ "sk_gis": {
+  "wiki": "Gruppo di Intervento Speciale"
+ },
+ "sk_moschin": {
+  "wiki": "Col Moschin"
+ },
+ "sk_cobra": {
+  "wiki": "Einsatzkommando Cobra"
+ },
+ "sk_jagdk": {
+  "wiki": "Jagdkommando (Bundesheer)"
+ },
+ "sk_wega": {
+  "wiki": "WEGA"
+ },
+ "sk_grom": {
+  "wiki": "GROM"
+ },
+ "sk_formoza": {
+  "wiki": "Formoza"
+ },
+ "sk_jwk": {
+  "wiki": "JWK"
+ },
+ "sk_jaeger": {
+  "wiki": "Jægerkorpset"
+ },
+ "sk_froemand": {
+  "wiki": "Frømandskorpset"
+ },
+ "sk_sirius": {
+  "wiki": "Sirius"
+ },
+ "sk_fsk": {
+  "wiki": "FSK"
+ },
+ "sk_mjk": {
+  "wiki": "Marinejegerkommandoen"
+ },
+ "sk_sog": {
+  "wiki": "SOG"
+ },
+ "sk_kct": {
+  "wiki": "Korps Commandotroepen"
+ },
+ "sk_marsof": {
+  "wiki": "NLMARSOF"
+ },
+ "sk_dsi": {
+  "wiki": "DSI"
+ },
+ "sk_bsb": {
+  "wiki": "BSB"
+ },
+ "sk_seals": {
+  "wiki": "Navy SEALs"
+ },
+ "sk_delta": {
+  "wiki": "Delta Force"
+ },
+ "sk_greenb": {
+  "wiki": "Green Berets"
+ },
+ "sk_hrt": {
+  "wiki": "HRT"
+ },
+ "sk_rangers": {
+  "wiki": "75th Ranger Regiment"
+ },
+ "sk_sasr": {
+  "wiki": "SASR"
+ },
+ "sk_cdo": {
+  "wiki": "2nd Commando Regiment"
+ },
+ "sk_marcos": {
+  "wiki": "MARCOS"
+ },
+ "sk_nsgl": {
+  "wiki": "NSG"
+ },
+ "sk_para": {
+  "wiki": "Para SF"
+ },
+ "sk_garud": {
+  "wiki": "Garud"
+ },
+ "sk_bordo": {
+  "wiki": "Bordo Bereliler"
+ },
+ "sk_jsat": {
+  "wiki": "SAT"
+ },
+ "sk_jsfg": {
+  "wiki": "SFG Japan"
+ },
+ "sk_ksk": {
+  "wiki": "Kommando Spezialkräfte"
+ },
+ "sk_ksm": {
+  "wiki": "Kampfschwimmer"
+ },
+ "sk_gsg": {
+  "wiki": "GSG 9"
+ },
+ "sk_raid": {
+  "wiki": "RAID",
+  "card": "RAID"
+ },
+ "sk_sek": {
+  "wiki": "SEK",
+  "card": "SEK"
+ },
+ "sk_nsg": {
+  "wiki": "Black Cats",
+  "card": "Black Cats"
+ },
+ "sk_wegac": {
+  "wiki": "WEGA",
+  "card": "WEGA"
+ },
+ "sk_comsubin": {
+  "wiki": "COMSUBIN",
+  "card": "COMSUBIN"
+ },
+ "sk_udt": {
+  "wiki": "UDT",
+  "card": "UDT"
+ },
+ "sk_jsst": {
+  "wiki": "SST",
+  "card": "SST"
+ }
+}
