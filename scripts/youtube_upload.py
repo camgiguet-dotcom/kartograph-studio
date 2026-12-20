@@ -5,7 +5,7 @@ Créneaux (heure de Berlin) selon le n° du jour dans le nom AAAAMMJJ-n : 1 -> 1
 Si le créneau est déjà passé : publiée tout de suite."""
 import datetime as dt,json,os,re,sys,time,urllib.parse,urllib.request
 from zoneinfo import ZoneInfo
-SLOTS={1:(12,0),2:(17,0),3:(19,30)}
+SLOTS={1:(12,0),2:(17,0),3:(19,30),4:(18,15),5:(21,0)}  # 4 et 5 = vidéos bonus
 def http(m,u,data=None,h=None,tries=5):
     for i in range(tries):
         try:
