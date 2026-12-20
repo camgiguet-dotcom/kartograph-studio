@@ -9,11 +9,6 @@
   "q": "Marco Bode",
   "card": "Marco Bode"
  },
- "sq_eilts": {
-  "wiki": "Dieter Eilts",
-  "q": "Dieter Eilts",
-  "card": "Dieter Eilts"
- },
  "sq_luck": {
   "wiki": "Frank Luck",
   "q": "Frank Luck",
@@ -23,15 +18,5 @@
   "wiki": "Marcel Halstenberg",
   "q": "Marcel Halstenberg",
   "card": "Marcel Halstenberg"
- },
- "sq_hector": {
-  "wiki": "Jonas Hector",
-  "q": "Jonas Hector",
-  "card": "Jonas Hector"
- },
- "sq_trapp": {
-  "wiki": "Kevin Trapp",
-  "q": "Kevin Trapp",
-  "card": "Kevin Trapp"
  }
 }
