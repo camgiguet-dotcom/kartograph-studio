@@ -1,0 +1,277 @@
+{
+ "title": "Die berühmtesten Sportler jedes Bundeslandes Teil 2",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingssportler fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil drei!"
+ ],
+ "caption": "Die berühmtesten Sportler jedes Bundeslandes Teil 2 🏆⚽ Welcher Sportler fehlt? Schreib es in die Kommentare 👇 #sport #bundesländer #deutschland #fußball #sportler",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Per Mertesacker"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Ilkay Gündogan",
+     "pf_guendogan"
+    ],
+    [
+     "Mats Hummels",
+     "sp_hummels"
+    ],
+    [
+     "Florian Wirtz",
+     "pf_wirtz"
+    ],
+    [
+     "Nico Hülkenberg",
+     "rf_huelkenberg"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Aaron Hunt",
+     "pf_hunt"
+    ],
+    [
+     "Marcel Halstenberg",
+     "sq_halstenberg"
+    ],
+    [
+     "Sandra Auffarth",
+     "sq_auffarth"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Michael Stich",
+     "tn_stich"
+    ],
+    [
+     "Heike Henkel",
+     "sq_henkel"
+    ],
+    [
+     "Jann-Fiete Arp",
+     "pf_arp2"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Max Schmeling",
+     "p_maxschmeling"
+    ],
+    [
+     "Robert Andrich",
+     "pf_andrich"
+    ],
+    [
+     "Maximilian Beier",
+     "pf_beier"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Pierre Littbarski",
+     "pf_littbarski"
+    ],
+    [
+     "Niko Kovač",
+     "sq_kovac"
+    ],
+    [
+     "Kevin-Prince Boateng",
+     "pf_kpboateng"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Jürgen Sparwasser",
+     "pf_sparwasser2"
+    ],
+    [
+     "Marcel Schmelzer",
+     "sp_schmelzer"
+    ],
+    [
+     "Nils Petersen",
+     "pf_petersen"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Kristin Otto",
+     "sq_otto"
+    ],
+    [
+     "Ulf Kirsten",
+     "sq_kirsten"
+    ],
+    [
+     "Anja Mittag",
+     "pf_mittag"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Sven Fischer",
+     "sq_fischer"
+    ],
+    [
+     "Olaf Ludwig",
+     "sq_ludwig"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Sebastian Vettel",
+     "rf_vettel2"
+    ],
+    [
+     "Birgit Prinz",
+     "pf_prinz"
+    ],
+    [
+     "Andreas Möller",
+     "pf_moeller"
+    ],
+    [
+     "Sebastian Kehl",
+     "pf_kehl"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Hans-Peter Briegel",
+     "pf_briegel"
+    ],
+    [
+     "Timo Hildebrand",
+     "sq_hildebrand"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Stefan Kuntz",
+     "sq_kuntz"
+    ],
+    [
+     "Jonas Hector",
+     "sq_hector"
+    ],
+    [
+     "Kevin Trapp",
+     "sq_trapp"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Oliver Kahn",
+     "f_kahn"
+    ],
+    [
+     "Jürgen Klinsmann",
+     "pf_klinsmann"
+    ],
+    [
+     "Jamal Musiala",
+     "f_musiala"
+    ],
+    [
+     "Sami Khedira",
+     "sq_khedira"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Philipp Lahm",
+     "f_lahm"
+    ],
+    [
+     "Gerd Müller",
+     "pt2_gerdmueller"
+    ],
+    [
+     "Lothar Matthäus",
+     "f_matthaeus"
+    ],
+    [
+     "Mario Götze",
+     "sp_goetze"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

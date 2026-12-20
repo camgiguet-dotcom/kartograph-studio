@@ -1,0 +1,299 @@
+{
+ "title": "Die berühmtesten Biere und Spirituosen jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsgetränk fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Biere und Spirituosen jedes Bundeslandes 🍺🥃 Welches Getränk fehlt? Schreib es in die Kommentare 👇 #bier #bundesländer #deutschland #spirituosen #heimat",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Jever"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Krombacher",
+     "bb_krombacher2"
+    ],
+    [
+     "das Veltins",
+     "bb_veltins"
+    ],
+    [
+     "das Warsteiner",
+     "r_warsteiner"
+    ],
+    [
+     "das Früh Kölsch",
+     "bb_frueh"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Jägermeister",
+     "r_jaegermeister"
+    ],
+    [
+     "das Einbecker",
+     "bm_einbecker"
+    ],
+    [
+     "den Doornkaat",
+     "b3_doornkaat"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Becks",
+     "r_becksbottle"
+    ],
+    [
+     "das Hemelinger",
+     "bm_hemelinger"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Astra",
+     "bb_astra"
+    ],
+    [
+     "das Holsten",
+     "bb_holsten"
+    ],
+    [
+     "die Fritz-Kola",
+     "b5_fritzkola2"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Flensburger",
+     "r_flensburger2"
+    ],
+    [
+     "den Pharisäer",
+     "gt_pharisaeer"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Störtebeker",
+     "bm_stoertebeker"
+    ],
+    [
+     "das Lübzer",
+     "bb_luebzer"
+    ],
+    [
+     "das Rostocker",
+     "bm_rostocker"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Berliner Kindl",
+     "q_berlinerkindl"
+    ],
+    [
+     "das Berliner Pilsner",
+     "bb_berlinerpilsner"
+    ],
+    [
+     "die Berliner Weiße",
+     "gt_berlinerweisse"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Rotkäppchen Sekt",
+     "b3_rotkaeppchen"
+    ],
+    [
+     "das Hasseröder",
+     "q_hasseroeder"
+    ],
+    [
+     "den Schierker Feuerstein",
+     "b6_schierker"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Radeberger",
+     "bb_radeberger"
+    ],
+    [
+     "das Wernesgrüner",
+     "r_wernesgruener"
+    ],
+    [
+     "das Ur-Krostitzer",
+     "bb_ur"
+    ],
+    [
+     "das Freiberger",
+     "bm_freiberger"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Köstritzer",
+     "q_koestritzer"
+    ],
+    [
+     "das Altenburger",
+     "bm_altenburger"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Apfelwein",
+     "b6_apfelwein"
+    ],
+    [
+     "das Schöfferhofer",
+     "b6_schoefferhofer"
+    ],
+    [
+     "den Asbach",
+     "ge_asbach"
+    ],
+    [
+     "das Licher",
+     "ge_licher"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Bitburger",
+     "bb_bitburger2"
+    ],
+    [
+     "den Riesling",
+     "gt_riesling"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Karlsberg",
+     "b5_karlsberg2"
+    ],
+    [
+     "das Mixery",
+     "ge_mixery"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Rothaus",
+     "bb_rothaus"
+    ],
+    [
+     "das Dinkelacker",
+     "gt_dinkelacker"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Paulaner",
+     "r_paulaner"
+    ],
+    [
+     "das Erdinger",
+     "bm_erdinger"
+    ],
+    [
+     "das Hofbräu",
+     "bm_hofbraeu"
+    ],
+    [
+     "das Weihenstephaner",
+     "bm_weihenstephan"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

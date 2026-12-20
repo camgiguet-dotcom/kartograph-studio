@@ -1,0 +1,315 @@
+{
+ "title": "Die berühmtesten Filme jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsfilm fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Filme jedes Landes 🌍🎬 Welcher Film fehlt? Schreib es in die Kommentare 👇 #filme #länder #kino #deutschland #hollywood",
+ "oubli": {
+  "lieu": "Großbritannien",
+  "manque": "Harry Potter"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Titanic",
+     "fl_titanic"
+    ],
+    [
+     "Avatar",
+     "fl_avatar"
+    ],
+    [
+     "Star Wars",
+     "fl_starwars"
+    ],
+    [
+     "Jurassic Park",
+     "fl_jurassic"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Notting Hill",
+     "fl_notting"
+    ],
+    [
+     "Love Actually",
+     "fl_lovea"
+    ],
+    [
+     "Bridget Jones",
+     "fl_bridget"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Ziemlich beste Freunde",
+     "fl_intouch"
+    ],
+    [
+     "Die fabelhafte Welt der Amélie",
+     "fl_amelie"
+    ],
+    [
+     "Willkommen bei den Sch’tis",
+     "fl_schtis"
+    ],
+    [
+     "Taxi",
+     "fl_taxi"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Pans Labyrinth",
+     "fl_pans"
+    ],
+    [
+     "Alles über meine Mutter",
+     "fl_mutter"
+    ],
+    [
+     "Das Waisenhaus",
+     "fl_waisenhaus"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Das Leben ist schön",
+     "fl_lebenschoen"
+    ],
+    [
+     "Vier Fäuste für ein Halleluja",
+     "fl_vierfaeuste"
+    ],
+    [
+     "Spiel mir das Lied vom Tod",
+     "fl_lied"
+    ],
+    [
+     "Cinema Paradiso",
+     "fl_cinemap"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Heidi",
+     "fl_heidi"
+    ],
+    [
+     "Die Schweizermacher",
+     "fl_schweizermacher"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Sissi",
+     "fl_sissi"
+    ],
+    [
+     "Funny Games",
+     "fl_funny"
+    ],
+    [
+     "Die Klavierspielerin",
+     "fl_klavier"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Die Olsenbande",
+     "fl_olsen"
+    ],
+    [
+     "Adams Äpfel",
+     "fl_adams"
+    ],
+    [
+     "Die Jagd",
+     "fl_jagd"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Der Hundertjährige",
+     "fl_hundert"
+    ],
+    [
+     "Wie im Himmel",
+     "fl_himmel"
+    ],
+    [
+     "Pippi Langstrumpf",
+     "fl_pippi"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Parasite",
+     "fl_parasite"
+    ],
+    [
+     "Train to Busan",
+     "fl_busan"
+    ],
+    [
+     "Oldboy",
+     "fl_oldboy"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Chihiros Reise ins Zauberland",
+     "fl_chihiro"
+    ],
+    [
+     "Mein Nachbar Totoro",
+     "fl_totoro"
+    ],
+    [
+     "Prinzessin Mononoke",
+     "fl_mononoke"
+    ],
+    [
+     "Das wandelnde Schloss",
+     "fl_howl"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Neuseeland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Der Herr der Ringe",
+     "fl_lotr"
+    ],
+    [
+     "Der Hobbit",
+     "fl_hobbit"
+    ]
+   ],
+   "geo": "New Zealand"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mad Max",
+     "fl_madmax"
+    ],
+    [
+     "Crocodile Dundee",
+     "fl_dundee"
+    ],
+    [
+     "Happy Feet",
+     "fl_happyfeet"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Das Boot",
+     "fl_dasboot"
+    ],
+    [
+     "Der Schuh des Manitu",
+     "fl_manitu"
+    ],
+    [
+     "Good Bye Lenin",
+     "fl_lenin"
+    ],
+    [
+     "Fack ju Göhte",
+     "fl_fack"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
