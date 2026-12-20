@@ -1,0 +1,23 @@
+{
+ "fl_funny": {
+  "wiki": "Funny Games (1997)",
+  "q": "Funny Games (1997)",
+  "card": "Funny Games",
+  "nonfree": true,
+  "en": "Funny Games (1997 film)"
+ },
+ "fl_klavier": {
+  "wiki": "Die Klavierspielerin (Film)",
+  "q": "Die Klavierspielerin (Film)",
+  "card": "Die Klavierspielerin",
+  "nonfree": true,
+  "en": "The Piano Teacher (2001 film)"
+ },
+ "fl_bockerer": {
+  "wiki": "Der Bockerer",
+  "q": "Der Bockerer",
+  "card": "Der Bockerer",
+  "nonfree": true,
+  "en": "Der Bockerer"
+ }
+}
