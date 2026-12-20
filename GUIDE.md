@@ -11,6 +11,44 @@ Chaque vidéo = « [Lieu] hat A, B und C. » lieu après lieu, sur une carte ani
 - `caption` : titre court + question + 2 emojis + « Schreib es in die Kommentare 👇 » + exactement 5 hashtags.
 - VÉRITÉ : chaque élément vient vraiment du lieu (plat typique, naissance de la personne dans ce Land d'aujourd'hui, monument situé là). Au moindre doute, choisis autre chose.
 
+## BANQUE D'IDÉES PRIORITAIRE (Camille, 2026-12-20 : « il a de putains d'idées ») — relevé complet des 97 vidéos du modèle français le 2026-12-20
+On reprend ses IDÉES DE SUJETS, adaptées au public allemand. JAMAIS ses listes, ses textes, ses photos ni ses couvertures : nos éléments sont choisis pour l'Allemagne, avec nos cartes et des photos libres.
+**Chaque jour, au moins 2 des 3 vidéos viennent de cette banque, en commençant par le haut.** Un sujet fait est rayé (il est dans stories/done). Chiffre = vues chez lui.
+Par PAYS (Deutschland en dernier) :
+1. Die Spezialeinheiten jedes Landes (1,1M) : KSK, GSG neun -> écrire sans chiffre, Navy Seals, SAS, GIGN ; unités et insignes, jamais de violence
+2. Die Superhelden jedes Landes (775K)
+3. Die besten Rapper jedes Landes (675K)
+4. Die Brotsorten jedes Landes (627K) : l'Allemagne est LE pays du pain, fin parfaite ; éléments différents de « Backwaren »
+5. Die Anime und Comics jedes Landes (566K)
+6. Die Fabelwesen jedes Landes (566K) : Yeti, Nessie, Drache, Wolpertinger
+7. Die Gruselgeschichten jedes Landes (475K) : légendes urbaines, jamais de vraie victime
+8. Die Sprachen jedes Landes (472K)
+9. Die Kampfsportarten jedes Landes (430K)
+10. Die Apps jedes Landes (426K)
+11. Die Katzenrassen jedes Landes (392K), plus tard Pferderassen (247K), Hunderassen (107K) : Schäferhund et Dackel à la fin
+12. Die Götter jedes Landes (391K) : mythologies antiques seulement (Zeus, Odin, Ra), aucune religion pratiquée aujourd'hui
+13. Die legendären Krieger jedes Landes (345K) : Samurai, Wikinger, Spartaner
+14. Die KIs jedes Landes (334K)
+15. Die Disneyfilme jedes Landes (281K) : le pays où se passe l'histoire
+16. Die Schokoladen jedes Landes (278K)
+17. Die Trachten jedes Landes (209K) : Dirndl et Lederhose à la fin
+18. Die Bösewichte jedes Landes (182K) : personnages de fiction
+19. Die Modemarken jedes Landes (168K), Die Videospielfiguren jedes Landes (136K)
+Par BUNDESLAND :
+1. Die TikToker jedes Bundeslandes (651K)
+2. Die YouTuber und Streamer jedes Bundeslandes (592K)
+3. Die Rapper jedes Bundeslandes (414K en novembre, et son « meilleur rappeur » de décembre : 320K en un jour)
+4. Die Käsesorten jedes Bundeslandes (396K)
+5. Die Dialektwörter jedes Bundeslandes (217K) : Brötchen, Semmel, Schrippe, Moin
+6. Die Städte jedes Bundeslandes (215K) : « Fehlt deine Stadt? »
+7. Die Musiker jedes Bundeslandes (147K)
+8. Die Models und Schönheitsköniginnen jedes Bundeslandes (son « Miss France » : 825K)
+9. Die Realitystars jedes Bundeslandes (125K)
+10. Die Würste jedes Bundeslandes (118K), Die Skigebiete jedes Bundeslandes (111K)
+11. Avant le 24/12 seulement : Die Weihnachtsplätzchen jedes Bundeslandes (ses spécialités de Noël : 82K)
+Ses flops, à ne pas prendre (moins de 25K) : soupes, instruments, villages, animaux dangereux, lieux interdits, rois, repas de Noël par pays, TikTokeurs par pays, fast-foods.
+Interdits chez nous même s'ils marchent chez lui : armes à feu, politique, origines des habitants.
+
 ## NOS PROPRES STATS (analyse du 2026-12-20, 49 vidéos YouTube + 50 Instagram) — PRIORITAIRE sur la liste du modèle plus bas
 - **Problème n°1 : LA RÉPÉTITION.** Du 15 au 20/12 : Promis, Stars, Persönlichkeiten Teil 2, Persönlichkeiten Teil 3 (4 fois la même idée), Traditionsvereine + Sportvereine, Getränke puis Biere und Spirituosen (81 % d'éléments identiques), Nordrhein-Westfalen en ouverture presque à chaque fois, toujours en jaune. Les vues YouTube médianes sont passées de 1 900-3 500 (4-7/12) à 1 000-1 300.
 - **CHAQUE VIDÉO DOIT ÊTRE NEUVE** (validate.py le vérifie) : thème différent des 5 dernières vidéos, 20 % d'éléments déjà vus au maximum, 1er lieu différent des 4 dernières vidéos Bundesländer (2 dernières pour les pays), couleur du 1er lieu différente des 3 dernières vidéos.
@@ -25,8 +63,8 @@ Le public est allemand : il regarde jusqu'au bout pour voir **Deutschland à la 
 - **Priorité 1 (pays, Allemagne forte)** : bières, saucisses, pains, gâteaux, sucreries/bonbons (Haribo…), voitures et marques de voitures, clubs de foot, footballeurs, marques nées dans chaque pays, plats, desserts, fromages, boissons, Noël (en décembre), inventions célèbres.
 - **Priorité 2 (Bundesländer, chacun défend son Land)** : desserts/gâteaux, plats, saucisses, pains, bières, mots de dialecte (Brötchen/Semmel/Schrippe), rappeurs, YouTubeurs/streamers, TikTokeurs, footballeurs, clubs, marques nées dans chaque Land, chanteurs, célébrités.
 - **Pop culture (au plus UNE vidéo par jour)** : séries, films, dessins animés, animés, jeux vidéo, super-héros, acteurs, chanteurs, rappeurs, célébrités de chaque pays. Pour séries/films/jeux/personnages, les photos sont des affiches protégées : demande-les avec `"nonfree":true` (voir Photos) ; ces vidéos ne seront probablement pas rémunérées, c'est accepté.
-Classement mesuré du modèle (vues) : desserts par région 1,9M ; fromages par pays 1,5M ; plats 935K ; dessins animés 929K ; jeux vidéo 915K ; clubs de foot 900K ; sauces 830K ; voitures 626K ; footballeurs 623K ; super-héros 613K ; rappeurs 603K ; youtubeurs par région 589K ; tiktokeurs par région 559K ; animés 558K ; desserts par pays 414K.
-Mélange chaque jour : 3 sujets de genres différents (pas deux sujets de nourriture, pas deux sujets de personnes), au moins 1 Bundesländer et au moins 1 pays. INTERDIT : châteaux, monuments, nature, animaux, sujets neutres sans débat. Jamais DEUX FOIS LA MÊME VIDÉO (regarde les titres dans stories/done) : un thème déjà fait peut revenir, mais sous un AUTRE ANGLE (ex. après « Autos jedes Landes » : « Automarken jedes Bundeslandes », « Rennfahrer jedes Landes » ; après les clubs de foot : « Fußballstadien », « Trikotsponsoren »). validate.py refuse un titre dont le mot-sujet (le mot avant « jedes ») est déjà utilisé.
+Ancien classement du modèle (début décembre, remplacé par la BANQUE D'IDÉES en haut) : desserts par région 1,9M ; fromages par pays 1,5M ; plats 935K ; dessins animés 929K ; jeux vidéo 915K ; clubs de foot 900K ; sauces 830K ; voitures 626K ; footballeurs 623K ; super-héros 613K ; rappeurs 603K ; youtubeurs par région 589K ; tiktokeurs par région 559K ; animés 558K ; desserts par pays 414K.
+Mélange chaque jour : 3 sujets de genres différents (pas deux sujets de nourriture, pas deux sujets de personnes), au moins 1 Bundesländer et au moins 1 pays. INTERDIT : châteaux, monuments, nature, animaux sauvages, sujets neutres sans débat (les races de chats, chiens et chevaux sont permises, voir la banque). Jamais DEUX FOIS LA MÊME VIDÉO (regarde les titres dans stories/done) : un thème déjà fait peut revenir, mais sous un AUTRE ANGLE (ex. après « Autos jedes Landes » : « Automarken jedes Bundeslandes », « Rennfahrer jedes Landes » ; après les clubs de foot : « Fußballstadien », « Trikotsponsoren »). validate.py refuse un titre dont le mot-sujet (le mot avant « jedes ») est déjà utilisé.
 Personnes : uniquement des figures publiques connues, présentées neutrement ; pas de criminels, pas d'enfants. Si un élément n'a pas de belle photo, remplace-le.
 
 ## OUBLI VOLONTAIRE (règle n°1 pour les commentaires, Camille 2026-12-07)
