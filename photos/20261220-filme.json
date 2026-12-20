@@ -1,359 +1,345 @@
 {
-  "fl_titanic": {
-    "wiki": "Titanic (1997)",
-    "q": "Titanic (1997)",
-    "card": "Titanic",
-    "nonfree": true,
-    "en": "Titanic (1997 film)"
-  },
-  "fl_avatar": {
-    "wiki": "Avatar – Aufbruch nach Pandora",
-    "q": "Avatar – Aufbruch nach Pandora",
-    "card": "Avatar",
-    "nonfree": true,
-    "en": "Avatar (2009 film)"
-  },
-  "fl_starwars": {
-    "wiki": "Star Wars",
-    "q": "Star Wars",
-    "card": "Star Wars",
-    "nonfree": true,
-    "en": "Star Wars (film)"
-  },
-  "fl_forrest": {
-    "wiki": "Forrest Gump",
-    "q": "Forrest Gump",
-    "card": "Forrest Gump",
-    "nonfree": true,
-    "en": "Forrest Gump"
-  },
-  "fl_jurassic": {
-    "wiki": "Jurassic Park",
-    "q": "Jurassic Park",
-    "card": "Jurassic Park",
-    "nonfree": true,
-    "en": "Jurassic Park (film)"
-  },
-  "fl_hp": {
-    "wiki": "Harry Potter und der Stein der Weisen (Film)",
-    "q": "Harry Potter und der Stein der Weisen (Film)",
-    "card": "Harry Potter",
-    "nonfree": true,
-    "en": "Harry Potter and the Philosopher's Stone (film)"
-  },
-  "fl_lovea": {
-    "wiki": "Tatsächlich … Liebe",
-    "q": "Tatsächlich … Liebe",
-    "card": "Tatsächlich Liebe",
-    "nonfree": true,
-    "en": "Love Actually"
-  },
-  "fl_notting": {
-    "wiki": "Notting Hill",
-    "q": "Notting Hill",
-    "card": "Notting Hill",
-    "nonfree": true,
-    "en": "Notting Hill (film)"
-  },
-  "fl_bridget": {
-    "wiki": "Bridget Jones – Schokolade zum Frühstück",
-    "q": "Bridget Jones – Schokolade zum Frühstück",
-    "card": "Bridget Jones",
-    "nonfree": true,
-    "en": "Bridget Jones's Diary (film)"
-  },
-  "fl_intouch": {
-    "wiki": "Ziemlich beste Freunde",
-    "q": "Ziemlich beste Freunde",
-    "card": "Ziemlich beste Freunde",
-    "nonfree": true,
-    "en": "The Intouchables"
-  },
-  "fl_amelie": {
-    "wiki": "Die fabelhafte Welt der Amélie",
-    "q": "Die fabelhafte Welt der Amélie",
-    "card": "Die fabelhafte Welt der Amélie",
-    "nonfree": true,
-    "en": "Amélie"
-  },
-  "fl_schtis": {
-    "wiki": "Willkommen bei den Sch’tis",
-    "q": "Willkommen bei den Sch’tis",
-    "card": "Willkommen bei den Sch’tis",
-    "nonfree": true,
-    "en": "Welcome to the Sticks"
-  },
-  "fl_taxi": {
-    "wiki": "Taxi (1998)",
-    "q": "Taxi (1998)",
-    "card": "Taxi",
-    "nonfree": true,
-    "en": "Taxi (1998 film)"
-  },
-  "fl_pans": {
-    "wiki": "Pans Labyrinth",
-    "q": "Pans Labyrinth",
-    "card": "Pans Labyrinth",
-    "nonfree": true,
-    "en": "Pan's Labyrinth"
-  },
-  "fl_mutter": {
-    "wiki": "Alles über meine Mutter",
-    "q": "Alles über meine Mutter",
-    "card": "Alles über meine Mutter",
-    "nonfree": true,
-    "en": "All About My Mother"
-  },
-  "fl_waisenhaus": {
-    "wiki": "Das Waisenhaus (2007)",
-    "q": "Das Waisenhaus (2007)",
-    "card": "Das Waisenhaus",
-    "nonfree": true,
-    "en": "The Orphanage (2007 film)"
-  },
-  "fl_lebenschoen": {
-    "wiki": "Das Leben ist schön",
-    "q": "Das Leben ist schön",
-    "card": "Das Leben ist schön",
-    "nonfree": true,
-    "en": "Life Is Beautiful"
-  },
-  "fl_cinemap": {
-    "wiki": "Cinema Paradiso",
-    "q": "Cinema Paradiso",
-    "card": "Cinema Paradiso",
-    "nonfree": true,
-    "en": "Cinema Paradiso"
-  },
-  "fl_lied": {
-    "wiki": "Spiel mir das Lied vom Tod",
-    "q": "Spiel mir das Lied vom Tod",
-    "card": "Spiel mir das Lied vom Tod",
-    "nonfree": true,
-    "en": "Once Upon a Time in the West"
-  },
-  "fl_vierfaeuste": {
-    "wiki": "Vier Fäuste für ein Halleluja",
-    "q": "Vier Fäuste für ein Halleluja",
-    "card": "Vier Fäuste für ein Halleluja",
-    "nonfree": true,
-    "en": "Trinity Is Still My Name"
-  },
-  "fl_heidi": {
-    "wiki": "Heidi (2015)",
-    "q": "Heidi (2015)",
-    "card": "Heidi",
-    "nonfree": true,
-    "en": "Heidi (2015 film)"
-  },
-  "fl_schweizermacher": {
-    "wiki": "Die Schweizermacher",
-    "q": "Die Schweizermacher",
-    "card": "Die Schweizermacher",
-    "nonfree": true,
-    "en": "The Swissmakers"
-  },
-  "fl_sissi": {
-    "wiki": "Sissi (Film)",
-    "q": "Sissi (Film)",
-    "card": "Sissi",
-    "nonfree": true,
-    "en": "Sissi (film)"
-  },
-  "fl_faelscher": {
-    "wiki": "Die Fälscher",
-    "q": "Die Fälscher",
-    "card": "Die Fälscher",
-    "nonfree": true,
-    "en": "The Counterfeiters (film)"
-  },
-  "fl_olsen": {
-    "wiki": "Die Olsenbande",
-    "q": "Die Olsenbande",
-    "card": "Die Olsenbande",
-    "nonfree": true,
-    "en": "Olsen-banden"
-  },
-  "fl_jagd": {
-    "wiki": "Die Jagd",
-    "q": "Die Jagd",
-    "card": "Die Jagd",
-    "nonfree": true,
-    "en": "The Hunt (2012 film)"
-  },
-  "fl_adams": {
-    "wiki": "Adams Äpfel",
-    "q": "Adams Äpfel",
-    "card": "Adams Äpfel",
-    "nonfree": true,
-    "en": "Adam's Apples"
-  },
-  "fl_hundert": {
-    "wiki": "Der Hundertjährige, der aus dem Fenster stieg und verschwand",
-    "q": "Der Hundertjährige, der aus dem Fenster stieg und verschwand",
-    "card": "Der Hundertjährige",
-    "nonfree": true,
-    "en": "The 100-Year-Old Man Who Climbed Out the Window and Disappeared (film)"
-  },
-  "fl_himmel": {
-    "wiki": "Wie im Himmel",
-    "q": "Wie im Himmel",
-    "card": "Wie im Himmel",
-    "nonfree": true,
-    "en": "As It Is in Heaven"
-  },
-  "fl_pippi": {
-    "wiki": "Pippi Langstrumpf (1969)",
-    "q": "Pippi Langstrumpf (1969)",
-    "card": "Pippi Langstrumpf",
-    "nonfree": true,
-    "en": "Pippi Longstocking (1969 TV series)"
-  },
-  "fl_parasite": {
-    "wiki": "Parasite (2019)",
-    "q": "Parasite (2019)",
-    "card": "Parasite",
-    "nonfree": true,
-    "en": "Parasite (2019 film)"
-  },
-  "fl_busan": {
-    "wiki": "Train to Busan",
-    "q": "Train to Busan",
-    "card": "Train to Busan",
-    "nonfree": true,
-    "en": "Train to Busan"
-  },
-  "fl_oldboy": {
-    "wiki": "Oldboy (2003)",
-    "q": "Oldboy (2003)",
-    "card": "Oldboy",
-    "nonfree": true,
-    "en": "Oldboy (2003 film)"
-  },
-  "fl_chihiro": {
-    "wiki": "Chihiros Reise ins Zauberland",
-    "q": "Chihiros Reise ins Zauberland",
-    "card": "Chihiros Reise ins Zauberland",
-    "nonfree": true,
-    "en": "Spirited Away"
-  },
-  "fl_mononoke": {
-    "wiki": "Prinzessin Mononoke",
-    "q": "Prinzessin Mononoke",
-    "card": "Prinzessin Mononoke",
-    "nonfree": true,
-    "en": "Princess Mononoke"
-  },
-  "fl_totoro": {
-    "wiki": "Mein Nachbar Totoro",
-    "q": "Mein Nachbar Totoro",
-    "card": "Mein Nachbar Totoro",
-    "nonfree": true,
-    "en": "My Neighbor Totoro"
-  },
-  "fl_howl": {
-    "wiki": "Das wandelnde Schloss",
-    "q": "Das wandelnde Schloss",
-    "card": "Das wandelnde Schloss",
-    "nonfree": true,
-    "en": "Howl's Moving Castle (film)"
-  },
-  "fl_lotr": {
-    "wiki": "Der Herr der Ringe: Die Gefährten",
-    "q": "Der Herr der Ringe: Die Gefährten",
-    "card": "Der Herr der Ringe",
-    "nonfree": true,
-    "en": "The Lord of the Rings: The Fellowship of the Ring"
-  },
-  "fl_hobbit": {
-    "wiki": "Der Hobbit: Eine unerwartete Reise",
-    "q": "Der Hobbit: Eine unerwartete Reise",
-    "card": "Der Hobbit",
-    "nonfree": true,
-    "en": "The Hobbit: An Unexpected Journey"
-  },
-  "fl_madmax": {
-    "wiki": "Mad Max",
-    "q": "Mad Max",
-    "card": "Mad Max",
-    "nonfree": true,
-    "en": "Mad Max (franchise)"
-  },
-  "fl_dundee": {
-    "wiki": "Crocodile Dundee – Ein Krokodil zum Küssen",
-    "q": "Crocodile Dundee – Ein Krokodil zum Küssen",
-    "card": "Crocodile Dundee",
-    "nonfree": true,
-    "en": "Crocodile Dundee"
-  },
-  "fl_happyfeet": {
-    "wiki": "Happy Feet",
-    "q": "Happy Feet",
-    "card": "Happy Feet",
-    "nonfree": true,
-    "en": "Happy Feet"
-  },
-  "fl_dasboot": {
-    "wiki": "Das Boot (Film)",
-    "q": "Das Boot (Film)",
-    "card": "Das Boot",
-    "nonfree": true,
-    "en": "Das Boot"
-  },
-  "fl_manitu": {
-    "wiki": "Der Schuh des Manitu",
-    "q": "Der Schuh des Manitu",
-    "card": "Der Schuh des Manitu",
-    "nonfree": true,
-    "en": "Der Schuh des Manitu"
-  },
-  "fl_lenin": {
-    "wiki": "Good Bye, Lenin!",
-    "q": "Good Bye, Lenin!",
-    "card": "Good Bye Lenin",
-    "nonfree": true,
-    "en": "Good Bye Lenin!"
-  },
-  "fl_fack": {
-    "wiki": "Fack ju Göhte",
-    "q": "Fack ju Göhte",
-    "card": "Fack ju Göhte",
-    "nonfree": true,
-    "en": "Fack ju Göhte"
-  },
-  "fl_keinohr": {
-    "wiki": "Keinohrhasen",
-    "q": "Keinohrhasen",
-    "card": "Keinohrhasen",
-    "nonfree": true,
-    "en": "Keinohrhasen"
-  },
-  "fl_lola": {
-    "wiki": "Lola rennt",
-    "q": "Lola rennt",
-    "card": "Lola rennt",
-    "nonfree": true,
-    "en": "Run Lola Run"
-  },
-  "fl_leben": {
-    "wiki": "Das Leben der Anderen",
-    "q": "Das Leben der Anderen",
-    "card": "Das Leben der Anderen",
-    "nonfree": true,
-    "en": "The Lives of Others"
-  },
-  "fl_bern": {
-    "wiki": "Das Wunder von Bern",
-    "q": "Das Wunder von Bern",
-    "card": "Das Wunder von Bern",
-    "nonfree": true,
-    "en": "The Miracle of Bern"
-  },
-  "fl_mrbean": {
-    "wiki": "Mr. Bean macht Ferien",
-    "q": "Mr. Bean macht Ferien",
-    "card": "Mr. Bean",
-    "nonfree": true,
-    "en": "Mr. Bean's Holiday"
-  }
+ "fl_titanic": {
+  "wiki": "Titanic (1997)",
+  "q": "Titanic (1997)",
+  "card": "Titanic",
+  "nonfree": true,
+  "en": "Titanic (1997 film)"
+ },
+ "fl_avatar": {
+  "wiki": "Avatar – Aufbruch nach Pandora",
+  "q": "Avatar – Aufbruch nach Pandora",
+  "card": "Avatar",
+  "nonfree": true,
+  "en": "Avatar (2009 film)"
+ },
+ "fl_starwars": {
+  "wiki": "Star Wars",
+  "q": "Star Wars",
+  "card": "Star Wars",
+  "nonfree": true,
+  "en": "Star Wars (film)"
+ },
+ "fl_forrest": {
+  "wiki": "Forrest Gump",
+  "q": "Forrest Gump",
+  "card": "Forrest Gump",
+  "nonfree": true,
+  "en": "Forrest Gump"
+ },
+ "fl_jurassic": {
+  "wiki": "Jurassic Park",
+  "q": "Jurassic Park",
+  "card": "Jurassic Park",
+  "nonfree": true,
+  "en": "Jurassic Park (film)"
+ },
+ "fl_hp": {
+  "wiki": "Harry Potter und der Stein der Weisen (Film)",
+  "q": "Harry Potter und der Stein der Weisen (Film)",
+  "card": "Harry Potter",
+  "nonfree": true,
+  "en": "Harry Potter and the Philosopher's Stone (film)"
+ },
+ "fl_lovea": {
+  "wiki": "Tatsächlich … Liebe",
+  "q": "Tatsächlich … Liebe",
+  "card": "Tatsächlich Liebe",
+  "nonfree": true,
+  "en": "Love Actually"
+ },
+ "fl_notting": {
+  "wiki": "Notting Hill",
+  "q": "Notting Hill",
+  "card": "Notting Hill",
+  "nonfree": true,
+  "en": "Notting Hill (film)"
+ },
+ "fl_bridget": {
+  "wiki": "Bridget Jones – Schokolade zum Frühstück",
+  "q": "Bridget Jones – Schokolade zum Frühstück",
+  "card": "Bridget Jones",
+  "nonfree": true,
+  "en": "Bridget Jones's Diary (film)"
+ },
+ "fl_intouch": {
+  "wiki": "Ziemlich beste Freunde",
+  "q": "Ziemlich beste Freunde",
+  "card": "Ziemlich beste Freunde",
+  "nonfree": true,
+  "en": "The Intouchables"
+ },
+ "fl_amelie": {
+  "wiki": "Die fabelhafte Welt der Amélie",
+  "q": "Die fabelhafte Welt der Amélie",
+  "card": "Die fabelhafte Welt der Amélie",
+  "nonfree": true,
+  "en": "Amélie"
+ },
+ "fl_schtis": {
+  "wiki": "Willkommen bei den Sch’tis",
+  "q": "Willkommen bei den Sch’tis",
+  "card": "Willkommen bei den Sch’tis",
+  "nonfree": true,
+  "en": "Welcome to the Sticks"
+ },
+ "fl_taxi": {
+  "wiki": "Taxi (1998)",
+  "q": "Taxi (1998)",
+  "card": "Taxi",
+  "nonfree": true,
+  "en": "Taxi (1998 film)"
+ },
+ "fl_pans": {
+  "wiki": "Pans Labyrinth",
+  "q": "Pans Labyrinth",
+  "card": "Pans Labyrinth",
+  "nonfree": true,
+  "en": "Pan's Labyrinth"
+ },
+ "fl_mutter": {
+  "wiki": "Alles über meine Mutter",
+  "q": "Alles über meine Mutter",
+  "card": "Alles über meine Mutter",
+  "nonfree": true,
+  "en": "All About My Mother"
+ },
+ "fl_waisenhaus": {
+  "wiki": "Das Waisenhaus (2007)",
+  "q": "Das Waisenhaus (2007)",
+  "card": "Das Waisenhaus",
+  "nonfree": true,
+  "en": "The Orphanage (2007 film)"
+ },
+ "fl_lebenschoen": {
+  "wiki": "Das Leben ist schön",
+  "q": "Das Leben ist schön",
+  "card": "Das Leben ist schön",
+  "nonfree": true,
+  "en": "Life Is Beautiful"
+ },
+ "fl_cinemap": {
+  "wiki": "Cinema Paradiso",
+  "q": "Cinema Paradiso",
+  "card": "Cinema Paradiso",
+  "nonfree": true,
+  "en": "Cinema Paradiso"
+ },
+ "fl_lied": {
+  "wiki": "Spiel mir das Lied vom Tod",
+  "q": "Spiel mir das Lied vom Tod",
+  "card": "Spiel mir das Lied vom Tod",
+  "nonfree": true,
+  "en": "Once Upon a Time in the West"
+ },
+ "fl_vierfaeuste": {
+  "wiki": "Vier Fäuste für ein Halleluja",
+  "q": "Vier Fäuste für ein Halleluja",
+  "card": "Vier Fäuste für ein Halleluja",
+  "nonfree": true,
+  "en": "Trinity Is Still My Name"
+ },
+ "fl_heidi": {
+  "wiki": "Heidi (2015)",
+  "q": "Heidi (2015)",
+  "card": "Heidi",
+  "nonfree": true,
+  "en": "Heidi (2015 film)"
+ },
+ "fl_schweizermacher": {
+  "wiki": "Die Schweizermacher",
+  "q": "Die Schweizermacher",
+  "card": "Die Schweizermacher",
+  "nonfree": true,
+  "en": "The Swissmakers"
+ },
+ "fl_sissi": {
+  "wiki": "Sissi (Film)",
+  "q": "Sissi (Film)",
+  "card": "Sissi",
+  "nonfree": true,
+  "en": "Sissi (film)"
+ },
+ "fl_faelscher": {
+  "wiki": "Die Fälscher",
+  "q": "Die Fälscher",
+  "card": "Die Fälscher",
+  "nonfree": true,
+  "en": "The Counterfeiters (film)"
+ },
+ "fl_olsen": {
+  "wiki": "Die Olsenbande",
+  "q": "Die Olsenbande",
+  "card": "Die Olsenbande",
+  "nonfree": true,
+  "en": "Olsen-banden"
+ },
+ "fl_jagd": {
+  "wiki": "Die Jagd",
+  "q": "Die Jagd",
+  "card": "Die Jagd",
+  "nonfree": true,
+  "en": "The Hunt (2012 film)"
+ },
+ "fl_adams": {
+  "wiki": "Adams Äpfel",
+  "q": "Adams Äpfel",
+  "card": "Adams Äpfel",
+  "nonfree": true,
+  "en": "Adam's Apples"
+ },
+ "fl_hundert": {
+  "wiki": "Der Hundertjährige, der aus dem Fenster stieg und verschwand",
+  "q": "Der Hundertjährige, der aus dem Fenster stieg und verschwand",
+  "card": "Der Hundertjährige",
+  "nonfree": true,
+  "en": "The 100-Year-Old Man Who Climbed Out the Window and Disappeared (film)"
+ },
+ "fl_himmel": {
+  "wiki": "Wie im Himmel",
+  "q": "Wie im Himmel",
+  "card": "Wie im Himmel",
+  "nonfree": true,
+  "en": "As It Is in Heaven"
+ },
+ "fl_pippi": {
+  "wiki": "Pippi Langstrumpf (1969)",
+  "q": "Pippi Langstrumpf (1969)",
+  "card": "Pippi Langstrumpf",
+  "nonfree": true,
+  "en": "Pippi Longstocking (1969 TV series)"
+ },
+ "fl_parasite": {
+  "wiki": "Parasite (2019)",
+  "q": "Parasite (2019)",
+  "card": "Parasite",
+  "nonfree": true,
+  "en": "Parasite (2019 film)"
+ },
+ "fl_busan": {
+  "wiki": "Train to Busan",
+  "q": "Train to Busan",
+  "card": "Train to Busan",
+  "nonfree": true,
+  "en": "Train to Busan"
+ },
+ "fl_oldboy": {
+  "wiki": "Oldboy (2003)",
+  "q": "Oldboy (2003)",
+  "card": "Oldboy",
+  "nonfree": true,
+  "en": "Oldboy (2003 film)"
+ },
+ "fl_chihiro": {
+  "wiki": "Chihiros Reise ins Zauberland",
+  "q": "Chihiros Reise ins Zauberland",
+  "card": "Chihiros Reise ins Zauberland",
+  "nonfree": true,
+  "en": "Spirited Away"
+ },
+ "fl_mononoke": {
+  "wiki": "Prinzessin Mononoke",
+  "q": "Prinzessin Mononoke",
+  "card": "Prinzessin Mononoke",
+  "nonfree": true,
+  "en": "Princess Mononoke"
+ },
+ "fl_totoro": {
+  "wiki": "Mein Nachbar Totoro",
+  "q": "Mein Nachbar Totoro",
+  "card": "Mein Nachbar Totoro",
+  "nonfree": true,
+  "en": "My Neighbor Totoro"
+ },
+ "fl_howl": {
+  "wiki": "Das wandelnde Schloss",
+  "q": "Das wandelnde Schloss",
+  "card": "Das wandelnde Schloss",
+  "nonfree": true,
+  "en": "Howl's Moving Castle (film)"
+ },
+ "fl_lotr": {
+  "wiki": "Der Herr der Ringe: Die Gefährten",
+  "q": "Der Herr der Ringe: Die Gefährten",
+  "card": "Der Herr der Ringe",
+  "nonfree": true,
+  "en": "The Lord of the Rings: The Fellowship of the Ring"
+ },
+ "fl_hobbit": {
+  "wiki": "Der Hobbit: Eine unerwartete Reise",
+  "q": "Der Hobbit: Eine unerwartete Reise",
+  "card": "Der Hobbit",
+  "nonfree": true,
+  "en": "The Hobbit: An Unexpected Journey"
+ },
+ "fl_madmax": {
+  "wiki": "Mad Max",
+  "q": "Mad Max",
+  "card": "Mad Max",
+  "nonfree": true,
+  "en": "Mad Max (franchise)"
+ },
+ "fl_dundee": {
+  "wiki": "Crocodile Dundee – Ein Krokodil zum Küssen",
+  "q": "Crocodile Dundee – Ein Krokodil zum Küssen",
+  "card": "Crocodile Dundee",
+  "nonfree": true,
+  "en": "Crocodile Dundee"
+ },
+ "fl_happyfeet": {
+  "wiki": "Happy Feet",
+  "q": "Happy Feet",
+  "card": "Happy Feet",
+  "nonfree": true,
+  "en": "Happy Feet"
+ },
+ "fl_dasboot": {
+  "wiki": "Das Boot (Film)",
+  "q": "Das Boot (Film)",
+  "card": "Das Boot",
+  "nonfree": true,
+  "en": "Das Boot"
+ },
+ "fl_manitu": {
+  "wiki": "Der Schuh des Manitu",
+  "q": "Der Schuh des Manitu",
+  "card": "Der Schuh des Manitu",
+  "nonfree": true,
+  "en": "Der Schuh des Manitu"
+ },
+ "fl_lenin": {
+  "wiki": "Good Bye, Lenin!",
+  "q": "Good Bye, Lenin!",
+  "card": "Good Bye Lenin",
+  "nonfree": true,
+  "en": "Good Bye Lenin!"
+ },
+ "fl_fack": {
+  "wiki": "Fack ju Göhte",
+  "q": "Fack ju Göhte",
+  "card": "Fack ju Göhte",
+  "nonfree": true,
+  "en": "Fack ju Göhte"
+ },
+ "fl_keinohr": {
+  "wiki": "Keinohrhasen",
+  "q": "Keinohrhasen",
+  "card": "Keinohrhasen",
+  "nonfree": true,
+  "en": "Keinohrhasen"
+ },
+ "fl_lola": {
+  "wiki": "Lola rennt",
+  "q": "Lola rennt",
+  "card": "Lola rennt",
+  "nonfree": true,
+  "en": "Run Lola Run"
+ },
+ "fl_leben": {
+  "wiki": "Das Leben der Anderen",
+  "q": "Das Leben der Anderen",
+  "card": "Das Leben der Anderen",
+  "nonfree": true,
+  "en": "The Lives of Others"
+ }
 }
