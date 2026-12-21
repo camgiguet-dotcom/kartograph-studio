@@ -8,203 +8,153 @@
   "q": "Akita Inu"
  },
  "hd_mops": {
-  "wiki": "Mops (Hunderasse)",
-  "q": "Mops dog"
+  "wiki": "Mops (Hunderasse)"
  },
  "hd_shihtzu": {
-  "wiki": "Shih Tzu",
-  "q": "Shih Tzu"
+  "wiki": "Shih Tzu"
  },
  "hd_pekinese": {
-  "wiki": "Pekingese",
-  "q": "Pekingese dog"
+  "wiki": "Pekingese"
  },
  "hd_chowchow": {
-  "wiki": "Chow-Chow",
-  "q": "Chow Chow"
+  "wiki": "Chow-Chow"
  },
  "hd_samojede": {
-  "wiki": "Samojede (Hund)",
-  "q": "Samoyed dog"
+  "wiki": "Samojede (Hund)"
  },
  "hd_husky": {
-  "wiki": "Siberian Husky",
-  "q": "Siberian Husky"
+  "wiki": "Siberian Husky"
  },
  "hd_barsoi": {
-  "wiki": "Barsoi",
-  "q": "Borzoi dog"
+  "wiki": "Barsoi"
  },
  "hd_vizsla": {
-  "wiki": "Magyar Vizsla",
-  "q": "Vizsla dog"
+  "wiki": "Magyar Vizsla"
  },
  "hd_puli": {
-  "wiki": "Puli",
-  "q": "Puli dog"
+  "wiki": "Puli"
  },
  "hd_komondor": {
-  "wiki": "Komondor",
-  "q": "Komondor dog"
+  "wiki": "Komondor"
  },
  "hd_canecorso": {
-  "wiki": "Cane Corso Italiano",
-  "q": "Cane Corso"
+  "wiki": "Cane Corso Italiano"
  },
  "hd_bologneser": {
-  "wiki": "Bologneser",
-  "q": "Bolognese dog"
+  "wiki": "Bologneser"
  },
  "hd_windspiel": {
-  "wiki": "Italienisches Windspiel",
-  "q": "Italian Greyhound"
+  "wiki": "Italienisches Windspiel"
  },
  "hd_berner": {
-  "wiki": "Berner Sennenhund",
-  "q": "Bernese Mountain Dog"
+  "wiki": "Berner Sennenhund"
  },
  "hd_bernhardiner": {
-  "wiki": "Bernhardiner",
-  "q": "Saint Bernard dog"
+  "wiki": "Bernhardiner"
  },
  "hd_appenzeller": {
-  "wiki": "Appenzeller Sennenhund",
-  "q": "Appenzeller Sennenhund"
+  "wiki": "Appenzeller Sennenhund"
  },
  "hd_frenchie": {
-  "wiki": "Französische Bulldogge",
-  "q": "French Bulldog"
+  "wiki": "Französische Bulldogge"
  },
  "hd_briard": {
-  "wiki": "Briard",
-  "q": "Briard"
+  "wiki": "Briard"
  },
  "hd_papillon": {
-  "wiki": "Papillon (Hunderasse)",
-  "q": "Papillon dog"
+  "wiki": "Papillon (Hunderasse)"
  },
  "hd_podenco": {
-  "wiki": "Podenco",
-  "q": "Podenco"
+  "wiki": "Podenco"
  },
  "hd_galgo": {
-  "wiki": "Galgo Español",
-  "q": "Galgo Español"
+  "wiki": "Galgo Español"
  },
  "hd_wasserhund": {
-  "wiki": "Spanischer Wasserhund",
-  "q": "Spanish Water Dog"
+  "wiki": "Spanischer Wasserhund"
  },
  "hd_portwasserhund": {
-  "wiki": "Portugiesischer Wasserhund",
-  "q": "Portuguese Water Dog"
+  "wiki": "Portugiesischer Wasserhund"
  },
  "hd_serra": {
-  "wiki": "Cão da Serra da Estrela",
-  "q": "Estrela Mountain Dog"
+  "wiki": "Cão da Serra da Estrela"
  },
  "hd_malinois": {
-  "wiki": "Malinois",
-  "q": "Belgian Malinois"
+  "wiki": "Malinois"
  },
  "hd_griffon": {
-  "wiki": "Brüsseler Griffon",
-  "q": "Brussels Griffon"
+  "wiki": "Brüsseler Griffon"
  },
  "hd_labrador": {
-  "wiki": "Labrador Retriever",
-  "q": "Labrador Retriever"
+  "wiki": "Labrador Retriever"
  },
  "hd_golden": {
-  "wiki": "Golden Retriever",
-  "q": "Golden Retriever"
+  "wiki": "Golden Retriever"
  },
  "hd_bulldogge": {
-  "wiki": "Englische Bulldogge",
-  "q": "English Bulldog"
+  "wiki": "Englische Bulldogge"
  },
  "hd_corgi": {
-  "wiki": "Welsh Corgi",
-  "q": "Welsh Corgi"
+  "wiki": "Welsh Corgi"
  },
  "hd_yorkie": {
-  "wiki": "Yorkshire Terrier",
-  "q": "Yorkshire Terrier"
+  "wiki": "Yorkshire Terrier"
  },
  "hd_setter": {
-  "wiki": "Irish Setter",
-  "q": "Irish Setter"
+  "wiki": "Irish Setter"
  },
  "hd_wolfhound": {
-  "wiki": "Irischer Wolfshund",
-  "q": "Irish Wolfhound"
+  "wiki": "Irischer Wolfshund"
  },
  "hd_kerryblue": {
-  "wiki": "Kerry Blue Terrier",
-  "q": "Kerry Blue Terrier"
+  "wiki": "Kerry Blue Terrier"
  },
  "hd_elchhund": {
-  "wiki": "Norwegischer Elchhund Grau",
-  "q": "Norwegian Elkhound"
+  "wiki": "Norwegischer Elchhund Grau"
  },
  "hd_lundehund": {
-  "wiki": "Norwegischer Lundehund",
-  "q": "Norwegian Lundehund"
+  "wiki": "Norwegischer Lundehund"
  },
  "hd_malamute": {
-  "wiki": "Alaskan Malamute",
-  "q": "Alaskan Malamute"
+  "wiki": "Alaskan Malamute"
  },
  "hd_boston": {
-  "wiki": "Boston Terrier",
-  "q": "Boston Terrier"
+  "wiki": "Boston Terrier"
  },
  "hd_chihuahua": {
-  "wiki": "Chihuahua (Hunderasse)",
-  "q": "Chihuahua dog"
+  "wiki": "Chihuahua (Hunderasse)"
  },
  "hd_xolo": {
-  "wiki": "Xoloitzcuintle",
-  "q": "Xoloitzcuintle"
+  "wiki": "Xoloitzcuintle"
  },
  "hd_schaefer": {
-  "wiki": "Deutscher Schäferhund",
-  "q": "German Shepherd"
+  "wiki": "Deutscher Schäferhund"
  },
  "hd_dackel": {
-  "wiki": "Dackel",
-  "q": "Dachshund"
+  "wiki": "Dackel"
  },
  "hd_rottweiler": {
-  "wiki": "Rottweiler",
-  "q": "Rottweiler"
+  "wiki": "Rottweiler"
  },
  "hd_dobermann": {
-  "wiki": "Dobermann",
-  "q": "Dobermann"
+  "wiki": "Dobermann"
  },
  "hd_boxer": {
-  "wiki": "Deutscher Boxer",
-  "q": "German Boxer"
+  "wiki": "Deutscher Boxer"
  },
  "hd_dalmatiner": {
-  "wiki": "Dalmatiner",
-  "q": "Dalmatian dog"
+  "wiki": "Dalmatiner"
  },
  "hd_neufundlaender": {
-  "wiki": "Neufundländer (Hund)",
-  "q": "Newfoundland dog"
+  "wiki": "Neufundländer (Hund)"
  },
  "hd_afghane": {
-  "wiki": "Afghanischer Windhund",
-  "q": "Afghan Hound"
+  "wiki": "Afghanischer Windhund"
  },
  "hd_jackrussell": {
-  "wiki": "Jack Russell Terrier",
-  "q": "Jack Russell Terrier"
+  "wiki": "Jack Russell Terrier"
  },
  "hd_pudel": {
-  "wiki": "Pudel",
-  "q": "Poodle"
+  "wiki": "Pudel"
  }
 }
