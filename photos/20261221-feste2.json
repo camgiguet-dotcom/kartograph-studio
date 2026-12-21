@@ -1,0 +1,98 @@
+{
+ "fw_tomatina": {
+  "wiki": "La Tomatina",
+  "card": "La Tomatina"
+ },
+ "fw_feria": {
+  "wiki": "Feria de Abril",
+  "card": "Feria de Abril"
+ },
+ "fw_teneriffa": {
+  "wiki": "Carnival of Santa Cruz de Tenerife",
+  "card": "Karneval Teneriffa"
+ },
+ "fw_venedig": {
+  "wiki": "Carnival of Venice",
+  "card": "Karneval von Venedig"
+ },
+ "fw_sanremo": {
+  "wiki": "Sanremo Music Festival",
+  "card": "Sanremo Festival"
+ },
+ "fw_viareggio": {
+  "wiki": "Carnival of Viareggio",
+  "card": "Karneval von Viareggio"
+ },
+ "fw_nizza": {
+  "wiki": "Nice Carnival",
+  "card": "Karneval von Nizza"
+ },
+ "fw_lumieres": {
+  "wiki": "Fête des Lumières",
+  "card": "Fête des Lumières"
+ },
+ "fw_guyfawkes2": {
+  "wiki": "Bonfire Night",
+  "card": "Guy Fawkes Night"
+ },
+ "fw_edinburgh": {
+  "wiki": "Edinburgh Festival Fringe",
+  "card": "Edinburgh Fringe"
+ },
+ "fw_tomorrowland": {
+  "wiki": "Tomorrowland (festival)",
+  "card": "Tomorrowland"
+ },
+ "fw_binche": {
+  "wiki": "Carnival of Binche",
+  "card": "Karneval von Binche"
+ },
+ "fw_pukkelpop": {
+  "wiki": "Pukkelpop",
+  "card": "Pukkelpop"
+ },
+ "fw_koningsdag": {
+  "wiki": "Koningsdag",
+  "card": "Koningsdag"
+ },
+ "fw_sail": {
+  "wiki": "Sail Amsterdam",
+  "card": "Sail Amsterdam"
+ },
+ "fw_midsommar": {
+  "wiki": "Midsummer",
+  "card": "Mittsommer"
+ },
+ "fw_sapporo": {
+  "wiki": "Sapporo Snow Festival",
+  "card": "Schneefest Sapporo"
+ },
+ "fw_gion": {
+  "wiki": "Gion Matsuri",
+  "card": "Gion Matsuri"
+ },
+ "fw_nebuta": {
+  "wiki": "Nebuta Matsuri",
+  "card": "Nebuta Matsuri"
+ },
+ "fw_neujahr": {
+  "wiki": "Chinese New Year",
+  "card": "Chinesisches Neujahr"
+ },
+ "fw_laternen": {
+  "wiki": "Lantern Festival",
+  "card": "Laternenfest"
+ },
+ "fw_montreal": {
+  "wiki": "Montreal International Jazz Festival",
+  "card": "Montreal Jazz Festival"
+ },
+ "fw_rockamring": {
+  "wiki": "Rock am Ring and Rock im Park",
+  "card": "Rock am Ring"
+ },
+ "fw_sydneynye": {
+  "wiki": "Sydney New Year's Eve",
+  "card": "Silvester in Sydney"
+ }
+}
