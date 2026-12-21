@@ -1,0 +1,162 @@
+{
+ "hd_shiba": [
+  1,
+  "A"
+ ],
+ "hd_akita": [
+  0,
+  "A"
+ ],
+ "hd_mops": [
+  0,
+  "A"
+ ],
+ "hd_shihtzu": [
+  1,
+  "A"
+ ],
+ "hd_pekinese": [
+  0,
+  "A"
+ ],
+ "hd_husky": [
+  0,
+  "A"
+ ],
+ "hd_barsoi": [
+  0,
+  "A"
+ ],
+ "hd_vizsla": [
+  0,
+  "A"
+ ],
+ "hd_puli": [
+  0,
+  "A"
+ ],
+ "hd_komondor": [
+  0,
+  "A"
+ ],
+ "hd_canecorso": [
+  1,
+  "A"
+ ],
+ "hd_bologneser": [
+  0,
+  "A"
+ ],
+ "hd_windspiel": [
+  0,
+  "A"
+ ],
+ "hd_berner": [
+  1,
+  "A"
+ ],
+ "hd_bernhardiner": [
+  0,
+  "A"
+ ],
+ "hd_appenzeller": [
+  0,
+  "A"
+ ],
+ "hd_frenchie": [
+  0,
+  "B"
+ ],
+ "hd_briard": [
+  0,
+  "A"
+ ],
+ "hd_galgo": [
+  1,
+  "A"
+ ],
+ "hd_wasserhund": [
+  0,
+  "A"
+ ],
+ "hd_portwasserhund": [
+  0,
+  "A"
+ ],
+ "hd_serra": [
+  1,
+  "A"
+ ],
+ "hd_malinois": [
+  0,
+  "A"
+ ],
+ "hd_labrador": [
+  0,
+  "A"
+ ],
+ "hd_golden": [
+  0,
+  "A"
+ ],
+ "hd_bulldogge": [
+  0,
+  "A"
+ ],
+ "hd_yorkie": [
+  0,
+  "A"
+ ],
+ "hd_setter": [
+  0,
+  "A"
+ ],
+ "hd_wolfhund": [
+  0,
+  "A"
+ ],
+ "hd_lundehund": [
+  0,
+  "A"
+ ],
+ "hd_malamute": [
+  0,
+  "A"
+ ],
+ "hd_boston": [
+  1,
+  "A"
+ ],
+ "hd_chihuahua": [
+  0,
+  "A"
+ ],
+ "hd_xolo": [
+  1,
+  "B"
+ ],
+ "hd_schaefer": [
+  1,
+  "A"
+ ],
+ "hd_dackel": [
+  1,
+  "A"
+ ],
+ "hd_rottweiler": [
+  0,
+  "A"
+ ],
+ "hd_dobermann": [
+  0,
+  "A"
+ ],
+ "hd_dalmatiner": [
+  0,
+  "A"
+ ],
+ "hd_jackrussell": [
+  1,
+  "B"
+ ]
+}
