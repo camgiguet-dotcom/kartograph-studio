@@ -1,0 +1,77 @@
+{
+ "cm_potsdam": {
+  "wiki": "Schloss Sanssouci",
+  "card": "Potsdam",
+  "q": "Schloss Sanssouci"
+ },
+ "cm_potsdam2": {
+  "wiki": "Neues Palais (Potsdam)",
+  "card": "Potsdam",
+  "q": "Neues Palais Potsdam"
+ },
+ "cm_potsdam3": {
+  "wiki": "Brandenburger Tor (Potsdam)",
+  "card": "Potsdam",
+  "q": "Brandenburger Tor Potsdam"
+ },
+ "cm_heidelberg": {
+  "wiki": "Heidelberger Schloss",
+  "card": "Heidelberg",
+  "q": "Heidelberger Schloss"
+ },
+ "cm_heidelberg2": {
+  "wiki": "Heiliggeistkirche (Heidelberg)",
+  "card": "Heidelberg",
+  "q": "Heiliggeistkirche Heidelberg"
+ },
+ "cm_heidelberg3": {
+  "wiki": "Karl-Theodor-Brücke",
+  "card": "Heidelberg",
+  "q": "Alte Brücke Heidelberg"
+ },
+ "cm_karlsruhe": {
+  "wiki": "Karlsruher Schloss",
+  "card": "Karlsruhe",
+  "q": "Karlsruher Schloss"
+ },
+ "cm_karlsruhe2": {
+  "wiki": "Karlsruhe Pyramide",
+  "card": "Karlsruhe",
+  "q": "Pyramide Karlsruhe Marktplatz"
+ },
+ "cm_wuerzburg": {
+  "wiki": "Würzburger Residenz",
+  "card": "Würzburg",
+  "q": "Würzburger Residenz"
+ },
+ "cm_wuerzburg2": {
+  "wiki": "Alte Mainbrücke",
+  "card": "Würzburg",
+  "q": "Alte Mainbrücke Würzburg"
+ },
+ "cm_mannheim": {
+  "wiki": "Wasserturm (Mannheim)",
+  "card": "Mannheim",
+  "q": "Wasserturm Mannheim"
+ },
+ "cm_goettingen": {
+  "wiki": "Gänseliesel (Göttingen)",
+  "card": "Göttingen",
+  "q": "Gänseliesel Göttingen"
+ },
+ "cm_wolfsburg": {
+  "wiki": "Autostadt",
+  "card": "Wolfsburg",
+  "q": "Autostadt Wolfsburg"
+ },
+ "cm_wolfsburg2": {
+  "wiki": "Schloss Wolfsburg",
+  "card": "Wolfsburg",
+  "q": "Schloss Wolfsburg"
+ },
+ "cm_dessau": {
+  "wiki": "Bauhaus Dessau",
+  "card": "Dessau",
+  "q": "Bauhaus Dessau"
+ }
+}
