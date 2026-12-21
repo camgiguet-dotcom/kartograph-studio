@@ -1,0 +1,210 @@
+{
+ "hd_shiba": {
+  "wiki": "Shiba",
+  "q": "Shiba Inu"
+ },
+ "hd_akita": {
+  "wiki": "Akita Inu",
+  "q": "Akita Inu"
+ },
+ "hd_mops": {
+  "wiki": "Mops (Hunderasse)",
+  "q": "Mops dog"
+ },
+ "hd_shihtzu": {
+  "wiki": "Shih Tzu",
+  "q": "Shih Tzu"
+ },
+ "hd_pekinese": {
+  "wiki": "Pekingese",
+  "q": "Pekingese dog"
+ },
+ "hd_chowchow": {
+  "wiki": "Chow-Chow",
+  "q": "Chow Chow"
+ },
+ "hd_samojede": {
+  "wiki": "Samojede (Hund)",
+  "q": "Samoyed dog"
+ },
+ "hd_husky": {
+  "wiki": "Siberian Husky",
+  "q": "Siberian Husky"
+ },
+ "hd_barsoi": {
+  "wiki": "Barsoi",
+  "q": "Borzoi dog"
+ },
+ "hd_vizsla": {
+  "wiki": "Magyar Vizsla",
+  "q": "Vizsla dog"
+ },
+ "hd_puli": {
+  "wiki": "Puli",
+  "q": "Puli dog"
+ },
+ "hd_komondor": {
+  "wiki": "Komondor",
+  "q": "Komondor dog"
+ },
+ "hd_canecorso": {
+  "wiki": "Cane Corso Italiano",
+  "q": "Cane Corso"
+ },
+ "hd_bologneser": {
+  "wiki": "Bologneser",
+  "q": "Bolognese dog"
+ },
+ "hd_windspiel": {
+  "wiki": "Italienisches Windspiel",
+  "q": "Italian Greyhound"
+ },
+ "hd_berner": {
+  "wiki": "Berner Sennenhund",
+  "q": "Bernese Mountain Dog"
+ },
+ "hd_bernhardiner": {
+  "wiki": "Bernhardiner",
+  "q": "Saint Bernard dog"
+ },
+ "hd_appenzeller": {
+  "wiki": "Appenzeller Sennenhund",
+  "q": "Appenzeller Sennenhund"
+ },
+ "hd_frenchie": {
+  "wiki": "Französische Bulldogge",
+  "q": "French Bulldog"
+ },
+ "hd_briard": {
+  "wiki": "Briard",
+  "q": "Briard"
+ },
+ "hd_papillon": {
+  "wiki": "Papillon (Hunderasse)",
+  "q": "Papillon dog"
+ },
+ "hd_podenco": {
+  "wiki": "Podenco",
+  "q": "Podenco"
+ },
+ "hd_galgo": {
+  "wiki": "Galgo Español",
+  "q": "Galgo Español"
+ },
+ "hd_wasserhund": {
+  "wiki": "Spanischer Wasserhund",
+  "q": "Spanish Water Dog"
+ },
+ "hd_portwasserhund": {
+  "wiki": "Portugiesischer Wasserhund",
+  "q": "Portuguese Water Dog"
+ },
+ "hd_serra": {
+  "wiki": "Cão da Serra da Estrela",
+  "q": "Estrela Mountain Dog"
+ },
+ "hd_malinois": {
+  "wiki": "Malinois",
+  "q": "Belgian Malinois"
+ },
+ "hd_griffon": {
+  "wiki": "Brüsseler Griffon",
+  "q": "Brussels Griffon"
+ },
+ "hd_labrador": {
+  "wiki": "Labrador Retriever",
+  "q": "Labrador Retriever"
+ },
+ "hd_golden": {
+  "wiki": "Golden Retriever",
+  "q": "Golden Retriever"
+ },
+ "hd_bulldogge": {
+  "wiki": "Englische Bulldogge",
+  "q": "English Bulldog"
+ },
+ "hd_corgi": {
+  "wiki": "Welsh Corgi",
+  "q": "Welsh Corgi"
+ },
+ "hd_yorkie": {
+  "wiki": "Yorkshire Terrier",
+  "q": "Yorkshire Terrier"
+ },
+ "hd_setter": {
+  "wiki": "Irish Setter",
+  "q": "Irish Setter"
+ },
+ "hd_wolfhound": {
+  "wiki": "Irischer Wolfshund",
+  "q": "Irish Wolfhound"
+ },
+ "hd_kerryblue": {
+  "wiki": "Kerry Blue Terrier",
+  "q": "Kerry Blue Terrier"
+ },
+ "hd_elchhund": {
+  "wiki": "Norwegischer Elchhund Grau",
+  "q": "Norwegian Elkhound"
+ },
+ "hd_lundehund": {
+  "wiki": "Norwegischer Lundehund",
+  "q": "Norwegian Lundehund"
+ },
+ "hd_malamute": {
+  "wiki": "Alaskan Malamute",
+  "q": "Alaskan Malamute"
+ },
+ "hd_boston": {
+  "wiki": "Boston Terrier",
+  "q": "Boston Terrier"
+ },
+ "hd_chihuahua": {
+  "wiki": "Chihuahua (Hunderasse)",
+  "q": "Chihuahua dog"
+ },
+ "hd_xolo": {
+  "wiki": "Xoloitzcuintle",
+  "q": "Xoloitzcuintle"
+ },
+ "hd_schaefer": {
+  "wiki": "Deutscher Schäferhund",
+  "q": "German Shepherd"
+ },
+ "hd_dackel": {
+  "wiki": "Dackel",
+  "q": "Dachshund"
+ },
+ "hd_rottweiler": {
+  "wiki": "Rottweiler",
+  "q": "Rottweiler"
+ },
+ "hd_dobermann": {
+  "wiki": "Dobermann",
+  "q": "Dobermann"
+ },
+ "hd_boxer": {
+  "wiki": "Deutscher Boxer",
+  "q": "German Boxer"
+ },
+ "hd_dalmatiner": {
+  "wiki": "Dalmatiner",
+  "q": "Dalmatian dog"
+ },
+ "hd_neufundlaender": {
+  "wiki": "Neufundländer (Hund)",
+  "q": "Newfoundland dog"
+ },
+ "hd_afghane": {
+  "wiki": "Afghanischer Windhund",
+  "q": "Afghan Hound"
+ },
+ "hd_jackrussell": {
+  "wiki": "Jack Russell Terrier",
+  "q": "Jack Russell Terrier"
+ },
+ "hd_pudel": {
+  "wiki": "Pudel",
+  "q": "Poodle"
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "ci_dresden": {
+  "wiki": "Dresden",
+  "q": "Dresden Stadtansicht",
+  "card": "Dresden"
+ },
+ "ci_leipzig": {
+  "wiki": "Leipzig",
+  "q": "Leipzig Stadtansicht",
+  "card": "Leipzig"
+ },
+ "ci_chemnitz": {
+  "wiki": "Chemnitz",
+  "q": "Chemnitz Stadtansicht",
+  "card": "Chemnitz"
+ },
+ "ci_magdeburg": {
+  "wiki": "Magdeburg",
+  "q": "Magdeburg Stadtansicht",
+  "card": "Magdeburg"
+ },
+ "ci_halle": {
+  "wiki": "Halle (Saale)",
+  "q": "Halle (Saale) Stadtansicht",
+  "card": "Halle"
+ },
+ "ci_dessau": {
+  "wiki": "Dessau-Roßlau",
+  "q": "Dessau-Roßlau Stadtansicht",
+  "card": "Dessau-Roßlau"
+ },
+ "ci_cottbus": {
+  "wiki": "Cottbus",
+  "q": "Cottbus Stadtansicht",
+  "card": "Cottbus"
+ },
+ "ci_brandenburg": {
+  "wiki": "Brandenburg an der Havel",
+  "q": "Brandenburg an der Havel Stadtansicht",
+  "card": "Brandenburg an der Havel"
+ },
+ "ci_frankfurtoder": {
+  "wiki": "Frankfurt (Oder)",
+  "q": "Frankfurt (Oder) Stadtansicht",
+  "card": "Frankfurt an der Oder"
+ },
+ "ci_rostock": {
+  "wiki": "Rostock",
+  "q": "Rostock Stadtansicht",
+  "card": "Rostock"
+ },
+ "ci_schwerin": {
+  "wiki": "Schwerin",
+  "q": "Schwerin Stadtansicht",
+  "card": "Schwerin"
+ },
+ "ci_stralsund": {
+  "wiki": "Stralsund",
+  "q": "Stralsund Stadtansicht",
+  "card": "Stralsund"
+ },
+ "ci_kiel": {
+  "wiki": "Kiel",
+  "q": "Kiel Stadtansicht",
+  "card": "Kiel"
+ },
+ "ci_luebeck": {
+  "wiki": "Lübeck",
+  "q": "Lübeck Stadtansicht",
+  "card": "Lübeck"
+ },
+ "ci_flensburg": {
+  "wiki": "Flensburg",
+  "q": "Flensburg Stadtansicht",
+  "card": "Flensburg"
+ },
+ "ci_bremen": {
+  "wiki": "Bremen",
+  "q": "Bremen Stadtansicht",
+  "card": "Bremen"
+ },
+ "ci_bremerhaven": {
+  "wiki": "Bremerhaven",
+  "q": "Bremerhaven Stadtansicht",
+  "card": "Bremerhaven"
+ },
+ "ci_hannover": {
+  "wiki": "Hannover",
+  "q": "Hannover Stadtansicht",
+  "card": "Hannover"
+ },
+ "ci_braunschweig": {
+  "wiki": "Braunschweig",
+  "q": "Braunschweig Stadtansicht",
+  "card": "Braunschweig"
+ },
+ "ci_wolfsburg": {
+  "wiki": "Wolfsburg",
+  "q": "Wolfsburg Stadtansicht",
+  "card": "Wolfsburg"
+ },
+ "ci_osnabrueck": {
+  "wiki": "Osnabrück",
+  "q": "Osnabrück Stadtansicht",
+  "card": "Osnabrück"
+ },
+ "ci_koeln": {
+  "wiki": "Köln",
+  "q": "Köln Stadtansicht",
+  "card": "Köln"
+ },
+ "ci_duesseldorf": {
+  "wiki": "Düsseldorf",
+  "q": "Düsseldorf Stadtansicht",
+  "card": "Düsseldorf"
+ },
+ "ci_dortmund": {
+  "wiki": "Dortmund",
+  "q": "Dortmund Stadtansicht",
+  "card": "Dortmund"
+ },
+ "ci_essen": {
+  "wiki": "Essen",
+  "q": "Essen Stadtansicht",
+  "card": "Essen"
+ },
+ "ci_mainz": {
+  "wiki": "Mainz",
+  "q": "Mainz Stadtansicht",
+  "card": "Mainz"
+ },
+ "ci_koblenz": {
+  "wiki": "Koblenz",
+  "q": "Koblenz Stadtansicht",
+  "card": "Koblenz"
+ },
+ "ci_trier": {
+  "wiki": "Trier",
+  "q": "Trier Stadtansicht",
+  "card": "Trier"
+ },
+ "ci_saarbruecken": {
+  "wiki": "Saarbrücken",
+  "q": "Saarbrücken Stadtansicht",
+  "card": "Saarbrücken"
+ },
+ "ci_saarlouis": {
+  "wiki": "Saarlouis",
+  "q": "Saarlouis Stadtansicht",
+  "card": "Saarlouis"
+ },
+ "ci_stuttgart": {
+  "wiki": "Stuttgart",
+  "q": "Stuttgart Stadtansicht",
+  "card": "Stuttgart"
+ },
+ "ci_heidelberg": {
+  "wiki": "Heidelberg",
+  "q": "Heidelberg Stadtansicht",
+  "card": "Heidelberg"
+ },
+ "ci_freiburg": {
+  "wiki": "Freiburg im Breisgau",
+  "q": "Freiburg im Breisgau Stadtansicht",
+  "card": "Freiburg"
+ },
+ "ci_karlsruhe": {
+  "wiki": "Karlsruhe",
+  "q": "Karlsruhe Stadtansicht",
+  "card": "Karlsruhe"
+ },
+ "ci_frankfurt": {
+  "wiki": "Frankfurt am Main",
+  "q": "Frankfurt am Main Stadtansicht",
+  "card": "Frankfurt am Main"
+ },
+ "ci_wiesbaden": {
+  "wiki": "Wiesbaden",
+  "q": "Wiesbaden Stadtansicht",
+  "card": "Wiesbaden"
+ },
+ "ci_kassel": {
+  "wiki": "Kassel",
+  "q": "Kassel Stadtansicht",
+  "card": "Kassel"
+ },
+ "ci_darmstadt": {
+  "wiki": "Darmstadt",
+  "q": "Darmstadt Stadtansicht",
+  "card": "Darmstadt"
+ },
+ "ci_erfurt": {
+  "wiki": "Erfurt",
+  "q": "Erfurt Stadtansicht",
+  "card": "Erfurt"
+ },
+ "ci_jena": {
+  "wiki": "Jena",
+  "q": "Jena Stadtansicht",
+  "card": "Jena"
+ },
+ "ci_weimar": {
+  "wiki": "Weimar",
+  "q": "Weimar Stadtansicht",
+  "card": "Weimar"
+ },
+ "ci_muenchen": {
+  "wiki": "München",
+  "q": "München Stadtansicht",
+  "card": "München"
+ },
+ "ci_nuernberg": {
+  "wiki": "Nürnberg",
+  "q": "Nürnberg Stadtansicht",
+  "card": "Nürnberg"
+ },
+ "ci_augsburg": {
+  "wiki": "Augsburg",
+  "q": "Augsburg Stadtansicht",
+  "card": "Augsburg"
+ },
+ "ci_regensburg": {
+  "wiki": "Regensburg",
+  "q": "Regensburg Stadtansicht",
+  "card": "Regensburg"
+ },
+ "ci_goettingen": {
+  "wiki": "Göttingen",
+  "q": "Göttingen Stadtansicht",
+  "card": "Göttingen"
+ },
+ "ci_potsdam": {
+  "wiki": "Potsdam",
+  "q": "Potsdam Stadtansicht",
+  "card": "Potsdam"
+ }
+}
