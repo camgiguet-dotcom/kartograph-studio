@@ -1,0 +1,66 @@
+{
+ "hd_pudel2": {
+  "wiki": "Pudel",
+  "q": "Standard Poodle"
+ },
+ "hd_pudel3": {
+  "wiki": "Großpudel",
+  "q": "Großpudel Hund"
+ },
+ "hd_corgi2": {
+  "wiki": "Welsh Corgi Pembroke",
+  "q": "Pembroke Welsh Corgi"
+ },
+ "hd_corgi3": {
+  "wiki": "Welsh Corgi",
+  "q": "Welsh Corgi dog"
+ },
+ "hd_dalmatiner2": {
+  "wiki": "Dalmatiner",
+  "q": "Dalmatian dog"
+ },
+ "hd_dogge": {
+  "wiki": "Deutsche Dogge",
+  "q": "Deutsche Dogge"
+ },
+ "hd_boxer2": {
+  "wiki": "Deutscher Boxer",
+  "q": "Boxer dog"
+ },
+ "hd_chowchow2": {
+  "wiki": "Chow-Chow",
+  "q": "Chow Chow dog"
+ },
+ "hd_neufi": {
+  "wiki": "Neufundländer (Hunderasse)",
+  "q": "Newfoundland dog"
+ },
+ "hd_afghane2": {
+  "wiki": "Afghanischer Windhund",
+  "q": "Afghan Hound"
+ },
+ "hd_ridgeback": {
+  "wiki": "Rhodesian Ridgeback",
+  "q": "Rhodesian Ridgeback"
+ },
+ "hd_yorkie2": {
+  "wiki": "Yorkshire Terrier",
+  "q": "Yorkshire Terrier"
+ },
+ "hd_collie": {
+  "wiki": "Collie",
+  "q": "Rough Collie"
+ },
+ "hd_hovawart": {
+  "wiki": "Hovawart",
+  "q": "Hovawart"
+ },
+ "hd_pinscher": {
+  "wiki": "Deutscher Pinscher",
+  "q": "Deutscher Pinscher"
+ },
+ "hd_schnauzer": {
+  "wiki": "Schnauzer",
+  "q": "Schnauzer dog"
+ }
+}
