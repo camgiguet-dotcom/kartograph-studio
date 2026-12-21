@@ -1,0 +1,166 @@
+{
+ "fv_halloween": {
+  "wiki": "Halloween",
+  "card": "Halloween"
+ },
+ "fv_thanksgiving": {
+  "wiki": "Thanksgiving",
+  "card": "Thanksgiving"
+ },
+ "fv_mardigras": {
+  "wiki": "Mardi Gras",
+  "card": "Mardi Gras"
+ },
+ "fv_coachella": {
+  "wiki": "Coachella Valley Music and Arts Festival",
+  "card": "Coachella"
+ },
+ "fv_rio": {
+  "wiki": "Karneval in Rio de Janeiro",
+  "card": "Karneval in Rio"
+ },
+ "fv_rockinrio": {
+  "wiki": "Rock in Rio",
+  "card": "Rock in Rio"
+ },
+ "fv_muertos": {
+  "wiki": "Día de Muertos",
+  "card": "Tag der Toten"
+ },
+ "fv_cinco": {
+  "wiki": "Cinco de Mayo",
+  "card": "Cinco de Mayo"
+ },
+ "fv_tomatina": {
+  "wiki": "La Tomatina",
+  "card": "La Tomatina"
+ },
+ "fv_fallas": {
+  "wiki": "Fallas",
+  "card": "Las Fallas"
+ },
+ "fv_venedig": {
+  "wiki": "Karneval von Venedig",
+  "card": "Karneval von Venedig"
+ },
+ "fv_mostra": {
+  "wiki": "Internationale Filmfestspiele von Venedig",
+  "card": "Filmfestspiele Venedig"
+ },
+ "fv_fetemusique": {
+  "wiki": "Fête de la Musique",
+  "card": "Fête de la Musique"
+ },
+ "fv_nizza": {
+  "wiki": "Karneval von Nizza",
+  "card": "Karneval von Nizza"
+ },
+ "fv_cannes": {
+  "wiki": "Internationale Filmfestspiele von Cannes",
+  "card": "Filmfestspiele Cannes"
+ },
+ "fv_guyfawkes": {
+  "wiki": "Guy Fawkes Night",
+  "card": "Guy Fawkes Night"
+ },
+ "fv_notting": {
+  "wiki": "Notting Hill Carnival",
+  "card": "Notting Hill Carnival"
+ },
+ "fv_glastonbury": {
+  "wiki": "Glastonbury Festival",
+  "card": "Glastonbury"
+ },
+ "fv_tomorrowland": {
+  "wiki": "Tomorrowland (Festival)",
+  "card": "Tomorrowland"
+ },
+ "fv_gentse": {
+  "wiki": "Gentse Feesten",
+  "card": "Gentse Feesten"
+ },
+ "fv_opernball": {
+  "wiki": "Wiener Opernball",
+  "card": "Wiener Opernball"
+ },
+ "fv_salzburger": {
+  "wiki": "Salzburger Festspiele",
+  "card": "Salzburger Festspiele"
+ },
+ "fv_novarock": {
+  "wiki": "Nova Rock",
+  "card": "Nova Rock"
+ },
+ "fv_basler": {
+  "wiki": "Basler Fasnacht",
+  "card": "Basler Fasnacht"
+ },
+ "fv_streetparade": {
+  "wiki": "Street Parade",
+  "card": "Street Parade"
+ },
+ "fv_montreux": {
+  "wiki": "Montreux Jazz Festival",
+  "card": "Montreux Jazz Festival"
+ },
+ "fv_midsommar": {
+  "wiki": "Mittsommer",
+  "card": "Mittsommer"
+ },
+ "fv_swedenrock": {
+  "wiki": "Sweden Rock Festival",
+  "card": "Sweden Rock"
+ },
+ "fv_hanami": {
+  "wiki": "Hanami",
+  "card": "Hanami"
+ },
+ "fv_sapporo": {
+  "wiki": "Sapporo-Schneefest",
+  "card": "Schneefest Sapporo"
+ },
+ "fv_neujahr": {
+  "wiki": "Chinesisches Neujahrsfest",
+  "card": "Chinesisches Neujahr"
+ },
+ "fv_drachenboot": {
+  "wiki": "Drachenbootfest",
+  "card": "Drachenbootfest"
+ },
+ "fv_laternenfest": {
+  "wiki": "Laternenfest (China)",
+  "card": "Laternenfest"
+ },
+ "fv_songkran": {
+  "wiki": "Songkran",
+  "card": "Songkran"
+ },
+ "fv_loykrathong": {
+  "wiki": "Loy Krathong",
+  "card": "Loy Krathong"
+ },
+ "fv_vivid": {
+  "wiki": "Vivid Sydney",
+  "card": "Vivid Sydney"
+ },
+ "fv_sydneynye": {
+  "wiki": "Sylvester in Sydney",
+  "card": "Silvester in Sydney"
+ },
+ "fv_rockamring": {
+  "wiki": "Rock am Ring und Rock im Park",
+  "card": "Rock am Ring"
+ },
+ "fv_sziget": {
+  "wiki": "Sziget Festival",
+  "card": "Sziget"
+ },
+ "fv_roskilde": {
+  "wiki": "Roskilde Festival",
+  "card": "Roskilde Festival"
+ },
+ "fv_karneval_nq": {
+  "wiki": "Karneval von Québec",
+  "card": "Karneval von Québec"
+ }
+}
