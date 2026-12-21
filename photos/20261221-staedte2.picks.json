@@ -1,0 +1,42 @@
+{
+ "cj_dresden": [
+  0,
+  "C"
+ ],
+ "cj_leipzig": [
+  0,
+  "C"
+ ],
+ "cj_rostock": [
+  0,
+  "C"
+ ],
+ "cj_braunschweig": [
+  0,
+  "C"
+ ],
+ "cj_koeln": [
+  1,
+  "C"
+ ],
+ "cj_essen": [
+  1,
+  "C"
+ ],
+ "cj_frankfurt": [
+  1,
+  "C"
+ ],
+ "cj_augsburg": [
+  0,
+  "C"
+ ],
+ "cj_aachen": [
+  0,
+  "C"
+ ],
+ "cj_celle": [
+  1,
+  "C"
+ ]
+}

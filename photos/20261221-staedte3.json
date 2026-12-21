@@ -1,0 +1,107 @@
+{
+ "cl_hannover": {
+  "wiki": "Neues Rathaus (Hannover)",
+  "card": "Hannover",
+  "q": "Neues Rathaus Hannover"
+ },
+ "cl_hannover2": {
+  "wiki": "Hannover",
+  "card": "Hannover",
+  "q": "Hannover Maschsee"
+ },
+ "cl_wolfsburg": {
+  "wiki": "Autostadt",
+  "card": "Wolfsburg",
+  "q": "Autostadt Wolfsburg"
+ },
+ "cl_wolfsburg2": {
+  "wiki": "Volkswagen-Werk Wolfsburg",
+  "card": "Wolfsburg",
+  "q": "Volkswagenwerk Wolfsburg"
+ },
+ "cl_stuttgart": {
+  "wiki": "Fernsehturm Stuttgart",
+  "card": "Stuttgart",
+  "q": "Fernsehturm Stuttgart"
+ },
+ "cl_stuttgart2": {
+  "wiki": "Neues Schloss (Stuttgart)",
+  "card": "Stuttgart",
+  "q": "Neues Schloss Stuttgart"
+ },
+ "cl_karlsruhe": {
+  "wiki": "Schloss Karlsruhe",
+  "card": "Karlsruhe",
+  "q": "Schloss Karlsruhe"
+ },
+ "cl_heidelberg": {
+  "wiki": "Alte Brücke (Heidelberg)",
+  "card": "Heidelberg",
+  "q": "Alte Brücke Heidelberg"
+ },
+ "cl_heidelberg2": {
+  "wiki": "Heidelberger Schloss",
+  "card": "Heidelberg",
+  "q": "Heidelberger Schloss"
+ },
+ "cl_mannheim": {
+  "wiki": "Wasserturm (Mannheim)",
+  "card": "Mannheim",
+  "q": "Wasserturm Mannheim"
+ },
+ "cl_ulm": {
+  "wiki": "Ulmer Münster",
+  "card": "Ulm",
+  "q": "Ulmer Münster"
+ },
+ "cl_regensburg": {
+  "wiki": "Steinerne Brücke (Regensburg)",
+  "card": "Regensburg",
+  "q": "Steinerne Brücke Regensburg"
+ },
+ "cl_regensburg2": {
+  "wiki": "Regensburger Dom",
+  "card": "Regensburg",
+  "q": "Regensburger Dom"
+ },
+ "cl_wuerzburg": {
+  "wiki": "Würzburger Residenz",
+  "card": "Würzburg",
+  "q": "Würzburger Residenz"
+ },
+ "cl_dessau": {
+  "wiki": "Bauhaus Dessau",
+  "card": "Dessau",
+  "q": "Bauhaus Dessau Gebäude"
+ },
+ "cl_potsdam": {
+  "wiki": "Schloss Sanssouci",
+  "card": "Potsdam",
+  "q": "Schloss Sanssouci"
+ },
+ "cl_potsdam2": {
+  "wiki": "Potsdam",
+  "card": "Potsdam",
+  "q": "Potsdam Brandenburger Tor"
+ },
+ "cl_muenster": {
+  "wiki": "Prinzipalmarkt",
+  "card": "Münster",
+  "q": "Prinzipalmarkt Münster"
+ },
+ "cl_bonn": {
+  "wiki": "Beethoven-Denkmal (Bonn)",
+  "card": "Bonn",
+  "q": "Bonn Marktplatz Rathaus"
+ },
+ "cl_goettingen": {
+  "wiki": "Gänseliesel (Göttingen)",
+  "card": "Göttingen",
+  "q": "Gänseliesel Göttingen"
+ },
+ "cl_regensburgalt": {
+  "wiki": "Regensburg",
+  "card": "Regensburg",
+  "q": "Regensburg Altstadt"
+ }
+}
