@@ -16352,76 +16352,6 @@
   "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg"
  ],
  [
-  "hd_samojede2",
-  "File:Samoyed dog two year old female dllu.jpg",
-  "CC BY-SA 4.0",
-  "Dllu",
-  "https://commons.wikimedia.org/wiki/File:Samoyed_dog_two_year_old_female_dllu.jpg"
- ],
- [
-  "hd_papillon2",
-  "File:Spaniel miniaturowy kontynentalny phalene 546.jpg",
-  "CC BY-SA 3.0",
-  "Pleple2000",
-  "https://commons.wikimedia.org/wiki/File:Spaniel_miniaturowy_kontynentalny_phalene_546.jpg"
- ],
- [
-  "hd_bouvier",
-  "File:Bouvier.JPG",
-  "CC BY-SA 3.0",
-  "Basco at Dutch Wikipedia\n\n(Original text: annekedirven@tiscali.nl)",
-  "https://commons.wikimedia.org/wiki/File:Bouvier.JPG"
- ],
- [
-  "hd_tolling",
-  "File:Duck Toller.jpg",
-  "Public domain",
-  "Cal119 at English Wikipedia",
-  "https://commons.wikimedia.org/wiki/File:Duck_Toller.jpg"
- ],
- [
-  "hd_cattledog",
-  "File:MCh. Silverbarn's Ulfi a3 q.jpg",
-  "CC BY-SA 4.0",
-  "Eva Holderegger Walser",
-  "https://commons.wikimedia.org/wiki/File:MCh._Silverbarn%27s_Ulfi_a3_q.jpg"
- ],
- [
-  "hd_kelpie",
-  "File:Australien Kelpie.jpg",
-  "CC BY-SA 3.0",
-  "",
-  "https://commons.wikimedia.org/wiki/File:Australien_Kelpie.jpg"
- ],
- [
-  "hd_keeshond",
-  "File:Keeshond Majic standing cropped.jpg",
-  "CC BY 2.0",
-  "dancing with wolves",
-  "https://commons.wikimedia.org/wiki/File:Keeshond_Majic_standing_cropped.jpg"
- ],
- [
-  "hd_kooiker",
-  "File:Kooiker03.jpg",
-  "CC BY 2.5",
-  "",
-  "https://commons.wikimedia.org/wiki/File:Kooiker03.jpg"
- ],
- [
-  "hd_ovtscharka",
-  "File:Owczarek kaukaski 65.jpg",
-  "CC BY-SA 3.0",
-  "Pleple2000",
-  "https://commons.wikimedia.org/wiki/File:Owczarek_kaukaski_65.jpg"
- ],
- [
-  "hd_wolfhund",
-  "File:TWH-jolly.JPG",
-  "CC BY-SA 3.0",
-  "Margo-CzW at Dutch Wikipedia",
-  "https://commons.wikimedia.org/wiki/File:TWH-jolly.JPG"
- ],
- [
   "fv_halloween",
   "File:Halloween Jack-o'-lantern.jpg",
   "CC BY-SA 3.0",
@@ -17092,5 +17022,89 @@
   "CC BY-SA 3.0",
   "Pelz",
   "https://commons.wikimedia.org/wiki/File:Filou_DSC01224_ji.jpg"
+ ],
+ [
+  "hd_bouvier",
+  "File:Bouvier.JPG",
+  "CC BY-SA 3.0",
+  "Basco at Dutch Wikipedia\n\n(Original text: annekedirven@tiscali.nl)",
+  "https://commons.wikimedia.org/wiki/File:Bouvier.JPG"
+ ],
+ [
+  "hd_cattledog",
+  "File:MCh. Silverbarn's Ulfi a3 q.jpg",
+  "CC BY-SA 4.0",
+  "Eva Holderegger Walser",
+  "https://commons.wikimedia.org/wiki/File:MCh._Silverbarn%27s_Ulfi_a3_q.jpg"
+ ],
+ [
+  "hd_keeshond",
+  "File:Keeshond Majic standing cropped.jpg",
+  "CC BY 2.0",
+  "dancing with wolves",
+  "https://commons.wikimedia.org/wiki/File:Keeshond_Majic_standing_cropped.jpg"
+ ],
+ [
+  "hd_kelpie",
+  "File:Australien Kelpie.jpg",
+  "CC BY-SA 3.0",
+  "",
+  "https://commons.wikimedia.org/wiki/File:Australien_Kelpie.jpg"
+ ],
+ [
+  "hd_kooiker",
+  "File:Kooiker03.jpg",
+  "CC BY 2.5",
+  "",
+  "https://commons.wikimedia.org/wiki/File:Kooiker03.jpg"
+ ],
+ [
+  "hd_ovtscharka",
+  "File:Owczarek kaukaski 65.jpg",
+  "CC BY-SA 3.0",
+  "Pleple2000",
+  "https://commons.wikimedia.org/wiki/File:Owczarek_kaukaski_65.jpg"
+ ],
+ [
+  "hd_papillon2",
+  "File:Spaniel miniaturowy kontynentalny phalene 546.jpg",
+  "CC BY-SA 3.0",
+  "Pleple2000",
+  "https://commons.wikimedia.org/wiki/File:Spaniel_miniaturowy_kontynentalny_phalene_546.jpg"
+ ],
+ [
+  "hd_podenco2",
+  "File:Podenco z ibizy 645.jpg",
+  "CC BY-SA 3.0",
+  "Jan Eduard, corrected by Pleple2000",
+  "https://commons.wikimedia.org/wiki/File:Podenco_z_ibizy_645.jpg"
+ ],
+ [
+  "hd_samojede2",
+  "File:Samoyed dog two year old female dllu.jpg",
+  "CC BY-SA 4.0",
+  "Dllu",
+  "https://commons.wikimedia.org/wiki/File:Samoyed_dog_two_year_old_female_dllu.jpg"
+ ],
+ [
+  "hd_schapendoes",
+  "File:Nederlandse-schapendoes-02.jpg",
+  "Public domain",
+  "Jennifernl123 Angela van Lieshout",
+  "https://commons.wikimedia.org/wiki/File:Nederlandse-schapendoes-02.jpg"
+ ],
+ [
+  "hd_tolling",
+  "File:Duck Toller.jpg",
+  "Public domain",
+  "Cal119 at English Wikipedia",
+  "https://commons.wikimedia.org/wiki/File:Duck_Toller.jpg"
+ ],
+ [
+  "hd_wolfhund",
+  "File:TWH-jolly.JPG",
+  "CC BY-SA 3.0",
+  "Margo-CzW at Dutch Wikipedia",
+  "https://commons.wikimedia.org/wiki/File:TWH-jolly.JPG"
  ]
 ]
