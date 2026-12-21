@@ -1,0 +1,344 @@
+{
+ "title": "Die berühmtesten Hunderassen jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingsrasse fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Hunderassen jedes Landes 🐕🌍 Welche Rasse fehlt? Schreib es in die Kommentare 👇 #hunde #hunderassen #länder #deutschland #schäferhund",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Pudel"
+ },
+ "scenes": [
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Bernhardiner",
+     "hd_bernhardiner"
+    ],
+    [
+     "den Berner Sennenhund",
+     "hd_berner"
+    ],
+    [
+     "den Appenzeller Sennenhund",
+     "hd_appenzeller"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Französische Bulldogge",
+     "hd_frenchie"
+    ],
+    [
+     "den Briard",
+     "hd_briard"
+    ],
+    [
+     "den Papillon",
+     "hd_papillon2"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Cane Corso",
+     "hd_canecorso"
+    ],
+    [
+     "den Bologneser",
+     "hd_bologneser"
+    ],
+    [
+     "das Italienische Windspiel",
+     "hd_windspiel"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Galgo Español",
+     "hd_galgo"
+    ],
+    [
+     "den Podenco",
+     "hd_podenco2"
+    ],
+    [
+     "den Spanischen Wasserhund",
+     "hd_wasserhund"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Portugiesischen Wasserhund",
+     "hd_portwasserhund"
+    ],
+    [
+     "den Estrela Berghund",
+     "hd_serra"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Malinois",
+     "hd_malinois"
+    ],
+    [
+     "den Bouvier",
+     "hd_bouvier"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Keeshond",
+     "hd_keeshond"
+    ],
+    [
+     "den Kooikerhondje",
+     "hd_kooiker"
+    ],
+    [
+     "den Schapendoes",
+     "hd_schapendoes"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Labrador",
+     "hd_labrador"
+    ],
+    [
+     "den Golden Retriever",
+     "hd_golden"
+    ],
+    [
+     "die Englische Bulldogge",
+     "hd_bulldogge"
+    ],
+    [
+     "den Yorkshire Terrier",
+     "hd_yorkie"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Irish Setter",
+     "hd_setter"
+    ],
+    [
+     "den Irish Wolfhound",
+     "hd_wolfhound"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Ungarn",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Vizsla",
+     "hd_vizsla"
+    ],
+    [
+     "den Puli",
+     "hd_puli"
+    ],
+    [
+     "den Komondor",
+     "hd_komondor"
+    ]
+   ],
+   "geo": "Hungary"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Sibirischen Husky",
+     "hd_husky"
+    ],
+    [
+     "den Barsoi",
+     "hd_barsoi"
+    ],
+    [
+     "den Samojeden",
+     "hd_samojede2"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Mops",
+     "hd_mops"
+    ],
+    [
+     "den Shih Tzu",
+     "hd_shihtzu"
+    ],
+    [
+     "den Pekinesen",
+     "hd_pekinese"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Shiba Inu",
+     "hd_shiba"
+    ],
+    [
+     "den Akita Inu",
+     "hd_akita"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Australian Cattle Dog",
+     "hd_cattledog"
+    ],
+    [
+     "den Kelpie",
+     "hd_kelpie"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Alaskan Malamute",
+     "hd_malamute"
+    ],
+    [
+     "den Boston Terrier",
+     "hd_boston"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Chihuahua",
+     "hd_chihuahua"
+    ],
+    [
+     "den Xoloitzcuintle",
+     "hd_xolo"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Deutschen Schäferhund",
+     "hd_schaefer"
+    ],
+    [
+     "den Dackel",
+     "hd_dackel"
+    ],
+    [
+     "den Rottweiler",
+     "hd_rottweiler"
+    ],
+    [
+     "den Dobermann",
+     "hd_dobermann"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}

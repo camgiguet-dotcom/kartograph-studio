@@ -1,0 +1,292 @@
+{
+ "title": "Die berühmtesten Städte jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Stadt fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Städte jedes Bundeslandes 🏙️🇩🇪 Welche Stadt fehlt? Schreib es in die Kommentare 👇 #städte #bundesländer #deutschland #heimat #reisen",
+ "oubli": {
+  "lieu": "Brandenburg",
+  "manque": "Potsdam"
+ },
+ "scenes": [
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Dresden",
+     "cj_dresden"
+    ],
+    [
+     "Leipzig",
+     "cj_leipzig"
+    ],
+    [
+     "Chemnitz",
+     "ci_chemnitz"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Magdeburg",
+     "ci_magdeburg"
+    ],
+    [
+     "Halle",
+     "ci_halle"
+    ],
+    [
+     "Wernigerode",
+     "ck_wernigerode"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Cottbus",
+     "ci_cottbus"
+    ],
+    [
+     "Brandenburg an der Havel",
+     "ci_brandenburg"
+    ],
+    [
+     "Frankfurt an der Oder",
+     "ci_frankfurtoder"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Rostock",
+     "cj_rostock"
+    ],
+    [
+     "Schwerin",
+     "ci_schwerin"
+    ],
+    [
+     "Stralsund",
+     "ci_stralsund"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Kiel",
+     "ci_kiel"
+    ],
+    [
+     "Lübeck",
+     "ci_luebeck"
+    ],
+    [
+     "Flensburg",
+     "ci_flensburg"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Bremen",
+     "ci_bremen"
+    ],
+    [
+     "Bremerhaven",
+     "ci_bremerhaven"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Hannover",
+     "ck_hannover"
+    ],
+    [
+     "Braunschweig",
+     "cj_braunschweig"
+    ],
+    [
+     "Osnabrück",
+     "ci_osnabrueck"
+    ],
+    [
+     "Celle",
+     "cj_celle"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Köln",
+     "cj_koeln"
+    ],
+    [
+     "Düsseldorf",
+     "ci_duesseldorf"
+    ],
+    [
+     "Dortmund",
+     "ci_dortmund"
+    ],
+    [
+     "Essen",
+     "cj_essen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Mainz",
+     "ci_mainz"
+    ],
+    [
+     "Koblenz",
+     "ci_koblenz"
+    ],
+    [
+     "Trier",
+     "ci_trier"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Saarbrücken",
+     "ci_saarbruecken"
+    ],
+    [
+     "Saarlouis",
+     "ci_saarlouis"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Stuttgart",
+     "ck_stuttgart2"
+    ],
+    [
+     "Freiburg",
+     "ci_freiburg"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Frankfurt am Main",
+     "cj_frankfurt"
+    ],
+    [
+     "Wiesbaden",
+     "ci_wiesbaden"
+    ],
+    [
+     "Kassel",
+     "ci_kassel"
+    ],
+    [
+     "Darmstadt",
+     "ci_darmstadt"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Erfurt",
+     "ci_erfurt"
+    ],
+    [
+     "Jena",
+     "ci_jena"
+    ],
+    [
+     "Weimar",
+     "ci_weimar"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "München",
+     "ci_muenchen"
+    ],
+    [
+     "Nürnberg",
+     "ci_nuernberg"
+    ],
+    [
+     "Augsburg",
+     "cj_augsburg"
+    ],
+    [
+     "Regensburg",
+     "ck_regensburg"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

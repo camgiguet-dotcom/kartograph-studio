@@ -1,0 +1,308 @@
+{
+ "title": "Die berühmtesten Feste jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsfest fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Feste jedes Landes 🎉🌍 Welches Fest fehlt? Schreib es in die Kommentare 👇 #feste #karneval #festival #länder #deutschland",
+ "oubli": {
+  "lieu": "Spanien",
+  "manque": "La Tomatina"
+ },
+ "scenes": [
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Karneval in Rio",
+     "fv_rio"
+    ],
+    [
+     "das Rock in Rio",
+     "fv_rockinrio"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Fallas in Valencia",
+     "fv_fallas"
+    ],
+    [
+     "die Feria de Abril",
+     "fw_feria"
+    ],
+    [
+     "den Karneval auf Teneriffa",
+     "fw_teneriffa"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Karneval von Venedig",
+     "fw_venedig"
+    ],
+    [
+     "das Sanremo Festival",
+     "fw_sanremo"
+    ],
+    [
+     "die Filmfestspiele von Venedig",
+     "fv_mostra"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Fête des Lumières",
+     "fw_lumieres"
+    ],
+    [
+     "den Karneval von Nizza",
+     "fw_nizza"
+    ],
+    [
+     "das Fête de la Musique",
+     "fv_fetemusique"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Tomorrowland",
+     "fw_tomorrowland"
+    ],
+    [
+     "den Karneval von Binche",
+     "fw_binche"
+    ],
+    [
+     "die Gentse Feesten",
+     "fv_gentse"
+    ]
+   ],
+   "geo": "Belgium"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Koningsdag",
+     "fw_koningsdag"
+    ],
+    [
+     "die Sail Amsterdam",
+     "fw_sail"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Glastonbury Festival",
+     "fv_glastonbury"
+    ],
+    [
+     "den Notting Hill Carnival",
+     "fv_notting"
+    ],
+    [
+     "die Guy Fawkes Night",
+     "fw_guyfawkes2"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Karneval von Québec",
+     "fv_karneval_nq"
+    ],
+    [
+     "das Montreal Jazz Festival",
+     "fw_montreal"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Halloween",
+     "fv_halloween"
+    ],
+    [
+     "das Thanksgiving",
+     "fv_thanksgiving"
+    ],
+    [
+     "den Mardi Gras",
+     "fv_mardigras"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Hanami",
+     "fv_hanami"
+    ],
+    [
+     "das Gion Matsuri",
+     "fw_gion"
+    ],
+    [
+     "das Schneefest in Sapporo",
+     "fw_sapporo"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das chinesische Neujahrsfest",
+     "fw_neujahr"
+    ],
+    [
+     "das Laternenfest",
+     "fw_laternen"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Thailand",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Songkran",
+     "fv_songkran"
+    ],
+    [
+     "das Loy Krathong",
+     "fv_loykrathong"
+    ]
+   ],
+   "geo": "Thailand"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Street Parade",
+     "fv_streetparade"
+    ],
+    [
+     "die Basler Fasnacht",
+     "fv_basler"
+    ],
+    [
+     "das Montreux Jazz Festival",
+     "fv_montreux"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Salzburger Festspiele",
+     "fv_salzburger"
+    ],
+    [
+     "den Wiener Opernball",
+     "fv_opernball"
+    ],
+    [
+     "das Nova Rock",
+     "fv_novarock"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Oktoberfest",
+     "fe_oktoberfest"
+    ],
+    [
+     "den Kölner Karneval",
+     "fe_karneval"
+    ],
+    [
+     "das Wacken Open Air",
+     "fe_wacken"
+    ],
+    [
+     "die Berlinale",
+     "fe_berlinale"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}
