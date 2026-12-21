@@ -250,47 +250,5 @@
   "card": "Birkenstock",
   "nonfree": true,
   "en": "Birkenstock"
- },
- "mo_esprit": {
-  "wiki": "Esprit Holdings",
-  "q": "Esprit",
-  "card": "Esprit",
-  "nonfree": true,
-  "en": "Esprit Holdings"
- },
- "mo_jilsander": {
-  "wiki": "Jil Sander",
-  "q": "Jil Sander",
-  "card": "Jil Sander",
-  "nonfree": true,
-  "en": "Jil Sander (brand)"
- },
- "mo_primark": {
-  "wiki": "Primark",
-  "q": "Primark",
-  "card": "Primark",
-  "nonfree": true,
-  "en": "Primark"
- },
- "mo_gstar": {
-  "wiki": "G-Star Raw",
-  "q": "G-Star Raw",
-  "card": "G-Star Raw",
-  "nonfree": true,
-  "en": "G-Star Raw"
- },
- "mo_dg": {
-  "wiki": "Dolce & Gabbana",
-  "q": "Dolce und Gabbana",
-  "card": "Dolce und Gabbana",
-  "nonfree": true,
-  "en": "Dolce & Gabbana"
- },
- "mo_tommy": {
-  "wiki": "Tommy Hilfiger",
-  "q": "Tommy Hilfiger",
-  "card": "Tommy Hilfiger",
-  "nonfree": true,
-  "en": "Tommy Hilfiger (company)"
  }
 }
