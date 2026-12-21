@@ -1,0 +1,70 @@
+{
+ "cj_dresden": {
+  "wiki": "Frauenkirche (Dresden)",
+  "card": "Dresden"
+ },
+ "cj_leipzig": {
+  "wiki": "Neues Rathaus (Leipzig)",
+  "card": "Leipzig"
+ },
+ "cj_rostock": {
+  "wiki": "Marienkirche (Rostock)",
+  "card": "Rostock"
+ },
+ "cj_hannover": {
+  "wiki": "Neues Rathaus (Hannover)",
+  "card": "Hannover"
+ },
+ "cj_braunschweig": {
+  "wiki": "Burg Dankwarderode",
+  "card": "Braunschweig"
+ },
+ "cj_wolfsburg": {
+  "wiki": "Autostadt",
+  "card": "Wolfsburg"
+ },
+ "cj_koeln": {
+  "wiki": "Kölner Dom",
+  "card": "Köln"
+ },
+ "cj_essen": {
+  "wiki": "Zeche Zollverein",
+  "card": "Essen"
+ },
+ "cj_stuttgart": {
+  "wiki": "Neues Schloss (Stuttgart)",
+  "card": "Stuttgart"
+ },
+ "cj_heidelberg": {
+  "wiki": "Heidelberger Schloss",
+  "card": "Heidelberg"
+ },
+ "cj_karlsruhe": {
+  "wiki": "Karlsruher Schloss",
+  "card": "Karlsruhe"
+ },
+ "cj_frankfurt": {
+  "wiki": "Römer (Frankfurt am Main)",
+  "card": "Frankfurt am Main"
+ },
+ "cj_augsburg": {
+  "wiki": "Augsburger Rathaus",
+  "card": "Augsburg"
+ },
+ "cj_regensburg": {
+  "wiki": "Steinerne Brücke (Regensburg)",
+  "card": "Regensburg"
+ },
+ "cj_dessau": {
+  "wiki": "Bauhaus Dessau",
+  "card": "Dessau"
+ },
+ "cj_aachen": {
+  "wiki": "Aachener Dom",
+  "card": "Aachen"
+ },
+ "cj_celle": {
+  "wiki": "Schloss Celle",
+  "card": "Celle"
+ }
+}
