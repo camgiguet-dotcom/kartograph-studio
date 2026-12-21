@@ -1,0 +1,34 @@
+{
+ "ck_stuttgart": {
+  "wiki": "Fernsehturm Stuttgart",
+  "card": "Stuttgart"
+ },
+ "ck_stuttgart2": {
+  "wiki": "Schlossplatz (Stuttgart)",
+  "card": "Stuttgart"
+ },
+ "ck_heidelberg": {
+  "wiki": "Alte Brücke (Heidelberg)",
+  "card": "Heidelberg"
+ },
+ "ck_heidelberg2": {
+  "wiki": "Heidelberg",
+  "card": "Heidelberg"
+ },
+ "ck_regensburg": {
+  "wiki": "Regensburger Dom",
+  "card": "Regensburg"
+ },
+ "ck_wernigerode": {
+  "wiki": "Wernigerode",
+  "card": "Wernigerode"
+ },
+ "ck_karlsruhe": {
+  "wiki": "Karlsruhe",
+  "card": "Karlsruhe"
+ },
+ "ck_hannover": {
+  "wiki": "Maschsee",
+  "card": "Hannover"
+ }
+}
