@@ -1,0 +1,42 @@
+{
+ "br_paincampagne": [
+  1,
+  "A"
+ ],
+ "br_pita": [
+  1,
+  "A"
+ ],
+ "br_sodabrot": [
+  0,
+  "A"
+ ],
+ "br_barmbrack": [
+  2,
+  "A"
+ ],
+ "br_borodino": [
+  2,
+  "A"
+ ],
+ "br_cornbread": [
+  0,
+  "A"
+ ],
+ "br_arepa": [
+  1,
+  "A"
+ ],
+ "br_paodequeijo": [
+  1,
+  "B"
+ ],
+ "br_lavash": [
+  0,
+  "A"
+ ],
+ "br_bolillo": [
+  0,
+  "A"
+ ]
+}
