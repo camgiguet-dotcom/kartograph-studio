@@ -1,0 +1,288 @@
+{
+ "title": "Die berühmtesten Firmen jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingsfirma fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Firmen jedes Bundeslandes 🏭🇩🇪 Welche Firma fehlt? Schreib es in die Kommentare 👇 #firmen #bundesländer #deutschland #unternehmen #heimat",
+ "oubli": {
+  "lieu": "Rheinland-Pfalz",
+  "manque": "BASF"
+ },
+ "scenes": [
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Mercedes",
+     "q_mercedes"
+    ],
+    [
+     "den Porsche",
+     "q_porsche"
+    ],
+    [
+     "die Firma Bosch",
+     "q_bosch"
+    ],
+    [
+     "die Ritter Sport Schokolade",
+     "q_rittersport"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Bitburger",
+     "q_bitburger"
+    ],
+    [
+     "die Firma BioNTech",
+     "q_biontech"
+    ],
+    [
+     "die Firma Schott",
+     "fi_schott"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Firma Villeroy und Boch",
+     "q_villeroy"
+    ],
+    [
+     "das Karlsberg",
+     "q_karlsberg"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Opel",
+     "q_opel"
+    ],
+    [
+     "die Firma Wella",
+     "q_wella"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Haribo Goldbären",
+     "q_haribo"
+    ],
+    [
+     "die Firma Aldi",
+     "q_aldi"
+    ],
+    [
+     "die Telekom",
+     "fi_telekom"
+    ],
+    [
+     "die Firma Bayer",
+     "fi_bayer"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Volkswagen",
+     "q_vw"
+    ],
+    [
+     "die Firma Bahlsen",
+     "q_bahlsen"
+    ],
+    [
+     "die Firma Continental",
+     "q_continental"
+    ],
+    [
+     "die Drogerie Rossmann",
+     "q_rossmann"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Kaffee HAG",
+     "q_kaffeehag"
+    ],
+    [
+     "das Beck’s",
+     "r_becksbottle"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Nivea Creme",
+     "q_nivea"
+    ],
+    [
+     "die Firma Otto",
+     "q_otto"
+    ],
+    [
+     "die Reederei Hapag Lloyd",
+     "fi_hapag"
+    ],
+    [
+     "die Firma Tchibo",
+     "q_tchibo"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Niederegger Marzipan",
+     "q_niederegger"
+    ],
+    [
+     "die Firma Dräger",
+     "fi_draeger"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Firma Zalando",
+     "q_zalando"
+    ],
+    [
+     "die BVG",
+     "q_bvg"
+    ],
+    [
+     "den Verlag Axel Springer",
+     "fi_springer"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Trabant",
+     "q_trabant"
+    ],
+    [
+     "die Uhren von Glashütte",
+     "fi_glashuette"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Rotkäppchen Sekt",
+     "b3_rotkaeppchen"
+    ],
+    [
+     "die Halloren Kugeln",
+     "q_halloren"
+    ],
+    [
+     "das Hasseröder",
+     "q_hasseroeder"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Vita Cola",
+     "q_vitacola"
+    ],
+    [
+     "die Simson",
+     "q_simson"
+    ],
+    [
+     "die Firma Zeiss",
+     "fi_zeiss"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den BMW",
+     "q_bmw"
+    ],
+    [
+     "den Audi",
+     "q_audi"
+    ],
+    [
+     "die Adidas Schuhe",
+     "q_adidas"
+    ],
+    [
+     "die Playmobil Figuren",
+     "q_playmobil"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
