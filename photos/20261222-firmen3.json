@@ -1,0 +1,74 @@
+{
+ "fi_bayer": {
+  "wiki": "Bayer AG",
+  "card": "Bayer",
+  "nonfree": true,
+  "en": "Bayer"
+ },
+ "fi_henkel": {
+  "wiki": "Henkel",
+  "card": "Henkel",
+  "nonfree": true,
+  "en": "Henkel"
+ },
+ "fi_boehringer": {
+  "wiki": "Boehringer Ingelheim",
+  "card": "Boehringer Ingelheim",
+  "nonfree": true,
+  "en": "Boehringer Ingelheim"
+ },
+ "fi_schott": {
+  "wiki": "Schott AG",
+  "card": "Schott",
+  "nonfree": true,
+  "en": "Schott AG"
+ },
+ "fi_jenoptik": {
+  "wiki": "Jenoptik",
+  "card": "Jenoptik",
+  "nonfree": true,
+  "en": "Jenoptik"
+ },
+ "fi_jacobs": {
+  "wiki": "Jacobs Krönung",
+  "card": "Jacobs Kaffee",
+  "nonfree": true,
+  "en": "Jacobs Krönung"
+ },
+ "fi_lufthansa": {
+  "wiki": "Lufthansa",
+  "card": "Lufthansa",
+  "nonfree": true,
+  "en": "Lufthansa"
+ },
+ "fi_telekom": {
+  "wiki": "Deutsche Telekom",
+  "card": "Telekom",
+  "nonfree": true,
+  "en": "Deutsche Telekom"
+ },
+ "fi_airbus": {
+  "wiki": "Airbus",
+  "card": "Airbus",
+  "nonfree": true,
+  "en": "Airbus"
+ },
+ "fi_hapag": {
+  "wiki": "Hapag-Lloyd",
+  "card": "Hapag-Lloyd",
+  "nonfree": true,
+  "en": "Hapag-Lloyd"
+ },
+ "fi_springer": {
+  "wiki": "Axel Springer SE",
+  "card": "Axel Springer",
+  "nonfree": true,
+  "en": "Axel Springer SE"
+ },
+ "fi_basf": {
+  "wiki": "BASF",
+  "card": "BASF",
+  "nonfree": true,
+  "en": "BASF"
+ }
+}
