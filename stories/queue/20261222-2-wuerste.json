@@ -1,0 +1,305 @@
+{
+ "title": "Die berühmtesten Würste jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingswurst fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Würste jedes Landes 🌭🌍 Welche Wurst fehlt? Schreib es in die Kommentare 👇 #wurst #länder #deutschland #essen #grillen",
+ "oubli": {
+  "lieu": "Spanien",
+  "manque": "Chorizo"
+ },
+ "scenes": [
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Italy",
+   "items": [
+    [
+     "die Salami",
+     "wu_salami"
+    ],
+    [
+     "die Salsiccia",
+     "wu_salsiccia"
+    ],
+    [
+     "den Cotechino",
+     "we_cotechino"
+    ]
+   ]
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Spain",
+   "items": [
+    [
+     "den Salchichón",
+     "wu_salchichon"
+    ],
+    [
+     "die Morcilla",
+     "wu_morcilla"
+    ],
+    [
+     "die Sobrasada",
+     "wu_sobrasada"
+    ]
+   ]
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Portugal",
+   "items": [
+    [
+     "das Chouriço",
+     "wu_chourico"
+    ],
+    [
+     "die Alheira",
+     "wu_alheira"
+    ],
+    [
+     "die Farinheira",
+     "wu_farinheira"
+    ]
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "France",
+   "items": [
+    [
+     "den Saucisson",
+     "wu_saucisson"
+    ],
+    [
+     "die Andouille",
+     "wu_andouille"
+    ],
+    [
+     "die Merguez",
+     "w2_merguez"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "die Cumberland Wurst",
+     "wu_cumberland"
+    ],
+    [
+     "den Black Pudding",
+     "wu_blackpudding"
+    ]
+   ]
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "geo": "United States of America",
+   "items": [
+    [
+     "den Hot Dog",
+     "sf_hotdog2"
+    ],
+    [
+     "den Corn Dog",
+     "sf_corndog"
+    ]
+   ],
+   "text": "Die USA"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#95dd76",
+   "geo": "Netherlands",
+   "items": [
+    [
+     "die Rookworst",
+     "wu_rookworst"
+    ],
+    [
+     "die Frikandel",
+     "sf_frikandel"
+    ]
+   ],
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Denmark",
+   "items": [
+    [
+     "die Medisterpølse",
+     "wu_medister"
+    ],
+    [
+     "die Rullepølse",
+     "w3_rullepolse"
+    ]
+   ]
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Sweden",
+   "items": [
+    [
+     "die Falukorv",
+     "wu_falukorv"
+    ],
+    [
+     "die Prinskorv",
+     "wu_prinskorv"
+    ]
+   ]
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Poland",
+   "items": [
+    [
+     "die Kabanos",
+     "wu_kabanos"
+    ],
+    [
+     "die Krakauer",
+     "wu_krakauer"
+    ],
+    [
+     "die Kielbasa",
+     "wu_kielbasa"
+    ]
+   ]
+  },
+  {
+   "land": "Rumänien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Romania",
+   "items": [
+    [
+     "die Mici",
+     "w2_mici"
+    ],
+    [
+     "die Salam de Sibiu",
+     "w3_sibiu"
+    ]
+   ]
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Turkey",
+   "items": [
+    [
+     "den Sucuk",
+     "wu_sucuk"
+    ],
+    [
+     "die Pastirma",
+     "wu_pastirma"
+    ]
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Switzerland",
+   "items": [
+    [
+     "den Cervelat",
+     "wu_cervelat"
+    ],
+    [
+     "die St Galler Bratwurst",
+     "wu_stgaller"
+    ],
+    [
+     "den Landjäger",
+     "ww_landjaeger"
+    ]
+   ],
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Austria",
+   "items": [
+    [
+     "den Käsekrainer",
+     "sf_kaesekrainer"
+    ],
+    [
+     "die Burenwurst",
+     "wu_buren"
+    ],
+    [
+     "den Debreziner",
+     "wu_debreziner"
+    ],
+    [
+     "die Wiener",
+     "ww_wiener"
+    ]
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Germany",
+   "items": [
+    [
+     "die Currywurst",
+     "currywurst"
+    ],
+    [
+     "die Weißwurst",
+     "weisswurst"
+    ],
+    [
+     "die Thüringer Rostbratwurst",
+     "g_rostbratwurst"
+    ],
+    [
+     "die Teewurst",
+     "w3_nuernberger2"
+    ]
+   ]
+  }
+ ]
+}

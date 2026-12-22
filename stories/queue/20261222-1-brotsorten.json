@@ -1,0 +1,315 @@
+{
+ "title": "Die berühmtesten Brotsorten jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsbrot fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Brotsorten jedes Landes 🥖🌍 Welches Brot fehlt? Schreib es in die Kommentare 👇 #brot #länder #deutschland #essen #bäckerei",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Ciabatta"
+ },
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "France",
+   "items": [
+    [
+     "das Baguette",
+     "w_baguette"
+    ],
+    [
+     "das Pain de Campagne",
+     "br_paincampagne"
+    ]
+   ]
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Italy",
+   "items": [
+    [
+     "die Focaccia",
+     "bw_focaccia"
+    ],
+    [
+     "die Piadina",
+     "br_piadina"
+    ],
+    [
+     "das Pane Carasau",
+     "br_pancarasau"
+    ]
+   ]
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Portugal",
+   "items": [
+    [
+     "die Broa",
+     "br_broa"
+    ],
+    [
+     "das Bolo do Caco",
+     "br_boloditaco"
+    ]
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Switzerland",
+   "items": [
+    [
+     "den Zopf",
+     "bw_zopf"
+    ],
+    [
+     "das Ruchbrot",
+     "br_ruchbrot"
+    ],
+    [
+     "das Birnbrot",
+     "we_birnbrot"
+    ]
+   ],
+   "text": "Die Schweiz"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Austria",
+   "items": [
+    [
+     "den Kornspitz",
+     "br_kornspitz"
+    ],
+    [
+     "den Reindling",
+     "br_reindling"
+    ],
+    [
+     "das Kletzenbrot",
+     "we_kletzenbrot"
+    ]
+   ]
+  },
+  {
+   "land": "Ungarn",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Hungary",
+   "items": [
+    [
+     "den Langos",
+     "w_langos"
+    ],
+    [
+     "den Baumstriezel",
+     "sf_baumstriezel"
+    ]
+   ]
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Greece",
+   "items": [
+    [
+     "das Tsoureki",
+     "br_tsoureki"
+    ],
+    [
+     "das Koulouri",
+     "br_koulouri"
+    ],
+    [
+     "die Pita",
+     "br_pita"
+    ]
+   ]
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Turkey",
+   "items": [
+    [
+     "das Fladenbrot",
+     "br_fladenbrot"
+    ],
+    [
+     "den Simit",
+     "bw_simit"
+    ],
+    [
+     "die Gözleme",
+     "br_gozleme"
+    ]
+   ]
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "India",
+   "items": [
+    [
+     "das Naan",
+     "w_naan"
+    ],
+    [
+     "das Roti",
+     "br_roti"
+    ],
+    [
+     "das Paratha",
+     "br_paratha"
+    ]
+   ]
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Russia",
+   "items": [
+    [
+     "das Borodino Brot",
+     "br_borodino"
+    ],
+    [
+     "die Baranki",
+     "br_baranki"
+    ]
+   ]
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Poland",
+   "items": [
+    [
+     "den Obwarzanek",
+     "bw_obwarzanek"
+    ],
+    [
+     "den Makowiec",
+     "we_makowiec"
+    ]
+   ]
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Sweden",
+   "items": [
+    [
+     "das Knäckebrot",
+     "bw_knaeckebrot"
+    ],
+    [
+     "das Tunnbröd",
+     "br_tunnbrod"
+    ]
+   ]
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Norway",
+   "items": [
+    [
+     "die Lefse",
+     "br_lefse"
+    ],
+    [
+     "das Flatbrød",
+     "br_flatbrod"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "das Toastbrot",
+     "br_toast"
+    ],
+    [
+     "den English Muffin",
+     "br_muffin"
+    ],
+    [
+     "die Scones",
+     "bw_scones2"
+    ]
+   ]
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Ireland",
+   "items": [
+    [
+     "das Sodabrot",
+     "br_sodabrot"
+    ],
+    [
+     "das Barmbrack",
+     "br_barmbrack"
+    ]
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Germany",
+   "items": [
+    [
+     "das Vollkornbrot",
+     "br_vollkorn"
+    ],
+    [
+     "das Pumpernickel",
+     "g_pumpernickel"
+    ],
+    [
+     "die Brezel",
+     "brezel"
+    ],
+    [
+     "das Brötchen",
+     "bw_broetchen"
+    ]
+   ]
+  }
+ ]
+}
