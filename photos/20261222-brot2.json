@@ -1,74 +1,56 @@
 {
  "br_paincampagne": {
-  "wiki": "Pain de campagne",
-  "q": "pain de campagne bread"
+  "wiki": "Pain de campagne"
  },
  "br_pita": {
-  "wiki": "Pita (Brot)",
-  "q": "pita bread"
+  "wiki": "Pita (Brot)"
  },
  "br_sodabrot": {
-  "wiki": "Irish Soda Bread",
-  "q": "Irish soda bread"
+  "wiki": "Irish Soda Bread"
  },
  "br_barmbrack": {
-  "wiki": "Barmbrack",
-  "q": "Barmbrack"
+  "wiki": "Barmbrack"
  },
  "br_borodino": {
-  "wiki": "Borodinbrot",
-  "q": "Borodinsky bread"
+  "wiki": "Borodinbrot"
  },
  "br_roggen": {
-  "wiki": "Roggenbrot",
-  "q": "Roggenbrot"
+  "wiki": "Roggenbrot"
  },
  "br_bauern": {
-  "wiki": "Bauernbrot",
-  "q": "Bauernbrot"
+  "wiki": "Bauernbrot"
  },
  "br_tortilla": {
-  "wiki": "Tortilla (Mexiko)",
-  "q": "corn tortilla"
+  "wiki": "Tortilla (Mexiko)"
  },
  "br_pandulce": {
-  "wiki": "Pan dulce",
-  "q": "pan dulce conchas"
+  "wiki": "Pan dulce"
  },
  "br_salzstangerl": {
-  "wiki": "Salzstangerl",
-  "q": "Salzstangerl"
+  "wiki": "Salzstangerl"
  },
  "br_lavash": {
-  "wiki": "Lavash",
-  "q": "Lavash bread"
+  "wiki": "Lavash"
  },
  "br_injera": {
-  "wiki": "Injera",
-  "q": "Injera"
+  "wiki": "Injera"
  },
  "br_paodequeijo": {
-  "wiki": "Pão de queijo",
-  "q": "Pão de queijo"
+  "wiki": "Pão de queijo"
  },
  "br_cornbread": {
-  "wiki": "Maisbrot",
-  "q": "cornbread"
+  "wiki": "Maisbrot"
  },
  "br_bolillo": {
-  "wiki": "Bolillo",
-  "q": "Bolillo bread"
+  "wiki": "Bolillo"
  },
  "br_kalatsch": {
-  "wiki": "Kalatsch",
-  "q": "Kalach bread"
+  "wiki": "Kalatsch"
  },
  "br_arepa": {
-  "wiki": "Arepa",
-  "q": "Arepa"
+  "wiki": "Arepa"
  },
  "br_naanknobi": {
-  "wiki": "Naan",
-  "q": "garlic naan"
+  "wiki": "Naan"
  }
 }
