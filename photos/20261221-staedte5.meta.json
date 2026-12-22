@@ -21,5 +21,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:20220810_Schloss_Sanssouci_10.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/20220810_Schloss_Sanssouci_10.jpg/1280px-20220810_Schloss_Sanssouci_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "cm_potsdam2": [
+  {
+   "title": "File:Neues Palais, Potsdam.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Wolfgang Staudt from Saarbruecken, Germany",
+   "url": "https://commons.wikimedia.org/wiki/File:Neues_Palais,_Potsdam.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Neues_Palais%2C_Potsdam.jpg/1280px-Neues_Palais%2C_Potsdam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:20220810 Neues Palais Potsdam 05.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Flocci Nivis",
+   "url": "https://commons.wikimedia.org/wiki/File:20220810_Neues_Palais_Potsdam_05.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20220810_Neues_Palais_Potsdam_05.jpg/1280px-20220810_Neues_Palais_Potsdam_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:20220810 Colonnades Neues Palais Potsdam 02.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Flocci Nivis",
+   "url": "https://commons.wikimedia.org/wiki/File:20220810_Colonnades_Neues_Palais_Potsdam_02.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20220810_Colonnades_Neues_Palais_Potsdam_02.jpg/1280px-20220810_Colonnades_Neues_Palais_Potsdam_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
