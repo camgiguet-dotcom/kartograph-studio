@@ -1,170 +1,128 @@
 {
  "tr_kimono": {
-  "wiki": "Kimono",
-  "q": "Kimono"
+  "wiki": "Kimono"
  },
  "tr_yukata": {
-  "wiki": "Yukata",
-  "q": "Yukata"
+  "wiki": "Yukata"
  },
  "tr_obi": {
-  "wiki": "Obi (Gürtel)",
-  "q": "Obi kimono"
+  "wiki": "Obi (Gürtel)"
  },
  "tr_geta": {
-  "wiki": "Geta",
-  "q": "Geta sandals"
+  "wiki": "Geta"
  },
  "tr_mariachi": {
-  "wiki": "Mariachi",
-  "q": "Mariachi suit charro"
+  "wiki": "Mariachi"
  },
  "tr_poncho": {
-  "wiki": "Poncho",
-  "q": "Poncho"
+  "wiki": "Poncho"
  },
  "tr_huipil": {
-  "wiki": "Huipil",
-  "q": "Huipil"
+  "wiki": "Huipil"
  },
  "tr_cowboy": {
-  "wiki": "Cowboyhut",
-  "q": "cowboy hat"
+  "wiki": "Cowboyhut"
  },
  "tr_jeans": {
-  "wiki": "Jeans",
-  "q": "Blue jeans"
+  "wiki": "Jeans"
  },
  "tr_flamenco": {
-  "wiki": "Flamenco",
-  "q": "traje de flamenca"
+  "wiki": "Flamenco"
  },
  "tr_mantilla": {
-  "wiki": "Mantilla",
-  "q": "Mantilla"
+  "wiki": "Mantilla"
  },
  "tr_beret": {
-  "wiki": "Baskenmütze",
-  "q": "Baskenmütze beret"
+  "wiki": "Baskenmütze"
  },
  "tr_ringel": {
-  "wiki": "Marinière",
-  "q": "Marinière breton shirt"
+  "wiki": "Marinière"
  },
  "tr_kilt": {
-  "wiki": "Kilt",
-  "q": "Kilt"
+  "wiki": "Kilt"
  },
  "tr_baerenfell": {
-  "wiki": "Bärenfellmütze",
-  "q": "Bearskin cap"
+  "wiki": "Bärenfellmütze"
  },
  "tr_sporran": {
-  "wiki": "Sporran",
-  "q": "Sporran"
+  "wiki": "Sporran"
  },
  "tr_aran": {
-  "wiki": "Aran-Pullover",
-  "q": "Aran sweater"
+  "wiki": "Aran-Pullover"
  },
  "tr_flatcap": {
-  "wiki": "Schiebermütze",
-  "q": "flat cap"
+  "wiki": "Schiebermütze"
  },
  "tr_holzschuhe": {
-  "wiki": "Holzschuh",
-  "q": "Klompen wooden shoes"
+  "wiki": "Holzschuh"
  },
  "tr_spitzhaube": {
-  "wiki": "Volendam",
-  "q": "Volendam traditional costume"
+  "wiki": "Volendam"
  },
  "tr_bunad": {
-  "wiki": "Bunad",
-  "q": "Bunad"
+  "wiki": "Bunad"
  },
  "tr_norweger": {
-  "wiki": "Norwegerpullover",
-  "q": "Norwegian sweater"
+  "wiki": "Norwegerpullover"
  },
  "tr_uschanka": {
-  "wiki": "Uschanka",
-  "q": "Ushanka"
+  "wiki": "Uschanka"
  },
  "tr_walenki": {
-  "wiki": "Walenki",
-  "q": "Valenki"
+  "wiki": "Walenki"
  },
  "tr_fustanella": {
-  "wiki": "Fustanella",
-  "q": "Fustanella"
+  "wiki": "Fustanella"
  },
  "tr_tsarouchia": {
-  "wiki": "Tsarouchi",
-  "q": "Tsarouchi"
+  "wiki": "Tsarouchi"
  },
  "tr_fes": {
-  "wiki": "Fes (Kopfbedeckung)",
-  "q": "Fez hat"
+  "wiki": "Fes (Kopfbedeckung)"
  },
  "tr_salvar": {
-  "wiki": "Şalvar",
-  "q": "Shalwar trousers"
+  "wiki": "Şalvar"
  },
  "tr_sari": {
-  "wiki": "Sari",
-  "q": "Sari"
+  "wiki": "Sari"
  },
  "tr_salwar": {
-  "wiki": "Salwar Kamiz",
-  "q": "Salwar kameez"
+  "wiki": "Salwar Kamiz"
  },
  "tr_sherwani": {
-  "wiki": "Sherwani",
-  "q": "Sherwani"
+  "wiki": "Sherwani"
  },
  "tr_qipao": {
-  "wiki": "Qipao",
-  "q": "Qipao cheongsam"
+  "wiki": "Qipao"
  },
  "tr_hanfu": {
-  "wiki": "Hanfu",
-  "q": "Hanfu"
+  "wiki": "Hanfu"
  },
  "tr_aodai": {
-  "wiki": "Áo dài",
-  "q": "Ao dai"
+  "wiki": "Áo dài"
  },
  "tr_nonla": {
-  "wiki": "Nón lá",
-  "q": "Non la conical hat"
+  "wiki": "Nón lá"
  },
  "tr_edelweiss": {
-  "wiki": "Edelweißhemd",
-  "q": "Edelweisshemd"
+  "wiki": "Edelweißhemd"
  },
  "tr_steirer": {
-  "wiki": "Steireranzug",
-  "q": "Steireranzug"
+  "wiki": "Steireranzug"
  },
  "tr_loden": {
-  "wiki": "Loden",
-  "q": "Loden jacket Janker"
+  "wiki": "Loden"
  },
  "tr_dirndl": {
-  "wiki": "Dirndl",
-  "q": "Dirndl"
+  "wiki": "Dirndl"
  },
  "tr_lederhose": {
-  "wiki": "Lederhose",
-  "q": "Lederhose"
+  "wiki": "Lederhose"
  },
  "tr_bollenhut": {
-  "wiki": "Bollenhut",
-  "q": "Bollenhut"
+  "wiki": "Bollenhut"
  },
  "tr_gamsbart": {
-  "wiki": "Gamsbart",
-  "q": "Gamsbart Hut"
+  "wiki": "Gamsbart"
  }
 }

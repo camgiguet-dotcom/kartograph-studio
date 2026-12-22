@@ -1,106 +1,80 @@
 {
  "br_paincampagne": {
-  "wiki": "Pain de campagne",
-  "q": "pain de campagne"
+  "wiki": "Pain de campagne"
  },
  "br_piadina": {
-  "wiki": "Piadina",
-  "q": "Piadina"
+  "wiki": "Piadina"
  },
  "br_ruchbrot": {
-  "wiki": "Ruchbrot",
-  "q": "Ruchbrot Schweiz"
+  "wiki": "Ruchbrot"
  },
  "br_salzstangerl": {
-  "wiki": "Salzstangerl",
-  "q": "Salzstangerl"
+  "wiki": "Salzstangerl"
  },
  "br_kornspitz": {
-  "wiki": "Kornspitz",
-  "q": "Kornspitz"
+  "wiki": "Kornspitz"
  },
  "br_reindling": {
-  "wiki": "Reindling",
-  "q": "Reindling"
+  "wiki": "Reindling"
  },
  "br_pita": {
-  "wiki": "Pita (Brot)",
-  "q": "pita bread"
+  "wiki": "Pita (Brot)"
  },
  "br_tsoureki": {
-  "wiki": "Tsoureki",
-  "q": "Tsoureki"
+  "wiki": "Tsoureki"
  },
  "br_koulouri": {
-  "wiki": "Koulouri",
-  "q": "Koulouri Thessalonikis"
+  "wiki": "Koulouri"
  },
  "br_fladenbrot": {
-  "wiki": "Fladenbrot",
-  "q": "Fladenbrot"
+  "wiki": "Fladenbrot"
  },
  "br_gozleme": {
-  "wiki": "Gözleme",
-  "q": "Gözleme"
+  "wiki": "Gözleme"
  },
  "br_roti": {
-  "wiki": "Roti",
-  "q": "roti flatbread"
+  "wiki": "Roti"
  },
  "br_paratha": {
-  "wiki": "Paratha",
-  "q": "Paratha"
+  "wiki": "Paratha"
  },
  "br_tortilla": {
-  "wiki": "Tortilla (Mexiko)",
-  "q": "Tortilla Mexico"
+  "wiki": "Tortilla (Mexiko)"
  },
  "br_pandulce": {
-  "wiki": "Pan dulce",
-  "q": "Pan dulce"
+  "wiki": "Pan dulce"
  },
  "br_toast": {
-  "wiki": "Toastbrot",
-  "q": "Toastbrot"
+  "wiki": "Toastbrot"
  },
  "br_muffin": {
-  "wiki": "English Muffin",
-  "q": "English muffin"
+  "wiki": "English Muffin"
  },
  "br_sodabrot": {
-  "wiki": "Irish Soda Bread",
-  "q": "Irish soda bread"
+  "wiki": "Irish Soda Bread"
  },
  "br_barmbrack": {
-  "wiki": "Barmbrack",
-  "q": "Barmbrack"
+  "wiki": "Barmbrack"
  },
  "br_smorrebrod": {
-  "wiki": "Smørrebrød",
-  "q": "Smørrebrød"
+  "wiki": "Smørrebrød"
  },
  "br_tunnbrod": {
-  "wiki": "Tunnbröd",
-  "q": "Tunnbröd"
+  "wiki": "Tunnbröd"
  },
  "br_borodino": {
-  "wiki": "Borodinbrot",
-  "q": "Borodinsky bread"
+  "wiki": "Borodinbrot"
  },
  "br_kalatsch": {
-  "wiki": "Kalatsch",
-  "q": "Kalach bread"
+  "wiki": "Kalatsch"
  },
  "br_vollkorn": {
-  "wiki": "Vollkornbrot",
-  "q": "Vollkornbrot"
+  "wiki": "Vollkornbrot"
  },
  "br_roggen": {
-  "wiki": "Roggenbrot",
-  "q": "Roggenbrot"
+  "wiki": "Roggenbrot"
  },
  "br_bauern": {
-  "wiki": "Bauernbrot",
-  "q": "Bauernbrot"
+  "wiki": "Bauernbrot"
  }
 }
