@@ -1,0 +1,205 @@
+{
+ "fi_sap": {
+  "wiki": "SAP",
+  "q": "SAP logo",
+  "card": "SAP",
+  "nonfree": true,
+  "en": "SAP"
+ },
+ "fi_lidl": {
+  "wiki": "Lidl",
+  "q": "Lidl logo",
+  "card": "Lidl",
+  "nonfree": true,
+  "en": "Lidl"
+ },
+ "fi_deutschebank": {
+  "wiki": "Deutsche Bank",
+  "q": "Deutsche Bank logo",
+  "card": "Deutsche Bank",
+  "nonfree": true,
+  "en": "Deutsche Bank"
+ },
+ "fi_commerzbank": {
+  "wiki": "Commerzbank",
+  "q": "Commerzbank logo",
+  "card": "Commerzbank",
+  "nonfree": true,
+  "en": "Commerzbank"
+ },
+ "fi_merck": {
+  "wiki": "Merck KGaA",
+  "q": "Merck logo",
+  "card": "Merck",
+  "nonfree": true,
+  "en": "Merck Group"
+ },
+ "fi_tui": {
+  "wiki": "TUI Group",
+  "q": "TUI logo",
+  "card": "TUI",
+  "nonfree": true,
+  "en": "TUI Group"
+ },
+ "fi_nordsee": {
+  "wiki": "Nordsee (Unternehmen)",
+  "q": "Nordsee logo",
+  "card": "Nordsee",
+  "nonfree": true,
+  "en": "Nordsee"
+ },
+ "fi_jacobs": {
+  "wiki": "Jacobs Krönung",
+  "q": "Jacobs Kaffee logo",
+  "card": "Jacobs Kaffee",
+  "nonfree": true,
+  "en": "Jacobs Krönung"
+ },
+ "fi_airbus": {
+  "wiki": "Airbus",
+  "q": "Airbus logo",
+  "card": "Airbus",
+  "nonfree": true,
+  "en": "Airbus"
+ },
+ "fi_hapag": {
+  "wiki": "Hapag-Lloyd",
+  "q": "Hapag-Lloyd logo",
+  "card": "Hapag-Lloyd",
+  "nonfree": true,
+  "en": "Hapag-Lloyd"
+ },
+ "fi_draeger": {
+  "wiki": "Drägerwerk",
+  "q": "Dräger logo",
+  "card": "Dräger",
+  "nonfree": true,
+  "en": "Drägerwerk"
+ },
+ "fi_schwartau": {
+  "wiki": "Schwartau (Marke)",
+  "q": "Schwartau logo",
+  "card": "Schwartau",
+  "nonfree": true,
+  "en": "Schwartau"
+ },
+ "fi_bahn": {
+  "wiki": "Deutsche Bahn",
+  "q": "Deutsche Bahn logo",
+  "card": "Deutsche Bahn",
+  "nonfree": true,
+  "en": "Deutsche Bahn"
+ },
+ "fi_springer": {
+  "wiki": "Axel Springer SE",
+  "q": "Axel Springer logo",
+  "card": "Axel Springer",
+  "nonfree": true,
+  "en": "Axel Springer SE"
+ },
+ "fi_meissen": {
+  "wiki": "Meissen (Porzellanmanufaktur)",
+  "q": "Meissen logo",
+  "card": "Meissen",
+  "nonfree": true,
+  "en": "Meissen (porcelain)"
+ },
+ "fi_glashuette": {
+  "wiki": "Glashütte Original",
+  "q": "Glashütte Original logo",
+  "card": "Glashütte Original",
+  "nonfree": true,
+  "en": "Glashütte Original"
+ },
+ "fi_nudossi": {
+  "wiki": "Nudossi",
+  "q": "Nudossi logo",
+  "card": "Nudossi",
+  "nonfree": true,
+  "en": "Nudossi"
+ },
+ "fi_zeiss": {
+  "wiki": "Carl Zeiss AG",
+  "q": "Zeiss logo",
+  "card": "Zeiss",
+  "nonfree": true,
+  "en": "Carl Zeiss AG"
+ },
+ "fi_jenoptik": {
+  "wiki": "Jenoptik",
+  "q": "Jenoptik logo",
+  "card": "Jenoptik",
+  "nonfree": true,
+  "en": "Jenoptik"
+ },
+ "fi_telekom": {
+  "wiki": "Deutsche Telekom",
+  "q": "Telekom logo",
+  "card": "Telekom",
+  "nonfree": true,
+  "en": "Deutsche Telekom"
+ },
+ "fi_lufthansa": {
+  "wiki": "Lufthansa",
+  "q": "Lufthansa logo",
+  "card": "Lufthansa",
+  "nonfree": true,
+  "en": "Lufthansa"
+ },
+ "fi_bayer": {
+  "wiki": "Bayer AG",
+  "q": "Bayer logo",
+  "card": "Bayer",
+  "nonfree": true,
+  "en": "Bayer"
+ },
+ "fi_henkel": {
+  "wiki": "Henkel",
+  "q": "Henkel logo",
+  "card": "Henkel",
+  "nonfree": true,
+  "en": "Henkel"
+ },
+ "fi_basf": {
+  "wiki": "BASF",
+  "q": "BASF logo",
+  "card": "BASF",
+  "nonfree": true,
+  "en": "BASF"
+ },
+ "fi_boehringer": {
+  "wiki": "Boehringer Ingelheim",
+  "q": "Boehringer Ingelheim logo",
+  "card": "Boehringer Ingelheim",
+  "nonfree": true,
+  "en": "Boehringer Ingelheim"
+ },
+ "fi_schott": {
+  "wiki": "Schott AG",
+  "q": "Schott logo",
+  "card": "Schott",
+  "nonfree": true,
+  "en": "Schott AG"
+ },
+ "fi_globus": {
+  "wiki": "Globus (Handelsunternehmen)",
+  "q": "Globus logo",
+  "card": "Globus",
+  "nonfree": true,
+  "en": "Globus (retailer)"
+ },
+ "fi_siemens": {
+  "wiki": "Siemens",
+  "q": "Siemens logo",
+  "card": "Siemens",
+  "nonfree": true,
+  "en": "Siemens"
+ },
+ "fi_allianz": {
+  "wiki": "Allianz",
+  "q": "Allianz logo",
+  "card": "Allianz",
+  "nonfree": true,
+  "en": "Allianz"
+ }
+}
