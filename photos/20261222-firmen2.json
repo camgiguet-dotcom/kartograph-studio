@@ -1,0 +1,38 @@
+{
+ "fi_merck": {
+  "wiki": "Merck KGaA",
+  "card": "Merck",
+  "nonfree": true,
+  "en": "Merck Group"
+ },
+ "fi_meissen": {
+  "wiki": "Meissen (Porzellanmanufaktur)",
+  "card": "Meissen",
+  "nonfree": true,
+  "en": "Meissen (porcelain)"
+ },
+ "fi_glashuette": {
+  "wiki": "Glashütte Original",
+  "card": "Glashütte Original",
+  "nonfree": true,
+  "en": "Glashütte Original"
+ },
+ "fi_schwartau": {
+  "wiki": "Schwartau (Marke)",
+  "card": "Schwartau",
+  "nonfree": true,
+  "en": "Schwartau"
+ },
+ "fi_zeiss": {
+  "wiki": "Carl Zeiss AG",
+  "card": "Zeiss",
+  "nonfree": true,
+  "en": "Carl Zeiss AG"
+ },
+ "fi_draeger": {
+  "wiki": "Drägerwerk",
+  "card": "Dräger",
+  "nonfree": true,
+  "en": "Drägerwerk"
+ }
+}
