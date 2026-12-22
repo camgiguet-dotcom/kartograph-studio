@@ -1,0 +1,86 @@
+{
+ "mo_mavi": {
+  "wiki": "Mavi",
+  "q": "Mavi",
+  "card": "Mavi",
+  "nonfree": true,
+  "en": "Mavi (clothing)"
+ },
+ "mo_reserved": {
+  "wiki": "Reserved (Unternehmen)",
+  "q": "Reserved (Unternehmen)",
+  "card": "Reserved",
+  "nonfree": true,
+  "en": "Reserved (retailer)"
+ },
+ "mo_hellyhansen": {
+  "wiki": "Helly Hansen",
+  "q": "Helly Hansen",
+  "card": "Helly Hansen",
+  "nonfree": true,
+  "en": "Helly Hansen"
+ },
+ "mo_marimekko": {
+  "wiki": "Marimekko",
+  "q": "Marimekko",
+  "card": "Marimekko",
+  "nonfree": true,
+  "en": "Marimekko"
+ },
+ "mo_tallyweijl": {
+  "wiki": "Tally Weijl",
+  "q": "Tally Weijl",
+  "card": "Tally Weijl",
+  "nonfree": true,
+  "en": "Tally Weijl"
+ },
+ "mo_ripcurl": {
+  "wiki": "Rip Curl",
+  "q": "Rip Curl",
+  "card": "Rip Curl",
+  "nonfree": true,
+  "en": "Rip Curl"
+ },
+ "mo_calvin": {
+  "wiki": "Calvin Klein",
+  "q": "Calvin Klein",
+  "card": "Calvin Klein",
+  "nonfree": true,
+  "en": "Calvin Klein"
+ },
+ "mo_massimo": {
+  "wiki": "Massimo Dutti",
+  "q": "Massimo Dutti",
+  "card": "Massimo Dutti",
+  "nonfree": true,
+  "en": "Massimo Dutti"
+ },
+ "mo_jilsander": {
+  "wiki": "Jil Sander",
+  "q": "Jil Sander",
+  "card": "Jil Sander",
+  "nonfree": true,
+  "en": "Jil Sander"
+ },
+ "mo_esprit": {
+  "wiki": "Esprit Holdings",
+  "q": "Esprit Holdings",
+  "card": "Esprit",
+  "nonfree": true,
+  "en": "Esprit Holdings"
+ },
+ "mo_fredperry": {
+  "wiki": "Fred Perry",
+  "q": "Fred Perry",
+  "card": "Fred Perry",
+  "nonfree": true,
+  "en": "Fred Perry"
+ },
+ "mo_hunter": {
+  "wiki": "Hunter Boot Ltd.",
+  "q": "Hunter Boot Ltd.",
+  "card": "Hunter",
+  "nonfree": true,
+  "en": "Hunter Boot"
+ }
+}
