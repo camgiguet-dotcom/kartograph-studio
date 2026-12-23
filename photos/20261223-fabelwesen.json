@@ -1,0 +1,227 @@
+{
+ "fb_nessie": {
+  "wiki": "Ungeheuer von Loch Ness",
+  "q": "Loch Ness Monster",
+  "card": "Nessie"
+ },
+ "fb_einhorn": {
+  "wiki": "Einhorn",
+  "q": "unicorn",
+  "card": "Einhorn"
+ },
+ "fb_drachewales": {
+  "wiki": "Y Ddraig Goch",
+  "q": "Welsh dragon",
+  "card": "Roter Drache"
+ },
+ "fb_leprechaun": {
+  "wiki": "Leprechaun",
+  "q": "leprechaun",
+  "card": "Leprechaun"
+ },
+ "fb_banshee": {
+  "wiki": "Banshee",
+  "q": "banshee",
+  "card": "Banshee"
+ },
+ "fb_kraken": {
+  "wiki": "Kraken",
+  "q": "kraken",
+  "card": "Kraken"
+ },
+ "fb_fenrir": {
+  "wiki": "Fenriswolf",
+  "q": "Fenrir wolf",
+  "card": "Fenriswolf"
+ },
+ "fb_troll": {
+  "wiki": "Troll",
+  "q": "troll Norway",
+  "card": "Troll"
+ },
+ "fb_babajaga": {
+  "wiki": "Baba Jaga",
+  "q": "Baba Yaga",
+  "card": "Baba Jaga"
+ },
+ "fb_feuervogel": {
+  "wiki": "Feuervogel",
+  "q": "Firebird Russian fairy tale",
+  "card": "Feuervogel"
+ },
+ "fb_frost": {
+  "wiki": "Väterchen Frost",
+  "q": "Ded Moroz",
+  "card": "Väterchen Frost"
+ },
+ "fb_vampir": {
+  "wiki": "Vampir",
+  "q": "vampire",
+  "card": "Vampir"
+ },
+ "fb_dracula": {
+  "wiki": "Dracula",
+  "q": "Dracula",
+  "card": "Dracula"
+ },
+ "fb_medusa": {
+  "wiki": "Medusa",
+  "q": "Medusa",
+  "card": "Medusa"
+ },
+ "fb_minotaurus": {
+  "wiki": "Minotaurus",
+  "q": "Minotaur",
+  "card": "Minotaurus"
+ },
+ "fb_zyklop": {
+  "wiki": "Kyklop",
+  "q": "Cyclops Polyphemus",
+  "card": "Zyklop"
+ },
+ "fb_zentaur": {
+  "wiki": "Kentaur",
+  "q": "centaur",
+  "card": "Zentaur"
+ },
+ "fb_sphinx": {
+  "wiki": "Sphinx",
+  "q": "Sphinx",
+  "card": "Sphinx"
+ },
+ "fb_drachechina": {
+  "wiki": "Chinesischer Drache",
+  "q": "Chinese dragon",
+  "card": "Chinesischer Drache"
+ },
+ "fb_fenghuang": {
+  "wiki": "Fenghuang",
+  "q": "Fenghuang",
+  "card": "Fenghuang"
+ },
+ "fb_qilin": {
+  "wiki": "Qilin",
+  "q": "Qilin",
+  "card": "Qilin"
+ },
+ "fb_godzilla": {
+  "wiki": "Godzilla",
+  "q": "Godzilla statue",
+  "card": "Godzilla"
+ },
+ "fb_kappa": {
+  "wiki": "Kappa (Mythologie)",
+  "q": "kappa yokai",
+  "card": "Kappa"
+ },
+ "fb_kitsune": {
+  "wiki": "Kitsune",
+  "q": "kitsune fox",
+  "card": "Kitsune"
+ },
+ "fb_tengu": {
+  "wiki": "Tengu",
+  "q": "tengu",
+  "card": "Tengu"
+ },
+ "fb_chupacabra": {
+  "wiki": "Chupacabra",
+  "q": "chupacabra",
+  "card": "Chupacabra"
+ },
+ "fb_quetzalcoatl": {
+  "wiki": "Quetzalcoatl",
+  "q": "Quetzalcoatl",
+  "card": "Quetzalcoatl"
+ },
+ "fb_bigfoot": {
+  "wiki": "Bigfoot",
+  "q": "Bigfoot",
+  "card": "Bigfoot"
+ },
+ "fb_mothman": {
+  "wiki": "Mothman",
+  "q": "Mothman",
+  "card": "Mothman"
+ },
+ "fb_jackalope": {
+  "wiki": "Jackalope",
+  "q": "jackalope",
+  "card": "Jackalope"
+ },
+ "fb_werwolf": {
+  "wiki": "Werwolf",
+  "q": "werewolf",
+  "card": "Werwolf"
+ },
+ "fb_gargoyle": {
+  "wiki": "Wasserspeier",
+  "q": "gargoyle Notre-Dame",
+  "card": "Gargoyle"
+ },
+ "fb_basilisk": {
+  "wiki": "Basilisk (Fabelwesen)",
+  "q": "basilisk Basel",
+  "card": "Basilisk"
+ },
+ "fb_tatzelwurm": {
+  "wiki": "Tatzelwurm",
+  "q": "Tatzelwurm",
+  "card": "Tatzelwurm"
+ },
+ "fb_golem": {
+  "wiki": "Golem",
+  "q": "Golem Prague",
+  "card": "Golem"
+ },
+ "fb_ruebezahl": {
+  "wiki": "Rübezahl",
+  "q": "Rübezahl",
+  "card": "Rübezahl"
+ },
+ "fb_krampus": {
+  "wiki": "Krampus",
+  "q": "Krampus",
+  "card": "Krampus"
+ },
+ "fb_lindwurm": {
+  "wiki": "Lindwurm",
+  "q": "Lindwurm Klagenfurt",
+  "card": "Lindwurm"
+ },
+ "fb_perchten": {
+  "wiki": "Perchten",
+  "q": "Perchten",
+  "card": "Perchten"
+ },
+ "fb_loreley2": {
+  "wiki": "Loreley",
+  "q": "Loreley statue",
+  "card": "Loreley"
+ },
+ "fb_klabautermann": {
+  "wiki": "Klabautermann",
+  "q": "Klabautermann",
+  "card": "Klabautermann"
+ },
+ "fb_wolpertinger": {
+  "wiki": "Wolpertinger",
+  "q": "Wolpertinger",
+  "card": "Wolpertinger"
+ },
+ "fb_erlkoenig": {
+  "wiki": "Erlkönig",
+  "q": "Erlkönig Schwind",
+  "card": "Erlkönig"
+ },
+ "fb_nixe": {
+  "wiki": "Nixe",
+  "q": "Nixe water nymph",
+  "card": "Nixe"
+ },
+ "fb_yeti": {
+  "wiki": "Yeti",
+  "q": "Yeti",
+  "card": "Yeti"
+ }
+}

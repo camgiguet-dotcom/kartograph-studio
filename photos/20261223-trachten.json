@@ -1,0 +1,182 @@
+{
+ "tr_kimono": {
+  "wiki": "Kimono",
+  "q": "kimono"
+ },
+ "tr_yukata": {
+  "wiki": "Yukata",
+  "q": "yukata"
+ },
+ "tr_hakama": {
+  "wiki": "Hakama",
+  "q": "hakama"
+ },
+ "tr_hanfu": {
+  "wiki": "Hanfu",
+  "q": "hanfu"
+ },
+ "tr_tang": {
+  "wiki": "Tangzhuang",
+  "q": "Tang suit jacket"
+ },
+ "tr_qipao": {
+  "wiki": "Qipao",
+  "q": "qipao"
+ },
+ "tr_aodai": {
+  "wiki": "Áo dài",
+  "q": "ao dai"
+ },
+ "tr_reishut": {
+  "wiki": "Nón lá",
+  "q": "non la conical hat"
+ },
+ "tr_batik": {
+  "wiki": "Batik",
+  "q": "batik shirt Indonesia"
+ },
+ "tr_kebaya": {
+  "wiki": "Kebaya",
+  "q": "kebaya"
+ },
+ "tr_sari": {
+  "wiki": "Sari",
+  "q": "sari"
+ },
+ "tr_sherwani": {
+  "wiki": "Sherwani",
+  "q": "sherwani"
+ },
+ "tr_kaftan": {
+  "wiki": "Kaftan",
+  "q": "kaftan Morocco"
+ },
+ "tr_djellaba": {
+  "wiki": "Dschellaba",
+  "q": "djellaba"
+ },
+ "tr_poncho": {
+  "wiki": "Poncho",
+  "q": "poncho Peru"
+ },
+ "tr_chullo": {
+  "wiki": "Chullo",
+  "q": "chullo"
+ },
+ "tr_sombrero": {
+  "wiki": "Sombrero",
+  "q": "sombrero"
+ },
+ "tr_charro": {
+  "wiki": "Charro",
+  "q": "charro suit"
+ },
+ "tr_cowboyhut": {
+  "wiki": "Cowboyhut",
+  "q": "cowboy hat"
+ },
+ "tr_cowboystiefel": {
+  "wiki": "Cowboystiefel",
+  "q": "cowboy boots"
+ },
+ "tr_aloha": {
+  "wiki": "Aloha-Hemd",
+  "q": "Hawaiian shirt"
+ },
+ "tr_kilt": {
+  "wiki": "Kilt",
+  "q": "kilt"
+ },
+ "tr_baerenfell": {
+  "wiki": "Bärenfellmütze",
+  "q": "bearskin hat guard"
+ },
+ "tr_flamenco": {
+  "wiki": "Flamenco",
+  "q": "flamenco dress"
+ },
+ "tr_mantilla": {
+  "wiki": "Mantilla",
+  "q": "mantilla"
+ },
+ "tr_baskenmuetze": {
+  "wiki": "Baskenmütze",
+  "q": "beret"
+ },
+ "tr_ringelshirt": {
+  "wiki": "Matrosenhemd",
+  "q": "breton striped shirt"
+ },
+ "tr_holzschuhe": {
+  "wiki": "Holzschuh",
+  "q": "wooden shoes klompen"
+ },
+ "tr_volendam": {
+  "wiki": "Volendam",
+  "q": "Volendam costume"
+ },
+ "tr_edelweiss": {
+  "wiki": "Edelweißhemd",
+  "q": "Edelweisshemd"
+ },
+ "tr_appenzeller": {
+  "wiki": "Appenzeller Tracht",
+  "q": "Appenzell costume"
+ },
+ "tr_steirer": {
+  "wiki": "Steireranzug",
+  "q": "Steireranzug"
+ },
+ "tr_janker": {
+  "wiki": "Trachtenjanker",
+  "q": "Trachtenjanker"
+ },
+ "tr_kokoschnik": {
+  "wiki": "Kokoschnik",
+  "q": "kokoshnik"
+ },
+ "tr_uschanka": {
+  "wiki": "Uschanka",
+  "q": "ushanka"
+ },
+ "tr_walenki": {
+  "wiki": "Walenki",
+  "q": "valenki"
+ },
+ "tr_vyshyvanka": {
+  "wiki": "Wyschywanka",
+  "q": "vyshyvanka"
+ },
+ "tr_blumenkranz": {
+  "wiki": "Wianok",
+  "q": "Ukrainian flower wreath vinok"
+ },
+ "tr_dirndl": {
+  "wiki": "Dirndl",
+  "q": "Dirndl"
+ },
+ "tr_lederhose": {
+  "wiki": "Lederhose",
+  "q": "Lederhose"
+ },
+ "tr_bollenhut": {
+  "wiki": "Bollenhut",
+  "q": "Bollenhut"
+ },
+ "tr_gamsbart": {
+  "wiki": "Gamsbart",
+  "q": "Gamsbarthut"
+ },
+ "tr_hanbok": {
+  "wiki": "Hanbok",
+  "q": "hanbok"
+ },
+ "tr_fes": {
+  "wiki": "Fes (Hut)",
+  "q": "fez hat"
+ },
+ "tr_trachtenhut": {
+  "wiki": "Trachtenhut",
+  "q": "Trachtenhut Bavaria"
+ }
+}
