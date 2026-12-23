@@ -1,182 +1,137 @@
 {
  "tr_kimono": {
-  "wiki": "Kimono",
-  "q": "kimono"
+  "wiki": "Kimono"
  },
  "tr_yukata": {
-  "wiki": "Yukata",
-  "q": "yukata"
+  "wiki": "Yukata"
  },
  "tr_hakama": {
-  "wiki": "Hakama",
-  "q": "hakama"
+  "wiki": "Hakama"
  },
  "tr_hanfu": {
-  "wiki": "Hanfu",
-  "q": "hanfu"
+  "wiki": "Hanfu"
  },
  "tr_tang": {
-  "wiki": "Tangzhuang",
-  "q": "Tang suit jacket"
+  "wiki": "Tangzhuang"
  },
  "tr_qipao": {
-  "wiki": "Qipao",
-  "q": "qipao"
+  "wiki": "Qipao"
  },
  "tr_aodai": {
-  "wiki": "Áo dài",
-  "q": "ao dai"
+  "wiki": "Áo dài"
  },
  "tr_reishut": {
-  "wiki": "Nón lá",
-  "q": "non la conical hat"
+  "wiki": "Nón lá"
  },
  "tr_batik": {
-  "wiki": "Batik",
-  "q": "batik shirt Indonesia"
+  "wiki": "Batik"
  },
  "tr_kebaya": {
-  "wiki": "Kebaya",
-  "q": "kebaya"
+  "wiki": "Kebaya"
  },
  "tr_sari": {
-  "wiki": "Sari",
-  "q": "sari"
+  "wiki": "Sari"
  },
  "tr_sherwani": {
-  "wiki": "Sherwani",
-  "q": "sherwani"
+  "wiki": "Sherwani"
  },
  "tr_kaftan": {
-  "wiki": "Kaftan",
-  "q": "kaftan Morocco"
+  "wiki": "Kaftan"
  },
  "tr_djellaba": {
-  "wiki": "Dschellaba",
-  "q": "djellaba"
+  "wiki": "Dschellaba"
  },
  "tr_poncho": {
-  "wiki": "Poncho",
-  "q": "poncho Peru"
+  "wiki": "Poncho"
  },
  "tr_chullo": {
-  "wiki": "Chullo",
-  "q": "chullo"
+  "wiki": "Chullo"
  },
  "tr_sombrero": {
-  "wiki": "Sombrero",
-  "q": "sombrero"
+  "wiki": "Sombrero"
  },
  "tr_charro": {
-  "wiki": "Charro",
-  "q": "charro suit"
+  "wiki": "Charro"
  },
  "tr_cowboyhut": {
-  "wiki": "Cowboyhut",
-  "q": "cowboy hat"
+  "wiki": "Cowboyhut"
  },
  "tr_cowboystiefel": {
-  "wiki": "Cowboystiefel",
-  "q": "cowboy boots"
+  "wiki": "Cowboystiefel"
  },
  "tr_aloha": {
-  "wiki": "Aloha-Hemd",
-  "q": "Hawaiian shirt"
+  "wiki": "Aloha-Hemd"
  },
  "tr_kilt": {
-  "wiki": "Kilt",
-  "q": "kilt"
+  "wiki": "Kilt"
  },
  "tr_baerenfell": {
-  "wiki": "Bärenfellmütze",
-  "q": "bearskin hat guard"
+  "wiki": "Bärenfellmütze"
  },
  "tr_flamenco": {
-  "wiki": "Flamenco",
-  "q": "flamenco dress"
+  "wiki": "Flamenco"
  },
  "tr_mantilla": {
-  "wiki": "Mantilla",
-  "q": "mantilla"
+  "wiki": "Mantilla"
  },
  "tr_baskenmuetze": {
-  "wiki": "Baskenmütze",
-  "q": "beret"
+  "wiki": "Baskenmütze"
  },
  "tr_ringelshirt": {
-  "wiki": "Matrosenhemd",
-  "q": "breton striped shirt"
+  "wiki": "Matrosenhemd"
  },
  "tr_holzschuhe": {
-  "wiki": "Holzschuh",
-  "q": "wooden shoes klompen"
+  "wiki": "Holzschuh"
  },
  "tr_volendam": {
-  "wiki": "Volendam",
-  "q": "Volendam costume"
+  "wiki": "Volendam"
  },
  "tr_edelweiss": {
-  "wiki": "Edelweißhemd",
-  "q": "Edelweisshemd"
+  "wiki": "Edelweißhemd"
  },
  "tr_appenzeller": {
-  "wiki": "Appenzeller Tracht",
-  "q": "Appenzell costume"
+  "wiki": "Appenzeller Tracht"
  },
  "tr_steirer": {
-  "wiki": "Steireranzug",
-  "q": "Steireranzug"
+  "wiki": "Steireranzug"
  },
  "tr_janker": {
-  "wiki": "Trachtenjanker",
-  "q": "Trachtenjanker"
+  "wiki": "Trachtenjanker"
  },
  "tr_kokoschnik": {
-  "wiki": "Kokoschnik",
-  "q": "kokoshnik"
+  "wiki": "Kokoschnik"
  },
  "tr_uschanka": {
-  "wiki": "Uschanka",
-  "q": "ushanka"
+  "wiki": "Uschanka"
  },
  "tr_walenki": {
-  "wiki": "Walenki",
-  "q": "valenki"
+  "wiki": "Walenki"
  },
  "tr_vyshyvanka": {
-  "wiki": "Wyschywanka",
-  "q": "vyshyvanka"
+  "wiki": "Wyschywanka"
  },
  "tr_blumenkranz": {
-  "wiki": "Wianok",
-  "q": "Ukrainian flower wreath vinok"
+  "wiki": "Wianok"
  },
  "tr_dirndl": {
-  "wiki": "Dirndl",
-  "q": "Dirndl"
+  "wiki": "Dirndl"
  },
  "tr_lederhose": {
-  "wiki": "Lederhose",
-  "q": "Lederhose"
+  "wiki": "Lederhose"
  },
  "tr_bollenhut": {
-  "wiki": "Bollenhut",
-  "q": "Bollenhut"
+  "wiki": "Bollenhut"
  },
  "tr_gamsbart": {
-  "wiki": "Gamsbart",
-  "q": "Gamsbarthut"
+  "wiki": "Gamsbart"
  },
  "tr_hanbok": {
-  "wiki": "Hanbok",
-  "q": "hanbok"
+  "wiki": "Hanbok"
  },
  "tr_fes": {
-  "wiki": "Fes (Hut)",
-  "q": "fez hat"
+  "wiki": "Fes (Hut)"
  },
  "tr_trachtenhut": {
-  "wiki": "Trachtenhut",
-  "q": "Trachtenhut Bavaria"
+  "wiki": "Trachtenhut"
  }
 }
