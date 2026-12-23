@@ -1,0 +1,38 @@
+{
+ "fb_leprechaun3": {
+  "wiki": "Leprechaun",
+  "en": "Leprechaun",
+  "nonfree": true,
+  "card": "Leprechaun"
+ },
+ "fb_chupacabra3": {
+  "wiki": "Chupacabra",
+  "en": "Chupacabra",
+  "nonfree": true,
+  "card": "Chupacabra"
+ },
+ "fb_wendigo3": {
+  "wiki": "Wendigo",
+  "en": "Wendigo",
+  "nonfree": true,
+  "card": "Wendigo"
+ },
+ "fb_wales3": {
+  "wiki": "Flagge von Wales",
+  "en": "Flag of Wales",
+  "nonfree": true,
+  "card": "Roter Drache"
+ },
+ "fb_ruebezahl3": {
+  "wiki": "Rübezahl",
+  "en": "Rübezahl",
+  "nonfree": true,
+  "card": "Rübezahl"
+ },
+ "fb_tarasque3": {
+  "wiki": "Tarasque",
+  "en": "Tarasque",
+  "nonfree": true,
+  "card": "Tarasque"
+ }
+}
