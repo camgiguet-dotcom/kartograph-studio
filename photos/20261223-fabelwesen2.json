@@ -1,0 +1,74 @@
+{
+ "fb_kelpie": {
+  "wiki": "The Kelpies",
+  "card": "Kelpie"
+ },
+ "fb_walesflagge": {
+  "wiki": "Flagge von Wales",
+  "card": "Roter Drache"
+ },
+ "fb_melusine": {
+  "wiki": "Melusine",
+  "card": "Melusine"
+ },
+ "fb_wawel": {
+  "wiki": "Wawel-Drache",
+  "card": "Wawel-Drache"
+ },
+ "fb_wawel2": {
+  "wiki": "Smok Wawelski",
+  "card": "Wawel-Drache"
+ },
+ "fb_syrenka": {
+  "wiki": "Warschauer Meerjungfrau",
+  "card": "Syrenka"
+ },
+ "fb_syrenka2": {
+  "wiki": "Warsaw Mermaid",
+  "card": "Syrenka"
+ },
+ "fb_sphinxgiza": {
+  "wiki": "Große Sphinx von Gizeh",
+  "card": "Sphinx"
+ },
+ "fb_phoenix": {
+  "wiki": "Phönix (Mythologie)",
+  "card": "Phönix"
+ },
+ "fb_alebrije": {
+  "wiki": "Alebrije",
+  "card": "Alebrije"
+ },
+ "fb_nessie2": {
+  "wiki": "Loch Ness Monster",
+  "card": "Nessie"
+ },
+ "fb_krakonos": {
+  "wiki": "Krakonoš",
+  "card": "Rübezahl"
+ },
+ "fb_basilisk2": {
+  "wiki": "Basilisk",
+  "card": "Basilisk"
+ },
+ "fb_draugr": {
+  "wiki": "Draugr",
+  "card": "Draugr"
+ },
+ "fb_bunyip": {
+  "wiki": "Bunyip",
+  "card": "Bunyip"
+ },
+ "fb_wendigo": {
+  "wiki": "Wendigo",
+  "card": "Wendigo"
+ },
+ "fb_leprechaun2": {
+  "wiki": "Leprechaun (Irish folklore)",
+  "card": "Leprechaun"
+ },
+ "fb_einhorn2": {
+  "wiki": "Unicorn",
+  "card": "Einhorn"
+ }
+}
