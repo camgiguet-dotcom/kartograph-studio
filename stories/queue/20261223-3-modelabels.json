@@ -1,0 +1,291 @@
+{
+ "title": "Die berühmtesten Modelabels jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingslabel fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Modelabels jedes Landes 👗🌍 Welches Label fehlt? Schreib es in die Kommentare 👇 #mode #labels #länder #deutschland #fashion",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Dolce und Gabbana"
+ },
+ "scenes": [
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "France",
+   "items": [
+    [
+     "die Marke Louis Vuitton",
+     "mo_lv"
+    ],
+    [
+     "die Marke Chanel",
+     "mo_chanel"
+    ],
+    [
+     "die Marke Dior",
+     "mo_dior"
+    ],
+    [
+     "die Marke Hermès",
+     "mo2_hermes"
+    ]
+   ]
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Italy",
+   "items": [
+    [
+     "die Marke Gucci",
+     "mo_gucci"
+    ],
+    [
+     "die Marke Prada",
+     "mo_prada"
+    ],
+    [
+     "die Marke Versace",
+     "mo_versace"
+    ],
+    [
+     "die Marke Armani",
+     "mo_armani"
+    ]
+   ]
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Spain",
+   "items": [
+    [
+     "die Marke Zara",
+     "mk_zara"
+    ],
+    [
+     "die Marke Desigual",
+     "mo_desigual"
+    ],
+    [
+     "die Marke Bershka",
+     "mo_bershka"
+    ],
+    [
+     "die Marke Pull und Bear",
+     "mo_pullbear"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "die Marke Burberry",
+     "mo_burberry"
+    ],
+    [
+     "die Dr Martens Schuhe",
+     "mo_martens"
+    ],
+    [
+     "die Marke Superdry",
+     "mo_superdry"
+    ]
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Netherlands",
+   "items": [
+    [
+     "die Marke C und A",
+     "mo_ca"
+    ],
+    [
+     "die Marke Scotch und Soda",
+     "mo_scotch"
+    ],
+    [
+     "die Marke G Star Raw",
+     "mo2_gstar"
+    ]
+   ]
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Denmark",
+   "items": [
+    [
+     "die Marke Jack und Jones",
+     "mo_jackjones"
+    ],
+    [
+     "die Marke Vero Moda",
+     "mo_veromoda"
+    ]
+   ]
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Sweden",
+   "items": [
+    [
+     "die Marke H und M",
+     "mk_hm"
+    ],
+    [
+     "die Marke Fjällräven",
+     "mo_fjallraven"
+    ],
+    [
+     "die Marke Acne Studios",
+     "mo2_acne"
+    ]
+   ]
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Austria",
+   "items": [
+    [
+     "die Marke Swarovski",
+     "mo_swarovski"
+    ],
+    [
+     "die Marke Wolford",
+     "mo_wolford"
+    ],
+    [
+     "die Marke Palmers",
+     "mo_palmers"
+    ]
+   ]
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Turkey",
+   "items": [
+    [
+     "die Marke Mavi",
+     "mo2_mavi2"
+    ],
+    [
+     "die Marke LC Waikiki",
+     "mo2_lcw"
+    ]
+   ]
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "Japan",
+   "items": [
+    [
+     "die Marke Uniqlo",
+     "mo_uniqlo"
+    ],
+    [
+     "die Marke Onitsuka Tiger",
+     "mo_onitsuka"
+    ],
+    [
+     "die Marke Comme des Garçons",
+     "mo2_cdg"
+    ]
+   ]
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Canada",
+   "items": [
+    [
+     "die Marke Canada Goose",
+     "mo_goose"
+    ],
+    [
+     "die Marke Lululemon",
+     "mo_lululemon"
+    ]
+   ]
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "geo": "United States of America",
+   "items": [
+    [
+     "die Marke Levi’s",
+     "mo_levis"
+    ],
+    [
+     "die Marke Nike",
+     "mo3_nike"
+    ],
+    [
+     "die Marke Ralph Lauren",
+     "mo_ralphlauren"
+    ],
+    [
+     "die Marke Tommy Hilfiger",
+     "mo_tommy"
+    ]
+   ],
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Germany",
+   "items": [
+    [
+     "die Marke Adidas",
+     "mo_adidas"
+    ],
+    [
+     "die Marke Puma",
+     "mo_puma"
+    ],
+    [
+     "die Marke Hugo Boss",
+     "mo_boss"
+    ],
+    [
+     "die Birkenstock Schuhe",
+     "mo_birkenstock"
+    ]
+   ]
+  }
+ ]
+}

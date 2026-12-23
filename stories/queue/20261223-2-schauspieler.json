@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Schauspieler jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsschauspieler fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Schauspieler jedes Bundeslandes 🎬🇩🇪 Wer fehlt? Schreib es in die Kommentare 👇 #schauspieler #bundesländer #deutschland #film #stars",
+ "oubli": {
+  "lieu": "Mecklenburg-Vorpommern",
+  "manque": "Matthias Schweighöfer"
+ },
+ "scenes": [
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jella Haase",
+     "as_haase"
+    ],
+    [
+     "Lars Eidinger",
+     "as_eidinger"
+    ],
+    [
+     "Nora Tschirner",
+     "kt_tschirner"
+    ],
+    [
+     "Jürgen Prochnow",
+     "as_prochnow"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Anja Kling",
+     "as_kling"
+    ],
+    [
+     "Anna Loos",
+     "as_loos"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Katrin Sass",
+     "as_sass"
+    ],
+    [
+     "Devid Striesow",
+     "kt_striesow"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Axel Prahl",
+     "kt_prahl"
+    ],
+    [
+     "Axel Milberg",
+     "kt_milberg"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Jürgen Vogel",
+     "as_vogel"
+    ],
+    [
+     "Fahri Yardim",
+     "as_yardim"
+    ],
+    [
+     "Hannah Herzsprung",
+     "as_herzsprung"
+    ],
+    [
+     "Hans Albers",
+     "as_albers"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Heino Ferch",
+     "as_ferch"
+    ],
+    [
+     "Ben Becker",
+     "as_becker"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Katja Riemann",
+     "as_riemann"
+    ],
+    [
+     "Diane Kruger",
+     "sa_kruger"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Thomas Kretschmann",
+     "as_kretschmann"
+    ],
+    [
+     "Dieter Hallervorden",
+     "pr_hallervorden"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Jan Josef Liefers",
+     "kt_liefers"
+    ],
+    [
+     "Tom Wlaschiha",
+     "as_wlaschiha"
+    ],
+    [
+     "Ulrich Mühe",
+     "as_muehe"
+    ],
+    [
+     "Gert Fröbe",
+     "as_froebe"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Sandra Hüller",
+     "sa_hueller"
+    ],
+    [
+     "Yvonne Catterfeld",
+     "as_catterfeld"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Uwe Ochsenknecht",
+     "as_ochsenknecht"
+    ],
+    [
+     "Ulrich Tukur",
+     "kt_tukur"
+    ],
+    [
+     "Jessica Schwarz",
+     "as_jschwarz"
+    ],
+    [
+     "Hannes Jaenicke",
+     "as_jaenicke"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Veronica Ferres",
+     "sa_ferres"
+    ],
+    [
+     "Iris Berben",
+     "sa_berben"
+    ],
+    [
+     "Franka Potente",
+     "sa_potente"
+    ],
+    [
+     "Heike Makatsch",
+     "as_makatsch"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Nina Hoss",
+     "as_hoss"
+    ],
+    [
+     "Sibel Kekilli",
+     "kt_kekilli"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Michael Bully Herbig",
+     "as_herbig"
+    ],
+    [
+     "Moritz Bleibtreu",
+     "a_bleibtreu"
+    ],
+    [
+     "Florian David Fitz",
+     "as_fitz"
+    ],
+    [
+     "Maria Furtwängler",
+     "kt_furtwaengler"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

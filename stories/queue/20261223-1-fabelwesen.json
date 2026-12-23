@@ -1,0 +1,299 @@
+{
+ "title": "Die berühmtesten Fabelwesen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingswesen fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Fabelwesen jedes Landes 🐉🌍 Welches Wesen fehlt? Schreib es in die Kommentare 👇 #fabelwesen #mythen #länder #deutschland #legenden",
+ "oubli": {
+  "lieu": "Norwegen",
+  "manque": "Troll"
+ },
+ "scenes": [
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Medusa",
+     "fb_medusa"
+    ],
+    [
+     "den Minotaurus",
+     "fb_minotaurus"
+    ],
+    [
+     "den Zyklopen",
+     "fb_zyklop"
+    ],
+    [
+     "den Zentauren",
+     "fb_zentaur"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Fenriswolf",
+     "fb_fenrir"
+    ],
+    [
+     "den Kraken",
+     "fb_kraken"
+    ],
+    [
+     "den Draugr",
+     "fb_draugr"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Nessie",
+     "fb_nessie2"
+    ],
+    [
+     "den Kelpie",
+     "fb_kelpie"
+    ],
+    [
+     "den Roten Drachen",
+     "fb_wales3"
+    ],
+    [
+     "das Einhorn",
+     "fb_einhorn2"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Gargoyle",
+     "fb_gargoyle"
+    ],
+    [
+     "die Tarasque",
+     "fb_tarasque3"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Krampus",
+     "fb_krampus"
+    ],
+    [
+     "die Perchten",
+     "fb_perchten"
+    ],
+    [
+     "den Lindwurm",
+     "fb_lindwurm"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Wawel Drachen",
+     "fb_wawel2"
+    ],
+    [
+     "die Syrenka",
+     "fb_syrenka2"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Rumänien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Dracula",
+     "fb_dracula"
+    ],
+    [
+     "den Vampir",
+     "fb_vampir"
+    ]
+   ],
+   "geo": "Romania"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Baba Jaga",
+     "fb_babajaga"
+    ],
+    [
+     "den Feuervogel",
+     "fb_feuervogel"
+    ],
+    [
+     "Väterchen Frost",
+     "fb_frost"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Ägypten",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Sphinx",
+     "fb_sphinxgiza"
+    ],
+    [
+     "den Phönix",
+     "fb_phoenix"
+    ]
+   ],
+   "geo": "Egypt"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Chinesischen Drachen",
+     "fb_drachechina"
+    ],
+    [
+     "den Fenghuang",
+     "fb_fenghuang"
+    ],
+    [
+     "den Qilin",
+     "fb_qilin"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Godzilla",
+     "fb_godzilla"
+    ],
+    [
+     "den Kitsune",
+     "fb_kitsune"
+    ],
+    [
+     "den Kappa",
+     "fb_kappa"
+    ],
+    [
+     "den Tengu",
+     "fb_tengu"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Quetzalcoatl",
+     "fb_quetzalcoatl"
+    ],
+    [
+     "die Alebrijes",
+     "fb_alebrije"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Bigfoot",
+     "fb_bigfoot"
+    ],
+    [
+     "den Mothman",
+     "fb_mothman"
+    ],
+    [
+     "den Jackalope",
+     "fb_jackalope"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Wolpertinger",
+     "fb_wolpertinger"
+    ],
+    [
+     "den Klabautermann",
+     "fb_klabautermann"
+    ],
+    [
+     "den Erlkönig",
+     "fb_erlkoenig"
+    ],
+    [
+     "die Nixe",
+     "fb_nixe"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
