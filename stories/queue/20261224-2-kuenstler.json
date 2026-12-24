@@ -1,0 +1,282 @@
+{
+ "title": "Die berühmtesten Künstler jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingskünstler fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Künstler jedes Landes 🎨🌍 Welcher Künstler fehlt? Schreib es in die Kommentare 👇 #kunst #künstler #länder #deutschland #maler",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Claude Monet"
+ },
+ "scenes": [
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Italy",
+   "items": [
+    [
+     "Leonardo da Vinci",
+     "kue_leonardo"
+    ],
+    [
+     "Michelangelo",
+     "kue_michelangelo"
+    ],
+    [
+     "Raffael",
+     "kue_raffael"
+    ],
+    [
+     "Caravaggio",
+     "kue_caravaggio"
+    ]
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "France",
+   "items": [
+    [
+     "Auguste Renoir",
+     "kue_renoir"
+    ],
+    [
+     "Édouard Manet",
+     "kue_manet"
+    ],
+    [
+     "Paul Cézanne",
+     "kue_cezanne"
+    ],
+    [
+     "Edgar Degas",
+     "kue_degas"
+    ]
+   ]
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Spain",
+   "items": [
+    [
+     "Pablo Picasso",
+     "kue_picasso2"
+    ],
+    [
+     "Salvador Dalí",
+     "kue_dali"
+    ],
+    [
+     "Francisco de Goya",
+     "kue_goya"
+    ],
+    [
+     "Joan Miró",
+     "kue_miro"
+    ]
+   ]
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Mexico",
+   "items": [
+    [
+     "Frida Kahlo",
+     "kue_kahlo"
+    ],
+    [
+     "Diego Rivera",
+     "kue_rivera"
+    ]
+   ]
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "geo": "United States of America",
+   "items": [
+    [
+     "Andy Warhol",
+     "kue_warhol"
+    ],
+    [
+     "Jackson Pollock",
+     "kue_pollock"
+    ],
+    [
+     "Edward Hopper",
+     "kue_hopper"
+    ],
+    [
+     "Jean-Michel Basquiat",
+     "kue_basquiat2"
+    ]
+   ]
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Japan",
+   "items": [
+    [
+     "Hokusai",
+     "kue_hokusai"
+    ],
+    [
+     "Yayoi Kusama",
+     "kue_kusama"
+    ],
+    [
+     "Takashi Murakami",
+     "kue_murakami"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "William Turner",
+     "kue_turner"
+    ],
+    [
+     "John Constable",
+     "kue_constable"
+    ],
+    [
+     "David Hockney",
+     "kue_hockney"
+    ]
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "geo": "Netherlands",
+   "items": [
+    [
+     "Vincent van Gogh",
+     "kue_vangogh"
+    ],
+    [
+     "Rembrandt",
+     "kue_rembrandt"
+    ],
+    [
+     "Jan Vermeer",
+     "kue_vermeer"
+    ],
+    [
+     "Piet Mondrian",
+     "kue_mondrian"
+    ]
+   ]
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Belgium",
+   "items": [
+    [
+     "René Magritte",
+     "kue_magritte"
+    ],
+    [
+     "Peter Paul Rubens",
+     "kue_rubens"
+    ],
+    [
+     "Jan van Eyck",
+     "kue_vaneyck"
+    ]
+   ]
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Switzerland",
+   "items": [
+    [
+     "Paul Klee",
+     "kue_klee"
+    ],
+    [
+     "Alberto Giacometti",
+     "kue_giacometti"
+    ],
+    [
+     "Arnold Böcklin",
+     "kue_boecklin"
+    ]
+   ]
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Austria",
+   "items": [
+    [
+     "Gustav Klimt",
+     "kue_klimt"
+    ],
+    [
+     "Egon Schiele",
+     "kue_schiele"
+    ],
+    [
+     "Hundertwasser",
+     "kue_hundertwasser"
+    ]
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Germany",
+   "items": [
+    [
+     "Albrecht Dürer",
+     "kue_duerer"
+    ],
+    [
+     "Caspar David Friedrich",
+     "kue_friedrich"
+    ],
+    [
+     "Franz Marc",
+     "kue_marc"
+    ],
+    [
+     "Gerhard Richter",
+     "kue_richter"
+    ]
+   ]
+  }
+ ]
+}
