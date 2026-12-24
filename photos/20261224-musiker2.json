@@ -1,0 +1,38 @@
+{
+ "mu_mendelssohn": {
+  "wiki": "Felix Mendelssohn Bartholdy",
+  "card": "Felix Mendelssohn Bartholdy"
+ },
+ "mu_dietrich": {
+  "wiki": "Marlene Dietrich",
+  "card": "Marlene Dietrich"
+ },
+ "mu_reiser": {
+  "wiki": "Rio Reiser",
+  "card": "Rio Reiser"
+ },
+ "mu_telemann": {
+  "wiki": "Georg Philipp Telemann",
+  "card": "Georg Philipp Telemann"
+ },
+ "mu_orff": {
+  "wiki": "Carl Orff",
+  "card": "Carl Orff"
+ },
+ "mu_freudenberg": {
+  "wiki": "Ute Freudenberg",
+  "card": "Ute Freudenberg"
+ },
+ "mu_peterfox2": {
+  "wiki": "Pierre Baigorry",
+  "card": "Peter Fox"
+ },
+ "mu_bendzko": {
+  "wiki": "Tim Bendzko",
+  "card": "Tim Bendzko"
+ },
+ "mu_zarrella": {
+  "wiki": "Giovanni Zarrella",
+  "card": "Giovanni Zarrella"
+ }
+}
