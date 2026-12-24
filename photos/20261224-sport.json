@@ -190,5 +190,9 @@
  "sp_tischtennis": {
   "wiki": "Tischtennis",
   "q": "table tennis"
+ },
+ "sp_ringen": {
+  "wiki": "Ringen",
+  "q": "wrestling greco-roman"
  }
 }

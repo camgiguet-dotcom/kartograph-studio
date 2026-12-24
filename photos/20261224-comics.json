@@ -264,5 +264,12 @@
   "card": "Der kleine Maulwurf",
   "nonfree": true,
   "en": "The Little Mole"
+ },
+ "cm_tom": {
+  "wiki": "Tom und Jerry",
+  "q": "Tom und Jerry",
+  "card": "Tom und Jerry",
+  "nonfree": true,
+  "en": "Tom and Jerry"
  }
 }
