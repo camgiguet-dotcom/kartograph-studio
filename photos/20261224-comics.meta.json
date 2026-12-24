@@ -314,5 +314,75 @@
    "url": "https://commons.wikimedia.org/wiki/File:2025-03-27_Event,_Leipziger_Buchmesse_und_Manga-Comic-Con_2025_STP_1761.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2025-03-27_Event%2C_Leipziger_Buchmesse_und_Manga-Comic-Con_2025_STP_1761.jpg/1280px-2025-03-27_Event%2C_Leipziger_Buchmesse_und_Manga-Comic-Con_2025_STP_1761.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "cm_blaubaer": [
+  {
+   "title": "File:Bluebear.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Bluebear.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/e/e6/Bluebear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_mumins": [
+  {
+   "title": "File:Moomin kuva.JPG",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Moomin_kuva.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Moomin_kuva.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_attack": [
+  {
+   "title": "File:Shingeki no Kyojin manga volume 1.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Shingeki_no_Kyojin_manga_volume_1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/d/d6/Shingeki_no_Kyojin_manga_volume_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_conan": [
+  {
+   "title": "Datei:Detective Conan logo.svg",
+   "lic": "Public domain",
+   "artist": "Gosho Aoyama/Shogakukan, YTV, TMS",
+   "url": "https://commons.wikimedia.org/wiki/File:Detective_Conan_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Detective_Conan_logo.svg/1280px-Detective_Conan_logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_snoopy": [
+  {
+   "title": "File:Peanuts gang.png",
+   "lic": "Fair use",
+   "artist": "Peanuts Worldwide LLC",
+   "url": "https://en.wikipedia.org/wiki/File:Peanuts_gang.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/40/Peanuts_gang.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_maulwurf": [
+  {
+   "title": "File:Krtek (The Little Mole).png",
+   "lic": "Fair use",
+   "artist": "Zdeněk Miler",
+   "url": "https://en.wikipedia.org/wiki/File:Krtek_(The_Little_Mole).png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/4a/Krtek_%28The_Little_Mole%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_tom": [
+  {
+   "title": "File:Tom and Jerry logo.svg",
+   "lic": "Public domain",
+   "artist": "Turner Entertainment Co.",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_and_Jerry_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tom_and_Jerry_logo.svg/1280px-Tom_and_Jerry_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Tom és Jerry.png",
+   "lic": "Public domain",
+   "artist": "Hanna-Barbera + me",
+   "url": "https://commons.wikimedia.org/wiki/File:Tom_%C3%A9s_Jerry.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tom_%C3%A9s_Jerry.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
  ]
 }
