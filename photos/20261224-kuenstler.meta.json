@@ -1,0 +1,625 @@
+{
+ "kue_leonardo": [
+  {
+   "title": "File:Leonardo da Vinci - presumed self-portrait - WGA12798.jpg",
+   "lic": "Public domain",
+   "artist": "Leonardo da Vinci",
+   "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg/1280px-Leonardo_da_Vinci_-_presumed_self-portrait_-_WGA12798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Francesco Melzi - Portrait of Leonardo (colour correction).png",
+   "lic": "Public domain",
+   "artist": "Attributed to Francesco Melzi",
+   "url": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png/1280px-Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_michelangelo": [
+  {
+   "title": "File:Miguel Ángel, por Daniele da Volterra (detalle).jpg",
+   "lic": "Public domain",
+   "artist": "Attributed to Daniele da Volterra",
+   "url": "https://commons.wikimedia.org/wiki/File:Miguel_%C3%81ngel,_por_Daniele_da_Volterra_(detalle).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Miguel_%C3%81ngel%2C_por_Daniele_da_Volterra_%28detalle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Michelangelo Daniele da Volterra (dettaglio).jpg",
+   "lic": "Public domain",
+   "artist": "Attributed to Daniele da Volterra",
+   "url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg/1280px-Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_raffael": [
+  {
+   "title": "File:Raffaello Sanzio.jpg",
+   "lic": "Public domain",
+   "artist": "Raphael",
+   "url": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Raffaello_Sanzio.jpg/1280px-Raffaello_Sanzio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_caravaggio": [
+  {
+   "title": "File:Bild-Ottavio Leoni, Caravaggio.jpg",
+   "lic": "Public domain",
+   "artist": "Ottavio Leoni",
+   "url": "https://commons.wikimedia.org/wiki/File:Bild-Ottavio_Leoni,_Caravaggio.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_renoir": [
+  {
+   "title": "File:Pierre Auguste Renoir, uncropped image.jpg",
+   "lic": "Public domain",
+   "artist": "UnknownUnknown  Musée d'Orsay, Dist. RMN-Grand Palais / Patrice Schmidt",
+   "url": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir,_uncropped_image.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Pierre_Auguste_Renoir%2C_uncropped_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_manet": [
+  {
+   "title": "File:Édouard Manet.jpg",
+   "lic": "Public domain",
+   "artist": "Nadar",
+   "url": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/%C3%89douard_Manet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Édouard Manet, en buste, de face - Nadar.jpg",
+   "lic": "Public domain",
+   "artist": "Nadar / Adam Cuerden",
+   "url": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet,_en_buste,_de_face_-_Nadar.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%89douard_Manet%2C_en_buste%2C_de_face_-_Nadar.jpg/1280px-%C3%89douard_Manet%2C_en_buste%2C_de_face_-_Nadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_cezanne": [
+  {
+   "title": "File:Paul cezanne 1861.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Paul_cezanne_1861.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Paul_cezanne_1861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_degas": [
+  {
+   "title": "File:Edgar Degas self portrait 1855.jpeg",
+   "lic": "Public domain",
+   "artist": "Edgar Degas",
+   "url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_self_portrait_1855.jpeg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Edgar_Degas_self_portrait_1855.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Self-portrait by Edgar Degas.jpg",
+   "lic": "Public domain",
+   "artist": "Edgar Degas",
+   "url": "https://commons.wikimedia.org/wiki/File:Self-portrait_by_Edgar_Degas.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Self-portrait_by_Edgar_Degas.jpg/1280px-Self-portrait_by_Edgar_Degas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_monet": [
+  {
+   "title": "File:Claude Monet 1899 Nadar crop.jpg",
+   "lic": "Public domain",
+   "artist": "Nadar",
+   "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1280px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_picasso": [],
+ "kue_dali": [
+  {
+   "title": "File:Salvador Dali NYWTS.jpg",
+   "lic": "Public domain",
+   "artist": "Roger Higgins, World Telegram staff photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Salvador_Dali_NYWTS.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Salvador_Dali_NYWTS.jpg/1280px-Salvador_Dali_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Salvador Dalí 1939.jpg",
+   "lic": "Public domain",
+   "artist": "Van Vechten, Carl, 1880-1964.",
+   "url": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/1280px-Salvador_Dal%C3%AD_1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_goya": [
+  {
+   "title": "File:Vicente López Portaña - el pintor Francisco de Goya.jpg",
+   "lic": "Public domain",
+   "artist": "Vicente López Portaña",
+   "url": "https://commons.wikimedia.org/wiki/File:Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg/1280px-Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_miro": [
+  {
+   "title": "File:Portrait of Joan Miro, Barcelona 1935 June 13.jpg",
+   "lic": "Public domain",
+   "artist": "Carl Van Vechten",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Joan_Miro,_Barcelona_1935_June_13.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Portrait_of_Joan_Miro%2C_Barcelona_1935_June_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_velazquez": [
+  {
+   "title": "File:Diego Velázquez Autorretrato 45 x 38 cm - Colección Real Academia de Bellas Artes de San Carlos - Museo de Bellas Artes de Valencia.jpg",
+   "lic": "Public domain",
+   "artist": "Diego Velázquez",
+   "url": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_kahlo": [
+  {
+   "title": "File:Guillermo Kahlo, Frida Kahlo, 1932.jpg",
+   "lic": "Public domain",
+   "artist": "Guillermo Kahlo",
+   "url": "https://commons.wikimedia.org/wiki/File:Guillermo_Kahlo,_Frida_Kahlo,_1932.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Guillermo_Kahlo%2C_Frida_Kahlo%2C_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Frida Kahlo, by Guillermo Kahlo.jpg",
+   "lic": "Public domain",
+   "artist": "Guillermo Kahlo",
+   "url": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_rivera": [
+  {
+   "title": "File:Diego Rivera 1932.jpg",
+   "lic": "Public domain",
+   "artist": "Carl Van Vechten",
+   "url": "https://commons.wikimedia.org/wiki/File:Diego_Rivera_1932.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Diego_Rivera_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Diego Rivera - Google Art Project (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Diego_Rivera_-_Google_Art_Project_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Diego_Rivera_-_Google_Art_Project_%28cropped%29.jpg/1280px-Diego_Rivera_-_Google_Art_Project_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_warhol": [
+  {
+   "title": "File:Andy Warhol at the Jewish Museum (by Bernard Gotfryd) – LOC.jpg",
+   "lic": "Public domain",
+   "artist": "Bernard Gotfryd",
+   "url": "https://commons.wikimedia.org/wiki/File:Andy_Warhol_at_the_Jewish_Museum_(by_Bernard_Gotfryd)_%E2%80%93_LOC.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg/1280px-Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Andy Warhol by Bernard Gotfryd 1980.png",
+   "lic": "Public domain",
+   "artist": "Bernard Gotfryd",
+   "url": "https://commons.wikimedia.org/wiki/File:Andy_Warhol_by_Bernard_Gotfryd_1980.png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Andy_Warhol_by_Bernard_Gotfryd_1980.png/1280px-Andy_Warhol_by_Bernard_Gotfryd_1980.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_pollock": [
+  {
+   "title": "File:Jackson Pollock's passport (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Jackson_Pollock%27s_passport_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Jackson_Pollock%27s_passport_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Jackson Pollock by Hans Namuth (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Hans Namuth",
+   "url": "https://commons.wikimedia.org/wiki/File:Jackson_Pollock_by_Hans_Namuth_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Jackson_Pollock_by_Hans_Namuth_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_hopper": [
+  {
+   "title": "File:Edward Hopper, New York artist LCCN2016871478.jpg",
+   "lic": "Public domain",
+   "artist": "Harris &amp; Ewing, photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Edward_Hopper,_New_York_artist_LCCN2016871478.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Edward_Hopper%2C_New_York_artist_LCCN2016871478.jpg/1280px-Edward_Hopper%2C_New_York_artist_LCCN2016871478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Edward Hopper, New York artist LCCN2016871478 (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Harris &amp; Ewing, photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Edward_Hopper,_New_York_artist_LCCN2016871478_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg/1280px-Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_basquiat": [],
+ "kue_hokusai": [
+  {
+   "title": "File:Hokusai as an old man.jpg",
+   "lic": "CC0",
+   "artist": "missing name",
+   "url": "https://commons.wikimedia.org/wiki/File:Hokusai_as_an_old_man.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hokusai_as_an_old_man.jpg/1280px-Hokusai_as_an_old_man.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_kusama": [
+  {
+   "title": "File:Yayoi Kusama circa 2004.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "George Quasha",
+   "url": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_circa_2004.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Yayoi_Kusama_circa_2004.jpg/1280px-Yayoi_Kusama_circa_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Yayoi Kusama in 2005.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Muriel Guingand",
+   "url": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_in_2005.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Yayoi_Kusama_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_murakami": [
+  {
+   "title": "File:Takashi Murakami at Versailles Sept. 2010 (1).jpg",
+   "lic": "Public domain",
+   "artist": "Sodacan",
+   "url": "https://commons.wikimedia.org/wiki/File:Takashi_Murakami_at_Versailles_Sept._2010_(1).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Takashi_Murakami_at_Versailles_Sept._2010_%281%29.jpg/1280px-Takashi_Murakami_at_Versailles_Sept._2010_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Takashi Murakami at Versailles Sept. 2010 (crop).jpg",
+   "lic": "Public domain",
+   "artist": "Sodacan",
+   "url": "https://commons.wikimedia.org/wiki/File:Takashi_Murakami_at_Versailles_Sept._2010_(crop).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Takashi_Murakami_at_Versailles_Sept._2010_%28crop%29.jpg/1280px-Takashi_Murakami_at_Versailles_Sept._2010_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_turner": [
+  {
+   "title": "File:Turner selfportrait.jpg",
+   "lic": "Public domain",
+   "artist": "J. M. W. Turner",
+   "url": "https://commons.wikimedia.org/wiki/File:Turner_selfportrait.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Turner_selfportrait.jpg/1280px-Turner_selfportrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_constable": [
+  {
+   "title": "File:John Constable by Daniel Gardner, 1796.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Stephencdickson",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Constable_by_Daniel_Gardner,_1796.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/John_Constable_by_Daniel_Gardner%2C_1796.JPG/1280px-John_Constable_by_Daniel_Gardner%2C_1796.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:John Constable by Ramsay Richard Reinagle.jpg",
+   "lic": "Public domain",
+   "artist": "Ramsay Richard Reinagle",
+   "url": "https://commons.wikimedia.org/wiki/File:John_Constable_by_Ramsay_Richard_Reinagle.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/John_Constable_by_Ramsay_Richard_Reinagle.jpg/1280px-John_Constable_by_Ramsay_Richard_Reinagle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_banksy": [
+  {
+   "title": "File:Image of Banksy street art in Walthamstow, London.jpg",
+   "lic": "CC0",
+   "artist": "Panicshouter",
+   "url": "https://commons.wikimedia.org/wiki/File:Image_of_Banksy_street_art_in_Walthamstow,_London.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Image_of_Banksy_street_art_in_Walthamstow%2C_London.jpg/1280px-Image_of_Banksy_street_art_in_Walthamstow%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_hockney": [
+  {
+   "title": "File:David Hockney 2017 at Flash Expo.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Connaissance des Arts",
+   "url": "https://commons.wikimedia.org/wiki/File:David_Hockney_2017_at_Flash_Expo.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/David_Hockney_2017_at_Flash_Expo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:David Hockney in Washington Square Park (1977).jpg",
+   "lic": "Public domain",
+   "artist": "United Press International",
+   "url": "https://commons.wikimedia.org/wiki/File:David_Hockney_in_Washington_Square_Park_(1977).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/David_Hockney_in_Washington_Square_Park_%281977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_vangogh": [
+  {
+   "title": "File:Self-portrait - Vincent van Gogh.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Vincent van Gogh",
+   "url": "https://commons.wikimedia.org/wiki/File:Self-portrait_-_Vincent_van_Gogh.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Self-portrait_-_Vincent_van_Gogh.jpg/1280px-Self-portrait_-_Vincent_van_Gogh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg",
+   "lic": "Public domain",
+   "artist": "Vincent van Gogh",
+   "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/1280px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_rembrandt": [
+  {
+   "title": "File:Rembrandt Self-portrait (Kenwood).jpg",
+   "lic": "Public domain",
+   "artist": "Rembrandt",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Self-portrait_(Kenwood).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rembrandt_Self-portrait_%28Kenwood%29.jpg/1280px-Rembrandt_Self-portrait_%28Kenwood%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg",
+   "lic": "Public domain",
+   "artist": "Rembrandt",
+   "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg/1280px-Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_vermeer": [
+  {
+   "title": "File:Johannes Vermeer - Het melkmeisje - Google Art Project.jpg",
+   "lic": "Public domain",
+   "artist": "Johannes Vermeer",
+   "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Cropped version of Jan Vermeer van Delft 002.jpg",
+   "lic": "Public domain",
+   "artist": "Johannes Vermeer",
+   "url": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_mondrian": [
+  {
+   "title": "File:Piet Mondrian 2.jpg",
+   "lic": "Public domain",
+   "artist": "Anonymous (photographer)",
+   "url": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian_2.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Piet_Mondrian_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Piet Mondriaan.jpg",
+   "lic": "Public domain",
+   "artist": "AnonymousUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Piet_Mondriaan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_magritte": [
+  {
+   "title": "File:Rene Magritte by Wolleh.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Lothar Wolleh",
+   "url": "https://commons.wikimedia.org/wiki/File:Rene_Magritte_by_Wolleh.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rene_Magritte_by_Wolleh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Portrait en buste du peintre surréaliste René Magritte (1898-1967) le 18 octobre 1961 devant une de ses toiles, PH19994.jpg",
+   "lic": "CC0",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_en_buste_du_peintre_surr%C3%A9aliste_Ren%C3%A9_Magritte_(1898-1967)_le_18_octobre_1961_devant_une_de_ses_toiles,_PH19994.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Portrait_en_buste_du_peintre_surr%C3%A9aliste_Ren%C3%A9_Magritte_%281898-1967%29_le_18_octobre_1961_devant_une_de_ses_toiles%2C_PH19994.jpg/1280px-Portrait_en_buste_du_peintre_surr%C3%A9aliste_Ren%C3%A9_Magritte_%281898-1967%29_le_18_octobre_1961_devant_une_de_ses_toiles%2C_PH19994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_rubens": [
+  {
+   "title": "File:Peter Paul Rubens - Selfportrait - Google Art Project.jpg",
+   "lic": "Public domain",
+   "artist": "Peter Paul Rubens",
+   "url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Selfportrait_-_Google_Art_Project.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Peter_Paul_Rubens_-_Selfportrait_-_Google_Art_Project.jpg/1280px-Peter_Paul_Rubens_-_Selfportrait_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Peter Paul Rubens - Self-portrait - RH.S.180 - Rubenshuis (after restoration).jpg",
+   "lic": "Public domain",
+   "artist": "Peter Paul Rubens",
+   "url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_(after_restoration).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg/1280px-Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_vaneyck": [
+  {
+   "title": "File:Jan van Eyck - Portrait of a Man (Self Portrait?) 1433.jpg",
+   "lic": "Public domain",
+   "artist": "Jan van Eyck",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_a_Man_(Self_Portrait%3F)_1433.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/1280px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_klee": [
+  {
+   "title": "File:Paul Klee 1911.jpg",
+   "lic": "Public domain",
+   "artist": "Alexander Eliasberg",
+   "url": "https://commons.wikimedia.org/wiki/File:Paul_Klee_1911.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Paul_Klee_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Paul Klee by Hugo Erfurth, 1922.jpg",
+   "lic": "Public domain",
+   "artist": "Hugo Erfurth",
+   "url": "https://commons.wikimedia.org/wiki/File:Paul_Klee_by_Hugo_Erfurth,_1922.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Paul_Klee_by_Hugo_Erfurth%2C_1922.jpg/1280px-Paul_Klee_by_Hugo_Erfurth%2C_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_giacometti": [
+  {
+   "title": "File:Emmy Andriesse - Alberto Giacometti (Ende 1940er PK-F-A.06801).jpg",
+   "lic": "Public domain",
+   "artist": "Emmy Andriesse",
+   "url": "https://commons.wikimedia.org/wiki/File:Emmy_Andriesse_-_Alberto_Giacometti_(Ende_1940er_PK-F-A.06801).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Emmy_Andriesse_-_Alberto_Giacometti_%28Ende_1940er_PK-F-A.06801%29.jpg/1280px-Emmy_Andriesse_-_Alberto_Giacometti_%28Ende_1940er_PK-F-A.06801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_boecklin": [
+  {
+   "title": "File:Koller Bildnis Arnold Böcklin 1847.jpg",
+   "lic": "Public domain",
+   "artist": "Rudolf Koller",
+   "url": "https://commons.wikimedia.org/wiki/File:Koller_Bildnis_Arnold_B%C3%B6cklin_1847.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Koller_Bildnis_Arnold_B%C3%B6cklin_1847.jpg/1280px-Koller_Bildnis_Arnold_B%C3%B6cklin_1847.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Arnold Böcklin (1827 - 1901), Selbstportrait (1873).jpg",
+   "lic": "Public domain",
+   "artist": "Arnold Böcklin",
+   "url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_(1827_-_1901),_Selbstportrait_(1873).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Arnold_B%C3%B6cklin_%281827_-_1901%29%2C_Selbstportrait_%281873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_klimt": [
+  {
+   "title": "File:Klimt.jpg",
+   "lic": "Public domain",
+   "artist": "Josef Anton Trčka",
+   "url": "https://commons.wikimedia.org/wiki/File:Klimt.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Klimt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_schiele": [
+  {
+   "title": "File:Egon Schiele - Self-Portrait with Physalis - Google Art Project.jpg",
+   "lic": "Public domain",
+   "artist": "Egon Schiele",
+   "url": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg/1280px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_hundertwasser": [
+  {
+   "title": "File:Hundertwasser nz 1998 hg.jpg",
+   "lic": "CC BY-SA 2.5",
+   "artist": "Hannes Grobe",
+   "url": "https://commons.wikimedia.org/wiki/File:Hundertwasser_nz_1998_hg.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Hundertwasser_nz_1998_hg.jpg/1280px-Hundertwasser_nz_1998_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_duerer": [
+  {
+   "title": "File:Albrecht Dürer - 1500 self-portrait (High resolution and detail).jpg",
+   "lic": "Public domain",
+   "artist": "Albrecht Dürer",
+   "url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_(High_resolution_and_detail).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg/1280px-Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Dürer Alte Pinakothek.jpg",
+   "lic": "Public domain",
+   "artist": "Albrecht Dürer",
+   "url": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/1280px-D%C3%BCrer_Alte_Pinakothek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_friedrich": [
+  {
+   "title": "File:Carl Johann Baehr - Bildnis des Malers Caspar David Friedrich.jpg",
+   "lic": "Public domain",
+   "artist": "Johann Karl Bähr",
+   "url": "https://commons.wikimedia.org/wiki/File:Carl_Johann_Baehr_-_Bildnis_des_Malers_Caspar_David_Friedrich.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carl_Johann_Baehr_-_Bildnis_des_Malers_Caspar_David_Friedrich.jpg/1280px-Carl_Johann_Baehr_-_Bildnis_des_Malers_Caspar_David_Friedrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Gerhard von Kügelgen portrait of Friedrich.jpg",
+   "lic": "Public domain",
+   "artist": "Gerhard von Kügelgen",
+   "url": "https://commons.wikimedia.org/wiki/File:Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg/1280px-Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_marc": [
+  {
+   "title": "File:FranzMarc.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:FranzMarc.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/FranzMarc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_richter": [
+  {
+   "title": "File:Gerhard Richter (2017).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Jindřich Nosek (NoJin)",
+   "url": "https://commons.wikimedia.org/wiki/File:Gerhard_Richter_(2017).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Gerhard_Richter_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Gerhard Richter, Prague (2017).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Jindřich Nosek (NoJin)",
+   "url": "https://commons.wikimedia.org/wiki/File:Gerhard_Richter,_Prague_(2017).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Gerhard_Richter%2C_Prague_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_dix": [
+  {
+   "title": "File:Otto Dix, May 1955, by Hans-Joachim Koch (2).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Hans-Joachim Koch",
+   "url": "https://commons.wikimedia.org/wiki/File:Otto_Dix,_May_1955,_by_Hans-Joachim_Koch_(2).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Otto_Dix%2C_May_1955%2C_by_Hans-Joachim_Koch_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_beuys": [
+  {
+   "title": "File:Joseph Beuys Bildarchiv Region Hannover.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Jochen Mellin",
+   "url": "https://commons.wikimedia.org/wiki/File:Joseph_Beuys_Bildarchiv_Region_Hannover.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Joseph_Beuys_Bildarchiv_Region_Hannover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Beuys-Feldman-Gallery (textless).jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Ronald Feldman Fine Arts",
+   "url": "https://commons.wikimedia.org/wiki/File:Beuys-Feldman-Gallery_(textless).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Beuys-Feldman-Gallery_%28textless%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_munch": [
+  {
+   "title": "File:Portrait of Edvard Munch (cropped).png",
+   "lic": "CC BY 2.0",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edvard_Munch_(cropped).png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Portrait_of_Edvard_Munch_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_kandinsky": [
+  {
+   "title": "File:Kandinsky - Vassily Kandinsky by Adolf Elnain Photo credits - Georges Meguerditchian.jpg",
+   "lic": "Public domain",
+   "artist": "Vassily Kandinsky by Adolf Elnain\n\nPhoto credits : Georges Meguerditchian - Centre Pompidou, MNAM-CCI /Dist. RMN-GP Imag",
+   "url": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg/1280px-Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_botticelli": [
+  {
+   "title": "File:Sandro Botticelli Self-portrait ca 1475.jpg",
+   "lic": "Public domain",
+   "artist": "Sandro Botticelli",
+   "url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_Self-portrait_ca_1475.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sandro_Botticelli_Self-portrait_ca_1475.jpg/1280px-Sandro_Botticelli_Self-portrait_ca_1475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Sandro Botticelli 083.jpg",
+   "lic": "Public domain",
+   "artist": "Sandro Botticelli",
+   "url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_083.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/1280px-Sandro_Botticelli_083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_cranach": [
+  {
+   "title": "File:Lucas Cranach d. Ä. 063.jpg",
+   "lic": "Public domain",
+   "artist": "Lucas Cranach the Younger",
+   "url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._%C3%84._063.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lucas_Cranach_d._%C3%84._063.jpg/1280px-Lucas_Cranach_d._%C3%84._063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
+}
