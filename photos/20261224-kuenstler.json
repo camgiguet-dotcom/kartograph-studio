@@ -1,0 +1,202 @@
+{
+ "kue_leonardo": {
+  "wiki": "Leonardo da Vinci",
+  "card": "Leonardo da Vinci"
+ },
+ "kue_michelangelo": {
+  "wiki": "Michelangelo Buonarroti",
+  "card": "Michelangelo"
+ },
+ "kue_raffael": {
+  "wiki": "Raffael",
+  "card": "Raffael"
+ },
+ "kue_caravaggio": {
+  "wiki": "Caravaggio",
+  "card": "Caravaggio"
+ },
+ "kue_renoir": {
+  "wiki": "Auguste Renoir",
+  "card": "Auguste Renoir"
+ },
+ "kue_manet": {
+  "wiki": "Édouard Manet",
+  "card": "Édouard Manet"
+ },
+ "kue_cezanne": {
+  "wiki": "Paul Cézanne",
+  "card": "Paul Cézanne"
+ },
+ "kue_degas": {
+  "wiki": "Edgar Degas",
+  "card": "Edgar Degas"
+ },
+ "kue_monet": {
+  "wiki": "Claude Monet",
+  "card": "Claude Monet"
+ },
+ "kue_picasso": {
+  "wiki": "Pablo Picasso",
+  "card": "Pablo Picasso"
+ },
+ "kue_dali": {
+  "wiki": "Salvador Dalí",
+  "card": "Salvador Dalí"
+ },
+ "kue_goya": {
+  "wiki": "Francisco de Goya",
+  "card": "Goya"
+ },
+ "kue_miro": {
+  "wiki": "Joan Miró",
+  "card": "Joan Miró"
+ },
+ "kue_velazquez": {
+  "wiki": "Diego Velázquez",
+  "card": "Diego Velázquez"
+ },
+ "kue_kahlo": {
+  "wiki": "Frida Kahlo",
+  "card": "Frida Kahlo"
+ },
+ "kue_rivera": {
+  "wiki": "Diego Rivera",
+  "card": "Diego Rivera"
+ },
+ "kue_warhol": {
+  "wiki": "Andy Warhol",
+  "card": "Andy Warhol"
+ },
+ "kue_pollock": {
+  "wiki": "Jackson Pollock",
+  "card": "Jackson Pollock"
+ },
+ "kue_hopper": {
+  "wiki": "Edward Hopper",
+  "card": "Edward Hopper"
+ },
+ "kue_basquiat": {
+  "wiki": "Jean-Michel Basquiat",
+  "card": "Jean-Michel Basquiat"
+ },
+ "kue_hokusai": {
+  "wiki": "Hokusai",
+  "card": "Hokusai"
+ },
+ "kue_kusama": {
+  "wiki": "Yayoi Kusama",
+  "card": "Yayoi Kusama"
+ },
+ "kue_murakami": {
+  "wiki": "Takashi Murakami",
+  "card": "Takashi Murakami"
+ },
+ "kue_turner": {
+  "wiki": "William Turner",
+  "card": "William Turner"
+ },
+ "kue_constable": {
+  "wiki": "John Constable",
+  "card": "John Constable"
+ },
+ "kue_banksy": {
+  "wiki": "Banksy",
+  "card": "Banksy"
+ },
+ "kue_hockney": {
+  "wiki": "David Hockney",
+  "card": "David Hockney"
+ },
+ "kue_vangogh": {
+  "wiki": "Vincent van Gogh",
+  "card": "Vincent van Gogh"
+ },
+ "kue_rembrandt": {
+  "wiki": "Rembrandt van Rijn",
+  "card": "Rembrandt"
+ },
+ "kue_vermeer": {
+  "wiki": "Jan Vermeer",
+  "card": "Jan Vermeer"
+ },
+ "kue_mondrian": {
+  "wiki": "Piet Mondrian",
+  "card": "Piet Mondrian"
+ },
+ "kue_magritte": {
+  "wiki": "René Magritte",
+  "card": "René Magritte"
+ },
+ "kue_rubens": {
+  "wiki": "Peter Paul Rubens",
+  "card": "Peter Paul Rubens"
+ },
+ "kue_vaneyck": {
+  "wiki": "Jan van Eyck",
+  "card": "Jan van Eyck"
+ },
+ "kue_klee": {
+  "wiki": "Paul Klee",
+  "card": "Paul Klee"
+ },
+ "kue_giacometti": {
+  "wiki": "Alberto Giacometti",
+  "card": "Alberto Giacometti"
+ },
+ "kue_boecklin": {
+  "wiki": "Arnold Böcklin",
+  "card": "Arnold Böcklin"
+ },
+ "kue_klimt": {
+  "wiki": "Gustav Klimt",
+  "card": "Gustav Klimt"
+ },
+ "kue_schiele": {
+  "wiki": "Egon Schiele",
+  "card": "Egon Schiele"
+ },
+ "kue_hundertwasser": {
+  "wiki": "Friedensreich Hundertwasser",
+  "card": "Hundertwasser"
+ },
+ "kue_duerer": {
+  "wiki": "Albrecht Dürer",
+  "card": "Albrecht Dürer"
+ },
+ "kue_friedrich": {
+  "wiki": "Caspar David Friedrich",
+  "card": "Caspar David Friedrich"
+ },
+ "kue_marc": {
+  "wiki": "Franz Marc",
+  "card": "Franz Marc"
+ },
+ "kue_richter": {
+  "wiki": "Gerhard Richter",
+  "card": "Gerhard Richter"
+ },
+ "kue_dix": {
+  "wiki": "Otto Dix",
+  "card": "Otto Dix"
+ },
+ "kue_beuys": {
+  "wiki": "Joseph Beuys",
+  "card": "Joseph Beuys"
+ },
+ "kue_munch": {
+  "wiki": "Edvard Munch",
+  "card": "Edvard Munch"
+ },
+ "kue_kandinsky": {
+  "wiki": "Wassily Kandinsky",
+  "card": "Wassily Kandinsky"
+ },
+ "kue_botticelli": {
+  "wiki": "Sandro Botticelli",
+  "card": "Sandro Botticelli"
+ },
+ "kue_cranach": {
+  "wiki": "Lucas Cranach der Ältere",
+  "card": "Lucas Cranach"
+ }
+}
