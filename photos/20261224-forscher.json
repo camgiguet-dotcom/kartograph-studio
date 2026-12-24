@@ -1,0 +1,174 @@
+{
+ "wi_newton": {
+  "wiki": "Isaac Newton",
+  "card": "Isaac Newton"
+ },
+ "wi_darwin": {
+  "wiki": "Charles Darwin",
+  "card": "Charles Darwin"
+ },
+ "wi_hawking": {
+  "wiki": "Stephen Hawking",
+  "card": "Stephen Hawking"
+ },
+ "wi_faraday": {
+  "wiki": "Michael Faraday",
+  "card": "Michael Faraday"
+ },
+ "wi_turing": {
+  "wiki": "Alan Turing",
+  "card": "Alan Turing"
+ },
+ "wi_fleming": {
+  "wiki": "Alexander Fleming",
+  "card": "Alexander Fleming"
+ },
+ "wi_pasteur": {
+  "wiki": "Louis Pasteur",
+  "card": "Louis Pasteur"
+ },
+ "wi_pascal": {
+  "wiki": "Blaise Pascal",
+  "card": "Blaise Pascal"
+ },
+ "wi_descartes": {
+  "wiki": "René Descartes",
+  "card": "René Descartes"
+ },
+ "wi_galilei": {
+  "wiki": "Galileo Galilei",
+  "card": "Galileo Galilei"
+ },
+ "wi_fermi": {
+  "wiki": "Enrico Fermi",
+  "card": "Enrico Fermi"
+ },
+ "wi_volta": {
+  "wiki": "Alessandro Volta",
+  "card": "Alessandro Volta"
+ },
+ "wi_marconi": {
+  "wiki": "Guglielmo Marconi",
+  "card": "Guglielmo Marconi"
+ },
+ "wi_archimedes": {
+  "wiki": "Archimedes",
+  "card": "Archimedes"
+ },
+ "wi_pythagoras": {
+  "wiki": "Pythagoras",
+  "card": "Pythagoras"
+ },
+ "wi_euklid": {
+  "wiki": "Euklid",
+  "card": "Euklid"
+ },
+ "wi_hippokrates": {
+  "wiki": "Hippokrates von Kos",
+  "card": "Hippokrates"
+ },
+ "wi_mendelejew": {
+  "wiki": "Dmitri Iwanowitsch Mendelejew",
+  "card": "Dmitri Mendelejew"
+ },
+ "wi_pawlow": {
+  "wiki": "Iwan Petrowitsch Pawlow",
+  "card": "Iwan Pawlow"
+ },
+ "wi_linne": {
+  "wiki": "Carl von Linné",
+  "card": "Carl von Linné"
+ },
+ "wi_nobel": {
+  "wiki": "Alfred Nobel",
+  "card": "Alfred Nobel"
+ },
+ "wi_celsius": {
+  "wiki": "Anders Celsius",
+  "card": "Anders Celsius"
+ },
+ "wi_bohr": {
+  "wiki": "Niels Bohr",
+  "card": "Niels Bohr"
+ },
+ "wi_brahe": {
+  "wiki": "Tycho Brahe",
+  "card": "Tycho Brahe"
+ },
+ "wi_oersted": {
+  "wiki": "Hans Christian Ørsted",
+  "card": "Hans Christian Ørsted"
+ },
+ "wi_huygens": {
+  "wiki": "Christiaan Huygens",
+  "card": "Christiaan Huygens"
+ },
+ "wi_leeuwenhoek": {
+  "wiki": "Antoni van Leeuwenhoek",
+  "card": "Antoni van Leeuwenhoek"
+ },
+ "wi_euler": {
+  "wiki": "Leonhard Euler",
+  "card": "Leonhard Euler"
+ },
+ "wi_paracelsus": {
+  "wiki": "Paracelsus",
+  "card": "Paracelsus"
+ },
+ "wi_jung": {
+  "wiki": "Carl Gustav Jung",
+  "card": "Carl Gustav Jung"
+ },
+ "wi_freud": {
+  "wiki": "Sigmund Freud",
+  "card": "Sigmund Freud"
+ },
+ "wi_schroedinger": {
+  "wiki": "Erwin Schrödinger",
+  "card": "Erwin Schrödinger"
+ },
+ "wi_meitner": {
+  "wiki": "Lise Meitner",
+  "card": "Lise Meitner"
+ },
+ "wi_edison": {
+  "wiki": "Thomas Alva Edison",
+  "card": "Thomas Edison"
+ },
+ "wi_franklin": {
+  "wiki": "Benjamin Franklin",
+  "card": "Benjamin Franklin"
+ },
+ "wi_feynman": {
+  "wiki": "Richard Feynman",
+  "card": "Richard Feynman"
+ },
+ "wi_curie": {
+  "wiki": "Marie Curie",
+  "card": "Marie Curie"
+ },
+ "wi_kopernikus": {
+  "wiki": "Nikolaus Kopernikus",
+  "card": "Nikolaus Kopernikus"
+ },
+ "wi_mendel": {
+  "wiki": "Gregor Mendel",
+  "card": "Gregor Mendel"
+ },
+ "wi_tesla2": {
+  "wiki": "Alexander Graham Bell",
+  "card": "Alexander Graham Bell"
+ },
+ "wi_kepler": {
+  "wiki": "Johannes Kepler",
+  "card": "Johannes Kepler"
+ },
+ "wi_zuse": {
+  "wiki": "Konrad Zuse",
+  "card": "Konrad Zuse"
+ },
+ "wi_heisenberg": {
+  "wiki": "Werner Heisenberg",
+  "card": "Werner Heisenberg"
+ }
+}
