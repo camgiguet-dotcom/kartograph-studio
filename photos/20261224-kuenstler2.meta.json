@@ -1,0 +1,30 @@
+{
+ "kue_picasso2": [
+  {
+   "title": "File:Pablo picasso.jpg",
+   "lic": "Public domain",
+   "artist": "Argentina. Revista Vea y Lea",
+   "url": "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_lichtenstein": [
+  {
+   "title": "File:Roy Lichtenstein, painter 1969 (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Gotfryd, Bernard, photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Roy_Lichtenstein,_painter_1969_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Roy_Lichtenstein%2C_painter_1969_%28cropped%29.jpg/1280px-Roy_Lichtenstein%2C_painter_1969_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kue_basquiat2": [
+  {
+   "title": "File:Jean-Michel Basquiat passport (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Michel_Basquiat_passport_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jean-Michel_Basquiat_passport_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "kue_picasso3": []
+}
