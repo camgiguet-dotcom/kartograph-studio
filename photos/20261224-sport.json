@@ -1,0 +1,194 @@
+{
+ "sp_fussball": {
+  "wiki": "Fußball (Ball)",
+  "q": "Association football ball"
+ },
+ "sp_rugby": {
+  "wiki": "Rugby Union",
+  "q": "rugby ball"
+ },
+ "sp_cricket": {
+  "wiki": "Cricket",
+  "q": "cricket bat and ball"
+ },
+ "sp_tennis": {
+  "wiki": "Tennis",
+  "q": "tennis racket ball"
+ },
+ "sp_golf": {
+  "wiki": "Golf",
+  "q": "golf ball"
+ },
+ "sp_baseball": {
+  "wiki": "Baseball",
+  "q": "baseball bat ball"
+ },
+ "sp_football": {
+  "wiki": "American Football",
+  "q": "american football ball"
+ },
+ "sp_volleyball": {
+  "wiki": "Volleyball",
+  "q": "volleyball ball"
+ },
+ "sp_basketball": {
+  "wiki": "Basketball",
+  "q": "basketball ball"
+ },
+ "sp_eishockey": {
+  "wiki": "Eishockey",
+  "q": "ice hockey stick puck"
+ },
+ "sp_lacrosse": {
+  "wiki": "Lacrosse",
+  "q": "lacrosse stick"
+ },
+ "sp_capoeira": {
+  "wiki": "Capoeira",
+  "q": "capoeira"
+ },
+ "sp_jiujitsu": {
+  "wiki": "Brazilian Jiu-Jitsu",
+  "q": "jiu-jitsu"
+ },
+ "sp_judo": {
+  "wiki": "Judo",
+  "q": "judo"
+ },
+ "sp_sumo": {
+  "wiki": "Sumō",
+  "q": "sumo wrestlers"
+ },
+ "sp_karate": {
+  "wiki": "Karate",
+  "q": "karate"
+ },
+ "sp_aikido": {
+  "wiki": "Aikidō",
+  "q": "aikido"
+ },
+ "sp_taekwondo": {
+  "wiki": "Taekwondo",
+  "q": "taekwondo"
+ },
+ "sp_hapkido": {
+  "wiki": "Hapkido",
+  "q": "hapkido"
+ },
+ "sp_kungfu": {
+  "wiki": "Kung-Fu",
+  "q": "kung fu"
+ },
+ "sp_taichi": {
+  "wiki": "Taijiquan",
+  "q": "tai chi"
+ },
+ "sp_wingchun": {
+  "wiki": "Wing Chun",
+  "q": "wing chun"
+ },
+ "sp_muaythai": {
+  "wiki": "Muay Thai",
+  "q": "muay thai"
+ },
+ "sp_takraw": {
+  "wiki": "Sepak Takraw",
+  "q": "sepak takraw"
+ },
+ "sp_kabaddi": {
+  "wiki": "Kabaddi",
+  "q": "kabaddi"
+ },
+ "sp_schach": {
+  "wiki": "Schach",
+  "q": "chess board pieces"
+ },
+ "sp_marathon": {
+  "wiki": "Marathonlauf",
+  "q": "marathon runners"
+ },
+ "sp_diskus": {
+  "wiki": "Diskuswurf",
+  "q": "discus throw"
+ },
+ "sp_speer": {
+  "wiki": "Speerwurf",
+  "q": "javelin throw"
+ },
+ "sp_petanque": {
+  "wiki": "Pétanque",
+  "q": "petanque boules"
+ },
+ "sp_parkour": {
+  "wiki": "Parkour",
+  "q": "parkour"
+ },
+ "sp_hurling": {
+  "wiki": "Hurling",
+  "q": "hurling"
+ },
+ "sp_gaelic": {
+  "wiki": "Gaelic Football",
+  "q": "gaelic football"
+ },
+ "sp_skispringen": {
+  "wiki": "Skispringen",
+  "q": "ski jumping"
+ },
+ "sp_langlauf": {
+  "wiki": "Skilanglauf",
+  "q": "cross-country skiing"
+ },
+ "sp_telemark": {
+  "wiki": "Telemark (Skisport)",
+  "q": "telemark skiing"
+ },
+ "sp_schwingen": {
+  "wiki": "Schwingen",
+  "q": "schwingen"
+ },
+ "sp_hornussen": {
+  "wiki": "Hornussen",
+  "q": "hornussen"
+ },
+ "sp_handball": {
+  "wiki": "Handball",
+  "q": "handball ball"
+ },
+ "sp_turnen": {
+  "wiki": "Turnen",
+  "q": "gymnastics turnen"
+ },
+ "sp_faustball": {
+  "wiki": "Faustball",
+  "q": "faustball"
+ },
+ "sp_rhoenrad": {
+  "wiki": "Rhönrad",
+  "q": "Rhönrad"
+ },
+ "sp_wrestling": {
+  "wiki": "Wrestling",
+  "q": "professional wrestling"
+ },
+ "sp_mma": {
+  "wiki": "Mixed Martial Arts",
+  "q": "mixed martial arts"
+ },
+ "sp_boxen": {
+  "wiki": "Boxen",
+  "q": "boxing"
+ },
+ "sp_fechten": {
+  "wiki": "Fechten",
+  "q": "fencing"
+ },
+ "sp_polo": {
+  "wiki": "Polo",
+  "q": "polo horse"
+ },
+ "sp_tischtennis": {
+  "wiki": "Tischtennis",
+  "q": "table tennis"
+ }
+}

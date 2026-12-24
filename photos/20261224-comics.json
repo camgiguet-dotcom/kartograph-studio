@@ -1,0 +1,268 @@
+{
+ "cm_superman": {
+  "wiki": "Superman",
+  "q": "Superman",
+  "card": "Superman",
+  "nonfree": true,
+  "en": "Superman"
+ },
+ "cm_batman": {
+  "wiki": "Batman",
+  "q": "Batman",
+  "card": "Batman",
+  "nonfree": true,
+  "en": "Batman"
+ },
+ "cm_spiderman": {
+  "wiki": "Spider-Man",
+  "q": "Spider-Man",
+  "card": "Spider-Man",
+  "nonfree": true,
+  "en": "Spider-Man"
+ },
+ "cm_caillou": {
+  "wiki": "Caillou",
+  "q": "Caillou",
+  "card": "Caillou",
+  "nonfree": true,
+  "en": "Caillou"
+ },
+ "cm_franklin": {
+  "wiki": "Franklin (Zeichentrickserie)",
+  "q": "Franklin (Zeichentrickserie)",
+  "card": "Franklin",
+  "nonfree": true,
+  "en": "Franklin (TV series)"
+ },
+ "cm_sailormoon": {
+  "wiki": "Sailor Moon",
+  "q": "Sailor Moon",
+  "card": "Sailor Moon",
+  "nonfree": true,
+  "en": "Sailor Moon"
+ },
+ "cm_mascha": {
+  "wiki": "Mascha und der Bär",
+  "q": "Mascha und der Bär",
+  "card": "Mascha und der Bär",
+  "nonfree": true,
+  "en": "Masha and the Bear"
+ },
+ "cm_tscheb": {
+  "wiki": "Tscheburaschka",
+  "q": "Tscheburaschka",
+  "card": "Tscheburaschka",
+  "nonfree": true,
+  "en": "Cheburashka"
+ },
+ "cm_wickie": {
+  "wiki": "Wickie und die starken Männer",
+  "q": "Wickie und die starken Männer",
+  "card": "Wickie",
+  "nonfree": true,
+  "en": "Vicky the Viking"
+ },
+ "cm_pippi": {
+  "wiki": "Pippi Langstrumpf",
+  "q": "Pippi Langstrumpf",
+  "card": "Pippi Langstrumpf",
+  "nonfree": true,
+  "en": "Pippi Longstocking"
+ },
+ "cm_nils": {
+  "wiki": "Nils Holgersson (Zeichentrickserie)",
+  "q": "Nils Holgersson (Zeichentrickserie)",
+  "card": "Nils Holgersson",
+  "nonfree": true,
+  "en": "The Wonderful Adventures of Nils"
+ },
+ "cm_shaun": {
+  "wiki": "Shaun das Schaf",
+  "q": "Shaun das Schaf",
+  "card": "Shaun das Schaf",
+  "nonfree": true,
+  "en": "Shaun the Sheep"
+ },
+ "cm_peppa": {
+  "wiki": "Peppa Wutz",
+  "q": "Peppa Wutz",
+  "card": "Peppa Wutz",
+  "nonfree": true,
+  "en": "Peppa Pig"
+ },
+ "cm_wallace": {
+  "wiki": "Wallace & Gromit",
+  "q": "Wallace & Gromit",
+  "card": "Wallace und Gromit",
+  "nonfree": true,
+  "en": "Wallace and Gromit"
+ },
+ "cm_bob": {
+  "wiki": "Bob der Baumeister",
+  "q": "Bob der Baumeister",
+  "card": "Bob der Baumeister",
+  "nonfree": true,
+  "en": "Bob the Builder"
+ },
+ "cm_kwak": {
+  "wiki": "Alfred J. Kwak",
+  "q": "Alfred J. Kwak",
+  "card": "Alfred J. Kwak",
+  "nonfree": true,
+  "en": "Alfred J. Kwak"
+ },
+ "cm_miffy": {
+  "wiki": "Miffy",
+  "q": "Miffy",
+  "card": "Miffy",
+  "nonfree": true,
+  "en": "Miffy"
+ },
+ "cm_schluempfe": {
+  "wiki": "Die Schlümpfe",
+  "q": "Die Schlümpfe",
+  "card": "Die Schlümpfe",
+  "nonfree": true,
+  "en": "The Smurfs"
+ },
+ "cm_tim": {
+  "wiki": "Tim und Struppi",
+  "q": "Tim und Struppi",
+  "card": "Tim und Struppi",
+  "nonfree": true,
+  "en": "The Adventures of Tintin"
+ },
+ "cm_marsu": {
+  "wiki": "Marsupilami",
+  "q": "Marsupilami",
+  "card": "Marsupilami",
+  "nonfree": true,
+  "en": "Marsupilami"
+ },
+ "cm_nick": {
+  "wiki": "Der kleine Nick",
+  "q": "Der kleine Nick",
+  "card": "Der kleine Nick",
+  "nonfree": true,
+  "en": "Le Petit Nicolas"
+ },
+ "cm_barba": {
+  "wiki": "Barbapapa",
+  "q": "Barbapapa",
+  "card": "Barbapapa",
+  "nonfree": true,
+  "en": "Barbapapa"
+ },
+ "cm_clever": {
+  "wiki": "Clever & Smart",
+  "q": "Clever & Smart",
+  "card": "Clever und Smart",
+  "nonfree": true,
+  "en": "Mortadelo y Filemón"
+ },
+ "cm_willy": {
+  "wiki": "Mit Willy Fog um die Welt",
+  "q": "Mit Willy Fog um die Welt",
+  "card": "Mit Willy Fog um die Welt",
+  "nonfree": true,
+  "en": "Around the World with Willy Fog"
+ },
+ "cm_calimero": {
+  "wiki": "Calimero",
+  "q": "Calimero",
+  "card": "Calimero",
+  "nonfree": true,
+  "en": "Calimero"
+ },
+ "cm_winx": {
+  "wiki": "Winx Club",
+  "q": "Winx Club",
+  "card": "Winx Club",
+  "nonfree": true,
+  "en": "Winx Club"
+ },
+ "cm_geronimo": {
+  "wiki": "Geronimo Stilton",
+  "q": "Geronimo Stilton",
+  "card": "Geronimo Stilton",
+  "nonfree": true,
+  "en": "Geronimo Stilton"
+ },
+ "cm_heidi": {
+  "wiki": "Heidi (Anime)",
+  "q": "Heidi (Anime)",
+  "card": "Heidi",
+  "nonfree": true,
+  "en": "Heidi, Girl of the Alps"
+ },
+ "cm_yakari": {
+  "wiki": "Yakari",
+  "q": "Yakari",
+  "card": "Yakari",
+  "nonfree": true,
+  "en": "Yakari"
+ },
+ "cm_globi": {
+  "wiki": "Globi",
+  "q": "Globi",
+  "card": "Globi",
+  "nonfree": true,
+  "en": "Globi"
+ },
+ "cm_maja": {
+  "wiki": "Die Biene Maja",
+  "q": "Die Biene Maja",
+  "card": "Die Biene Maja",
+  "nonfree": true,
+  "en": "Maya the Bee"
+ },
+ "cm_werner": {
+  "wiki": "Werner (Comic)",
+  "q": "Werner (Comic)",
+  "card": "Werner",
+  "nonfree": true,
+  "en": "Werner (comics)"
+ },
+ "cm_blaubaer": {
+  "wiki": "Käpt’n Blaubär",
+  "q": "Käpt’n Blaubär",
+  "card": "Käpt’n Blaubär",
+  "nonfree": true,
+  "en": "Captain Bluebear"
+ },
+ "cm_mumins": {
+  "wiki": "Die Mumins",
+  "q": "Die Mumins",
+  "card": "Die Mumins",
+  "nonfree": true,
+  "en": "Moomin"
+ },
+ "cm_attack": {
+  "wiki": "Attack on Titan",
+  "q": "Attack on Titan",
+  "card": "Attack on Titan",
+  "nonfree": true,
+  "en": "Attack on Titan"
+ },
+ "cm_conan": {
+  "wiki": "Detektiv Conan",
+  "q": "Detektiv Conan",
+  "card": "Detektiv Conan",
+  "nonfree": true,
+  "en": "Case Closed"
+ },
+ "cm_snoopy": {
+  "wiki": "Die Peanuts",
+  "q": "Die Peanuts",
+  "card": "Snoopy",
+  "nonfree": true,
+  "en": "Peanuts"
+ },
+ "cm_maulwurf": {
+  "wiki": "Der kleine Maulwurf",
+  "q": "Der kleine Maulwurf",
+  "card": "Der kleine Maulwurf",
+  "nonfree": true,
+  "en": "The Little Mole"
+ }
+}
