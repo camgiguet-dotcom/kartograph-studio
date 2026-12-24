@@ -1,0 +1,259 @@
+{
+ "title": "Die berühmtesten Musiker jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsmusiker fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Musiker jedes Bundeslandes 🎤🇩🇪 Welcher Musiker fehlt? Schreib es in die Kommentare 👇 #musik #bundesländer #deutschland #heimat #musiker",
+ "oubli": {
+  "lieu": "Berlin",
+  "manque": "Rammstein"
+ },
+ "scenes": [
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Herbert Grönemeyer",
+     "s_herbertgroenemeyer"
+    ],
+    [
+     "Scorpions",
+     "mu_scorpions"
+    ],
+    [
+     "Lena Meyer-Landrut",
+     "p_lenameyerlandrut"
+    ],
+    [
+     "Sarah Connor",
+     "s_sarahconnor"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Jan Delay",
+     "pr_janDelay"
+    ],
+    [
+     "Felix Mendelssohn Bartholdy",
+     "mu_mendelssohn"
+    ],
+    [
+     "Johannes Brahms",
+     "p_johannesbrahms"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Die Ärzte",
+     "mu_aerzte"
+    ],
+    [
+     "Nina Hagen",
+     "p_ninahagen"
+    ],
+    [
+     "Tim Bendzko",
+     "mu_bendzko"
+    ],
+    [
+     "Sido",
+     "s_sido"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Tokio Hotel",
+     "mu_tokio"
+    ],
+    [
+     "Georg Philipp Telemann",
+     "p_georgphilipptelemann"
+    ],
+    [
+     "Annett Louisan",
+     "mu_louisan"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Richard Wagner",
+     "p_richardwagner"
+    ],
+    [
+     "Silbermond",
+     "mu_silbermond"
+    ],
+    [
+     "Robert Schumann",
+     "mu_schumann"
+    ],
+    [
+     "Trettmann",
+     "pr_trettmann"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Johann Sebastian Bach",
+     "p_johannsebastianbach"
+    ],
+    [
+     "Clueso",
+     "p_clueso"
+    ],
+    [
+     "Yvonne Catterfeld",
+     "as_catterfeld"
+    ],
+    [
+     "Ute Freudenberg",
+     "mu_freudenberg"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Hans Zimmer",
+     "mu_zimmer"
+    ],
+    [
+     "Matthias Reim",
+     "mu_reim"
+    ],
+    [
+     "Sven Väth",
+     "mu_vaeth"
+    ],
+    [
+     "Haftbefehl",
+     "mu_haftbefehl"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Ludwig van Beethoven",
+     "p_ludwigvanbeethoven"
+    ],
+    [
+     "Udo Lindenberg",
+     "s_udolindenberg"
+    ],
+    [
+     "Nena",
+     "s_nena"
+    ],
+    [
+     "Die Toten Hosen",
+     "mu_hosen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Thomas Anders",
+     "mu_anders"
+    ],
+    [
+     "Mark Forster",
+     "s_markforster"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Die Fantastischen Vier",
+     "mu_fanta4"
+    ],
+    [
+     "Cro",
+     "mu_cro"
+    ],
+    [
+     "Max Giesinger",
+     "s_maxgiesinger"
+    ],
+    [
+     "Giovanni Zarrella",
+     "mu_zarrella"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Richard Strauss",
+     "p_richardstrauss"
+    ],
+    [
+     "Carl Orff",
+     "mu_orff"
+    ],
+    [
+     "Spider Murphy Gang",
+     "mu_spider"
+    ],
+    [
+     "Florian Silbereisen",
+     "pr_silbereisen"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}
