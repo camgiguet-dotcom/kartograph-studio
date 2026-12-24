@@ -225,54 +225,44 @@
  },
  "cm_blaubaer": {
   "wiki": "Käpt’n Blaubär",
-  "q": "Käpt’n Blaubär",
   "card": "Käpt’n Blaubär",
   "nonfree": true,
-  "en": "Captain Bluebear"
+  "en": "The 13½ Lives of Captain Bluebear"
  },
  "cm_mumins": {
   "wiki": "Die Mumins",
-  "q": "Die Mumins",
   "card": "Die Mumins",
   "nonfree": true,
   "en": "Moomin"
  },
  "cm_attack": {
   "wiki": "Attack on Titan",
-  "q": "Attack on Titan",
   "card": "Attack on Titan",
   "nonfree": true,
   "en": "Attack on Titan"
  },
  "cm_conan": {
   "wiki": "Detektiv Conan",
-  "q": "Detektiv Conan",
   "card": "Detektiv Conan",
   "nonfree": true,
   "en": "Case Closed"
  },
  "cm_snoopy": {
   "wiki": "Die Peanuts",
-  "q": "Die Peanuts",
   "card": "Snoopy",
   "nonfree": true,
   "en": "Peanuts"
  },
  "cm_maulwurf": {
   "wiki": "Der kleine Maulwurf",
-  "q": "Der kleine Maulwurf",
   "card": "Der kleine Maulwurf",
   "nonfree": true,
-  "en": "The Little Mole"
+  "en": "Krtek"
  },
  "cm_tom": {
   "wiki": "Tom und Jerry",
-  "q": "Tom und Jerry",
   "card": "Tom und Jerry",
   "nonfree": true,
   "en": "Tom and Jerry"
- },
- "cm_x1": {
-  "wiki": "Fußball"
  }
 }
