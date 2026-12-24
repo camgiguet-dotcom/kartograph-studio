@@ -1,0 +1,47 @@
+{
+ "wi_hawking2": {
+  "wiki": "Stephen Hawking",
+  "q": "Stephen Hawking",
+  "card": "Stephen Hawking"
+ },
+ "wi_volta2": {
+  "wiki": "Alessandro Volta",
+  "q": "Alessandro Volta portrait",
+  "card": "Alessandro Volta"
+ },
+ "wi_jung2": {
+  "wiki": "Carl Gustav Jung",
+  "q": "Carl Gustav Jung",
+  "card": "Carl Gustav Jung"
+ },
+ "wi_zuse2": {
+  "wiki": "Konrad Zuse",
+  "q": "Konrad Zuse",
+  "card": "Konrad Zuse"
+ },
+ "wi_mercator": {
+  "wiki": "Gerhard Mercator",
+  "card": "Gerhard Mercator"
+ },
+ "wi_sax": {
+  "wiki": "Adolphe Sax",
+  "card": "Adolphe Sax"
+ },
+ "wi_rubik": {
+  "wiki": "Ernő Rubik",
+  "q": "Ernő Rubik",
+  "card": "Ernő Rubik"
+ },
+ "wi_neumann": {
+  "wiki": "John von Neumann",
+  "card": "John von Neumann"
+ },
+ "wi_tesla": {
+  "wiki": "Nikola Tesla",
+  "card": "Nikola Tesla"
+ },
+ "wi_vesal": {
+  "wiki": "Andreas Vesalius",
+  "card": "Andreas Vesalius"
+ }
+}
