@@ -1,0 +1,24 @@
+{
+ "kue_picasso2": {
+  "wiki": "Pablo Picasso",
+  "en": "Pablo Picasso",
+  "nonfree": true,
+  "card": "Pablo Picasso"
+ },
+ "kue_lichtenstein": {
+  "wiki": "Roy Lichtenstein",
+  "en": "Roy Lichtenstein",
+  "nonfree": true,
+  "card": "Roy Lichtenstein"
+ },
+ "kue_basquiat2": {
+  "wiki": "Jean-Michel Basquiat",
+  "en": "Jean-Michel Basquiat",
+  "nonfree": true,
+  "card": "Jean-Michel Basquiat"
+ },
+ "kue_picasso3": {
+  "wiki": "Pablo Picasso 1962",
+  "card": "Pablo Picasso"
+ }
+}
