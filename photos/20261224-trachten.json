@@ -1,0 +1,218 @@
+{
+ "tr_kilt": {
+  "wiki": "Kilt",
+  "q": "kilt"
+ },
+ "tr_baerenfell": {
+  "wiki": "Bärenfellmütze",
+  "q": "bearskin cap guard"
+ },
+ "tr_melone": {
+  "wiki": "Melone (Hut)",
+  "q": "bowler hat"
+ },
+ "tr_trench": {
+  "wiki": "Trenchcoat",
+  "q": "trench coat"
+ },
+ "tr_baskenmuetze": {
+  "wiki": "Baskenmütze",
+  "q": "beret"
+ },
+ "tr_marin": {
+  "wiki": "Ringelshirt",
+  "q": "Breton shirt marinière"
+ },
+ "tr_kochmuetze": {
+  "wiki": "Kochmütze",
+  "q": "chef toque"
+ },
+ "tr_torero": {
+  "wiki": "Traje de luces",
+  "q": "traje de luces"
+ },
+ "tr_mantilla": {
+  "wiki": "Mantilla",
+  "q": "mantilla"
+ },
+ "tr_flamenco": {
+  "wiki": "Flamenco",
+  "q": "flamenco dress"
+ },
+ "tr_djellaba": {
+  "wiki": "Djellaba",
+  "q": "djellaba"
+ },
+ "tr_kaftan": {
+  "wiki": "Kaftan",
+  "q": "kaftan"
+ },
+ "tr_maske": {
+  "wiki": "Venezianische Maske",
+  "q": "Venetian carnival mask"
+ },
+ "tr_harlekin": {
+  "wiki": "Harlekin",
+  "q": "Harlequin costume"
+ },
+ "tr_fustanella": {
+  "wiki": "Fustanella",
+  "q": "fustanella"
+ },
+ "tr_evzone": {
+  "wiki": "Evzonen",
+  "q": "Evzone"
+ },
+ "tr_uschanka": {
+  "wiki": "Uschanka",
+  "q": "ushanka"
+ },
+ "tr_kokoschnik": {
+  "wiki": "Kokoschnik",
+  "q": "kokoshnik"
+ },
+ "tr_walenki": {
+  "wiki": "Walenki",
+  "q": "valenki"
+ },
+ "tr_sari": {
+  "wiki": "Sari",
+  "q": "sari"
+ },
+ "tr_nehru": {
+  "wiki": "Nehru-Jacke",
+  "q": "Nehru jacket"
+ },
+ "tr_cheongsam": {
+  "wiki": "Cheongsam",
+  "q": "cheongsam qipao"
+ },
+ "tr_mao": {
+  "wiki": "Mao-Anzug",
+  "q": "Mao suit"
+ },
+ "tr_aodai": {
+  "wiki": "Áo dài",
+  "q": "ao dai"
+ },
+ "tr_reishut": {
+  "wiki": "Reishut",
+  "q": "non la conical hat"
+ },
+ "tr_kimono": {
+  "wiki": "Kimono",
+  "q": "kimono"
+ },
+ "tr_yukata": {
+  "wiki": "Yukata",
+  "q": "yukata"
+ },
+ "tr_hanbok": {
+  "wiki": "Hanbok",
+  "q": "hanbok"
+ },
+ "tr_cowboyhut": {
+  "wiki": "Cowboyhut",
+  "q": "cowboy hat"
+ },
+ "tr_jeans": {
+  "wiki": "Jeans",
+  "q": "blue jeans"
+ },
+ "tr_baseballcap": {
+  "wiki": "Baseballcap",
+  "q": "baseball cap"
+ },
+ "tr_holzfaeller": {
+  "wiki": "Holzfällerhemd",
+  "q": "lumberjack flannel shirt"
+ },
+ "tr_mountie": {
+  "wiki": "Royal Canadian Mounted Police",
+  "q": "RCMP red serge"
+ },
+ "tr_sombrero": {
+  "wiki": "Sombrero",
+  "q": "sombrero"
+ },
+ "tr_poncho": {
+  "wiki": "Poncho",
+  "q": "poncho"
+ },
+ "tr_mariachi": {
+  "wiki": "Mariachi",
+  "q": "mariachi charro suit"
+ },
+ "tr_bunad": {
+  "wiki": "Bunad",
+  "q": "bunad"
+ },
+ "tr_norweger": {
+  "wiki": "Norwegerpullover",
+  "q": "Norwegian sweater"
+ },
+ "tr_klompen": {
+  "wiki": "Holzschuh",
+  "q": "wooden shoes klompen"
+ },
+ "tr_volendam": {
+  "wiki": "Volendam",
+  "q": "Volendam traditional costume"
+ },
+ "tr_senn": {
+  "wiki": "Sennentracht",
+  "q": "Appenzell traditional costume"
+ },
+ "tr_edelweiss": {
+  "wiki": "Edelweißhemd",
+  "q": "Edelweiss shirt"
+ },
+ "tr_steirer": {
+  "wiki": "Steireranzug",
+  "q": "Steireranzug"
+ },
+ "tr_janker": {
+  "wiki": "Janker",
+  "q": "Trachtenjanker"
+ },
+ "tr_dirndl": {
+  "wiki": "Dirndl",
+  "q": "dirndl"
+ },
+ "tr_lederhose": {
+  "wiki": "Lederhose",
+  "q": "lederhosen"
+ },
+ "tr_bollenhut": {
+  "wiki": "Bollenhut",
+  "q": "Bollenhut"
+ },
+ "tr_friesennerz": {
+  "wiki": "Friesennerz",
+  "q": "yellow rain jacket"
+ },
+ "tr_aran": {
+  "wiki": "Aran-Pullover",
+  "q": "Aran sweater"
+ },
+ "tr_akubra": {
+  "wiki": "Akubra",
+  "q": "Akubra hat"
+ },
+ "tr_galabija": {
+  "wiki": "Galabija",
+  "q": "galabeya"
+ },
+ "tr_fes": {
+  "wiki": "Fes (Kopfbedeckung)",
+  "q": "fez hat"
+ },
+ "tr_tracht_schwarzwald": {
+  "wiki": "Schwarzwälder Tracht",
+  "q": "Black Forest costume"
+ },
+ "tr_zimmermann": {
+  "wiki": "Zimmermannskluft",
+  "q": "carpenter guild clothing"
+ }
+}
