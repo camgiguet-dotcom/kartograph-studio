@@ -1,1 +1,10 @@
-{"in_rechenmaschine": [0, "A"], "in_fueller": [0, "B"]}
+{
+"in_fueller": [
+0,
+"B"
+],
+"in_rechenmaschine": [
+0,
+"A"
+]
+}

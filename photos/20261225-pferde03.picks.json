@@ -1,1 +1,18 @@
-{"h_percheron": [0, "A"], "h_selle": [0, "A"], "h_andalusier": [0, "A"], "h_menorquiner": [2, "B"]}
+{
+"h_menorquiner": [
+2,
+"B"
+],
+"h_andalusier": [
+0,
+"A"
+],
+"h_selle": [
+0,
+"A"
+],
+"h_percheron": [
+0,
+"A"
+]
+}
