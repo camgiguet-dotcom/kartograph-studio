@@ -21,5 +21,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%81_(1).jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%81_%281%29.jpg/1280px-%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%81_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "in_kaffeefilter": [
+  {
+   "title": "File:Kaffeefilter.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Elke Wetzig (Elya)",
+   "url": "https://commons.wikimedia.org/wiki/File:Kaffeefilter.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kaffeefilter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Melitta Bentz.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Melitta_Bentz.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Melitta_Bentz.jpg/1280px-Melitta_Bentz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Melitta + Hugo Bentz.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Melitta_%2B_Hugo_Bentz.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Melitta_%2B_Hugo_Bentz.jpg/1280px-Melitta_%2B_Hugo_Bentz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
