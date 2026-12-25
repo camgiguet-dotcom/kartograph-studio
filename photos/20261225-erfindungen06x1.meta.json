@@ -1,0 +1,26 @@
+{
+ "in_telefon": [],
+ "in_kueche": [
+  {
+   "title": "File:Frankfurterkueche.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Frankfurterkueche.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Frankfurterkueche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Festung Ehrenbreitstein Frankfurter Küche (01).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Marion Halft",
+   "url": "https://commons.wikimedia.org/wiki/File:Festung_Ehrenbreitstein_Frankfurter_K%C3%BCche_(01).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Festung_Ehrenbreitstein_Frankfurter_K%C3%BCche_%2801%29.jpg/1280px-Festung_Ehrenbreitstein_Frankfurter_K%C3%BCche_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Frankfurt am Main, Ernst-May-Haus (Frankfurter Küche).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Dr. Thomas Liptak",
+   "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Ernst-May-Haus_(Frankfurter_K%C3%BCche).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Frankfurt_am_Main%2C_Ernst-May-Haus_%28Frankfurter_K%C3%BCche%29.jpg/1280px-Frankfurt_am_Main%2C_Ernst-May-Haus_%28Frankfurter_K%C3%BCche%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
+}
