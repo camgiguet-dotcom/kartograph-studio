@@ -21,5 +21,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:Mustangs.jpg",
    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mustangs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
+ ],
+ "h_quarter": [
+  {
+   "title": "File:Roan.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Rumo",
+   "url": "https://commons.wikimedia.org/wiki/File:Roan.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Roan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Quarter Horse(REFON)-cleaned.jpg",
+   "lic": "CC BY 2.5",
+   "artist": "Quarter_Horse(REFON).jpg: José Reynaldo da Fonseca\nderivative work: Pitke (talk)",
+   "url": "https://commons.wikimedia.org/wiki/File:Quarter_Horse(REFON)-cleaned.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Quarter_Horse%28REFON%29-cleaned.jpg/1280px-Quarter_Horse%28REFON%29-cleaned.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:American Quarter Horse - 03.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Oleg Yunakov",
+   "url": "https://commons.wikimedia.org/wiki/File:American_Quarter_Horse_-_03.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/American_Quarter_Horse_-_03.jpg/1280px-American_Quarter_Horse_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
