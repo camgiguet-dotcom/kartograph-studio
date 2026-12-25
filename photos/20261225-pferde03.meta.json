@@ -67,5 +67,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:Andalusian_horse_moscow.jpg",
    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Andalusian_horse_moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
+ ],
+ "h_menorquiner": [
+  {
+   "title": "File:Cavall.JPG",
+   "lic": "CC BY-SA 4.0",
+   "artist": "User:Marta Ensesa",
+   "url": "https://commons.wikimedia.org/wiki/File:Cavall.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Cavall.JPG/1280px-Cavall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Menorcan horse in Es Castell for Sant Jaume 2014 - 2.jpeg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "MontanNito",
+   "url": "https://commons.wikimedia.org/wiki/File:Menorcan_horse_in_Es_Castell_for_Sant_Jaume_2014_-_2.jpeg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Menorcan_horse_in_Es_Castell_for_Sant_Jaume_2014_-_2.jpeg/1280px-Menorcan_horse_in_Es_Castell_for_Sant_Jaume_2014_-_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Menorcan horse in Es Castell for Sant Jaume 2014 - 1.jpeg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "MontanNito",
+   "url": "https://commons.wikimedia.org/wiki/File:Menorcan_horse_in_Es_Castell_for_Sant_Jaume_2014_-_1.jpeg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Menorcan_horse_in_Es_Castell_for_Sant_Jaume_2014_-_1.jpeg/1280px-Menorcan_horse_in_Es_Castell_for_Sant_Jaume_2014_-_1.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
