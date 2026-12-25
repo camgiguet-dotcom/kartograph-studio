@@ -44,5 +44,51 @@
    "url": "https://commons.wikimedia.org/wiki/File:Gelderl%C3%A4nder_trabend.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gelderl%C3%A4nder_trabend.jpg/1280px-Gelderl%C3%A4nder_trabend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "h_kwpn": [
+  {
+   "title": "File:Ubility.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Remy Overkempe",
+   "url": "https://commons.wikimedia.org/wiki/File:Ubility.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ubility.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:KWPN horse (Belagro-2021).jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Homoatrox",
+   "url": "https://commons.wikimedia.org/wiki/File:KWPN_horse_(Belagro-2021).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/KWPN_horse_%28Belagro-2021%29.jpg/1280px-KWPN_horse_%28Belagro-2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:KWPN v Investment.jpg",
+   "lic": "Public domain",
+   "artist": "Remy Overkempe",
+   "url": "https://commons.wikimedia.org/wiki/File:KWPN_v_Investment.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/KWPN_v_Investment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "h_ardenner": [
+  {
+   "title": "File:Etalon race ardennaise 1.jpg",
+   "lic": "Public domain",
+   "artist": "Vassil",
+   "url": "https://commons.wikimedia.org/wiki/File:Etalon_race_ardennaise_1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Etalon_race_ardennaise_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Abreuvoir 3.jpg",
+   "lic": "Public domain",
+   "artist": "Vassil",
+   "url": "https://commons.wikimedia.org/wiki/File:Abreuvoir_3.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Abreuvoir_3.jpg/1280px-Abreuvoir_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Chevaux ardennais présentation.jpg",
+   "lic": "Public domain",
+   "artist": "Vassil",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevaux_ardennais_pr%C3%A9sentation.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chevaux_ardennais_pr%C3%A9sentation.jpg/1280px-Chevaux_ardennais_pr%C3%A9sentation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
