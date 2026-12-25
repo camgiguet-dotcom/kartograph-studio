@@ -1,0 +1,218 @@
+{
+"h_mustang": {
+"wiki": "Mustang (Pferd)",
+"q": "Mustang horse"
+},
+"h_quarter": {
+"wiki": "American Quarter Horse",
+"q": "Quarter Horse"
+},
+"h_appaloosa": {
+"wiki": "Appaloosa",
+"q": "Appaloosa horse"
+},
+"h_paint": {
+"wiki": "American Paint Horse",
+"q": "Paint horse"
+},
+"h_connemara": {
+"wiki": "Connemara-Pony",
+"q": "Connemara pony"
+},
+"h_cob": {
+"wiki": "Irish Cob",
+"q": "Irish Cob horse"
+},
+"h_shire": {
+"wiki": "Shire Horse",
+"q": "Shire horse"
+},
+"h_vollblut": {
+"wiki": "Englisches Vollblut",
+"q": "Thoroughbred horse"
+},
+"h_clydesdale": {
+"wiki": "Clydesdale (Pferd)",
+"q": "Clydesdale horse"
+},
+"h_exmoor": {
+"wiki": "Exmoor-Pony",
+"q": "Exmoor pony"
+},
+"h_shetland": {
+"wiki": "Shetlandpony",
+"q": "Shetland pony"
+},
+"h_camargue": {
+"wiki": "Camargue-Pferd",
+"q": "Camargue horse"
+},
+"h_percheron": {
+"wiki": "Percheron",
+"q": "Percheron horse"
+},
+"h_selle": {
+"wiki": "Selle Français",
+"q": "Selle Francais horse"
+},
+"h_andalusier": {
+"wiki": "Andalusier (Pferd)",
+"q": "Andalusian horse"
+},
+"h_menorquiner": {
+"wiki": "Menorquiner",
+"q": "Menorquin horse"
+},
+"h_haflinger": {
+"wiki": "Haflinger",
+"q": "Haflinger horse"
+},
+"h_maremmano": {
+"wiki": "Maremmano",
+"q": "Maremmano horse"
+},
+"h_freiberger": {
+"wiki": "Freiberger (Pferd)",
+"q": "Freiberger horse"
+},
+"h_einsiedler": {
+"wiki": "Einsiedler (Pferd)",
+"q": "Einsiedler horse"
+},
+"h_lipizzaner": {
+"wiki": "Lipizzaner",
+"q": "Lipizzaner horse"
+},
+"h_noriker": {
+"wiki": "Noriker",
+"q": "Noriker horse"
+},
+"h_shagya": {
+"wiki": "Shagya-Araber",
+"q": "Shagya Arabian"
+},
+"h_nonius": {
+"wiki": "Nonius (Pferd)",
+"q": "Nonius horse"
+},
+"h_konik": {
+"wiki": "Konik",
+"q": "Konik horse"
+},
+"h_orlow": {
+"wiki": "Orlow-Traber",
+"q": "Orlov trotter"
+},
+"h_don": {
+"wiki": "Don-Pferd",
+"q": "Don horse"
+},
+"h_budjonny": {
+"wiki": "Budjonny-Pferd",
+"q": "Budyonny horse"
+},
+"h_fjord": {
+"wiki": "Fjordpferd",
+"q": "Fjord horse"
+},
+"h_doele": {
+"wiki": "Dølehest",
+"q": "Dølehest horse"
+},
+"h_knabstrupper": {
+"wiki": "Knabstrupper",
+"q": "Knabstrupper horse"
+},
+"h_frederiksborger": {
+"wiki": "Frederiksborger",
+"q": "Frederiksborger horse"
+},
+"h_friese": {
+"wiki": "Friese (Pferd)",
+"q": "Friesian horse"
+},
+"h_gelderlaender": {
+"wiki": "Gelderländer",
+"q": "Gelderlander horse"
+},
+"h_kwpn": {
+"wiki": "Niederländisches Warmblut",
+"q": "KWPN horse"
+},
+"h_ardenner": {
+"wiki": "Ardenner (Pferd)",
+"q": "Ardennais horse"
+},
+"h_brabanter": {
+"wiki": "Belgisches Kaltblut",
+"q": "Belgian draft horse"
+},
+"h_hannoveraner": {
+"wiki": "Hannoveraner",
+"q": "Hanoverian horse"
+},
+"h_trakehner": {
+"wiki": "Trakehner",
+"q": "Trakehner horse"
+},
+"h_holsteiner": {
+"wiki": "Holsteiner",
+"q": "Holsteiner horse"
+},
+"h_oldenburger": {
+"wiki": "Oldenburger (Pferd)",
+"q": "Oldenburg horse"
+},
+"h_westfale": {
+"wiki": "Westfale (Pferd)",
+"q": "Westphalian horse"
+},
+"h_kaltblut": {
+"wiki": "Rheinisch-Deutsches Kaltblut",
+"q": "Rheinisch-Deutsches Kaltblut"
+},
+"h_island": {
+"wiki": "Islandpferd",
+"q": "Icelandic horse"
+},
+"h_araber": {
+"wiki": "Araber (Pferd)",
+"q": "Arabian horse"
+},
+"h_lusitano": {
+"wiki": "Lusitano",
+"q": "Lusitano horse"
+},
+"h_criollo": {
+"wiki": "Criollo (Pferd)",
+"q": "Criollo horse"
+},
+"h_polo": {
+"wiki": "Polo",
+"q": "polo pony"
+},
+"h_hucul": {
+"wiki": "Huzule (Pferd)",
+"q": "Hucul horse"
+},
+"h_malopolski": {
+"wiki": "Kleinpolnisches Pferd",
+"q": "Malopolski horse"
+},
+"h_berber": {
+"wiki": "Berberpferd",
+"q": "Barb horse"
+},
+"h_marwari": {
+"wiki": "Marwari",
+"q": "Marwari horse"
+},
+"h_welsh": {
+"wiki": "Welsh Pony",
+"q": "Welsh pony"
+},
+"h_morgan": {
+"wiki": "Morgan Horse",
+"q": "Morgan horse"
+}
+}
