@@ -67,5 +67,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:Magnetband_A3.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Magnetband_A3.jpg/1280px-Magnetband_A3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "in_benz": [
+  {
+   "title": "File:Benz Patent-Motorwagen Nr 2.jpg",
+   "lic": "Public domain",
+   "artist": "supplied by Carl Benz to William Worby Beaumont",
+   "url": "https://commons.wikimedia.org/wiki/File:Benz_Patent-Motorwagen_Nr_2.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Benz_Patent-Motorwagen_Nr_2.jpg/1280px-Benz_Patent-Motorwagen_Nr_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Patent-Motorwagen Nr.1 Benz 2.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "DaimlerChrysler AG",
+   "url": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/1280px-Patent-Motorwagen_Nr.1_Benz_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:1885Benz.jpg",
+   "lic": "Public domain",
+   "artist": "Supplied by Benz to William Worby Beaumont and used in his book Motor Vehicles and Motors (1900)",
+   "url": "https://commons.wikimedia.org/wiki/File:1885Benz.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/1885Benz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
  ]
 }
