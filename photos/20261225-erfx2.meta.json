@@ -7,5 +7,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:Henkel-Werk_Genthin.jpg",
    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Henkel-Werk_Genthin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
+ ],
+ "in_gutenbergbibel": [
+  {
+   "title": "File:Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "NYC Wanderer (Kevin Eng)",
+   "url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg/1280px-Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Gutenberg-Bibel.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Huhu Uet",
+   "url": "https://commons.wikimedia.org/wiki/File:Gutenberg-Bibel.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Gutenberg-Bibel.jpg/1280px-Gutenberg-Bibel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Gutenberg-Bibel Leipzig.jpg",
+   "lic": "Public domain",
+   "artist": "Günther Birkenfeld",
+   "url": "https://commons.wikimedia.org/wiki/File:Gutenberg-Bibel_Leipzig.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gutenberg-Bibel_Leipzig.jpg/1280px-Gutenberg-Bibel_Leipzig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
