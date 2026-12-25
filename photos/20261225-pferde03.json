@@ -1,0 +1,18 @@
+{
+"h_percheron": {
+"wiki": "Percheron",
+"q": "Percheron horse"
+},
+"h_selle": {
+"wiki": "Selle Français",
+"q": "Selle Francais horse"
+},
+"h_andalusier": {
+"wiki": "Andalusier (Pferd)",
+"q": "Andalusian horse"
+},
+"h_menorquiner": {
+"wiki": "Menorquiner",
+"q": "Menorquin horse"
+}
+}

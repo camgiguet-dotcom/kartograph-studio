@@ -1,0 +1,18 @@
+{
+"c_painchoc": {
+"wiki": "Schokoladencroissant",
+"q": "pain au chocolat"
+},
+"c_mousse": {
+"wiki": "Mousse au chocolat",
+"q": "mousse au chocolat"
+},
+"c_fondant": {
+"wiki": "Schokoladenkuchen",
+"q": "fondant au chocolat"
+},
+"c_eclair": {
+"wiki": "Éclair",
+"q": "chocolate eclair"
+}
+}
