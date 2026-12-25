@@ -1,0 +1,288 @@
+{
+ "title": "Die berühmtesten Schokoladen jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingsschokolade fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Schokoladen jedes Landes 🍫🌍 Welche Schokolade fehlt? Schreib es in die Kommentare 👇 #schokolade #süßigkeiten #länder #deutschland #naschen",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Ferrero Rocher"
+ },
+ "scenes": [
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Switzerland",
+   "items": [
+    [
+     "den Toblerone",
+     "z_toblerone"
+    ],
+    [
+     "den Ragusa Riegel",
+     "c_ragusa"
+    ]
+   ]
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Italy",
+   "items": [
+    [
+     "die Nutella",
+     "z_nutella"
+    ],
+    [
+     "die Raffaello",
+     "c_raffaello"
+    ],
+    [
+     "die Mon Chéri",
+     "c_monCheri"
+    ],
+    [
+     "die Baci",
+     "c_baci"
+    ]
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "France",
+   "items": [
+    [
+     "das Schokocroissant",
+     "c_painchoc"
+    ],
+    [
+     "die Mousse au Chocolat",
+     "c_mousse"
+    ],
+    [
+     "das Eclair",
+     "c_eclair"
+    ],
+    [
+     "den Schokokuchen",
+     "c_fondant"
+    ]
+   ]
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Spain",
+   "items": [
+    [
+     "die Nocilla",
+     "c_nocilla"
+    ],
+    [
+     "die Conguitos",
+     "c_conguitos"
+    ],
+    [
+     "das Cola Cao",
+     "c_colacao"
+    ]
+   ]
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "geo": "United States of America",
+   "text": "Die USA",
+   "items": [
+    [
+     "die Hershey's Schokolade",
+     "c_hersheys"
+    ],
+    [
+     "die Hershey's Kisses",
+     "c_kisses"
+    ],
+    [
+     "den Milky Way",
+     "c_milkyway"
+    ],
+    [
+     "den Snickers",
+     "z_snickers"
+    ]
+   ]
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Japan",
+   "items": [
+    [
+     "den Pocky",
+     "c_pocky"
+    ],
+    [
+     "den Meiji Riegel",
+     "c_meiji"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "die Cadbury Dairy Milk",
+     "c_dairymilk"
+    ],
+    [
+     "das Kit Kat",
+     "z3_kitkat"
+    ],
+    [
+     "die Galaxy",
+     "c_galaxy"
+    ],
+    [
+     "die Quality Street",
+     "c_qs"
+    ]
+   ]
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Belgium",
+   "items": [
+    [
+     "die Godiva Pralinen",
+     "c_godiva2"
+    ],
+    [
+     "die Côte d'Or",
+     "c_cotedor"
+    ],
+    [
+     "die Praline",
+     "c_pralinen"
+    ],
+    [
+     "die Leonidas Pralinen",
+     "c_leonidas"
+    ]
+   ]
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "geo": "Netherlands",
+   "text": "Die Niederlande",
+   "items": [
+    [
+     "die Droste Pastillen",
+     "c_droste"
+    ],
+    [
+     "den Hagelslag",
+     "c_hagelslag"
+    ]
+   ]
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Sweden",
+   "items": [
+    [
+     "die Marabou Schokolade",
+     "c_marabou"
+    ],
+    [
+     "den Daim",
+     "z2_daim"
+    ]
+   ]
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Norway",
+   "items": [
+    [
+     "die Freia Schokolade",
+     "z_freia"
+    ],
+    [
+     "den Kvikk Lunsj",
+     "c_kvikk"
+    ],
+    [
+     "die Geisha",
+     "c_geisha"
+    ]
+   ]
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Austria",
+   "items": [
+    [
+     "die Mozartkugel",
+     "z_mozartkugel"
+    ],
+    [
+     "die Sachertorte",
+     "c_sacher"
+    ]
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Germany",
+   "items": [
+    [
+     "die Ritter Sport Tafel",
+     "q_rittersport"
+    ],
+    [
+     "die Kinder Schokolade",
+     "c_kinder"
+    ],
+    [
+     "den Dickmanns Schokokuss",
+     "c_dickmanns"
+    ],
+    [
+     "die Hanuta",
+     "c_hanuta"
+    ]
+   ]
+  }
+ ]
+}

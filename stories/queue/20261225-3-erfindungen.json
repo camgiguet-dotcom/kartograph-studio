@@ -1,0 +1,307 @@
+{
+ "title": "Die berühmtesten Erfindungen und Klassiker jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingserfindung fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Erfindungen und Klassiker jedes Bundeslandes 💡🇩🇪 Welche Erfindung fehlt? Schreib es in die Kommentare 👇 #erfindungen #klassiker #bundesländer #deutschland #heimat",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Volkswagen Käfer"
+ },
+ "scenes": [
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Nivea Creme",
+     "in_nivea"
+    ],
+    [
+     "das Hansaplast",
+     "in_hansaplast"
+    ],
+    [
+     "den Adventskranz",
+     "in_adventskranz"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Kaffee HAG",
+     "in_kaffeehag"
+    ],
+    [
+     "das Beck's",
+     "r_becksbottle"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Leibniz Butterkeks",
+     "in_butterkeks"
+    ],
+    [
+     "den Pelikan Füller",
+     "in_fueller"
+    ],
+    [
+     "die Leibniz Rechenmaschine",
+     "in_rechenmaschine"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Kölnisch Wasser",
+     "in_4711"
+    ],
+    [
+     "die Gummibärchen",
+     "in_gummi"
+    ],
+    [
+     "die Schwebebahn",
+     "in_schwebebahn"
+    ],
+    [
+     "den Pumpernickel",
+     "g_pumpernickel"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Telefon",
+     "in_reis"
+    ],
+    [
+     "die Frankfurter Würstchen",
+     "frankfurter"
+    ],
+    [
+     "den Apfelwein",
+     "b6_apfelwein"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Gutenberg Bibel",
+     "in_gutenbergbibel"
+    ],
+    [
+     "den Buchdruck",
+     "in_buchdruck"
+    ],
+    [
+     "den Saumagen",
+     "g_saumagen"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Villeroy und Boch Geschirr",
+     "q_villeroy"
+    ],
+    [
+     "die Lyoner",
+     "g_lyoner"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Benz Motorwagen",
+     "in_benz"
+    ],
+    [
+     "den Zeppelin",
+     "in_zeppelin"
+    ],
+    [
+     "den Teddybär",
+     "in_teddy"
+    ],
+    [
+     "den Dübel",
+     "in_duebel"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Zeiss Planetarium",
+     "in_planetarium"
+    ],
+    [
+     "die Thüringer Rostbratwurst",
+     "g_rostbratwurst"
+    ],
+    [
+     "die Vita Cola",
+     "q_vitacola"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Kaffeefilter",
+     "in_kaffeefilter"
+    ],
+    [
+     "den Teebeutel",
+     "in_teebeutel"
+    ],
+    [
+     "das Meißner Porzellan",
+     "in_porzellan"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Bauhaus",
+     "in_bauhaus"
+    ],
+    [
+     "die Halloren Kugeln",
+     "q_halloren"
+    ],
+    [
+     "den Rotkäppchen Sekt",
+     "b3_rotkaeppchen"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Currywurst",
+     "in_currywurst"
+    ],
+    [
+     "den Döner",
+     "in_doener"
+    ],
+    [
+     "die Thermoskanne",
+     "in_thermos"
+    ],
+    [
+     "den Lilienthal Gleiter",
+     "in_lilienthal"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Strandkorb",
+     "in_strandkorb"
+    ],
+    [
+     "den Heinkel Düsenjet",
+     "in_heinkel"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Niederegger Marzipan",
+     "q_niederegger"
+    ],
+    [
+     "das Flensburger Pils",
+     "r_flensburger2"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "say": "Bayern,",
+   "items": [
+    [
+     "den Dieselmotor",
+     "in_diesel"
+    ],
+    [
+     "die Weißwurst",
+     "weisswurst"
+    ],
+    [
+     "das Rhönrad",
+     "in_rhoenrad"
+    ],
+    [
+     "die Playmobil Figur",
+     "q_playmobil"
+    ]
+   ]
+  }
+ ]
+}
