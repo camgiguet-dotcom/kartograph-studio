@@ -1,0 +1,299 @@
+{
+ "title": "Die berühmtesten Automodelle jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsauto fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Automodelle jedes Landes 🚗🌍 Welches Auto fehlt? Schreib es in die Kommentare 👇 #autos #klassiker #automodelle #länder #deutschland",
+ "oubli": {
+  "lieu": "Frankreich",
+  "manque": "Renault Twingo"
+ },
+ "scenes": [
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Fiat Cinquecento",
+     "au_fiat500a"
+    ],
+    [
+     "den Lamborghini Countach",
+     "au_countach"
+    ],
+    [
+     "den Ferrari Testarossa",
+     "au_testarossa"
+    ],
+    [
+     "den Alfa Romeo Spider",
+     "au_spider"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Ente",
+     "au_2cv"
+    ],
+    [
+     "den Renault Vier",
+     "au_renault4"
+    ],
+    [
+     "die Citroën DS",
+     "au_ds"
+    ],
+    [
+     "den Bugatti Veyron",
+     "au_veyron"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Seat Sechshundert",
+     "au_seat600"
+    ],
+    [
+     "den Seat Ibiza",
+     "au_ibiza"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Mini",
+     "au_mini"
+    ],
+    [
+     "den Land Rover Defender",
+     "au_defender"
+    ],
+    [
+     "den Jaguar E-Type",
+     "au_etype"
+    ],
+    [
+     "den Aston Martin DB Fünf",
+     "au_db5"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Ford Mustang",
+     "au_mustang"
+    ],
+    [
+     "das Tesla Model S",
+     "au_models"
+    ],
+    [
+     "das Modell T",
+     "au_modelt"
+    ],
+    [
+     "den Jeep Wrangler",
+     "au_wrangler"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Toyota Prius",
+     "au_prius"
+    ],
+    [
+     "den Mazda MX-Fünf",
+     "au_mx5"
+    ],
+    [
+     "den Nissan GT-R",
+     "au_gtr"
+    ],
+    [
+     "den Toyota Corolla",
+     "au_corolla"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Tata Nano",
+     "au_nano"
+    ],
+    [
+     "den Hindustan Ambassador",
+     "au_ambassador"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Lada Niva",
+     "au_niva"
+    ],
+    [
+     "den Lada Schiguli",
+     "au_lada2101"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Volvo Amazon",
+     "au_amazon"
+    ],
+    [
+     "den Volvo Zweihundertvierzig",
+     "au_volvo240"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Polski Fiat",
+     "au_fiat126"
+    ],
+    [
+     "den Polonez",
+     "au2_polonez"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Škoda Octavia",
+     "au_octavia"
+    ],
+    [
+     "den Škoda Fabia",
+     "au_fabia"
+    ],
+    [
+     "den Škoda Felicia",
+     "au_felicia"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Rumänien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Dacia Duster",
+     "au_duster"
+    ],
+    [
+     "den Dacia Sandero",
+     "au_sandero"
+    ]
+   ],
+   "geo": "Romania"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die G-Klasse",
+     "au2_gklasse"
+    ],
+    [
+     "den KTM X-Bow",
+     "au2_xbow"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den VW Käfer",
+     "au_kaefer"
+    ],
+    [
+     "den VW Golf",
+     "au_golf"
+    ],
+    [
+     "den Porsche Neunelf",
+     "au_p911"
+    ],
+    [
+     "den VW Bus",
+     "au_t1"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
