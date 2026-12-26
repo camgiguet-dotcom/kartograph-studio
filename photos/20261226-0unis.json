@@ -1,0 +1,198 @@
+{
+ "un_bw1": {
+  "wiki": "Ruprecht-Karls-Universität Heidelberg",
+  "card": "Uni Heidelberg"
+ },
+ "un_bw2": {
+  "wiki": "Eberhard Karls Universität Tübingen",
+  "card": "Uni Tübingen"
+ },
+ "un_bw3": {
+  "wiki": "Albert-Ludwigs-Universität Freiburg",
+  "card": "Uni Freiburg"
+ },
+ "un_bw4": {
+  "wiki": "Universität Konstanz",
+  "card": "Uni Konstanz"
+ },
+ "un_bw5": {
+  "wiki": "Karlsruher Institut für Technologie",
+  "card": "KIT"
+ },
+ "un_he1": {
+  "wiki": "Philipps-Universität Marburg",
+  "card": "Uni Marburg"
+ },
+ "un_he2": {
+  "wiki": "Justus-Liebig-Universität Gießen",
+  "card": "Uni Gießen"
+ },
+ "un_he3": {
+  "wiki": "Technische Universität Darmstadt",
+  "card": "TU Darmstadt"
+ },
+ "un_he4": {
+  "wiki": "Johann Wolfgang Goethe-Universität Frankfurt am Main",
+  "card": "Goethe Universität"
+ },
+ "un_rp1": {
+  "wiki": "Johannes Gutenberg-Universität Mainz",
+  "card": "Uni Mainz"
+ },
+ "un_rp2": {
+  "wiki": "Universität Trier",
+  "card": "Uni Trier"
+ },
+ "un_nw1": {
+  "wiki": "Universität zu Köln",
+  "card": "Uni Köln"
+ },
+ "un_nw2": {
+  "wiki": "Rheinisch-Westfälische Technische Hochschule Aachen",
+  "card": "RWTH Aachen"
+ },
+ "un_nw3": {
+  "wiki": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+  "card": "Uni Bonn"
+ },
+ "un_nw4": {
+  "wiki": "Westfälische Wilhelms-Universität Münster",
+  "card": "Uni Münster"
+ },
+ "un_nw5": {
+  "wiki": "Ruhr-Universität Bochum",
+  "card": "Uni Bochum"
+ },
+ "un_ni1": {
+  "wiki": "Georg-August-Universität Göttingen",
+  "card": "Uni Göttingen"
+ },
+ "un_ni2": {
+  "wiki": "Gottfried Wilhelm Leibniz Universität Hannover",
+  "card": "Uni Hannover"
+ },
+ "un_ni3": {
+  "wiki": "Technische Universität Braunschweig",
+  "card": "TU Braunschweig"
+ },
+ "un_ni4": {
+  "wiki": "Carl von Ossietzky Universität Oldenburg",
+  "card": "Uni Oldenburg"
+ },
+ "un_hh1": {
+  "wiki": "Universität Hamburg",
+  "card": "Uni Hamburg"
+ },
+ "un_hh2": {
+  "wiki": "Technische Universität Hamburg",
+  "card": "TU Hamburg"
+ },
+ "un_sh1": {
+  "wiki": "Christian-Albrechts-Universität zu Kiel",
+  "card": "Uni Kiel"
+ },
+ "un_sh2": {
+  "wiki": "Universität zu Lübeck",
+  "card": "Uni Lübeck"
+ },
+ "un_sh3": {
+  "wiki": "Europa-Universität Flensburg",
+  "card": "Uni Flensburg"
+ },
+ "un_mv1": {
+  "wiki": "Universität Rostock",
+  "card": "Uni Rostock"
+ },
+ "un_mv2": {
+  "wiki": "Universität Greifswald",
+  "card": "Uni Greifswald"
+ },
+ "un_bb1": {
+  "wiki": "Universität Potsdam",
+  "card": "Uni Potsdam"
+ },
+ "un_bb2": {
+  "wiki": "Brandenburgische Technische Universität Cottbus-Senftenberg",
+  "card": "BTU Cottbus"
+ },
+ "un_bb3": {
+  "wiki": "Europa-Universität Viadrina",
+  "card": "Viadrina"
+ },
+ "un_be1": {
+  "wiki": "Humboldt-Universität zu Berlin",
+  "card": "Humboldt Universität"
+ },
+ "un_be2": {
+  "wiki": "Freie Universität Berlin",
+  "card": "Freie Universität"
+ },
+ "un_be3": {
+  "wiki": "Technische Universität Berlin",
+  "card": "TU Berlin"
+ },
+ "un_be4": {
+  "wiki": "Charité – Universitätsmedizin Berlin",
+  "card": "Charité"
+ },
+ "un_st1": {
+  "wiki": "Martin-Luther-Universität Halle-Wittenberg",
+  "card": "Uni Halle"
+ },
+ "un_st2": {
+  "wiki": "Otto-von-Guericke-Universität Magdeburg",
+  "card": "Uni Magdeburg"
+ },
+ "un_th1": {
+  "wiki": "Friedrich-Schiller-Universität Jena",
+  "card": "Uni Jena"
+ },
+ "un_th2": {
+  "wiki": "Universität Erfurt",
+  "card": "Uni Erfurt"
+ },
+ "un_th3": {
+  "wiki": "Technische Universität Ilmenau",
+  "card": "TU Ilmenau"
+ },
+ "un_th4": {
+  "wiki": "Bauhaus-Universität Weimar",
+  "card": "Bauhaus Universität"
+ },
+ "un_sn1": {
+  "wiki": "Universität Leipzig",
+  "card": "Uni Leipzig"
+ },
+ "un_sn2": {
+  "wiki": "Technische Universität Dresden",
+  "card": "TU Dresden"
+ },
+ "un_sn3": {
+  "wiki": "Technische Universität Chemnitz",
+  "card": "TU Chemnitz"
+ },
+ "un_sn4": {
+  "wiki": "Technische Universität Bergakademie Freiberg",
+  "card": "Bergakademie Freiberg"
+ },
+ "un_by1": {
+  "wiki": "Ludwig-Maximilians-Universität München",
+  "card": "LMU München"
+ },
+ "un_by2": {
+  "wiki": "Technische Universität München",
+  "card": "TU München"
+ },
+ "un_by3": {
+  "wiki": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+  "card": "Uni Erlangen"
+ },
+ "un_by4": {
+  "wiki": "Julius-Maximilians-Universität Würzburg",
+  "card": "Uni Würzburg"
+ },
+ "un_by5": {
+  "wiki": "Universität Regensburg",
+  "card": "Uni Regensburg"
+ }
+}
