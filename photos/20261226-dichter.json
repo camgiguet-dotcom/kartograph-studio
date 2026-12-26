@@ -1,137 +1,110 @@
 {
  "dd_hoelderlin": {
   "wiki": "Friedrich Hölderlin",
-  "q": "Friedrich Hölderlin",
   "card": "Friedrich Hölderlin"
  },
  "dd_moerike": {
   "wiki": "Eduard Mörike",
-  "q": "Eduard Mörike",
   "card": "Eduard Mörike"
  },
  "dd_ende": {
   "wiki": "Michael Ende",
-  "q": "Michael Ende",
   "card": "Michael Ende"
  },
  "dd_thoma": {
   "wiki": "Ludwig Thoma",
-  "q": "Ludwig Thoma",
   "card": "Ludwig Thoma"
  },
  "dd_feuchtwanger": {
   "wiki": "Lion Feuchtwanger",
-  "q": "Lion Feuchtwanger",
   "card": "Lion Feuchtwanger"
  },
  "dd_lessing": {
   "wiki": "Gotthold Ephraim Lessing",
-  "q": "Gotthold Ephraim Lessing",
   "card": "Gotthold Ephraim Lessing"
  },
  "dd_nietzsche": {
   "wiki": "Friedrich Nietzsche",
-  "q": "Friedrich Nietzsche",
   "card": "Friedrich Nietzsche"
  },
  "dd_novalis": {
   "wiki": "Novalis",
-  "q": "Novalis",
   "card": "Novalis"
  },
  "dd_klopstock": {
   "wiki": "Friedrich Gottlieb Klopstock",
-  "q": "Klopstock",
   "card": "Friedrich Klopstock"
  },
  "dd_tucholsky": {
   "wiki": "Kurt Tucholsky",
-  "q": "Kurt Tucholsky",
   "card": "Kurt Tucholsky"
  },
  "dd_benjamin": {
   "wiki": "Walter Benjamin",
-  "q": "Walter Benjamin",
   "card": "Walter Benjamin"
  },
  "dd_whumboldt": {
   "wiki": "Wilhelm von Humboldt",
-  "q": "Wilhelm von Humboldt",
   "card": "Wilhelm von Humboldt"
  },
  "dd_fallada": {
   "wiki": "Hans Fallada",
-  "q": "Hans Fallada",
   "card": "Hans Fallada"
  },
  "dd_reuter": {
   "wiki": "Fritz Reuter",
-  "q": "Fritz Reuter",
   "card": "Fritz Reuter"
  },
  "dd_claudius": {
   "wiki": "Matthias Claudius",
-  "q": "Matthias Claudius",
   "card": "Matthias Claudius"
  },
  "dd_remarque": {
   "wiki": "Erich Maria Remarque",
-  "q": "Erich Maria Remarque",
   "card": "Erich Maria Remarque"
  },
  "dd_arendt": {
   "wiki": "Hannah Arendt",
-  "q": "Hannah Arendt",
   "card": "Hannah Arendt"
  },
  "dd_boell": {
   "wiki": "Heinrich Böll",
-  "q": "Heinrich Böll",
   "card": "Heinrich Böll"
  },
  "dd_funke": {
   "wiki": "Cornelia Funke",
-  "q": "Cornelia Funke",
   "card": "Cornelia Funke"
  },
  "dd_droste": {
   "wiki": "Annette von Droste-Hülshoff",
-  "q": "Annette von Droste-Hülshoff",
   "card": "Annette von Droste-Hülshoff"
  },
  "dd_seghers": {
   "wiki": "Anna Seghers",
-  "q": "Anna Seghers",
   "card": "Anna Seghers"
  },
  "dd_hoffmann": {
   "wiki": "Heinrich Hoffmann (Autor)",
-  "q": "Heinrich Hoffmann Struwwelpeter",
   "card": "Heinrich Hoffmann"
  },
  "dd_hmann": {
   "wiki": "Heinrich Mann",
-  "q": "Heinrich Mann",
   "card": "Heinrich Mann"
  },
  "dd_jaspers": {
   "wiki": "Karl Jaspers",
-  "q": "Karl Jaspers",
   "card": "Karl Jaspers"
  },
  "dd_hebbel": {
   "wiki": "Friedrich Hebbel",
-  "q": "Friedrich Hebbel",
   "card": "Friedrich Hebbel"
  },
  "dd_fallersleben": {
   "wiki": "August Heinrich Hoffmann von Fallersleben",
-  "q": "Hoffmann von Fallersleben",
   "card": "Hoffmann von Fallersleben"
  },
  "dd_schiller2": {
   "wiki": "Friedrich Schiller",
-  "q": "Friedrich Schiller",
   "card": "Friedrich Schiller"
  }
 }

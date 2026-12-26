@@ -20,187 +20,141 @@
   "q": "Cowboy hat"
  },
  "trk_cheerleader": {
-  "wiki": "Cheerleading",
-  "q": "Cheerleader uniform"
+  "wiki": "Cheerleading"
  },
  "trk_hawaiihemd": {
-  "wiki": "Aloha-Hemd",
-  "q": "Hawaiian aloha shirt"
+  "wiki": "Aloha-Hemd"
  },
  "trk_baseballcap": {
-  "wiki": "Baseballkappe",
-  "q": "Baseball cap"
+  "wiki": "Baseballkappe"
  },
  "trk_charro": {
-  "wiki": "Charro",
-  "q": "Charro suit Mexico"
+  "wiki": "Charro"
  },
  "trk_huipil": {
-  "wiki": "Huipil",
-  "q": "Huipil Mexico embroidered blouse"
+  "wiki": "Huipil"
  },
  "trk_mariachi": {
-  "wiki": "Mariachi",
-  "q": "Mariachi costume"
+  "wiki": "Mariachi"
  },
  "trk_sombrero": {
-  "wiki": "Sombrero",
-  "q": "Sombrero hat Mexico"
+  "wiki": "Sombrero"
  },
  "trk_poncho": {
-  "wiki": "Poncho",
-  "q": "Poncho Andes"
+  "wiki": "Poncho"
  },
  "trk_chullo": {
-  "wiki": "Chullo",
-  "q": "Chullo Peru hat"
+  "wiki": "Chullo"
  },
  "trk_pollera": {
-  "wiki": "Pollera",
-  "q": "Pollera Peru Bolivia dress"
+  "wiki": "Pollera"
  },
  "trk_flamenco": {
-  "wiki": "Flamenco",
-  "q": "Flamenco dress traje de flamenca"
+  "wiki": "Flamenco"
  },
  "trk_torero": {
-  "wiki": "Traje de luces",
-  "q": "Traje de luces torero costume"
+  "wiki": "Traje de luces"
  },
  "trk_mantilla": {
-  "wiki": "Mantilla",
-  "q": "Mantilla Spanish lace veil"
+  "wiki": "Mantilla"
  },
  "trk_baskenmuetze": {
-  "wiki": "Baskenmütze",
-  "q": "Beret basque"
+  "wiki": "Baskenmütze"
  },
  "trk_ringelshirt": {
-  "wiki": "Marinière",
-  "q": "Breton striped shirt marinière"
+  "wiki": "Marinière"
  },
  "trk_cancan": {
-  "wiki": "Cancan",
-  "q": "Cancan dancers Moulin Rouge costume"
+  "wiki": "Cancan"
  },
  "trk_kilt": {
-  "wiki": "Kilt",
-  "q": "Kilt Scottish tartan"
+  "wiki": "Kilt"
  },
  "trk_bowler": {
-  "wiki": "Bowler (Hut)",
-  "q": "Bowler hat"
+  "wiki": "Bowler (Hut)"
  },
  "trk_baerenfell": {
-  "wiki": "Bärenfellmütze",
-  "q": "Bearskin cap Guards"
+  "wiki": "Bärenfellmütze"
  },
  "trk_trenchcoat": {
-  "wiki": "Trenchcoat",
-  "q": "Trench coat"
+  "wiki": "Trenchcoat"
  },
  "trk_klompen": {
-  "wiki": "Holzschuh",
-  "q": "Dutch wooden shoes klompen"
+  "wiki": "Holzschuh"
  },
  "trk_volendam": {
-  "wiki": "Volendam",
-  "q": "Volendam traditional costume"
+  "wiki": "Volendam"
  },
  "trk_edelweiss": {
-  "wiki": "Edelweisshemd",
-  "q": "Edelweiss shirt Swiss"
+  "wiki": "Edelweisshemd"
  },
  "trk_sennentracht": {
-  "wiki": "Sennentracht",
-  "q": "Appenzeller Sennentracht"
+  "wiki": "Sennentracht"
  },
  "trk_steirer": {
-  "wiki": "Steireranzug",
-  "q": "Steireranzug"
+  "wiki": "Steireranzug"
  },
  "trk_loden": {
-  "wiki": "Lodenmantel",
-  "q": "Loden coat Austria"
+  "wiki": "Lodenmantel"
  },
  "trk_tirolerhut": {
-  "wiki": "Tirolerhut",
-  "q": "Tirolerhut Tyrolean hat"
+  "wiki": "Tirolerhut"
  },
  "trk_gondoliere": {
-  "wiki": "Gondoliere",
-  "q": "Gondolier Venice costume"
+  "wiki": "Gondoliere"
  },
  "trk_venedigmaske": {
-  "wiki": "Karneval von Venedig",
-  "q": "Venetian carnival mask costume"
+  "wiki": "Karneval von Venedig"
  },
  "trk_toga": {
-  "wiki": "Toga",
-  "q": "Roman toga"
+  "wiki": "Toga"
  },
  "trk_fes": {
-  "wiki": "Fes (Kopfbedeckung)",
-  "q": "Fez hat Turkey"
+  "wiki": "Fes (Kopfbedeckung)"
  },
  "trk_kaftan": {
-  "wiki": "Kaftan",
-  "q": "Kaftan"
+  "wiki": "Kaftan"
  },
  "trk_uschanka": {
-  "wiki": "Uschanka",
-  "q": "Ushanka hat"
+  "wiki": "Uschanka"
  },
  "trk_kokoschnik": {
-  "wiki": "Kokoschnik",
-  "q": "Kokoshnik Russian headdress"
+  "wiki": "Kokoschnik"
  },
  "trk_walenki": {
-  "wiki": "Walenki",
-  "q": "Valenki felt boots"
+  "wiki": "Walenki"
  },
  "trk_sarafan": {
-  "wiki": "Sarafan",
-  "q": "Sarafan Russian dress"
+  "wiki": "Sarafan"
  },
  "trk_qipao": {
-  "wiki": "Qipao",
-  "q": "Qipao cheongsam"
+  "wiki": "Qipao"
  },
  "trk_hanfu": {
-  "wiki": "Hanfu",
-  "q": "Hanfu"
+  "wiki": "Hanfu"
  },
  "trk_reishut": {
-  "wiki": "Reishut",
-  "q": "Conical Asian hat rice farmer"
+  "wiki": "Reishut"
  },
  "trk_hanbok": {
-  "wiki": "Hanbok",
-  "q": "Hanbok Korea"
+  "wiki": "Hanbok"
  },
  "trk_dobok": {
-  "wiki": "Dobok",
-  "q": "Taekwondo dobok uniform"
+  "wiki": "Dobok"
  },
  "trk_dirndl": {
-  "wiki": "Dirndl",
-  "q": "Dirndl Oktoberfest"
+  "wiki": "Dirndl"
  },
  "trk_lederhose": {
-  "wiki": "Lederhose",
-  "q": "Lederhose Bavarian"
+  "wiki": "Lederhose"
  },
  "trk_bollenhut": {
-  "wiki": "Bollenhut",
-  "q": "Bollenhut Schwarzwald"
+  "wiki": "Bollenhut"
  },
  "trk_friesennerz": {
-  "wiki": "Friesennerz",
-  "q": "Friesennerz yellow raincoat"
+  "wiki": "Friesennerz"
  },
  "trk_spreewald": {
-  "wiki": "Spreewälder Tracht",
-  "q": "Spreewald Tracht Sorbian costume"
+  "wiki": "Spreewälder Tracht"
  }
 }
