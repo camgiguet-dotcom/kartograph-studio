@@ -20566,20 +20566,6 @@
   "https://commons.wikimedia.org/wiki/File:Friedrich_Schiller_by_Ludovike_Simanowiz.jpg"
  ],
  [
-  "kq_penderecki",
-  "File:Krzysztof Penderecki 20080706.jpg",
-  "CC BY 3.0",
-  "Adam Kumiszcza",
-  "https://commons.wikimedia.org/wiki/File:Krzysztof_Penderecki_20080706.jpg"
- ],
- [
-  "kq_maxmartin",
-  "File:MaxMartin.jpg",
-  "CC BY-SA 4.0",
-  "Philip Romano",
-  "https://commons.wikimedia.org/wiki/File:MaxMartin.jpg"
- ],
- [
   "d3_goethe",
   "File:Goethe (Stieler 1828).jpg",
   "Public domain",
@@ -20774,5 +20760,26 @@
   "Public domain",
   "Friedrich August von Kaulbach",
   "https://commons.wikimedia.org/wiki/File:1908_FAKaulbach_-_Ludwig_Ganghofer.jpg"
+ ],
+ [
+  "kq_benny",
+  "File:Benny Andersson 2012-09-24 001 (cropped).jpg",
+  "CC BY 3.0",
+  "Nicho Södling",
+  "https://commons.wikimedia.org/wiki/File:Benny_Andersson_2012-09-24_001_(cropped).jpg"
+ ],
+ [
+  "kq_maxmartin",
+  "File:MaxMartin.jpg",
+  "CC BY-SA 4.0",
+  "Philip Romano",
+  "https://commons.wikimedia.org/wiki/File:MaxMartin.jpg"
+ ],
+ [
+  "kq_penderecki",
+  "File:Krzysztof Penderecki 20080706.jpg",
+  "CC BY 3.0",
+  "Adam Kumiszcza",
+  "https://commons.wikimedia.org/wiki/File:Krzysztof_Penderecki_20080706.jpg"
  ]
 ]
