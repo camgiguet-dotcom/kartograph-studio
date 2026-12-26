@@ -1,0 +1,70 @@
+{
+ "k3_bach": {
+  "wiki": "Johann Sebastian Bach",
+  "card": "Johann Sebastian Bach"
+ },
+ "k3_beethoven": {
+  "wiki": "Ludwig van Beethoven",
+  "card": "Ludwig van Beethoven"
+ },
+ "k3_wagner": {
+  "wiki": "Richard Wagner",
+  "card": "Richard Wagner"
+ },
+ "k3_brahms": {
+  "wiki": "Johannes Brahms",
+  "card": "Johannes Brahms"
+ },
+ "k3_haendel": {
+  "wiki": "Georg Friedrich Händel",
+  "card": "Georg Friedrich Händel"
+ },
+ "k3_mendelssohn": {
+  "wiki": "Felix Mendelssohn Bartholdy",
+  "card": "Felix Mendelssohn Bartholdy"
+ },
+ "k3_schumann": {
+  "wiki": "Robert Schumann",
+  "card": "Robert Schumann"
+ },
+ "k3_orff": {
+  "wiki": "Carl Orff",
+  "card": "Carl Orff"
+ },
+ "k3_rstrauss": {
+  "wiki": "Richard Strauss",
+  "card": "Richard Strauss"
+ },
+ "k3_weber": {
+  "wiki": "Carl Maria von Weber",
+  "card": "Carl Maria von Weber"
+ },
+ "k3_telemann": {
+  "wiki": "Georg Philipp Telemann",
+  "card": "Georg Philipp Telemann"
+ },
+ "k3_kurtweill": {
+  "wiki": "Kurt Weill",
+  "card": "Kurt Weill"
+ },
+ "k3_mahler2": {
+  "wiki": "Gustav Mahler",
+  "card": "Gustav Mahler"
+ },
+ "k3_rimsky": {
+  "wiki": "Nikolai Andrejewitsch Rimski-Korsakow",
+  "card": "Nikolai Andrejewitsch Rimski-Korsakow"
+ },
+ "k3_mussorgski": {
+  "wiki": "Modest Petrowitsch Mussorgski",
+  "card": "Modest Petrowitsch Mussorgski"
+ },
+ "k3_vivaldi": {
+  "wiki": "Antonio Vivaldi",
+  "card": "Antonio Vivaldi"
+ },
+ "k3_bruckner": {
+  "wiki": "Anton Bruckner",
+  "card": "Anton Bruckner"
+ }
+}
