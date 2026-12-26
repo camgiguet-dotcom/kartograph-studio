@@ -1,0 +1,178 @@
+{
+ "kp_mozart": {
+  "wiki": "Wolfgang Amadeus Mozart",
+  "card": "Wolfgang Amadeus Mozart"
+ },
+ "kp_haydn": {
+  "wiki": "Joseph Haydn",
+  "card": "Joseph Haydn"
+ },
+ "kp_schubert": {
+  "wiki": "Franz Schubert",
+  "card": "Franz Schubert"
+ },
+ "kp_jstrauss": {
+  "wiki": "Johann Strauss (Sohn)",
+  "card": "Johann Strauss"
+ },
+ "kp_verdi": {
+  "wiki": "Giuseppe Verdi",
+  "card": "Giuseppe Verdi"
+ },
+ "kp_puccini": {
+  "wiki": "Giacomo Puccini",
+  "card": "Giacomo Puccini"
+ },
+ "kp_rossini": {
+  "wiki": "Gioachino Rossini",
+  "card": "Gioachino Rossini"
+ },
+ "kp_morricone": {
+  "wiki": "Ennio Morricone",
+  "card": "Ennio Morricone"
+ },
+ "kp_paganini": {
+  "wiki": "Niccolò Paganini",
+  "card": "Niccolò Paganini"
+ },
+ "kp_debussy": {
+  "wiki": "Claude Debussy",
+  "card": "Claude Debussy"
+ },
+ "kp_ravel": {
+  "wiki": "Maurice Ravel",
+  "card": "Maurice Ravel"
+ },
+ "kp_bizet": {
+  "wiki": "Georges Bizet",
+  "card": "Georges Bizet"
+ },
+ "kp_satie": {
+  "wiki": "Erik Satie",
+  "card": "Erik Satie"
+ },
+ "kp_rodrigo": {
+  "wiki": "Joaquín Rodrigo",
+  "card": "Joaquín Rodrigo"
+ },
+ "kp_falla": {
+  "wiki": "Manuel de Falla",
+  "card": "Manuel de Falla"
+ },
+ "kp_albeniz": {
+  "wiki": "Isaac Albéniz",
+  "card": "Isaac Albéniz"
+ },
+ "kp_elgar": {
+  "wiki": "Edward Elgar",
+  "card": "Edward Elgar"
+ },
+ "kp_britten": {
+  "wiki": "Benjamin Britten",
+  "card": "Benjamin Britten"
+ },
+ "kp_webber": {
+  "wiki": "Andrew Lloyd Webber",
+  "card": "Andrew Lloyd Webber"
+ },
+ "kp_holst": {
+  "wiki": "Gustav Holst",
+  "card": "Gustav Holst"
+ },
+ "kp_gershwin": {
+  "wiki": "George Gershwin",
+  "card": "George Gershwin"
+ },
+ "kp_bernstein": {
+  "wiki": "Leonard Bernstein",
+  "card": "Leonard Bernstein"
+ },
+ "kp_jwilliams": {
+  "wiki": "John Williams (Komponist)",
+  "card": "John Williams"
+ },
+ "kp_joplin": {
+  "wiki": "Scott Joplin",
+  "card": "Scott Joplin"
+ },
+ "kp_tschai": {
+  "wiki": "Pjotr Iljitsch Tschaikowski",
+  "card": "Tschaikowsky"
+ },
+ "kp_rachm": {
+  "wiki": "Sergei Wassiljewitsch Rachmaninow",
+  "card": "Rachmaninow"
+ },
+ "kp_strawinsky": {
+  "wiki": "Igor Strawinsky",
+  "card": "Strawinsky"
+ },
+ "kp_prokofjew": {
+  "wiki": "Sergei Sergejewitsch Prokofjew",
+  "card": "Prokofjew"
+ },
+ "kp_schostakowitsch": {
+  "wiki": "Dmitri Dmitrijewitsch Schostakowitsch",
+  "card": "Schostakowitsch"
+ },
+ "kp_dvorak": {
+  "wiki": "Antonín Dvořák",
+  "card": "Antonín Dvořák"
+ },
+ "kp_smetana": {
+  "wiki": "Bedřich Smetana",
+  "card": "Bedřich Smetana"
+ },
+ "kp_janacek": {
+  "wiki": "Leoš Janáček",
+  "card": "Leoš Janáček"
+ },
+ "kp_liszt": {
+  "wiki": "Franz Liszt",
+  "card": "Franz Liszt"
+ },
+ "kp_bartok": {
+  "wiki": "Béla Bartók",
+  "card": "Béla Bartók"
+ },
+ "kp_kodaly": {
+  "wiki": "Zoltán Kodály",
+  "card": "Zoltán Kodály"
+ },
+ "kp_hisaishi": {
+  "wiki": "Joe Hisaishi",
+  "card": "Joe Hisaishi"
+ },
+ "kp_sakamoto": {
+  "wiki": "Ryūichi Sakamoto",
+  "card": "Ryūichi Sakamoto"
+ },
+ "kp_vangelis": {
+  "wiki": "Vangelis",
+  "card": "Vangelis"
+ },
+ "kp_theodorakis": {
+  "wiki": "Mikis Theodorakis",
+  "card": "Mikis Theodorakis"
+ },
+ "kp_chopin": {
+  "wiki": "Frédéric Chopin",
+  "card": "Frédéric Chopin"
+ },
+ "kp_mahler": {
+  "wiki": "Gustav Mahler",
+  "card": "Gustav Mahler"
+ },
+ "kp_grieg": {
+  "wiki": "Edvard Grieg",
+  "card": "Edvard Grieg"
+ },
+ "kp_sibelius": {
+  "wiki": "Jean Sibelius",
+  "card": "Jean Sibelius"
+ },
+ "kp_zimmer": {
+  "wiki": "Hans Zimmer",
+  "card": "Hans Zimmer"
+ }
+}

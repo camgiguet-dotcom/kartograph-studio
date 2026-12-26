@@ -1,0 +1,152 @@
+{
+ "st_rom": {
+  "wiki": "Rom"
+ },
+ "st_venedig": {
+  "wiki": "Venedig"
+ },
+ "st_florenz": {
+  "wiki": "Florenz"
+ },
+ "st_mailand": {
+  "wiki": "Mailand"
+ },
+ "st_paris": {
+  "wiki": "Paris"
+ },
+ "st_marseille": {
+  "wiki": "Marseille"
+ },
+ "st_nizza": {
+  "wiki": "Nizza"
+ },
+ "st_lyon": {
+  "wiki": "Lyon"
+ },
+ "st_barcelona": {
+  "wiki": "Barcelona"
+ },
+ "st_madrid": {
+  "wiki": "Madrid"
+ },
+ "st_sevilla": {
+  "wiki": "Sevilla"
+ },
+ "st_valencia": {
+  "wiki": "Valencia"
+ },
+ "st_lissabon": {
+  "wiki": "Lissabon"
+ },
+ "st_porto": {
+  "wiki": "Porto"
+ },
+ "st_london": {
+  "wiki": "London"
+ },
+ "st_liverpool": {
+  "wiki": "Liverpool"
+ },
+ "st_manchester": {
+  "wiki": "Manchester"
+ },
+ "st_edinburgh": {
+  "wiki": "Edinburgh"
+ },
+ "st_amsterdam": {
+  "wiki": "Amsterdam"
+ },
+ "st_rotterdam": {
+  "wiki": "Rotterdam"
+ },
+ "st_bruessel": {
+  "wiki": "Brüssel"
+ },
+ "st_bruegge": {
+  "wiki": "Brügge"
+ },
+ "st_zuerich": {
+  "wiki": "Zürich"
+ },
+ "st_luzern": {
+  "wiki": "Luzern"
+ },
+ "st_genf": {
+  "wiki": "Genf"
+ },
+ "st_wien": {
+  "wiki": "Wien"
+ },
+ "st_salzburg": {
+  "wiki": "Salzburg"
+ },
+ "st_innsbruck": {
+  "wiki": "Innsbruck"
+ },
+ "st_krakau": {
+  "wiki": "Krakau"
+ },
+ "st_warschau": {
+  "wiki": "Warschau"
+ },
+ "st_athen": {
+  "wiki": "Athen"
+ },
+ "st_thessaloniki": {
+  "wiki": "Thessaloniki"
+ },
+ "st_istanbul": {
+  "wiki": "Istanbul"
+ },
+ "st_antalya": {
+  "wiki": "Antalya"
+ },
+ "st_newyork": {
+  "wiki": "New York City"
+ },
+ "st_losangeles": {
+  "wiki": "Los Angeles"
+ },
+ "st_lasvegas": {
+  "wiki": "Las Vegas"
+ },
+ "st_sanfrancisco": {
+  "wiki": "San Francisco"
+ },
+ "st_berlin": {
+  "wiki": "Berlin"
+ },
+ "st_hamburg": {
+  "wiki": "Hamburg"
+ },
+ "st_muenchen": {
+  "wiki": "München"
+ },
+ "st_koeln": {
+  "wiki": "Köln"
+ },
+ "st_prag": {
+  "wiki": "Prag"
+ },
+ "st_budapest": {
+  "wiki": "Budapest"
+ },
+ "st_dubrovnik": {
+  "wiki": "Dubrovnik"
+ },
+ "st_kopenhagen": {
+  "wiki": "Kopenhagen"
+ },
+ "st_stockholm": {
+  "wiki": "Stockholm"
+ },
+ "st_tokio": {
+  "wiki": "Tokio"
+ },
+ "st_kyoto": {
+  "wiki": "Kyōto"
+ },
+ "st_miami": {
+  "wiki": "Miami"
+ }
+}
