@@ -30,25 +30,5 @@
  "dd_heidegger": {
   "wiki": "Martin Heidegger",
   "card": "Martin Heidegger"
- },
- "dd_zende": {
-  "wiki": "Michael Ende",
-  "card": "Michael Ende",
-  "q": "Michael Ende author portrait"
- },
- "dd_zfallada": {
-  "wiki": "Hans Fallada",
-  "card": "Hans Fallada",
-  "q": "Hans Fallada Schriftsteller"
- },
- "dd_zmoerike": {
-  "wiki": "Eduard Mörike",
-  "card": "Eduard Mörike",
-  "q": "Eduard Moerike portrait"
- },
- "dd_zhoffmann": {
-  "wiki": "Heinrich Hoffmann (Autor)",
-  "card": "Heinrich Hoffmann",
-  "q": "Heinrich Hoffmann Struwwelpeter author"
  }
 }
