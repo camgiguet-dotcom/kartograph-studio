@@ -1,0 +1,155 @@
+{
+ "au_fiat500a": {
+  "wiki": "Fiat Nuova 500"
+ },
+ "au_fiat500b": {
+  "wiki": "Fiat 500 (2007)"
+ },
+ "au_countach": {
+  "wiki": "Lamborghini Countach"
+ },
+ "au_testarossa": {
+  "wiki": "Ferrari Testarossa"
+ },
+ "au_spider": {
+  "wiki": "Alfa Romeo Spider"
+ },
+ "au_delta": {
+  "wiki": "Lancia Delta"
+ },
+ "au_f40": {
+  "wiki": "Ferrari F40"
+ },
+ "au_2cv": {
+  "wiki": "Citroën 2CV"
+ },
+ "au_twingo": {
+  "wiki": "Renault Twingo"
+ },
+ "au_ds": {
+  "wiki": "Citroën DS"
+ },
+ "au_veyron": {
+  "wiki": "Bugatti Veyron 16.4"
+ },
+ "au_renault4": {
+  "wiki": "Renault 4"
+ },
+ "au_mini": {
+  "wiki": "Mini (BMC)"
+ },
+ "au_defender": {
+  "wiki": "Land Rover Defender"
+ },
+ "au_etype": {
+  "wiki": "Jaguar E-Type"
+ },
+ "au_db5": {
+  "wiki": "Aston Martin DB5"
+ },
+ "au_amazon": {
+  "wiki": "Volvo Amazon"
+ },
+ "au_volvo240": {
+  "wiki": "Volvo 240"
+ },
+ "au_saab900": {
+  "wiki": "Saab 900"
+ },
+ "au_octavia": {
+  "wiki": "Škoda Octavia"
+ },
+ "au_fabia": {
+  "wiki": "Škoda Fabia"
+ },
+ "au_felicia": {
+  "wiki": "Škoda Felicia"
+ },
+ "au_duster": {
+  "wiki": "Dacia Duster"
+ },
+ "au_sandero": {
+  "wiki": "Dacia Sandero"
+ },
+ "au_logan": {
+  "wiki": "Dacia Logan"
+ },
+ "au_ibiza": {
+  "wiki": "Seat Ibiza"
+ },
+ "au_seat600": {
+  "wiki": "Seat 600"
+ },
+ "au_leon": {
+  "wiki": "Seat León"
+ },
+ "au_prius": {
+  "wiki": "Toyota Prius"
+ },
+ "au_mx5": {
+  "wiki": "Mazda MX-5"
+ },
+ "au_gtr": {
+  "wiki": "Nissan GT-R"
+ },
+ "au_corolla": {
+  "wiki": "Toyota Corolla"
+ },
+ "au_civic": {
+  "wiki": "Honda Civic"
+ },
+ "au_mustang": {
+  "wiki": "Ford Mustang"
+ },
+ "au_corvette": {
+  "wiki": "Chevrolet Corvette"
+ },
+ "au_models": {
+  "wiki": "Tesla Model S"
+ },
+ "au_modelt": {
+  "wiki": "Ford Modell T"
+ },
+ "au_wrangler": {
+  "wiki": "Jeep Wrangler"
+ },
+ "au_niva": {
+  "wiki": "Lada Niva"
+ },
+ "au_lada2101": {
+  "wiki": "Lada 2101"
+ },
+ "au_fiat126": {
+  "wiki": "Fiat 126"
+ },
+ "au_nano": {
+  "wiki": "Tata Nano"
+ },
+ "au_ambassador": {
+  "wiki": "Hindustan Ambassador"
+ },
+ "au_kaefer": {
+  "wiki": "VW Käfer"
+ },
+ "au_golf": {
+  "wiki": "VW Golf I"
+ },
+ "au_p911": {
+  "wiki": "Porsche 911"
+ },
+ "au_trabant": {
+  "wiki": "Trabant"
+ },
+ "au_t1": {
+  "wiki": "VW T1"
+ },
+ "au_sl300": {
+  "wiki": "Mercedes-Benz 300 SL"
+ },
+ "au_bmw2002": {
+  "wiki": "BMW 2002"
+ },
+ "au_smart": {
+  "wiki": "Smart Fortwo"
+ }
+}
