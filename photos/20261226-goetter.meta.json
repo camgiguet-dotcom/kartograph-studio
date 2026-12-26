@@ -44,5 +44,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:Two_Egyptian_Amulets_of_Anubis,_the_God_of_Embalming_and_Protector_of_Tombs,_Birmingham_Museum_and_Art_Gallery.jpg",
    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Two_Egyptian_Amulets_of_Anubis%2C_the_God_of_Embalming_and_Protector_of_Tombs%2C_Birmingham_Museum_and_Art_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
+ ],
+ "got_osiris": [
+  {
+   "title": "File:Osiris (God).png",
+   "lic": "CC0",
+   "artist": "Eternal Space",
+   "url": "https://commons.wikimedia.org/wiki/File:Osiris_(God).png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Osiris_%28God%29.png/1280px-Osiris_%28God%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Osiris - God.png",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Eternal Space",
+   "url": "https://commons.wikimedia.org/wiki/File:Osiris_-_God.png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Osiris_-_God.png/1280px-Osiris_-_God.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:God Osiris.png",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Eternal Space",
+   "url": "https://commons.wikimedia.org/wiki/File:God_Osiris.png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/God_Osiris.png/1280px-God_Osiris.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
