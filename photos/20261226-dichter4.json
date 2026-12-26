@@ -1,0 +1,40 @@
+{
+ "d4_zuckmayer": {
+  "wiki": "Carl Zuckmayer",
+  "card": "Carl Zuckmayer"
+ },
+ "d4_fallada": {
+  "wiki": "Hans Fallada",
+  "card": "Hans Fallada",
+  "q": "Hans Fallada portrait"
+ },
+ "d4_moerike": {
+  "wiki": "Eduard Mörike",
+  "card": "Eduard Mörike",
+  "q": "Eduard Mörike portrait"
+ },
+ "d4_ende": {
+  "wiki": "Michael Ende",
+  "card": "Michael Ende",
+  "q": "Michael Ende Schriftsteller"
+ },
+ "d4_raabe": {
+  "wiki": "Wilhelm Raabe",
+  "card": "Wilhelm Raabe"
+ },
+ "d4_hoffmann": {
+  "wiki": "Heinrich Hoffmann (Autor)",
+  "card": "Heinrich Hoffmann (Autor)",
+  "q": "Heinrich Hoffmann Struwwelpeter"
+ },
+ "d4_jeanpaul": {
+  "wiki": "Jean Paul",
+  "card": "Jean Paul",
+  "q": "Jean Paul Richter portrait"
+ },
+ "d4_busch": {
+  "wiki": "Wilhelm Busch",
+  "card": "Wilhelm Busch",
+  "q": "Wilhelm Busch"
+ }
+}
