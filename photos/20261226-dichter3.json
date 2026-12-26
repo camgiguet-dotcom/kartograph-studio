@@ -1,0 +1,106 @@
+{
+ "d3_goethe": {
+  "wiki": "Johann Wolfgang von Goethe",
+  "card": "Johann Wolfgang von Goethe"
+ },
+ "d3_heine": {
+  "wiki": "Heinrich Heine",
+  "card": "Heinrich Heine"
+ },
+ "d3_brecht": {
+  "wiki": "Bertolt Brecht",
+  "card": "Bertolt Brecht"
+ },
+ "d3_tmann": {
+  "wiki": "Thomas Mann",
+  "card": "Thomas Mann"
+ },
+ "d3_storm": {
+  "wiki": "Theodor Storm",
+  "card": "Theodor Storm"
+ },
+ "d3_fontane": {
+  "wiki": "Theodor Fontane",
+  "card": "Theodor Fontane"
+ },
+ "d3_kaestner": {
+  "wiki": "Erich Kästner",
+  "card": "Erich Kästner"
+ },
+ "d3_karlmay": {
+  "wiki": "Karl May",
+  "card": "Karl May"
+ },
+ "d3_busch": {
+  "wiki": "Wilhelm Busch",
+  "card": "Wilhelm Busch"
+ },
+ "d3_hegel": {
+  "wiki": "Georg Wilhelm Friedrich Hegel",
+  "card": "Georg Wilhelm Friedrich Hegel"
+ },
+ "d3_marx": {
+  "wiki": "Karl Marx",
+  "card": "Karl Marx"
+ },
+ "d3_buechner": {
+  "wiki": "Georg Büchner",
+  "card": "Georg Büchner"
+ },
+ "d3_grimm": {
+  "wiki": "Jacob Grimm",
+  "card": "Jacob Grimm"
+ },
+ "d3_hesse": {
+  "wiki": "Hermann Hesse",
+  "card": "Hermann Hesse"
+ },
+ "d3_kleist": {
+  "wiki": "Heinrich von Kleist",
+  "card": "Heinrich von Kleist"
+ },
+ "d3_sueskind": {
+  "wiki": "Patrick Süskind",
+  "card": "Patrick Süskind"
+ },
+ "d3_kant2": {
+  "wiki": "Immanuel Kant",
+  "card": "Immanuel Kant"
+ },
+ "d3_tucholsky2": {
+  "wiki": "Kurt Tucholsky",
+  "card": "Kurt Tucholsky"
+ },
+ "d3_falladaa": {
+  "wiki": "Hans Fallada",
+  "card": "Hans Fallada"
+ },
+ "d3_bechstein": {
+  "wiki": "Ludwig Bechstein",
+  "card": "Ludwig Bechstein"
+ },
+ "d3_wgrimm": {
+  "wiki": "Wilhelm Grimm",
+  "card": "Wilhelm Grimm"
+ },
+ "d3_kunze": {
+  "wiki": "Reiner Kunze",
+  "card": "Reiner Kunze"
+ },
+ "d3_zweig": {
+  "wiki": "Stefan Zweig",
+  "card": "Stefan Zweig"
+ },
+ "d3_schlegel": {
+  "wiki": "August Wilhelm Schlegel",
+  "card": "August Wilhelm Schlegel"
+ },
+ "d3_storm2": {
+  "wiki": "Theodor Storm",
+  "card": "Theodor Storm"
+ },
+ "d3_eichendorff": {
+  "wiki": "Joseph von Eichendorff",
+  "card": "Joseph von Eichendorff"
+ }
+}
