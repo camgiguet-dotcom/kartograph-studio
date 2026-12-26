@@ -1,0 +1,270 @@
+{
+ "title": "Die berühmtesten Dichter und Denker jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsdichter fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Dichter und Denker jedes Bundeslandes 📚🇩🇪 Wer fehlt? Schreib es in die Kommentare 👇 #dichterunddenker #literatur #bundesländer #deutschland #bücher",
+ "oubli": {
+  "lieu": "Nordrhein-Westfalen",
+  "manque": "Heinrich Heine"
+ },
+ "scenes": [
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Johann Wolfgang von Goethe",
+     "p_johannwolfgangvongoethe"
+    ],
+    [
+     "Brüder Grimm",
+     "p_brudergrimm"
+    ],
+    [
+     "Georg Büchner",
+     "p3_buechner"
+    ],
+    [
+     "Anne Frank",
+     "pt2_annefrank"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Carl Zuckmayer",
+     "p3_zuckmayer"
+    ],
+    [
+     "Anna Seghers",
+     "dd_seghers"
+    ],
+    [
+     "Ernst Bloch",
+     "dd6_bloch"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Heinrich Böll",
+     "dd_boell"
+    ],
+    [
+     "Annette von Droste-Hülshoff",
+     "dd_droste"
+    ],
+    [
+     "Cornelia Funke",
+     "dd_funke"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Wilhelm Busch",
+     "p_wilhelmbusch2"
+    ],
+    [
+     "Erich Maria Remarque",
+     "dd_remarque"
+    ],
+    [
+     "Hannah Arendt",
+     "dd_arendt"
+    ],
+    [
+     "Karl Jaspers",
+     "dd_jaspers"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Thomas Mann",
+     "p_thomasmann"
+    ],
+    [
+     "Theodor Storm",
+     "p_theodorstorm"
+    ],
+    [
+     "Matthias Claudius",
+     "dd_claudius"
+    ],
+    [
+     "Friedrich Hebbel",
+     "dd_hebbel"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Theodor Fontane",
+     "p_theodorfontane"
+    ],
+    [
+     "Heinrich von Kleist",
+     "p3_kleist"
+    ],
+    [
+     "Wilhelm von Humboldt",
+     "dd_whumboldt"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Walter Benjamin",
+     "dd_benjamin"
+    ],
+    [
+     "Alexander von Humboldt",
+     "p_alexandervonhumboldt"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Friedrich Nietzsche",
+     "dd_nietzsche"
+    ],
+    [
+     "Novalis",
+     "dd_novalis"
+    ],
+    [
+     "Friedrich Klopstock",
+     "dd_klopstock"
+    ],
+    [
+     "Moses Mendelssohn",
+     "dd6_mendelssohn"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Erich Kästner",
+     "p_erichkaestner"
+    ],
+    [
+     "Gotthold Ephraim Lessing",
+     "dd_lessing"
+    ],
+    [
+     "Karl May",
+     "p_karlmay"
+    ],
+    [
+     "Gottfried Wilhelm Leibniz",
+     "pt2_leibniz"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Friedrich Fröbel",
+     "p_friedrichfroebel"
+    ],
+    [
+     "Max Weber",
+     "dd5_weber"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Friedrich Schiller",
+     "dd_schiller2"
+    ],
+    [
+     "Hermann Hesse",
+     "p_hermannhesse"
+    ],
+    [
+     "Georg Wilhelm Friedrich Hegel",
+     "p3_hegel"
+    ],
+    [
+     "Friedrich Hölderlin",
+     "dd_hoelderlin"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Bertolt Brecht",
+     "pt2_brecht"
+    ],
+    [
+     "Ludwig Thoma",
+     "dd_thoma"
+    ],
+    [
+     "Lion Feuchtwanger",
+     "dd_feuchtwanger"
+    ],
+    [
+     "Ludwig Ganghofer",
+     "dd5_ganghofer"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

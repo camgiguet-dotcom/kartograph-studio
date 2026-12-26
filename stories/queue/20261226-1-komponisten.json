@@ -1,0 +1,279 @@
+{
+ "title": "Die berühmtesten Komponisten jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingskomponist fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Komponisten jedes Landes 🎼🌍 Welcher Komponist fehlt? Schreib es in die Kommentare 👇 #komponisten #klassik #musik #länder #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Antonio Vivaldi"
+ },
+ "scenes": [
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Wolfgang Amadeus Mozart",
+     "kp_mozart"
+    ],
+    [
+     "Johann Strauss",
+     "kp_jstrauss"
+    ],
+    [
+     "Franz Schubert",
+     "kp_schubert"
+    ],
+    [
+     "Joseph Haydn",
+     "kp_haydn"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Giuseppe Verdi",
+     "kp_verdi"
+    ],
+    [
+     "Giacomo Puccini",
+     "kp_puccini"
+    ],
+    [
+     "Gioachino Rossini",
+     "kp_rossini"
+    ],
+    [
+     "Ennio Morricone",
+     "kp_morricone"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Claude Debussy",
+     "kp_debussy"
+    ],
+    [
+     "Maurice Ravel",
+     "kp_ravel"
+    ],
+    [
+     "Georges Bizet",
+     "kp_bizet"
+    ],
+    [
+     "Erik Satie",
+     "kp_satie"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Isaac Albéniz",
+     "kp_albeniz"
+    ],
+    [
+     "Manuel de Falla",
+     "kp_falla"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Edward Elgar",
+     "kp_elgar"
+    ],
+    [
+     "Andrew Lloyd Webber",
+     "kp_webber"
+    ],
+    [
+     "Benjamin Britten",
+     "kp_britten"
+    ],
+    [
+     "Gustav Holst",
+     "kp_holst"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "George Gershwin",
+     "kp_gershwin"
+    ],
+    [
+     "Leonard Bernstein",
+     "kp_bernstein"
+    ],
+    [
+     "John Williams",
+     "kp_jwilliams"
+    ],
+    [
+     "Scott Joplin",
+     "kp_joplin"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Joe Hisaishi",
+     "kp_hisaishi"
+    ],
+    [
+     "Ryuichi Sakamoto",
+     "kp_sakamoto"
+    ],
+    [
+     "Nobuo Uematsu",
+     "kt_uematsu2"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Tschaikowsky",
+     "kp_tschai"
+    ],
+    [
+     "Rachmaninow",
+     "kp_rachm"
+    ],
+    [
+     "Strawinsky",
+     "kp_strawinsky"
+    ],
+    [
+     "Schostakowitsch",
+     "kp_schostakowitsch"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Benny Andersson",
+     "kq_benny"
+    ],
+    [
+     "Max Martin",
+     "kq_maxmartin"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Frédéric Chopin",
+     "kp_chopin"
+    ],
+    [
+     "Krzysztof Penderecki",
+     "kq_penderecki"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Antonín Dvořák",
+     "kp_dvorak"
+    ],
+    [
+     "Bedřich Smetana",
+     "kp_smetana"
+    ],
+    [
+     "Leoš Janáček",
+     "kp_janacek"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Johann Sebastian Bach",
+     "p_johannsebastianbach"
+    ],
+    [
+     "Ludwig van Beethoven",
+     "p_ludwigvanbeethoven"
+    ],
+    [
+     "Johannes Brahms",
+     "p_johannesbrahms"
+    ],
+    [
+     "Richard Wagner",
+     "p_richardwagner"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
