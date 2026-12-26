@@ -1,0 +1,232 @@
+{
+ "got_ra": {
+  "wiki": "Re (Mythologie)",
+  "q": "Ra Egyptian sun god Re-Harakhty",
+  "card": "Ra"
+ },
+ "got_anubis": {
+  "wiki": "Anubis",
+  "q": "Anubis Egyptian god",
+  "card": "Anubis"
+ },
+ "got_osiris": {
+  "wiki": "Osiris",
+  "q": "Osiris Egyptian god",
+  "card": "Osiris"
+ },
+ "got_isis": {
+  "wiki": "Isis",
+  "q": "Isis Egyptian goddess",
+  "card": "Isis"
+ },
+ "got_horus": {
+  "wiki": "Horus",
+  "q": "Horus Egyptian god falcon",
+  "card": "Horus"
+ },
+ "got_zeus": {
+  "wiki": "Zeus",
+  "q": "Zeus statue",
+  "card": "Zeus"
+ },
+ "got_athene": {
+  "wiki": "Athene",
+  "q": "Athena statue goddess",
+  "card": "Athene"
+ },
+ "got_apollon": {
+  "wiki": "Apollon",
+  "q": "Apollo statue Belvedere",
+  "card": "Apollon"
+ },
+ "got_hades": {
+  "wiki": "Hades (Mythologie)",
+  "q": "Hades Pluto god underworld",
+  "card": "Hades"
+ },
+ "got_jupiter": {
+  "wiki": "Jupiter (Mythologie)",
+  "q": "Jupiter Roman god statue",
+  "card": "Jupiter"
+ },
+ "got_venus": {
+  "wiki": "Venus (Mythologie)",
+  "q": "Venus goddess Roman statue",
+  "card": "Venus"
+ },
+ "got_mars": {
+  "wiki": "Mars (Mythologie)",
+  "q": "Mars Roman god of war statue",
+  "card": "Mars"
+ },
+ "got_neptun": {
+  "wiki": "Neptun (Mythologie)",
+  "q": "Neptune Roman god sea statue",
+  "card": "Neptun"
+ },
+ "got_merkur": {
+  "wiki": "Merkur (Mythologie)",
+  "q": "Mercury Roman god statue",
+  "card": "Merkur"
+ },
+ "got_baal": {
+  "wiki": "Baal",
+  "q": "Baal Phoenician god statue",
+  "card": "Baal"
+ },
+ "got_astarte": {
+  "wiki": "Astarte",
+  "q": "Astarte goddess",
+  "card": "Astarte"
+ },
+ "got_melqart": {
+  "wiki": "Melkart",
+  "q": "Melqart Phoenician god",
+  "card": "Melqart"
+ },
+ "got_ischtar": {
+  "wiki": "Ischtar",
+  "q": "Ishtar Babylonian goddess relief",
+  "card": "Ischtar"
+ },
+ "got_marduk": {
+  "wiki": "Marduk",
+  "q": "Marduk Babylonian god",
+  "card": "Marduk"
+ },
+ "got_tiamat": {
+  "wiki": "Tiamat",
+  "q": "Tiamat Babylonian goddess",
+  "card": "Tiamat"
+ },
+ "got_enki": {
+  "wiki": "Enki",
+  "q": "Enki Sumerian god",
+  "card": "Enki"
+ },
+ "got_perun": {
+  "wiki": "Perun",
+  "q": "Perun Slavic god",
+  "card": "Perun"
+ },
+ "got_weles": {
+  "wiki": "Weles",
+  "q": "Veles Slavic god",
+  "card": "Weles"
+ },
+ "got_swarog": {
+  "wiki": "Swarog",
+  "q": "Svarog Slavic god",
+  "card": "Swarog"
+ },
+ "got_dazbog": {
+  "wiki": "Dažbog",
+  "q": "Dazhbog Slavic sun god",
+  "card": "Dazbog"
+ },
+ "got_loki": {
+  "wiki": "Loki",
+  "q": "Loki Norse god",
+  "card": "Loki"
+ },
+ "got_freya": {
+  "wiki": "Freya",
+  "q": "Freyja Norse goddess",
+  "card": "Freya"
+ },
+ "got_baldur": {
+  "wiki": "Baldr",
+  "q": "Baldr Norse god",
+  "card": "Baldur"
+ },
+ "got_heimdall": {
+  "wiki": "Heimdall",
+  "q": "Heimdall Norse god",
+  "card": "Heimdall"
+ },
+ "got_odin": {
+  "wiki": "Odin",
+  "q": "Odin Norse god",
+  "card": "Odin"
+ },
+ "got_thor": {
+  "wiki": "Thor",
+  "q": "Thor Norse god",
+  "card": "Thor"
+ },
+ "got_hel": {
+  "wiki": "Hel (Mythologie)",
+  "q": "Hel Norse goddess",
+  "card": "Hel"
+ },
+ "got_tyr": {
+  "wiki": "Tyr (Mythologie)",
+  "q": "Tyr Norse god",
+  "card": "Tyr"
+ },
+ "got_njord": {
+  "wiki": "Njörðr",
+  "q": "Njord Norse god",
+  "card": "Njörd"
+ },
+ "got_huitzilopochtli": {
+  "wiki": "Huitzilopochtli",
+  "q": "Huitzilopochtli Aztec god",
+  "card": "Huitzilopochtli"
+ },
+ "got_tlaloc": {
+  "wiki": "Tlaloc",
+  "q": "Tlaloc Aztec rain god",
+  "card": "Tlaloc"
+ },
+ "got_tezcatlipoca": {
+  "wiki": "Tezcatlipoca",
+  "q": "Tezcatlipoca Aztec god",
+  "card": "Tezcatlipoca"
+ },
+ "got_inti": {
+  "wiki": "Inti",
+  "q": "Inti Inca sun god",
+  "card": "Inti"
+ },
+ "got_pachamama": {
+  "wiki": "Pachamama",
+  "q": "Pachamama Andean goddess",
+  "card": "Pachamama"
+ },
+ "got_viracocha": {
+  "wiki": "Viracocha",
+  "q": "Viracocha Inca god",
+  "card": "Viracocha"
+ },
+ "got_wotan": {
+  "wiki": "Wodan",
+  "q": "Wodan Wotan god Germanic",
+  "card": "Wotan"
+ },
+ "got_donar": {
+  "wiki": "Donar",
+  "q": "Donar Thor Germanic god",
+  "card": "Donar"
+ },
+ "got_frija": {
+  "wiki": "Frigg",
+  "q": "Frigg Frija goddess Germanic",
+  "card": "Frija"
+ },
+ "got_nerthus": {
+  "wiki": "Nerthus",
+  "q": "Nerthus Germanic goddess",
+  "card": "Nerthus"
+ },
+ "got_ostara": {
+  "wiki": "Ostara",
+  "q": "Ostara Eostre goddess",
+  "card": "Ostara"
+ },
+ "got_ziu": {
+  "wiki": "Tiwaz",
+  "q": "Tiw Ziu Germanic god",
+  "card": "Ziu"
+ }
+}

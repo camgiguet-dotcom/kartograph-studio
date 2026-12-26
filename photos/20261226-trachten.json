@@ -1,0 +1,206 @@
+{
+ "trk_kimono": {
+  "wiki": "Kimono",
+  "q": "Kimono woman traditional Japan"
+ },
+ "trk_yukata": {
+  "wiki": "Yukata",
+  "q": "Yukata summer kimono"
+ },
+ "trk_samurai": {
+  "wiki": "Samurai",
+  "q": "Samurai armor Japan"
+ },
+ "trk_ninja": {
+  "wiki": "Ninja",
+  "q": "Ninja costume black shinobi"
+ },
+ "trk_cowboyhut": {
+  "wiki": "Cowboyhut",
+  "q": "Cowboy hat"
+ },
+ "trk_cheerleader": {
+  "wiki": "Cheerleading",
+  "q": "Cheerleader uniform"
+ },
+ "trk_hawaiihemd": {
+  "wiki": "Aloha-Hemd",
+  "q": "Hawaiian aloha shirt"
+ },
+ "trk_baseballcap": {
+  "wiki": "Baseballkappe",
+  "q": "Baseball cap"
+ },
+ "trk_charro": {
+  "wiki": "Charro",
+  "q": "Charro suit Mexico"
+ },
+ "trk_huipil": {
+  "wiki": "Huipil",
+  "q": "Huipil Mexico embroidered blouse"
+ },
+ "trk_mariachi": {
+  "wiki": "Mariachi",
+  "q": "Mariachi costume"
+ },
+ "trk_sombrero": {
+  "wiki": "Sombrero",
+  "q": "Sombrero hat Mexico"
+ },
+ "trk_poncho": {
+  "wiki": "Poncho",
+  "q": "Poncho Andes"
+ },
+ "trk_chullo": {
+  "wiki": "Chullo",
+  "q": "Chullo Peru hat"
+ },
+ "trk_pollera": {
+  "wiki": "Pollera",
+  "q": "Pollera Peru Bolivia dress"
+ },
+ "trk_flamenco": {
+  "wiki": "Flamenco",
+  "q": "Flamenco dress traje de flamenca"
+ },
+ "trk_torero": {
+  "wiki": "Traje de luces",
+  "q": "Traje de luces torero costume"
+ },
+ "trk_mantilla": {
+  "wiki": "Mantilla",
+  "q": "Mantilla Spanish lace veil"
+ },
+ "trk_baskenmuetze": {
+  "wiki": "Baskenmütze",
+  "q": "Beret basque"
+ },
+ "trk_ringelshirt": {
+  "wiki": "Marinière",
+  "q": "Breton striped shirt marinière"
+ },
+ "trk_cancan": {
+  "wiki": "Cancan",
+  "q": "Cancan dancers Moulin Rouge costume"
+ },
+ "trk_kilt": {
+  "wiki": "Kilt",
+  "q": "Kilt Scottish tartan"
+ },
+ "trk_bowler": {
+  "wiki": "Bowler (Hut)",
+  "q": "Bowler hat"
+ },
+ "trk_baerenfell": {
+  "wiki": "Bärenfellmütze",
+  "q": "Bearskin cap Guards"
+ },
+ "trk_trenchcoat": {
+  "wiki": "Trenchcoat",
+  "q": "Trench coat"
+ },
+ "trk_klompen": {
+  "wiki": "Holzschuh",
+  "q": "Dutch wooden shoes klompen"
+ },
+ "trk_volendam": {
+  "wiki": "Volendam",
+  "q": "Volendam traditional costume"
+ },
+ "trk_edelweiss": {
+  "wiki": "Edelweisshemd",
+  "q": "Edelweiss shirt Swiss"
+ },
+ "trk_sennentracht": {
+  "wiki": "Sennentracht",
+  "q": "Appenzeller Sennentracht"
+ },
+ "trk_steirer": {
+  "wiki": "Steireranzug",
+  "q": "Steireranzug"
+ },
+ "trk_loden": {
+  "wiki": "Lodenmantel",
+  "q": "Loden coat Austria"
+ },
+ "trk_tirolerhut": {
+  "wiki": "Tirolerhut",
+  "q": "Tirolerhut Tyrolean hat"
+ },
+ "trk_gondoliere": {
+  "wiki": "Gondoliere",
+  "q": "Gondolier Venice costume"
+ },
+ "trk_venedigmaske": {
+  "wiki": "Karneval von Venedig",
+  "q": "Venetian carnival mask costume"
+ },
+ "trk_toga": {
+  "wiki": "Toga",
+  "q": "Roman toga"
+ },
+ "trk_fes": {
+  "wiki": "Fes (Kopfbedeckung)",
+  "q": "Fez hat Turkey"
+ },
+ "trk_kaftan": {
+  "wiki": "Kaftan",
+  "q": "Kaftan"
+ },
+ "trk_uschanka": {
+  "wiki": "Uschanka",
+  "q": "Ushanka hat"
+ },
+ "trk_kokoschnik": {
+  "wiki": "Kokoschnik",
+  "q": "Kokoshnik Russian headdress"
+ },
+ "trk_walenki": {
+  "wiki": "Walenki",
+  "q": "Valenki felt boots"
+ },
+ "trk_sarafan": {
+  "wiki": "Sarafan",
+  "q": "Sarafan Russian dress"
+ },
+ "trk_qipao": {
+  "wiki": "Qipao",
+  "q": "Qipao cheongsam"
+ },
+ "trk_hanfu": {
+  "wiki": "Hanfu",
+  "q": "Hanfu"
+ },
+ "trk_reishut": {
+  "wiki": "Reishut",
+  "q": "Conical Asian hat rice farmer"
+ },
+ "trk_hanbok": {
+  "wiki": "Hanbok",
+  "q": "Hanbok Korea"
+ },
+ "trk_dobok": {
+  "wiki": "Dobok",
+  "q": "Taekwondo dobok uniform"
+ },
+ "trk_dirndl": {
+  "wiki": "Dirndl",
+  "q": "Dirndl Oktoberfest"
+ },
+ "trk_lederhose": {
+  "wiki": "Lederhose",
+  "q": "Lederhose Bavarian"
+ },
+ "trk_bollenhut": {
+  "wiki": "Bollenhut",
+  "q": "Bollenhut Schwarzwald"
+ },
+ "trk_friesennerz": {
+  "wiki": "Friesennerz",
+  "q": "Friesennerz yellow raincoat"
+ },
+ "trk_spreewald": {
+  "wiki": "Spreewälder Tracht",
+  "q": "Spreewald Tracht Sorbian costume"
+ }
+}
