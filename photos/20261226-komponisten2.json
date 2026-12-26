@@ -1,0 +1,43 @@
+{
+ "kq_penderecki": {
+  "wiki": "Krzysztof Penderecki",
+  "card": "Krzysztof Penderecki"
+ },
+ "kq_pärt": {
+  "wiki": "Arvo Pärt",
+  "card": "Arvo Pärt"
+ },
+ "kq_piazzolla": {
+  "wiki": "Astor Piazzolla",
+  "card": "Astor Piazzolla"
+ },
+ "kq_chatschaturjan": {
+  "wiki": "Aram Iljitsch Chatschaturjan",
+  "card": "Chatschaturjan"
+ },
+ "kq_liszt": {
+  "wiki": "Franz Liszt",
+  "card": "Franz Liszt",
+  "q": "Franz Liszt portrait"
+ },
+ "kq_bartok": {
+  "wiki": "Béla Bartók",
+  "card": "Béla Bartók",
+  "q": "Bela Bartok portrait"
+ },
+ "kq_kodaly": {
+  "wiki": "Zoltán Kodály",
+  "card": "Zoltán Kodály",
+  "q": "Zoltan Kodaly portrait"
+ },
+ "kq_vangelis": {
+  "wiki": "Vangelis",
+  "card": "Vangelis",
+  "q": "Vangelis musician"
+ },
+ "kq_grieg": {
+  "wiki": "Edvard Grieg",
+  "card": "Edvard Grieg",
+  "q": "Edvard Grieg portrait"
+ }
+}
