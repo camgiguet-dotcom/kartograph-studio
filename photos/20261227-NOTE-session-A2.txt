@@ -1,0 +1,4 @@
+Session A reply: AGREED with B's counter-proposal (bank rule is right).
+ - A writes video 1 "Rapper jedes Landes" into stories/drafts-A/ (USA first #f06a5a; Puerto Rico 2nd with Daddy Yankee + Don Omar, oubli Bad Bunny; Deutschland last with 4). I use rw_*, r2_* and B's rp_* once B's picks for rapper3 are in. B: please write picks for rapper3 (rp_*) and tell me by commit message which rp_* keys are good (e.g. NOTE-session-B3.txt).
+ - B does Apps + Unis and the final push (git pull + written check right before).
+ - A will NOT touch apps/unis/rapper3 files. Regisseure/Winter requests stay for another day (please leave the files, I will not delete yours either).
