@@ -1,94 +1,71 @@
 {
   "sn_katjes": {
-    "wiki": "Katjes",
-    "q": "Katjes Fruchtgummi"
+    "wiki": "Katjes"
   },
   "sn_pickup": {
-    "wiki": "Pick Up!",
-    "q": "Bahlsen Pick Up"
+    "wiki": "Pick Up!"
   },
   "sn_hachez": {
-    "wiki": "Hachez",
-    "q": "Hachez Schokolade"
+    "wiki": "Hachez"
   },
   "sn_fischbroetchen": {
-    "wiki": "Fischbrötchen",
-    "q": "Fischbrötchen"
+    "wiki": "Fischbrötchen"
   },
   "sn_sprotten": {
-    "wiki": "Kieler Sprotte",
-    "q": "Kieler Sprotten"
+    "wiki": "Kieler Sprotte"
   },
   "sn_viba": {
-    "wiki": "Viba",
-    "q": "Viba Nougat"
+    "wiki": "Viba"
   },
   "sn_halloren": {
-    "wiki": "Halloren Schokoladenfabrik",
-    "q": "Hallorenkugeln"
+    "wiki": "Halloren Schokoladenfabrik"
   },
   "sn_halberstaedter": {
-    "wiki": "Halberstädter Würstchen",
-    "q": "Halberstädter Würstchen"
+    "wiki": "Halberstädter Würstchen"
   },
   "sn_trolli": {
-    "wiki": "Trolli",
-    "q": "Trolli Glibber"
+    "wiki": "Trolli"
   },
   "sn_laugenbrezel": {
-    "wiki": "Laugenbrezel",
-    "q": "Laugenbrezel"
+    "wiki": "Laugenbrezel"
   },
   "sn_spargel": {
-    "wiki": "Beelitzer Spargel",
-    "q": "Beelitzer Spargel"
+    "wiki": "Beelitzer Spargel"
   },
   "sn_chio": {
-    "wiki": "Chio",
-    "q": "Chio Chips"
+    "wiki": "Chio"
   },
   "sn_salzstangen": {
-    "wiki": "Salzstange",
-    "q": "Salzstangen"
+    "wiki": "Salzstange"
   },
   "sn_zwieback": {
-    "wiki": "Zwieback",
-    "q": "Zwieback Brandt"
+    "wiki": "Zwieback"
   },
   "sn_pombaer": {
-    "wiki": "Pom-Bär",
-    "q": "Pom-Bär"
+    "wiki": "Pom-Bär"
   },
   "sn_knoppers": {
-    "wiki": "Knoppers",
-    "q": "Knoppers Milch-Haselnuss"
+    "wiki": "Knoppers"
   },
   "sn_milchschnitte": {
-    "wiki": "Milchschnitte",
-    "q": "Milchschnitte"
+    "wiki": "Milchschnitte"
   },
   "sn_duplo": {
-    "wiki": "Duplo",
-    "q": "Ferrero Duplo"
+    "wiki": "Duplo"
   },
   "sn_capri": {
-    "wiki": "Capri-Sun",
-    "q": "Capri-Sun"
+    "wiki": "Capri-Sun"
   },
   "sn_halvehahn": {
-    "wiki": "Halver Hahn",
-    "q": "Halve Hahn Röggelchen"
+    "wiki": "Halver Hahn"
   },
   "sn_mettbroetchen": {
-    "wiki": "Mettbrötchen",
-    "q": "Mettbrötchen"
+    "wiki": "Mettbrötchen"
   },
   "sn_schwartau": {
-    "wiki": "Schwartau",
-    "q": "Schwartau Konfitüre"
+    "wiki": "Schwartau"
   },
   "sn_kuchenpfalz": {
-    "wiki": "Pfälzer Leberknödel",
-    "q": "Dampfnudel Pfalz"
+    "wiki": "Pfälzer Leberknödel"
   }
 }
