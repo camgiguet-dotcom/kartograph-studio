@@ -60,6 +60,10 @@
     [
      "Ozuna",
      "rp_ozuna"
+    ],
+    [
+     "Anuel AA",
+     "rp_anuel"
     ]
    ]
   },
@@ -172,25 +176,9 @@
    ]
   },
   {
-   "land": "Schweiz",
-   "verb": "hat",
-   "color": "#f5a05a",
-   "geo": "Switzerland",
-   "items": [
-    [
-     "Bligg",
-     "rw_bligg"
-    ],
-    [
-     "Loredana",
-     "r4_loredana"
-    ]
-   ]
-  },
-  {
    "land": "Österreich",
    "verb": "hat",
-   "color": "#87cefa",
+   "color": "#f5a05a",
    "geo": "Austria",
    "items": [
     [
@@ -206,15 +194,15 @@
      "rw_moneyboy"
     ],
     [
-     "Nazar",
-     "r4_nazar"
+     "Chakuza",
+     "r5_chakuza"
     ]
    ]
   },
   {
    "land": "Polen",
    "verb": "hat",
-   "color": "#95dd76",
+   "color": "#87cefa",
    "geo": "Poland",
    "items": [
     [
@@ -230,7 +218,7 @@
   {
    "land": "Türkei",
    "verb": "hat",
-   "color": "#f2bdba",
+   "color": "#95dd76",
    "geo": "Turkey",
    "items": [
     [
@@ -246,7 +234,7 @@
   {
    "land": "Südkorea",
    "verb": "hat",
-   "color": "#f0c83c",
+   "color": "#f2bdba",
    "geo": "South Korea",
    "items": [
     [
@@ -266,7 +254,7 @@
   {
    "land": "Deutschland",
    "verb": "hat",
-   "color": "#f06a5a",
+   "color": "#f0c83c",
    "geo": "Germany",
    "items": [
     [
