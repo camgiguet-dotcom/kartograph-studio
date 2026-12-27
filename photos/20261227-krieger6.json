@@ -1,0 +1,14 @@
+{
+ "k6_robinhood": {
+  "wiki": "Robin Hood",
+  "card": "Robin Hood"
+ },
+ "k6_drake": {
+  "wiki": "Francis Drake",
+  "card": "Francis Drake"
+ },
+ "k6_boudicca": {
+  "wiki": "Boudicca",
+  "card": "Boudicca"
+ }
+}
