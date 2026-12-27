@@ -1,1 +1,118 @@
-{"kr_achilles": [1, "C"], "kr_spartacus": [1, "C"], "kr_caesar": [0, "C"], "kr_jeanne": [0, "C"], "kr_napoleon": [0, "C"], "kr_elcid": [1, "C"], "kr_quijote": [0, "C"], "kr_cortes": [0, "C"], "kr_wallace": [0, "C"], "kr_gustav": [0, "C"], "kr_karl12": [0, "C"], "kr_knut": [0, "C"], "kr_harald": [0, "C"], "kr_husaren": [0, "C"], "kr_sobieski": [0, "C"], "kr_kosaken": [0, "C"], "kr_ilja": [0, "C"], "kr_mehmed": [0, "C"], "kr_dschingis": [0, "C"], "kr_kublai": [0, "C"], "kr_mulan": [0, "C"], "kr_samurai": [1, "C"], "kr_ninja": [1, "C"], "kr_oda": [0, "C"], "kr_landsknechte": [0, "C"], "kr_arminius": [0, "C"], "kr_goetz": [1, "C"], "kr_barbarossa": [0, "C"], "kr_cromwell": [0, "C"]}
+{
+ "kr_achilles": [
+  1,
+  "C"
+ ],
+ "kr_spartacus": [
+  1,
+  "C"
+ ],
+ "kr_caesar": [
+  0,
+  "C"
+ ],
+ "kr_jeanne": [
+  0,
+  "C"
+ ],
+ "kr_napoleon": [
+  0,
+  "C"
+ ],
+ "kr_elcid": [
+  1,
+  "C"
+ ],
+ "kr_quijote": [
+  0,
+  "C"
+ ],
+ "kr_cortes": [
+  0,
+  "C"
+ ],
+ "kr_wallace": [
+  0,
+  "C"
+ ],
+ "kr_gustav": [
+  0,
+  "C"
+ ],
+ "kr_karl12": [
+  0,
+  "C"
+ ],
+ "kr_knut": [
+  0,
+  "C"
+ ],
+ "kr_harald": [
+  0,
+  "C"
+ ],
+ "kr_husaren": [
+  0,
+  "C"
+ ],
+ "kr_sobieski": [
+  0,
+  "C"
+ ],
+ "kr_kosaken": [
+  0,
+  "C"
+ ],
+ "kr_ilja": [
+  0,
+  "C"
+ ],
+ "kr_mehmed": [
+  0,
+  "C"
+ ],
+ "kr_dschingis": [
+  0,
+  "C"
+ ],
+ "kr_kublai": [
+  0,
+  "C"
+ ],
+ "kr_mulan": [
+  0,
+  "C"
+ ],
+ "kr_samurai": [
+  1,
+  "C"
+ ],
+ "kr_ninja": [
+  1,
+  "C"
+ ],
+ "kr_oda": [
+  0,
+  "C"
+ ],
+ "kr_landsknechte": [
+  0,
+  "C"
+ ],
+ "kr_arminius": [
+  0,
+  "C"
+ ],
+ "kr_goetz": [
+  1,
+  "C"
+ ],
+ "kr_barbarossa": [
+  0,
+  "C"
+ ],
+ "kr_cromwell": [
+  0,
+  "C"
+ ]
+}

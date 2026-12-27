@@ -1,0 +1,26 @@
+{
+ "k3_geronimo": {
+  "wiki": "Geronimo",
+  "card": "Geronimo"
+ },
+ "k3_gneisenau": {
+  "wiki": "August Neidhardt von Gneisenau",
+  "card": "Gneisenau"
+ },
+ "k3_otto": {
+  "wiki": "Otto I. (HRR)",
+  "card": "Otto der Große"
+ },
+ "k3_seydlitz": {
+  "wiki": "Friedrich Wilhelm von Seydlitz",
+  "card": "Seydlitz"
+ },
+ "k3_crazyhorse": {
+  "wiki": "Crazy Horse",
+  "card": "Crazy Horse"
+ },
+ "k3_scharnhorst": {
+  "wiki": "Gerhard von Scharnhorst",
+  "card": "Scharnhorst"
+ }
+}
