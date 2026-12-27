@@ -44,5 +44,51 @@
    "url": "https://commons.wikimedia.org/wiki/File:A_Japanese_lady_wearing_a_Yukata.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/A_Japanese_lady_wearing_a_Yukata.jpg/1280px-A_Japanese_lady_wearing_a_Yukata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "tr_hakama": [
+  {
+   "title": "File:Seijin 2011.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Color Lounge",
+   "url": "https://commons.wikimedia.org/wiki/File:Seijin_2011.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Seijin_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Doblado tradicional de la hakama en Aikido.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Norkiña",
+   "url": "https://commons.wikimedia.org/wiki/File:Doblado_tradicional_de_la_hakama_en_Aikido.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Doblado_tradicional_de_la_hakama_en_Aikido.jpg/1280px-Doblado_tradicional_de_la_hakama_en_Aikido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Practicante de Aikido preparando la hakama para su doblado.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Norkiña",
+   "url": "https://commons.wikimedia.org/wiki/File:Practicante_de_Aikido_preparando_la_hakama_para_su_doblado.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Practicante_de_Aikido_preparando_la_hakama_para_su_doblado.jpg/1280px-Practicante_de_Aikido_preparando_la_hakama_para_su_doblado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "tr_cowboyhut": [
+  {
+   "title": "File:Felthat.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Ealdgyth",
+   "url": "https://commons.wikimedia.org/wiki/File:Felthat.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Felthat.jpg/1280px-Felthat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Ronald Reagan with cowboy hat 12-0071M edit.jpg",
+   "lic": "Public domain",
+   "artist": "Michael Evans",
+   "url": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_with_cowboy_hat_12-0071M_edit.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ronald_Reagan_with_cowboy_hat_12-0071M_edit.jpg/1280px-Ronald_Reagan_with_cowboy_hat_12-0071M_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Charles Marion Russell - A bad hoss (1904).jpg",
+   "lic": "Public domain",
+   "artist": "Charles Marion Russell",
+   "url": "https://commons.wikimedia.org/wiki/File:Charles_Marion_Russell_-_A_bad_hoss_(1904).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Charles_Marion_Russell_-_A_bad_hoss_%281904%29.jpg/1280px-Charles_Marion_Russell_-_A_bad_hoss_%281904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
