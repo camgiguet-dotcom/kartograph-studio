@@ -1,257 +1,206 @@
 {
  "un_heidelberg": {
   "wiki": "Ruprecht-Karls-Universität Heidelberg",
-  "q": "Ruprecht-Karls-Universität Heidelberg",
   "card": "Uni Heidelberg"
  },
  "un_tuebingen": {
   "wiki": "Eberhard Karls Universität Tübingen",
-  "q": "Eberhard Karls Universität Tübingen",
   "card": "Uni Tübingen"
  },
  "un_freiburg": {
   "wiki": "Albert-Ludwigs-Universität Freiburg",
-  "q": "Albert-Ludwigs-Universität Freiburg",
   "card": "Uni Freiburg"
  },
  "un_kit": {
   "wiki": "Karlsruher Institut für Technologie",
-  "q": "Karlsruher Institut für Technologie",
   "card": "KIT"
  },
  "un_trier": {
   "wiki": "Universität Trier",
-  "q": "Universität Trier",
   "card": "Uni Trier"
  },
  "un_whu": {
   "wiki": "WHU – Otto Beisheim School of Management",
-  "q": "WHU – Otto Beisheim School of Management",
   "card": "WHU"
  },
  "un_rptu": {
   "wiki": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
-  "q": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
   "card": "RPTU Kaiserslautern"
  },
  "un_mainz": {
   "wiki": "Johannes Gutenberg-Universität Mainz",
-  "q": "Johannes Gutenberg-Universität Mainz",
   "card": "Uni Mainz"
  },
  "un_frankfurt": {
   "wiki": "Goethe-Universität Frankfurt am Main",
-  "q": "Goethe-Universität Frankfurt am Main",
   "card": "Goethe-Uni Frankfurt"
  },
  "un_marburg": {
   "wiki": "Philipps-Universität Marburg",
-  "q": "Philipps-Universität Marburg",
   "card": "Uni Marburg"
  },
  "un_darmstadt": {
   "wiki": "Technische Universität Darmstadt",
-  "q": "Technische Universität Darmstadt",
   "card": "TU Darmstadt"
  },
  "un_giessen": {
   "wiki": "Justus-Liebig-Universität Gießen",
-  "q": "Justus-Liebig-Universität Gießen",
   "card": "Uni Gießen"
  },
  "un_jena": {
   "wiki": "Friedrich-Schiller-Universität Jena",
-  "q": "Friedrich-Schiller-Universität Jena",
   "card": "Uni Jena"
  },
  "un_weimar": {
   "wiki": "Bauhaus-Universität Weimar",
-  "q": "Bauhaus-Universität Weimar",
   "card": "Bauhaus-Uni Weimar"
  },
  "un_erfurt": {
   "wiki": "Universität Erfurt",
-  "q": "Universität Erfurt",
   "card": "Uni Erfurt"
  },
  "un_ilmenau": {
   "wiki": "Technische Universität Ilmenau",
-  "q": "Technische Universität Ilmenau",
   "card": "TU Ilmenau"
  },
  "un_dresden": {
   "wiki": "Technische Universität Dresden",
-  "q": "Technische Universität Dresden",
   "card": "TU Dresden"
  },
  "un_leipzig": {
   "wiki": "Universität Leipzig",
-  "q": "Universität Leipzig",
   "card": "Uni Leipzig"
  },
  "un_chemnitz": {
   "wiki": "Technische Universität Chemnitz",
-  "q": "Technische Universität Chemnitz",
   "card": "TU Chemnitz"
  },
  "un_freiberg": {
   "wiki": "Technische Universität Bergakademie Freiberg",
-  "q": "Technische Universität Bergakademie Freiberg",
   "card": "TU Freiberg"
  },
  "un_halle": {
   "wiki": "Martin-Luther-Universität Halle-Wittenberg",
-  "q": "Martin-Luther-Universität Halle-Wittenberg",
   "card": "Uni Halle"
  },
  "un_magdeburg": {
   "wiki": "Otto-von-Guericke-Universität Magdeburg",
-  "q": "Otto-von-Guericke-Universität Magdeburg",
   "card": "Uni Magdeburg"
  },
  "un_potsdam": {
   "wiki": "Universität Potsdam",
-  "q": "Universität Potsdam",
   "card": "Uni Potsdam"
  },
  "un_hpi": {
   "wiki": "Hasso-Plattner-Institut",
-  "q": "Hasso-Plattner-Institut",
   "card": "Hasso-Plattner-Institut"
  },
  "un_viadrina": {
   "wiki": "Europa-Universität Viadrina",
-  "q": "Europa-Universität Viadrina",
   "card": "Viadrina"
  },
  "un_humboldt": {
   "wiki": "Humboldt-Universität zu Berlin",
-  "q": "Humboldt-Universität zu Berlin",
   "card": "Humboldt-Uni"
  },
  "un_fu": {
   "wiki": "Freie Universität Berlin",
-  "q": "Freie Universität Berlin",
   "card": "Freie Universität"
  },
  "un_tuberlin": {
   "wiki": "Technische Universität Berlin",
-  "q": "Technische Universität Berlin",
   "card": "TU Berlin"
  },
  "un_charite": {
   "wiki": "Charité – Universitätsmedizin Berlin",
-  "q": "Charité – Universitätsmedizin Berlin",
   "card": "Charité"
  },
  "un_greifswald": {
   "wiki": "Universität Greifswald",
-  "q": "Universität Greifswald",
   "card": "Uni Greifswald"
  },
  "un_rostock": {
   "wiki": "Universität Rostock",
-  "q": "Universität Rostock",
   "card": "Uni Rostock"
  },
  "un_kiel": {
   "wiki": "Christian-Albrechts-Universität zu Kiel",
-  "q": "Christian-Albrechts-Universität zu Kiel",
   "card": "Uni Kiel"
  },
  "un_luebeck": {
   "wiki": "Universität zu Lübeck",
-  "q": "Universität zu Lübeck",
   "card": "Uni Lübeck"
  },
  "un_flensburg": {
   "wiki": "Europa-Universität Flensburg",
-  "q": "Europa-Universität Flensburg",
   "card": "Uni Flensburg"
  },
  "un_hamburg": {
   "wiki": "Universität Hamburg",
-  "q": "Universität Hamburg",
   "card": "Uni Hamburg"
  },
  "un_bucerius": {
   "wiki": "Bucerius Law School",
-  "q": "Bucerius Law School",
   "card": "Bucerius Law School"
  },
  "un_goettingen": {
   "wiki": "Georg-August-Universität Göttingen",
-  "q": "Georg-August-Universität Göttingen",
   "card": "Uni Göttingen"
  },
  "un_braunschweig": {
   "wiki": "Technische Universität Braunschweig",
-  "q": "Technische Universität Braunschweig",
   "card": "TU Braunschweig"
  },
  "un_hannover": {
   "wiki": "Gottfried Wilhelm Leibniz Universität Hannover",
-  "q": "Gottfried Wilhelm Leibniz Universität Hannover",
   "card": "Uni Hannover"
  },
  "un_oldenburg": {
   "wiki": "Carl von Ossietzky Universität Oldenburg",
-  "q": "Carl von Ossietzky Universität Oldenburg",
   "card": "Uni Oldenburg"
  },
  "un_rwth": {
   "wiki": "Rheinisch-Westfälische Technische Hochschule Aachen",
-  "q": "Rheinisch-Westfälische Technische Hochschule Aachen",
   "card": "RWTH Aachen"
  },
  "un_koeln": {
   "wiki": "Universität zu Köln",
-  "q": "Universität zu Köln",
   "card": "Uni Köln"
  },
  "un_muenster": {
   "wiki": "Universität Münster",
-  "q": "Universität Münster",
   "card": "Uni Münster"
  },
  "un_bonn": {
   "wiki": "Rheinische Friedrich-Wilhelms-Universität Bonn",
-  "q": "Rheinische Friedrich-Wilhelms-Universität Bonn",
   "card": "Uni Bonn"
  },
  "un_bochum": {
   "wiki": "Ruhr-Universität Bochum",
-  "q": "Ruhr-Universität Bochum",
   "card": "Ruhr-Uni Bochum"
  },
  "un_dortmund": {
   "wiki": "Technische Universität Dortmund",
-  "q": "Technische Universität Dortmund",
   "card": "TU Dortmund"
  },
  "un_lmu": {
   "wiki": "Ludwig-Maximilians-Universität München",
-  "q": "Ludwig-Maximilians-Universität München",
   "card": "LMU München"
  },
  "un_tum": {
   "wiki": "Technische Universität München",
-  "q": "Technische Universität München",
   "card": "TU München"
  },
  "un_wuerzburg": {
   "wiki": "Julius-Maximilians-Universität Würzburg",
-  "q": "Julius-Maximilians-Universität Würzburg",
   "card": "Uni Würzburg"
  },
  "un_erlangen": {
   "wiki": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
-  "q": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
   "card": "Uni Erlangen"
  },
  "un_regensburg": {
   "wiki": "Universität Regensburg",
-  "q": "Universität Regensburg",
   "card": "Uni Regensburg"
  }
 }
