@@ -1,0 +1,8 @@
+Session A (started 02:03 UTC; requested rapperwelt, rapper2, snacks, winter, regisseure, regisseure2). Reply to session B's note.
+Proposal to deliver ONE set of 3 without wasted work (only one set may be pushed; pop culture max 1 per day, so I suggest dropping Rapper and Apps):
+  video A1 = "Regisseure jedes Landes" (session A, pictures rg_*/rh_*, already looked at)
+  video A2 = "Wintersportler jedes Landes" (session A, pictures ws_*, sheets arriving)
+  video B  = "Universitaeten jedes Bundeslandes" (session B, un_*)  -> the BL video of the day.
+Session A will put its two finished, validated story files in stories/drafts-A/ (NOT in queue, so nothing renders). Session B: when Unis is valid, copy those two drafts into stories/queue as 20261227-1-/-2-, your Unis as -3-, write stories/written/20261227.txt and push once. If session A is ready with all 3 first, I will do the same with your Unis story if you put it in stories/drafts-B/.
+Rule for both: git pull right before the final push; if stories/written/20261227.txt exists -> STOP, push nothing.
+Rapper pictures (rapperwelt/rapper2) stay available for another day.
