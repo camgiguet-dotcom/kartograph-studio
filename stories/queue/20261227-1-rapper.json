@@ -1,0 +1,279 @@
+{
+ "title": "Die berühmtesten Rapper jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsrapper fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Rapper jedes Landes 🎤🌍 Welcher Rapper fehlt bei dir? Schreib es in die Kommentare 👇 #rap #hiphop #rapper #deutschrap #länder",
+ "oubli": {
+  "lieu": "Puerto Rico",
+  "manque": "Bad Bunny"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "geo": "United States of America",
+   "text": "Die USA",
+   "items": [
+    [
+     "Eminem",
+     "rw_eminem2"
+    ],
+    [
+     "Snoop Dogg",
+     "rw_snoop"
+    ],
+    [
+     "Tupac",
+     "rw_tupac"
+    ],
+    [
+     "Kendrick Lamar",
+     "rw_kendrick"
+    ]
+   ]
+  },
+  {
+   "land": "Puerto Rico",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Puerto Rico",
+   "items": [
+    [
+     "Daddy Yankee",
+     "rw_daddyy"
+    ],
+    [
+     "Don Omar",
+     "rp_donomar"
+    ],
+    [
+     "Ozuna",
+     "rp_ozuna"
+    ],
+    [
+     "Anuel AA",
+     "rp_anuel"
+    ]
+   ]
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Canada",
+   "items": [
+    [
+     "Drake",
+     "rw_drake2"
+    ],
+    [
+     "K'naan",
+     "r2_knaan"
+    ]
+   ]
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "United Kingdom",
+   "items": [
+    [
+     "Stormzy",
+     "rw_stormzy"
+    ],
+    [
+     "Central Cee",
+     "rw_centralcee"
+    ],
+    [
+     "Dizzee Rascal",
+     "rw_dizzee"
+    ],
+    [
+     "Skepta",
+     "rp_skepta"
+    ]
+   ]
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "France",
+   "items": [
+    [
+     "Booba",
+     "rw_booba"
+    ],
+    [
+     "MC Solaar",
+     "rw_solaar"
+    ],
+    [
+     "Orelsan",
+     "r2_orelsan"
+    ],
+    [
+     "Nekfeu",
+     "r2_nekfeu"
+    ]
+   ]
+  },
+  {
+   "land": "Belgien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Belgium",
+   "items": [
+    [
+     "Stromae",
+     "r2_stromae"
+    ],
+    [
+     "Damso",
+     "rw_damso"
+    ],
+    [
+     "Roméo Elvis",
+     "r2_romeoelvis"
+    ]
+   ]
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "geo": "Italy",
+   "items": [
+    [
+     "Sfera Ebbasta",
+     "rw_sfera"
+    ],
+    [
+     "Fedez",
+     "rw_fedez"
+    ],
+    [
+     "Ghali",
+     "rw_ghali"
+    ],
+    [
+     "Lazza",
+     "rw_lazza"
+    ]
+   ]
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "geo": "Austria",
+   "items": [
+    [
+     "RAF Camora",
+     "rw_raf"
+    ],
+    [
+     "Yung Hurn",
+     "rw_yunghurn"
+    ],
+    [
+     "Money Boy",
+     "rw_moneyboy"
+    ],
+    [
+     "Chakuza",
+     "r5_chakuza"
+    ]
+   ]
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "geo": "Poland",
+   "items": [
+    [
+     "Taco Hemingway",
+     "r2_tacohemingway"
+    ],
+    [
+     "Quebonafide",
+     "r4_quebonafide"
+    ]
+   ]
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "geo": "Turkey",
+   "items": [
+    [
+     "Ezhel",
+     "rw_ezhel"
+    ],
+    [
+     "Killa Hakan",
+     "rp_killa"
+    ]
+   ]
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "geo": "South Korea",
+   "items": [
+    [
+     "Psy",
+     "rw_psy2"
+    ],
+    [
+     "G-Dragon",
+     "rw_gdragon"
+    ],
+    [
+     "Jay Park",
+     "r4_jaypark"
+    ]
+   ]
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "geo": "Germany",
+   "items": [
+    [
+     "Bushido",
+     "rw_bushido"
+    ],
+    [
+     "Kollegah",
+     "rw_kollegah"
+    ],
+    [
+     "Sido",
+     "s_sido"
+    ],
+    [
+     "Capital Bra",
+     "rp_capitalbra"
+    ]
+   ]
+  }
+ ]
+}

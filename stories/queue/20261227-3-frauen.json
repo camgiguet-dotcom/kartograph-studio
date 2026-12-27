@@ -1,0 +1,300 @@
+{
+ "title": "Die berühmtesten Frauen jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingsfrau fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Frauen jedes Bundeslandes 👩🇩🇪 Welche Frau fehlt? Schreib es in die Kommentare 👇 #frauen #bundesländer #deutschland #berühmt #persönlichkeiten",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Lena Meyer-Landrut"
+ },
+ "scenes": [
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Heidi Klum",
+     "fr_klum"
+    ],
+    [
+     "Claudia Schiffer",
+     "fr_schiffer"
+    ],
+    [
+     "Nena",
+     "fr_nena"
+    ],
+    [
+     "Pina Bausch",
+     "fr_bausch"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Sarah Connor",
+     "fr_connor"
+    ],
+    [
+     "Diane Kruger",
+     "fr_kruger"
+    ],
+    [
+     "Katja Riemann",
+     "fr_riemann"
+    ],
+    [
+     "Ina Müller",
+     "fr_mueller"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Angelique Kerber",
+     "fr_kerber"
+    ],
+    [
+     "Meret Becker",
+     "fr_becker"
+    ],
+    [
+     "Lale Andersen",
+     "fr_andersen"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Linda Zervakis",
+     "fr_zervakis"
+    ],
+    [
+     "Toni Garrn",
+     "fr_garrn"
+    ],
+    [
+     "Fanny Hensel",
+     "fr_hensel"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Julia Görges",
+     "fr_goerges"
+    ],
+    [
+     "Heike Henkel",
+     "fr_henkel"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Katrin Sass",
+     "fr_sass"
+    ],
+    [
+     "Nadja Uhl",
+     "fr_uhl"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Anja Kling",
+     "fr_kling"
+    ],
+    [
+     "Judith Arndt",
+     "f2_arndt"
+    ],
+    [
+     "Kathrin Boron",
+     "f2_boron"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Marlene Dietrich",
+     "fr_dietrich"
+    ],
+    [
+     "Franziska van Almsick",
+     "fr_almsick"
+    ],
+    [
+     "Nina Hagen",
+     "fr_hagen"
+    ],
+    [
+     "Claudia Pechstein",
+     "fr_pechstein"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Melitta Bentz",
+     "fr_bentz"
+    ],
+    [
+     "Clara Schumann",
+     "fr_schumann"
+    ],
+    [
+     "Kristin Otto",
+     "fr_otto"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Sandra Hüller",
+     "fr_hueller"
+    ],
+    [
+     "Eva Padberg",
+     "fr_padberg"
+    ],
+    [
+     "Heike Drechsler",
+     "fr_drechsler"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Anne Frank",
+     "fr_frank"
+    ],
+    [
+     "Lena Gercke",
+     "fr_gercke"
+    ],
+    [
+     "Birgit Prinz",
+     "fr_prinz"
+    ],
+    [
+     "Jessica Schwarz",
+     "fr_schwarz"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Daniela Katzenberger",
+     "fr_katzenberger"
+    ],
+    [
+     "Stefanie Giesinger",
+     "fr_giesinger"
+    ],
+    [
+     "Caroline Peters",
+     "fr_peters"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Steffi Graf",
+     "fr_graf"
+    ],
+    [
+     "Bertha Benz",
+     "fr_benz"
+    ],
+    [
+     "Malaika Mihambo",
+     "fr_mihambo"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Laura Dahlmeier",
+     "fr_dahlmeier"
+    ],
+    [
+     "Magdalena Neuner",
+     "fr_neuner"
+    ],
+    [
+     "Barbara Schöneberger",
+     "fr_schoeneberger"
+    ],
+    [
+     "Uschi Glas",
+     "fr_glas"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "title": "Die berühmtesten Krieger jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingskrieger fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Krieger jedes Landes ⚔️🌍 Welcher Krieger fehlt? Schreib es in die Kommentare 👇 #krieger #geschichte #legenden #länder #deutschland",
+ "oubli": {
+  "lieu": "China",
+  "manque": "Terrakotta-Armee"
+ },
+ "scenes": [
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Samurai",
+     "kr_samurai"
+    ],
+    [
+     "die Ninja",
+     "kr_ninja"
+    ],
+    [
+     "Miyamoto Musashi",
+     "k4_musashi"
+    ],
+    [
+     "Oda Nobunaga",
+     "kr_oda"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Mulan",
+     "kr_mulan"
+    ],
+    [
+     "Sun Tzu",
+     "k2_sunzi"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Mongolei",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Dschingis Khan",
+     "kr_dschingis"
+    ],
+    [
+     "Kublai Khan",
+     "kr_kublai"
+    ]
+   ],
+   "geo": "Mongolia"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Kosaken",
+     "kr_kosaken"
+    ],
+    [
+     "Ilja Muromez",
+     "kr_ilja"
+    ],
+    [
+     "Alexander Newski",
+     "k2_newski"
+    ],
+    [
+     "Suworow",
+     "k2_suworow"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Mehmed der Eroberer",
+     "kr_mehmed"
+    ],
+    [
+     "Süleyman der Prächtige",
+     "k2_suleiman"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Alexander der Große",
+     "k2_alexander"
+    ],
+    [
+     "Achilles",
+     "kr_achilles"
+    ],
+    [
+     "Odysseus",
+     "k5_odysseus"
+    ],
+    [
+     "Themistokles",
+     "k5_themistokles"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Julius Cäsar",
+     "kr_caesar"
+    ],
+    [
+     "Kaiser Augustus",
+     "k5_augustus"
+    ],
+    [
+     "Scipio",
+     "k5_scipio"
+    ],
+    [
+     "Garibaldi",
+     "k2_garibaldi"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Napoleon",
+     "kr_napoleon"
+    ],
+    [
+     "Jeanne d’Arc",
+     "kr_jeanne"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "El Cid",
+     "kr_elcid"
+    ],
+    [
+     "Hernán Cortés",
+     "kr_cortes"
+    ],
+    [
+     "Francisco Pizarro",
+     "k4_pizarro"
+    ],
+    [
+     "Don Quijote",
+     "kr_quijote"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Admiral Nelson",
+     "k2_nelson"
+    ],
+    [
+     "William Wallace",
+     "kr_wallace"
+    ],
+    [
+     "Oliver Cromwell",
+     "kr_cromwell"
+    ],
+    [
+     "Wellington",
+     "k2_wellington"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Sitting Bull",
+     "k2_sittingbull"
+    ],
+    [
+     "Geronimo",
+     "k3_geronimo"
+    ],
+    [
+     "Davy Crockett",
+     "k5_crockett"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Gustav Adolf",
+     "kr_gustav"
+    ],
+    [
+     "Karl der Zwölfte",
+     "kr_karl12"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Jan Sobieski",
+     "kr_sobieski"
+    ],
+    [
+     "Kościuszko",
+     "k2_kosciuszko"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Friedrich der Große",
+     "k2_friedrich"
+    ],
+    [
+     "Arminius",
+     "kr_arminius"
+    ],
+    [
+     "Götz von Berlichingen",
+     "kr_goetz"
+    ],
+    [
+     "Barbarossa",
+     "kr_barbarossa"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
