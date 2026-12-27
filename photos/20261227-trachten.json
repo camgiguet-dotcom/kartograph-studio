@@ -1,202 +1,202 @@
 {
- "tr_kimono": {
-  "wiki": "Kimono",
-  "q": "Kimono"
- },
- "tr_yukata": {
-  "wiki": "Yukata",
-  "q": "Yukata kimono summer"
- },
- "tr_hakama": {
-  "wiki": "Hakama",
-  "q": "Hakama"
- },
- "tr_cowboyhut": {
-  "wiki": "Cowboyhut",
-  "q": "cowboy hat"
- },
- "tr_cowboystiefel": {
-  "wiki": "Cowboystiefel",
-  "q": "cowboy boots"
- },
- "tr_jeans": {
-  "wiki": "Jeans",
-  "q": "blue jeans"
- },
- "tr_baseballcap": {
-  "wiki": "Baseballcap",
-  "q": "baseball cap"
- },
- "tr_sombrero": {
-  "wiki": "Sombrero",
-  "q": "sombrero hat Mexico"
- },
- "tr_poncho": {
-  "wiki": "Poncho",
-  "q": "poncho"
- },
- "tr_mariachi": {
-  "wiki": "Mariachi",
-  "q": "mariachi charro suit"
- },
- "tr_flamenco": {
-  "wiki": "Flamenco",
-  "q": "flamenco dress traje de flamenca"
- },
- "tr_torero": {
-  "wiki": "Torero",
-  "q": "traje de luces torero"
- },
- "tr_mantilla": {
-  "wiki": "Mantilla",
-  "q": "mantilla Spain"
- },
- "tr_baskenmuetze": {
-  "wiki": "Baskenmütze",
-  "q": "beret"
- },
- "tr_ringelshirt": {
-  "wiki": "Marinière",
-  "q": "marinière striped shirt"
- },
- "tr_kilt": {
-  "wiki": "Kilt",
-  "q": "kilt"
- },
- "tr_baerenfell": {
-  "wiki": "Bärenfellmütze",
-  "q": "bearskin hat guards"
- },
- "tr_bowler": {
-  "wiki": "Melone (Hut)",
-  "q": "bowler hat"
- },
- "tr_holzschuhe": {
-  "wiki": "Holzschuh",
-  "q": "wooden shoes klompen"
- },
- "tr_bunad": {
-  "wiki": "Bunad",
-  "q": "bunad Norway"
- },
- "tr_norwegerpulli": {
-  "wiki": "Norwegerpullover",
-  "q": "Norwegian sweater"
- },
- "tr_uschanka": {
-  "wiki": "Uschanka",
-  "q": "ushanka hat"
- },
- "tr_kokoschnik": {
-  "wiki": "Kokoschnik",
-  "q": "kokoshnik"
- },
- "tr_walenki": {
-  "wiki": "Walenki",
-  "q": "valenki felt boots"
- },
- "tr_qipao": {
-  "wiki": "Qipao",
-  "q": "qipao cheongsam"
- },
- "tr_hanfu": {
-  "wiki": "Hanfu",
-  "q": "hanfu"
- },
- "tr_aodai": {
-  "wiki": "Áo dài",
-  "q": "ao dai"
- },
- "tr_nonla": {
-  "wiki": "Nón lá",
-  "q": "non la conical hat"
- },
- "tr_sari": {
-  "wiki": "Sari",
-  "q": "sari"
- },
- "tr_salwar": {
-  "wiki": "Salwar Kameez",
-  "q": "salwar kameez"
- },
- "tr_sherwani": {
-  "wiki": "Sherwani",
-  "q": "sherwani"
- },
- "tr_fes": {
-  "wiki": "Fes (Kopfbedeckung)",
-  "q": "fez hat"
- },
- "tr_kaftan": {
-  "wiki": "Kaftan",
-  "q": "kaftan"
- },
- "tr_fustanella": {
-  "wiki": "Fustanella",
-  "q": "fustanella evzone"
- },
- "tr_tsarouchia": {
-  "wiki": "Tsarouchia",
-  "q": "tsarouchi shoes"
- },
- "tr_hanbok": {
-  "wiki": "Hanbok",
-  "q": "hanbok"
- },
- "tr_gat": {
-  "wiki": "Gat (Hut)",
-  "q": "gat hat Korea"
- },
- "tr_djellaba": {
-  "wiki": "Dschellaba",
-  "q": "djellaba"
- },
- "tr_babouschen": {
-  "wiki": "Babusche",
-  "q": "babouche slippers"
- },
- "tr_dirndl": {
-  "wiki": "Dirndl",
-  "q": "Dirndl"
- },
- "tr_lederhose": {
-  "wiki": "Lederhose",
-  "q": "Lederhose"
- },
- "tr_bollenhut": {
-  "wiki": "Bollenhut",
-  "q": "Bollenhut"
- },
- "tr_trachtenhut": {
-  "wiki": "Trachtenhut",
-  "q": "Gamsbart Hut"
- },
- "tr_tracht_pl": {
-  "wiki": "Krakauer Tracht",
-  "q": "Krakowiak costume"
- },
- "tr_kravatte": {
-  "wiki": "Krawatte",
-  "q": "necktie"
- },
- "tr_aran": {
-  "wiki": "Aran-Pullover",
-  "q": "Aran sweater"
- },
- "tr_flatcap": {
-  "wiki": "Schiebermütze",
-  "q": "flat cap"
- },
- "tr_trenchcoat": {
-  "wiki": "Trenchcoat",
-  "q": "trench coat"
- },
- "tr_turban": {
-  "wiki": "Turban",
-  "q": "turban"
- },
- "tr_thobe": {
-  "wiki": "Thawb",
-  "q": "thawb"
- }
+  "tr_kimono": {
+    "wiki": "Kimono",
+    "q": "Kimono"
+  },
+  "tr_yukata": {
+    "wiki": "Yukata",
+    "q": "Yukata kimono summer"
+  },
+  "tr_hakama": {
+    "wiki": "Hakama",
+    "q": "Hakama"
+  },
+  "tr_cowboyhut": {
+    "wiki": "Cowboyhut",
+    "q": "cowboy hat"
+  },
+  "tr_cowboystiefel": {
+    "wiki": "Cowboystiefel",
+    "q": "cowboy boots"
+  },
+  "tr_jeans": {
+    "wiki": "Jeans",
+    "q": "blue jeans"
+  },
+  "tr_baseballcap": {
+    "wiki": "Baseballcap",
+    "q": "baseball cap"
+  },
+  "tr_sombrero": {
+    "wiki": "Sombrero",
+    "q": "sombrero hat Mexico"
+  },
+  "tr_poncho": {
+    "wiki": "Poncho",
+    "q": "poncho"
+  },
+  "tr_mariachi": {
+    "wiki": "Mariachi",
+    "q": "mariachi charro suit"
+  },
+  "tr_flamenco": {
+    "wiki": "Flamenco",
+    "q": "flamenco dress traje de flamenca"
+  },
+  "tr_torero": {
+    "wiki": "Torero",
+    "q": "traje de luces torero"
+  },
+  "tr_mantilla": {
+    "wiki": "Mantilla",
+    "q": "mantilla Spain"
+  },
+  "tr_baskenmuetze": {
+    "wiki": "Baskenmütze",
+    "q": "beret"
+  },
+  "tr_ringelshirt": {
+    "wiki": "Marinière",
+    "q": "marinière striped shirt"
+  },
+  "tr_kilt": {
+    "wiki": "Kilt",
+    "q": "kilt"
+  },
+  "tr_baerenfell": {
+    "wiki": "Bärenfellmütze",
+    "q": "bearskin hat guards"
+  },
+  "tr_bowler": {
+    "wiki": "Melone (Hut)",
+    "q": "bowler hat"
+  },
+  "tr_holzschuhe": {
+    "wiki": "Holzschuh",
+    "q": "wooden shoes klompen"
+  },
+  "tr_bunad": {
+    "wiki": "Bunad",
+    "q": "bunad Norway"
+  },
+  "tr_norwegerpulli": {
+    "wiki": "Norwegerpullover",
+    "q": "Norwegian sweater"
+  },
+  "tr_uschanka": {
+    "wiki": "Uschanka",
+    "q": "ushanka hat"
+  },
+  "tr_kokoschnik": {
+    "wiki": "Kokoschnik",
+    "q": "kokoshnik"
+  },
+  "tr_walenki": {
+    "wiki": "Walenki",
+    "q": "valenki felt boots"
+  },
+  "tr_qipao": {
+    "wiki": "Qipao",
+    "q": "qipao cheongsam"
+  },
+  "tr_hanfu": {
+    "wiki": "Hanfu",
+    "q": "hanfu"
+  },
+  "tr_aodai": {
+    "wiki": "Áo dài",
+    "q": "ao dai"
+  },
+  "tr_nonla": {
+    "wiki": "Nón lá",
+    "q": "non la conical hat"
+  },
+  "tr_sari": {
+    "wiki": "Sari",
+    "q": "sari"
+  },
+  "tr_salwar": {
+    "wiki": "Salwar Kameez",
+    "q": "salwar kameez"
+  },
+  "tr_sherwani": {
+    "wiki": "Sherwani",
+    "q": "sherwani"
+  },
+  "tr_fes": {
+    "wiki": "Fes (Kopfbedeckung)",
+    "q": "fez hat"
+  },
+  "tr_kaftan": {
+    "wiki": "Kaftan",
+    "q": "kaftan"
+  },
+  "tr_fustanella": {
+    "wiki": "Fustanella",
+    "q": "fustanella evzone"
+  },
+  "tr_tsarouchia": {
+    "wiki": "Tsarouchia",
+    "q": "tsarouchi shoes"
+  },
+  "tr_hanbok": {
+    "wiki": "Hanbok",
+    "q": "hanbok"
+  },
+  "tr_gat": {
+    "wiki": "Gat (Hut)",
+    "q": "gat hat Korea"
+  },
+  "tr_djellaba": {
+    "wiki": "Dschellaba",
+    "q": "djellaba"
+  },
+  "tr_babouschen": {
+    "wiki": "Babusche",
+    "q": "babouche slippers"
+  },
+  "tr_dirndl": {
+    "wiki": "Dirndl",
+    "q": "Dirndl"
+  },
+  "tr_lederhose": {
+    "wiki": "Lederhose",
+    "q": "Lederhose"
+  },
+  "tr_bollenhut": {
+    "wiki": "Bollenhut",
+    "q": "Bollenhut"
+  },
+  "tr_trachtenhut": {
+    "wiki": "Trachtenhut",
+    "q": "Gamsbart Hut"
+  },
+  "tr_tracht_pl": {
+    "wiki": "Krakauer Tracht",
+    "q": "Krakowiak costume"
+  },
+  "tr_kravatte": {
+    "wiki": "Krawatte",
+    "q": "necktie"
+  },
+  "tr_aran": {
+    "wiki": "Aran-Pullover",
+    "q": "Aran sweater"
+  },
+  "tr_flatcap": {
+    "wiki": "Schiebermütze",
+    "q": "flat cap"
+  },
+  "tr_trenchcoat": {
+    "wiki": "Trenchcoat",
+    "q": "trench coat"
+  },
+  "tr_turban": {
+    "wiki": "Turban",
+    "q": "turban"
+  },
+  "tr_thobe": {
+    "wiki": "Thawb",
+    "q": "thawb"
+  }
 }
