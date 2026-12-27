@@ -1,0 +1,94 @@
+{
+ "sn_katjes": {
+  "wiki": "Katjes",
+  "q": "Katjes Fruchtgummi"
+ },
+ "sn_pickup": {
+  "wiki": "Pick Up!",
+  "q": "Bahlsen Pick Up"
+ },
+ "sn_hachez": {
+  "wiki": "Hachez",
+  "q": "Hachez Schokolade"
+ },
+ "sn_fischbroetchen": {
+  "wiki": "Fischbrötchen",
+  "q": "Fischbrötchen"
+ },
+ "sn_sprotten": {
+  "wiki": "Kieler Sprotte",
+  "q": "Kieler Sprotten"
+ },
+ "sn_viba": {
+  "wiki": "Viba",
+  "q": "Viba Nougat"
+ },
+ "sn_halloren": {
+  "wiki": "Halloren Schokoladenfabrik",
+  "q": "Hallorenkugeln"
+ },
+ "sn_halberstaedter": {
+  "wiki": "Halberstädter Würstchen",
+  "q": "Halberstädter Würstchen"
+ },
+ "sn_trolli": {
+  "wiki": "Trolli",
+  "q": "Trolli Glibber"
+ },
+ "sn_laugenbrezel": {
+  "wiki": "Laugenbrezel",
+  "q": "Laugenbrezel"
+ },
+ "sn_spargel": {
+  "wiki": "Beelitzer Spargel",
+  "q": "Beelitzer Spargel"
+ },
+ "sn_chio": {
+  "wiki": "Chio",
+  "q": "Chio Chips"
+ },
+ "sn_salzstangen": {
+  "wiki": "Salzstange",
+  "q": "Salzstangen"
+ },
+ "sn_zwieback": {
+  "wiki": "Zwieback",
+  "q": "Zwieback Brandt"
+ },
+ "sn_pombaer": {
+  "wiki": "Pom-Bär",
+  "q": "Pom-Bär"
+ },
+ "sn_knoppers": {
+  "wiki": "Knoppers",
+  "q": "Knoppers Milch-Haselnuss"
+ },
+ "sn_milchschnitte": {
+  "wiki": "Milchschnitte",
+  "q": "Milchschnitte"
+ },
+ "sn_duplo": {
+  "wiki": "Duplo",
+  "q": "Ferrero Duplo"
+ },
+ "sn_capri": {
+  "wiki": "Capri-Sun",
+  "q": "Capri-Sun"
+ },
+ "sn_halvehahn": {
+  "wiki": "Halver Hahn",
+  "q": "Halve Hahn Röggelchen"
+ },
+ "sn_mettbroetchen": {
+  "wiki": "Mettbrötchen",
+  "q": "Mettbrötchen"
+ },
+ "sn_schwartau": {
+  "wiki": "Schwartau",
+  "q": "Schwartau Konfitüre"
+ },
+ "sn_kuchenpfalz": {
+  "wiki": "Pfälzer Leberknödel",
+  "q": "Dampfnudel Pfalz"
+ }
+}
