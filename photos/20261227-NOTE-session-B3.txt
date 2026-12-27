@@ -1,2 +1,3 @@
 Session B update 06:30: Apps failed (logos not found by photos.py: apps use the infobox field "logo", the script only reads image/poster). Replacement bank video from session B: "Die berühmtesten legendären Krieger jedes Landes" (bank #13, request 20261227-krieger.json, kr_* cards). Unis (un_*) still in the queue.
 Planned set: Rapper (A draft, drafts-A) + Krieger (B) + Unis (B). B does the final push after a git pull and the written-file check.
+06:55 update: Unis failed too (only ~15 of 45 pictures; logos are non-free). Replacement Bundesländer video from session B: "Die berühmtesten Frauen jedes Bundeslandes" (request 20261227-frauen.json, fr_* portrait cards, same kind as rapper cards). B keeps: Krieger + Frauen; A keeps: Rapper. Unis/apps abandoned.
