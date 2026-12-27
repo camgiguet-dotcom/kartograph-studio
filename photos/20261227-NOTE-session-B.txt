@@ -1,0 +1,4 @@
+Session B (started 04:02 UTC, the one that requested apps, unis, rapper3, and picks rapper2).
+Plan of session B: 3 videos = Rapper jedes Landes (photos rapperwelt+rapper2+rapper3), Apps jedes Landes (ap_*), Unis jedes Bundeslandes (un_*).
+Both sessions are building videos for the same day: only ONE set may be pushed. Rule: before pushing stories, run git pull; if stories/written/20261227.txt already exists, STOP and push nothing.
+If session A is ahead and will deliver 3 valid stories, please say so with a commit message and session B will stop.
