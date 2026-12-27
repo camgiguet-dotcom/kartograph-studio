@@ -1,0 +1,206 @@
+{
+ "kr_spartaner": {
+  "wiki": "Spartiaten",
+  "card": "Spartaner"
+ },
+ "kr_leonidas": {
+  "wiki": "Leonidas I.",
+  "card": "Leonidas"
+ },
+ "kr_achilles": {
+  "wiki": "Achilleus",
+  "card": "Achilles"
+ },
+ "kr_hopliten": {
+  "wiki": "Hoplit",
+  "card": "Hopliten"
+ },
+ "kr_legionaere": {
+  "wiki": "Legionär",
+  "card": "Legionäre"
+ },
+ "kr_spartacus": {
+  "wiki": "Spartacus",
+  "card": "Spartacus"
+ },
+ "kr_caesar": {
+  "wiki": "Gaius Iulius Caesar",
+  "card": "Julius Cäsar"
+ },
+ "kr_gladiator": {
+  "wiki": "Gladiator",
+  "card": "Gladiatoren"
+ },
+ "kr_jeanne": {
+  "wiki": "Jeanne d’Arc",
+  "card": "Jeanne d Arc"
+ },
+ "kr_musketiere": {
+  "wiki": "Musketier",
+  "card": "Musketiere"
+ },
+ "kr_napoleon": {
+  "wiki": "Napoleon Bonaparte",
+  "card": "Napoleon"
+ },
+ "kr_konquistadoren": {
+  "wiki": "Conquistador",
+  "card": "Konquistadoren"
+ },
+ "kr_elcid": {
+  "wiki": "El Cid",
+  "card": "El Cid"
+ },
+ "kr_quijote": {
+  "wiki": "Don Quijote",
+  "card": "Don Quijote"
+ },
+ "kr_cortes": {
+  "wiki": "Hernán Cortés",
+  "card": "Hernán Cortés"
+ },
+ "kr_artus": {
+  "wiki": "Artus (Sagengestalt)",
+  "card": "König Artus"
+ },
+ "kr_richard": {
+  "wiki": "Richard I. Löwenherz",
+  "card": "Richard Löwenherz"
+ },
+ "kr_wallace": {
+  "wiki": "William Wallace",
+  "card": "William Wallace"
+ },
+ "kr_wikinger": {
+  "wiki": "Wikinger",
+  "card": "Wikinger"
+ },
+ "kr_berserker": {
+  "wiki": "Berserker",
+  "card": "Berserker"
+ },
+ "kr_ragnar": {
+  "wiki": "Ragnar Lodbrok",
+  "card": "Ragnar Lodbrok"
+ },
+ "kr_gustav": {
+  "wiki": "Gustav II. Adolf",
+  "card": "Gustav Adolf"
+ },
+ "kr_karl12": {
+  "wiki": "Karl XII. (Schweden)",
+  "card": "Karl der Zwölfte"
+ },
+ "kr_knut": {
+  "wiki": "Knut der Große",
+  "card": "Knut der Große"
+ },
+ "kr_harald": {
+  "wiki": "Harald Blauzahn",
+  "card": "Harald Blauzahn"
+ },
+ "kr_husaren": {
+  "wiki": "Husar",
+  "card": "Husaren"
+ },
+ "kr_sobieski": {
+  "wiki": "Johann III. Sobieski",
+  "card": "Jan Sobieski"
+ },
+ "kr_kosaken": {
+  "wiki": "Kosaken",
+  "card": "Kosaken"
+ },
+ "kr_ilja": {
+  "wiki": "Ilja Muromez",
+  "card": "Ilja Muromez"
+ },
+ "kr_janitscharen": {
+  "wiki": "Janitscharen",
+  "card": "Janitscharen"
+ },
+ "kr_mehmed": {
+  "wiki": "Mehmed II.",
+  "card": "Mehmed der Eroberer"
+ },
+ "kr_xerxes": {
+  "wiki": "Xerxes I.",
+  "card": "Xerxes"
+ },
+ "kr_kyros": {
+  "wiki": "Kyros II.",
+  "card": "Kyros"
+ },
+ "kr_dschingis": {
+  "wiki": "Dschingis Khan",
+  "card": "Dschingis Khan"
+ },
+ "kr_kublai": {
+  "wiki": "Kublai Khan",
+  "card": "Kublai Khan"
+ },
+ "kr_terrakotta": {
+  "wiki": "Terrakottaarmee",
+  "card": "Terrakotta-Armee"
+ },
+ "kr_mulan": {
+  "wiki": "Hua Mulan",
+  "card": "Mulan"
+ },
+ "kr_samurai": {
+  "wiki": "Samurai",
+  "card": "Samurai"
+ },
+ "kr_ninja": {
+  "wiki": "Ninja",
+  "card": "Ninja"
+ },
+ "kr_ritter": {
+  "wiki": "Ritter (Mittelalter)",
+  "card": "Ritter"
+ },
+ "kr_landsknechte": {
+  "wiki": "Landsknecht",
+  "card": "Landsknechte"
+ },
+ "kr_arminius": {
+  "wiki": "Arminius",
+  "card": "Arminius"
+ },
+ "kr_goetz": {
+  "wiki": "Götz von Berlichingen",
+  "card": "Götz von Berlichingen"
+ },
+ "kr_orden": {
+  "wiki": "Deutscher Orden",
+  "card": "Deutscher Orden"
+ },
+ "kr_oda": {
+  "wiki": "Oda Nobunaga",
+  "card": "Oda Nobunaga"
+ },
+ "kr_shaka": {
+  "wiki": "Shaka",
+  "card": "Shaka"
+ },
+ "kr_attila": {
+  "wiki": "Attila",
+  "card": "Attila"
+ },
+ "kr_ramses": {
+  "wiki": "Ramses II.",
+  "card": "Ramses"
+ },
+ "kr_cromwell": {
+  "wiki": "Oliver Cromwell",
+  "card": "Cromwell"
+ },
+ "kr_barbarossa": {
+  "wiki": "Friedrich I. (HRR)",
+  "card": "Barbarossa"
+ },
+ "kr_karl": {
+  "wiki": "Karl der Große",
+  "card": "Karl der Große"
+ }
+}
