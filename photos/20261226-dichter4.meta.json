@@ -78,5 +78,28 @@
    "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_Raabe.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wilhelm_Raabe.jpg/1280px-Wilhelm_Raabe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "d4_hoffmann": [
+  {
+   "title": "File:Mural Märchen von Heinrich Hoffmann Struwwelpeter Niederwallstraße 10 Berlin-Mitte 07.jpg",
+   "lic": "CC0",
+   "artist": "Singlespeedfahrer",
+   "url": "https://commons.wikimedia.org/wiki/File:Mural_M%C3%A4rchen_von_Heinrich_Hoffmann_Struwwelpeter_Niederwallstra%C3%9Fe_10_Berlin-Mitte_07.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mural_M%C3%A4rchen_von_Heinrich_Hoffmann_Struwwelpeter_Niederwallstra%C3%9Fe_10_Berlin-Mitte_07.jpg/1280px-Mural_M%C3%A4rchen_von_Heinrich_Hoffmann_Struwwelpeter_Niederwallstra%C3%9Fe_10_Berlin-Mitte_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Struwwelpeter 1.jpg",
+   "lic": "Public domain",
+   "artist": "Heinrich Hoffmann",
+   "url": "https://commons.wikimedia.org/wiki/File:Struwwelpeter_1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Struwwelpeter_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Mural Märchen von Heinrich Hoffmann Struwwelpeter Niederwallstraße 10 Berlin-Mitte 06.jpg",
+   "lic": "CC0",
+   "artist": "Singlespeedfahrer",
+   "url": "https://commons.wikimedia.org/wiki/File:Mural_M%C3%A4rchen_von_Heinrich_Hoffmann_Struwwelpeter_Niederwallstra%C3%9Fe_10_Berlin-Mitte_06.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mural_M%C3%A4rchen_von_Heinrich_Hoffmann_Struwwelpeter_Niederwallstra%C3%9Fe_10_Berlin-Mitte_06.jpg/1280px-Mural_M%C3%A4rchen_von_Heinrich_Hoffmann_Struwwelpeter_Niederwallstra%C3%9Fe_10_Berlin-Mitte_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
