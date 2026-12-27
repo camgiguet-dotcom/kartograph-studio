@@ -1,0 +1,43 @@
+{
+ "k6_robinhood": [
+  {
+   "title": "File:Robin Hood Memorial.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "No machine-readable author provided. Olaf1541 assumed (based on copyright claims).",
+   "url": "https://commons.wikimedia.org/wiki/File:Robin_Hood_Memorial.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Robin_Hood_Memorial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Robin Hood on a Horse.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:Robin_Hood_on_a_Horse.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Robin_Hood_on_a_Horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "k6_drake": [
+  {
+   "title": "File:Sir Francis Drake (post 1580).png",
+   "lic": "Public domain",
+   "artist": "anonymous / Unidentified painter",
+   "url": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake_(post_1580).png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Sir_Francis_Drake_%28post_1580%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Gheeraerts Francis Drake 1591.jpg",
+   "lic": "Public domain",
+   "artist": "Marcus Gheeraerts the Younger",
+   "url": "https://commons.wikimedia.org/wiki/File:Gheeraerts_Francis_Drake_1591.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Gheeraerts_Francis_Drake_1591.jpg/1280px-Gheeraerts_Francis_Drake_1591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "k6_boudicca": [
+  {
+   "title": "File:Queen Boudica by John Opie.jpg",
+   "lic": "Public domain",
+   "artist": "John Opie",
+   "url": "https://commons.wikimedia.org/wiki/File:Queen_Boudica_by_John_Opie.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Queen_Boudica_by_John_Opie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ]
+}
