@@ -27,10 +27,6 @@
   "wiki": "Panettone",
   "q": "Panettone"
  },
- "sv_linsen": {
-  "wiki": "Linsen",
-  "q": "lentils new year Italy"
- },
  "sv_champagner": {
   "wiki": "Champagner",
   "q": "Champagne glasses"
@@ -158,18 +154,6 @@
  "sv_feuerwerk": {
   "wiki": "Feuerwerk",
   "q": "Silvesterfeuerwerk Raketen"
- },
- "sv_sekt": {
-  "wiki": "Sekt",
-  "q": "Sekt Silvester"
- },
- "sv_glueckschwein": {
-  "wiki": "Glücksschwein",
-  "q": "Glücksschwein Marzipan"
- },
- "sv_raclette": {
-  "wiki": "Raclette",
-  "q": "Raclette"
  },
  "sv_dinner": {
   "wiki": "Dinner for One",

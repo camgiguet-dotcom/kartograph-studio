@@ -23,10 +23,6 @@
   "wiki": "Chanel",
   "q": "Chanel tweed jacket"
  },
- "kl_baskenmuetze": {
-  "wiki": "Baskenmütze",
-  "q": "Baskenmütze beret"
- },
  "kl_flamenco": {
   "wiki": "Flamenco",
   "q": "traje de flamenca dress"
@@ -90,10 +86,6 @@
  "kl_geta": {
   "wiki": "Geta (Schuh)",
   "q": "geta sandals"
- },
- "kl_hakama": {
-  "wiki": "Hakama",
-  "q": "hakama"
  },
  "kl_ugg": {
   "wiki": "Ugg Boots",
@@ -170,33 +162,5 @@
  "kl_friesennerz": {
   "wiki": "Friesennerz",
   "q": "Friesennerz yellow raincoat"
- },
- "kl_fes": {
-  "wiki": "Fes (Kleidung)",
-  "q": "fez hat"
- },
- "kl_aran": {
-  "wiki": "Aran-Pullover",
-  "q": "Aran sweater"
- },
- "kl_holzschuhe": {
-  "wiki": "Holzschuh",
-  "q": "wooden shoes klompen"
- },
- "kl_papacha": {
-  "wiki": "Papacha",
-  "q": "papakha hat"
- },
- "kl_canadagoose": {
-  "wiki": "Canada Goose",
-  "q": "Canada Goose parka"
- },
- "kl_gamsbart": {
-  "wiki": "Gamsbart",
-  "q": "Gamsbart Hut"
- },
- "kl_trachtenhut": {
-  "wiki": "Trachtenhut",
-  "q": "Trachtenhut"
  }
 }

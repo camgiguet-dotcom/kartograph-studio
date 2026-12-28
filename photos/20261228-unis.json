@@ -19,16 +19,6 @@
   "q": "KIT Karlsruhe",
   "card": "KIT"
  },
- "un_konstanz": {
-  "wiki": "Universität Konstanz",
-  "q": "Universität Konstanz",
-  "card": "Uni Konstanz"
- },
- "un_mainz": {
-  "wiki": "Johannes Gutenberg-Universität Mainz",
-  "q": "Universität Mainz",
-  "card": "Uni Mainz"
- },
  "un_trier": {
   "wiki": "Universität Trier",
   "q": "Universität Trier",
@@ -38,11 +28,6 @@
   "wiki": "Technische Universität Kaiserslautern",
   "q": "TU Kaiserslautern",
   "card": "TU Kaiserslautern"
- },
- "un_saarbruecken": {
-  "wiki": "Universität des Saarlandes",
-  "q": "Universität des Saarlandes",
-  "card": "Uni Saarbrücken"
  },
  "un_aachen": {
   "wiki": "Rheinisch-Westfälische Technische Hochschule Aachen",
@@ -63,11 +48,6 @@
   "wiki": "Ruhr-Universität Bochum",
   "q": "Ruhr-Universität Bochum",
   "card": "Ruhr Uni Bochum"
- },
- "un_bonn": {
-  "wiki": "Rheinische Friedrich-Wilhelms-Universität Bonn",
-  "q": "Universität Bonn",
-  "card": "Uni Bonn"
  },
  "un_goettingen": {
   "wiki": "Georg-August-Universität Göttingen",
@@ -188,11 +168,6 @@
   "wiki": "Technische Universität Chemnitz",
   "q": "TU Chemnitz",
   "card": "TU Chemnitz"
- },
- "un_freiberg": {
-  "wiki": "Technische Universität Bergakademie Freiberg",
-  "q": "TU Bergakademie Freiberg",
-  "card": "Bergakademie Freiberg"
  },
  "un_jena": {
   "wiki": "Friedrich-Schiller-Universität Jena",
