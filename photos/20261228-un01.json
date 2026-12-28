@@ -1,0 +1,22 @@
+{
+ "un_trier": {
+  "wiki": "Universität Trier",
+  "q": "Universität Trier",
+  "card": "Uni Trier"
+ },
+ "un_kaiserslautern": {
+  "wiki": "Technische Universität Kaiserslautern",
+  "q": "TU Kaiserslautern",
+  "card": "TU Kaiserslautern"
+ },
+ "un_aachen": {
+  "wiki": "Rheinisch-Westfälische Technische Hochschule Aachen",
+  "q": "RWTH Aachen",
+  "card": "RWTH Aachen"
+ },
+ "un_koeln": {
+  "wiki": "Universität zu Köln",
+  "q": "Universität zu Köln",
+  "card": "Uni Köln"
+ }
+}

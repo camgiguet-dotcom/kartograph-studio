@@ -1,0 +1,22 @@
+{
+ "un_darmstadt": {
+  "wiki": "Technische Universität Darmstadt",
+  "q": "TU Darmstadt",
+  "card": "TU Darmstadt"
+ },
+ "un_giessen": {
+  "wiki": "Justus-Liebig-Universität Gießen",
+  "q": "Universität Gießen",
+  "card": "Uni Gießen"
+ },
+ "un_lmu": {
+  "wiki": "Ludwig-Maximilians-Universität München",
+  "q": "LMU München",
+  "card": "LMU München"
+ },
+ "un_tum": {
+  "wiki": "Technische Universität München",
+  "q": "TU München",
+  "card": "TU München"
+ }
+}
