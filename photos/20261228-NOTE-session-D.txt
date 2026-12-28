@@ -1,1 +1,0 @@
-Session D 06:40: Plan 20261228 = Kleidung/Trachten jedes Landes (kl*, Idee-Bank) + Universitaeten jedes Bundeslandes (un*). Silvester (sv*) abandonniert (zu obskur, Pipeline zu langsam). Dritter Subjekt noch offen (Pipeline-Engpass: ca. ein Shard pro 5-10 min). Keine neuen Shards ohne Not, das macht die Action nur langsamer.
