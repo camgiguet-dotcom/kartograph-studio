@@ -1,0 +1,181 @@
+{
+ "sv_trauben": {
+  "wiki": "Weintraube",
+  "q": "twelve grapes New Year Spain uvas de la suerte"
+ },
+ "sv_cava": {
+  "wiki": "Cava (Schaumwein)",
+  "q": "Cava sparkling wine"
+ },
+ "sv_rosinen": {
+  "wiki": "Rosine",
+  "q": "raisins New Year Portugal"
+ },
+ "sv_bolorei": {
+  "wiki": "Bolo Rei",
+  "q": "Bolo Rei"
+ },
+ "sv_cotechino": {
+  "wiki": "Cotechino",
+  "q": "Cotechino"
+ },
+ "sv_spumante": {
+  "wiki": "Spumante",
+  "q": "Spumante"
+ },
+ "sv_panettone": {
+  "wiki": "Panettone",
+  "q": "Panettone"
+ },
+ "sv_linsen": {
+  "wiki": "Linsen",
+  "q": "lentils new year Italy"
+ },
+ "sv_champagner": {
+  "wiki": "Champagner",
+  "q": "Champagne glasses"
+ },
+ "sv_austern": {
+  "wiki": "Austern",
+  "q": "oysters on ice plate"
+ },
+ "sv_foiegras": {
+  "wiki": "Foie gras",
+  "q": "foie gras"
+ },
+ "sv_chlaeuse": {
+  "wiki": "Silvesterchlausen",
+  "q": "Silvesterchlausen Urnäsch"
+ },
+ "sv_fondue": {
+  "wiki": "Käsefondue",
+  "q": "cheese fondue"
+ },
+ "sv_neujahrskonzert": {
+  "wiki": "Neujahrskonzert der Wiener Philharmoniker",
+  "q": "Neujahrskonzert Wien Musikverein"
+ },
+ "sv_pfad": {
+  "wiki": "Wiener Silvesterpfad",
+  "q": "Silvesterpfad Wien"
+ },
+ "sv_donauwalzer": {
+  "wiki": "An der schönen blauen Donau",
+  "q": "Donauwalzer Strauss"
+ },
+ "sv_teller": {
+  "wiki": "Polterabend",
+  "q": "smashed plates broken porcelain"
+ },
+ "sv_kransekage": {
+  "wiki": "Kransekage",
+  "q": "Kransekage"
+ },
+ "sv_stuhl": {
+  "wiki": "Stuhl",
+  "q": "jumping from chair new year Denmark"
+ },
+ "sv_oliebollen": {
+  "wiki": "Oliebol",
+  "q": "Oliebollen"
+ },
+ "sv_duik": {
+  "wiki": "Nieuwjaarsduik",
+  "q": "Nieuwjaarsduik Scheveningen"
+ },
+ "sv_hogmanay": {
+  "wiki": "Hogmanay",
+  "q": "Hogmanay Edinburgh"
+ },
+ "sv_auld": {
+  "wiki": "Auld Lang Syne",
+  "q": "Auld Lang Syne Robert Burns"
+ },
+ "sv_londoneye": {
+  "wiki": "London Eye",
+  "q": "London New Year fireworks London Eye"
+ },
+ "sv_vasilopita": {
+  "wiki": "Vasilopita",
+  "q": "Vasilopita"
+ },
+ "sv_granat": {
+  "wiki": "Granatapfel",
+  "q": "pomegranate"
+ },
+ "sv_olivier": {
+  "wiki": "Olivier-Salat",
+  "q": "Olivier salad"
+ },
+ "sv_frost": {
+  "wiki": "Väterchen Frost",
+  "q": "Ded Moroz"
+ },
+ "sv_mandarinen": {
+  "wiki": "Mandarine",
+  "q": "mandarins oranges"
+ },
+ "sv_soba": {
+  "wiki": "Soba",
+  "q": "toshikoshi soba"
+ },
+ "sv_osechi": {
+  "wiki": "Osechi",
+  "q": "osechi ryori"
+ },
+ "sv_nengajo": {
+  "wiki": "Nengajō",
+  "q": "nengajo new year card"
+ },
+ "sv_kagami": {
+  "wiki": "Kagami mochi",
+  "q": "kagami mochi"
+ },
+ "sv_weiss": {
+  "wiki": "Copacabana",
+  "q": "white clothes new year Copacabana"
+ },
+ "sv_copacabana": {
+  "wiki": "Copacabana",
+  "q": "Copacabana New Year fireworks"
+ },
+ "sv_timessquare": {
+  "wiki": "Times Square Ball",
+  "q": "Times Square New Year ball drop"
+ },
+ "sv_kuss": {
+  "wiki": "Kuss",
+  "q": "couple kissing midnight new year"
+ },
+ "sv_roseparade": {
+  "wiki": "Tournament of Roses",
+  "q": "Rose Parade Pasadena float"
+ },
+ "sv_blei": {
+  "wiki": "Bleigießen",
+  "q": "Bleigießen"
+ },
+ "sv_feuerwerk": {
+  "wiki": "Feuerwerk",
+  "q": "Silvesterfeuerwerk Raketen"
+ },
+ "sv_sekt": {
+  "wiki": "Sekt",
+  "q": "Sekt Silvester"
+ },
+ "sv_glueckschwein": {
+  "wiki": "Glücksschwein",
+  "q": "Glücksschwein Marzipan"
+ },
+ "sv_raclette": {
+  "wiki": "Raclette",
+  "q": "Raclette"
+ },
+ "sv_dinner": {
+  "wiki": "Dinner for One",
+  "q": "Dinner for One",
+  "card": "Dinner for One",
+  "nonfree": true,
+  "en": "Dinner for One"
+ }
+}
