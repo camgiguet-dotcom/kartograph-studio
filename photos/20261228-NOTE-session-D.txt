@@ -1,1 +1,2 @@
 Session D 06:50: Silvester doch behalten (sv*) -> 3 Subjekte: Kleidung (kl*), Unis (un*), Silvester (sv*). Bitte nichts loeschen.
+07:10 Stand: picks geschrieben fuer kleidung, kl04, kl07, kl10, unis, un10 (hanfu + charro abgelehnt -> ersetzen). Alle anderen Shards (kl01-03,05,06,08,09,11,12, un01-09,11, sv01-12) warten auf Sheets: die Action ist sehr langsam (pip install ~15 min pro Lauf, ca. 1 Sheet pro 10-15 min). Naechste Session: git pull, jedes neue *_0.jpg mit Read ansehen, picks schreiben, EINMAL pushen (jeder Push = neuer Lauf). Keine Stories bisher.
