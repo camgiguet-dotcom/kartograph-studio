@@ -68,5 +68,28 @@
    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Laughing_Buddha_%28nodder%2C_Meissen_Porcelain%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
  ],
- "so_glaskugel": []
+ "so_glaskugel": [],
+ "so_osterei": [
+  {
+   "title": "File:Sorbische Ostereier.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Sorbische_Ostereier.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sorbische_Ostereier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Sorbian Easter Eggs (104884703).jpeg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Janet Swisher",
+   "url": "https://commons.wikimedia.org/wiki/File:Sorbian_Easter_Eggs_(104884703).jpeg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sorbian_Easter_Eggs_%28104884703%29.jpeg/1280px-Sorbian_Easter_Eggs_%28104884703%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Jatsowne jajki.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "LeCornichon 02:25, 27. Aug. 2007 (CEST)",
+   "url": "https://commons.wikimedia.org/wiki/File:Jatsowne_jajki.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jatsowne_jajki.jpg/1280px-Jatsowne_jajki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
 }
