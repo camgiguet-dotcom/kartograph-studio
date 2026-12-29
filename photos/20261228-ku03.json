@@ -1,0 +1,22 @@
+{
+ "un_braunschweig": {
+  "wiki": "Technische Universität Braunschweig",
+  "q": "TU Braunschweig",
+  "card": "TU Braunschweig"
+ },
+ "un_bremen": {
+  "wiki": "Universität Bremen",
+  "q": "Universität Bremen",
+  "card": "Uni Bremen"
+ },
+ "un_constructor": {
+  "wiki": "Constructor University",
+  "q": "Constructor University Bremen",
+  "card": "Constructor University"
+ },
+ "un_hamburg": {
+  "wiki": "Universität Hamburg",
+  "q": "Universität Hamburg",
+  "card": "Uni Hamburg"
+ }
+}
