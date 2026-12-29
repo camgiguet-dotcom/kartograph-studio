@@ -1,0 +1,303 @@
+{
+ "title": "Die berühmtesten Universitäten jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Uni fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Universitäten jedes Bundeslandes 🎓🇩🇪 Welche Uni fehlt? Schreib es in die Kommentare 👇 #uni #studium #bundesländer #deutschland #studieren",
+ "oubli": {
+  "lieu": "Rheinland-Pfalz",
+  "manque": "Uni Mainz"
+ },
+ "scenes": [
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Uni Heidelberg",
+     "un_heidelberg"
+    ],
+    [
+     "die Uni Tübingen",
+     "un_tuebingen"
+    ],
+    [
+     "die Uni Freiburg",
+     "un_freiburg"
+    ],
+    [
+     "das KIT",
+     "un_kit"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Uni Trier",
+     "un_trier"
+    ],
+    [
+     "die TU Kaiserslautern",
+     "un_kl2"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die RWTH Aachen",
+     "un_aachen"
+    ],
+    [
+     "die Uni Köln",
+     "un_koeln"
+    ],
+    [
+     "die Uni Münster",
+     "un_muenster"
+    ],
+    [
+     "die Ruhr Uni Bochum",
+     "un_bochum"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Uni Göttingen",
+     "un_goettingen2"
+    ],
+    [
+     "die Uni Hannover",
+     "un_hannover"
+    ],
+    [
+     "die TU Braunschweig",
+     "un_braunschweig"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Uni Bremen",
+     "un_bremen"
+    ],
+    [
+     "die Constructor University",
+     "un_constructor"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Uni Hamburg",
+     "un_hamburg2"
+    ],
+    [
+     "die TU Hamburg",
+     "un_tuhh"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Uni Kiel",
+     "un_kiel"
+    ],
+    [
+     "die Uni Lübeck",
+     "un_luebeck"
+    ],
+    [
+     "die Uni Flensburg",
+     "un_flensburg"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Uni Rostock",
+     "un_rostock"
+    ],
+    [
+     "die Uni Greifswald",
+     "un_greifswald2"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Uni Potsdam",
+     "un_potsdam"
+    ],
+    [
+     "die Viadrina",
+     "un_viadrina"
+    ],
+    [
+     "die BTU Cottbus",
+     "un_cottbus"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "die Humboldt Uni",
+     "un_humboldt"
+    ],
+    [
+     "die Freie Universität",
+     "un_fu"
+    ],
+    [
+     "die TU Berlin",
+     "un_tuberlin"
+    ],
+    [
+     "die Charité",
+     "un_charite"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Uni Halle",
+     "un_halle"
+    ],
+    [
+     "die Uni Magdeburg",
+     "un_magdeburg2"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Uni Leipzig",
+     "un_leipzig"
+    ],
+    [
+     "die TU Dresden",
+     "un_dresden"
+    ],
+    [
+     "die TU Chemnitz",
+     "un_chemnitz"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "die Uni Jena",
+     "un_jena"
+    ],
+    [
+     "die Bauhaus Uni Weimar",
+     "un_weimar"
+    ],
+    [
+     "die Uni Erfurt",
+     "un_erfurt"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Goethe Uni Frankfurt",
+     "un_frankfurt"
+    ],
+    [
+     "die Uni Marburg",
+     "un_marburg2"
+    ],
+    [
+     "die TU Darmstadt",
+     "un_darmstadt"
+    ],
+    [
+     "die Uni Gießen",
+     "un_giessen"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die LMU München",
+     "un_lmu"
+    ],
+    [
+     "die Uni Würzburg",
+     "un_wuerzburg"
+    ],
+    [
+     "die Uni Erlangen",
+     "un_erlangen"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

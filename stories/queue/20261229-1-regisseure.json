@@ -1,0 +1,303 @@
+{
+ "title": "Die berühmtesten Regisseure jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsregisseur fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Regisseure jedes Landes 🎬🌍 Welcher Regisseur fehlt? Schreib es in die Kommentare 👇 #regisseure #film #kino #länder #deutschland",
+ "oubli": {
+  "lieu": "USA",
+  "manque": "Steven Spielberg"
+ },
+ "scenes": [
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Alfred Hitchcock",
+     "rg_alfredhitchcock"
+    ],
+    [
+     "Christopher Nolan",
+     "rg_christophernolan"
+    ],
+    [
+     "Danny Boyle",
+     "rg_dannyboyle"
+    ],
+    [
+     "Guy Ritchie",
+     "rg_guyritchie"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "James Cameron",
+     "rg_jamescameron"
+    ],
+    [
+     "Denis Villeneuve",
+     "rg_denisvilleneuve"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Quentin Tarantino",
+     "rg_quentintarantino"
+    ],
+    [
+     "Martin Scorsese",
+     "rg_martinscorsese"
+    ],
+    [
+     "Stanley Kubrick",
+     "rg_stanleykubrick"
+    ],
+    [
+     "Tim Burton",
+     "rg_timburton"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Guillermo del Toro",
+     "rg_guillermodeltoro"
+    ],
+    [
+     "Alfonso Cuarón",
+     "rg_alfonsocuaron"
+    ],
+    [
+     "Alejandro González Iñárritu",
+     "rg_alejandrogonzalezinarritu"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Neuseeland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Peter Jackson",
+     "rg_peterjackson"
+    ],
+    [
+     "Taika Waititi",
+     "rg_taikawaititi"
+    ],
+    [
+     "Jane Campion",
+     "rg_janecampion"
+    ]
+   ],
+   "geo": "New Zealand"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Baz Luhrmann",
+     "rg_bazluhrmann"
+    ],
+    [
+     "Peter Weir",
+     "rg_peterweir"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Akira Kurosawa",
+     "rg_akirakurosawa"
+    ],
+    [
+     "Takeshi Kitano",
+     "rg_kitano"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Bong Joon-ho",
+     "rg_bongjoonho"
+    ],
+    [
+     "Park Chan-wook",
+     "rg_parkchanwook"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Lars von Trier",
+     "rg_vontrier"
+    ],
+    [
+     "Thomas Vinterberg",
+     "rg_thomasvinterberg"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Ingmar Bergman",
+     "rg_ingmarbergman"
+    ],
+    [
+     "Lasse Hallström",
+     "rg_lassehallstrom"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Luc Besson",
+     "rg_lucbesson"
+    ],
+    [
+     "François Truffaut",
+     "rg_francoistruffaut"
+    ],
+    [
+     "Jean-Pierre Jeunet",
+     "rg_jeunet"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Pedro Almodóvar",
+     "rg_pedroalmodovar"
+    ],
+    [
+     "Alejandro Amenábar",
+     "rg_amenabar"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Federico Fellini",
+     "rg_federicofellini"
+    ],
+    [
+     "Sergio Leone",
+     "rg_sergioleone"
+    ],
+    [
+     "Bernardo Bertolucci",
+     "rg_bernardobertolucci"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Fritz Lang",
+     "rg_fritzlang"
+    ],
+    [
+     "Michael Haneke",
+     "rg_michaelhaneke"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Til Schweiger",
+     "rg_tilschweiger"
+    ],
+    [
+     "Wolfgang Petersen",
+     "rg_wolfgangpetersen"
+    ],
+    [
+     "Roland Emmerich",
+     "rg_rolandemmerich"
+    ],
+    [
+     "Wim Wenders",
+     "rg_wimwenders"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

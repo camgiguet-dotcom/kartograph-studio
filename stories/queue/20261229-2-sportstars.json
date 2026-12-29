@@ -1,0 +1,320 @@
+{
+ "title": "Die berühmtesten Sportstars jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Sportstar fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Sportstars jedes Landes 🏆🌍 Welcher Star fehlt? Schreib es in die Kommentare 👇 #sport #stars #fussball #formel1 #deutschland",
+ "oubli": {
+  "lieu": "Brasilien",
+  "manque": "Pelé"
+ },
+ "scenes": [
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Lionel Messi",
+     "f_messi"
+    ],
+    [
+     "Diego Maradona",
+     "f_maradona"
+    ],
+    [
+     "Juan Manuel Fangio",
+     "rf_fangio"
+    ],
+    [
+     "Manu Ginóbili",
+     "bb2_ginobili"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Ayrton Senna",
+     "rf_senna2"
+    ],
+    [
+     "Neymar",
+     "f_neymar"
+    ],
+    [
+     "Ronaldinho",
+     "f_ronaldinho"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Michael Jordan",
+     "bb2_jordan"
+    ],
+    [
+     "Serena Williams",
+     "tn_serena"
+    ],
+    [
+     "Mario Andretti",
+     "rf_andretti"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Portugal",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Cristiano Ronaldo",
+     "f_cr7"
+    ],
+    [
+     "José Mourinho",
+     "tr_mourinho"
+    ]
+   ],
+   "geo": "Portugal"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Rafael Nadal",
+     "tn_nadal"
+    ],
+    [
+     "Fernando Alonso",
+     "rf_alonso"
+    ],
+    [
+     "Iker Casillas",
+     "f_casillas"
+    ],
+    [
+     "Pep Guardiola",
+     "tr_guardiola"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Zinédine Zidane",
+     "tr_zidanen"
+    ],
+    [
+     "Kylian Mbappé",
+     "f_mbappe"
+    ],
+    [
+     "Alain Prost",
+     "rf_prost"
+    ],
+    [
+     "Victor Wembanyama",
+     "bb2_wemby"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Roger Federer",
+     "tn_federer"
+    ],
+    [
+     "Yann Sommer",
+     "tw_sommer"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Gianluigi Buffon",
+     "f_buffon"
+    ],
+    [
+     "Jannik Sinner",
+     "tn_sinner"
+    ],
+    [
+     "Carlo Ancelotti",
+     "tr_ancelotti"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Kroatien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Luka Modrić",
+     "f_modric"
+    ],
+    [
+     "Toni Kukoč",
+     "bb2_kukoc"
+    ],
+    [
+     "Goran Ivanišević",
+     "tn_ivanisevic"
+    ]
+   ],
+   "geo": "Croatia"
+  },
+  {
+   "land": "Serbien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Novak Djokovic",
+     "tn_djokovic"
+    ],
+    [
+     "Nikola Jokić",
+     "bb2_jokic"
+    ]
+   ],
+   "geo": "Republic of Serbia"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Giannis Antetokounmpo",
+     "bb2_giannis"
+    ],
+    [
+     "Stefanos Tsitsipas",
+     "tn_tsitsipas"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Max Verstappen",
+     "rf_verstappen"
+    ],
+    [
+     "Johan Cruyff",
+     "f_cruyff"
+    ],
+    [
+     "Virgil van Dijk",
+     "f_vandijk"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Björn Borg",
+     "tn_borg"
+    ],
+    [
+     "Zlatan Ibrahimović",
+     "f_ibra"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Niki Lauda",
+     "rf_lauda"
+    ],
+    [
+     "Dominic Thiem",
+     "tn_thiem"
+    ],
+    [
+     "Ernst Happel",
+     "tr_happeln"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Franz Beckenbauer",
+     "f_beckenbauer"
+    ],
+    [
+     "Michael Schumacher",
+     "p_michaelschumacher"
+    ],
+    [
+     "Steffi Graf",
+     "tn_graf2"
+    ],
+    [
+     "Dirk Nowitzki",
+     "p_dirknowitzki"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
