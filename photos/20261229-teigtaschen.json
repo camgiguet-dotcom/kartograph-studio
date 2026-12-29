@@ -1,0 +1,118 @@
+{
+ "tt_spaghetti": {
+  "wiki": "Spaghetti",
+  "q": "Spaghetti Bolognese plate"
+ },
+ "tt_ravioli": {
+  "wiki": "Ravioli",
+  "q": "Ravioli pasta"
+ },
+ "tt_tortellini": {
+  "wiki": "Tortellini",
+  "q": "Tortellini"
+ },
+ "tt_wantan": {
+  "wiki": "Wan Tan",
+  "q": "wonton soup"
+ },
+ "tt_chowmein": {
+  "wiki": "Chow Mein",
+  "q": "chow mein fried noodles"
+ },
+ "tt_udon": {
+  "wiki": "Udon",
+  "q": "udon noodles"
+ },
+ "tt_soba": {
+  "wiki": "Soba",
+  "q": "soba noodles"
+ },
+ "tt_sommerrollen": {
+  "wiki": "Sommerrolle",
+  "q": "summer rolls Vietnam"
+ },
+ "tt_khaosoi": {
+  "wiki": "Khao soi",
+  "q": "khao soi"
+ },
+ "tt_mandu": {
+  "wiki": "Mandu (Gericht)",
+  "q": "mandu Korean dumplings"
+ },
+ "tt_ramyeon": {
+  "wiki": "Ramyeon",
+  "q": "ramyeon Korean instant noodles"
+ },
+ "tt_manti": {
+  "wiki": "Manti (Gericht)",
+  "q": "manti Turkish dumplings"
+ },
+ "tt_goezleme": {
+  "wiki": "Gözleme",
+  "q": "gözleme"
+ },
+ "tt_boerek": {
+  "wiki": "Börek",
+  "q": "börek"
+ },
+ "tt_tiropita": {
+  "wiki": "Tiropita",
+  "q": "tiropita"
+ },
+ "tt_khinkali": {
+  "wiki": "Chinkali",
+  "q": "khinkali"
+ },
+ "tt_chatschapuri": {
+  "wiki": "Chatschapuri",
+  "q": "khachapuri"
+ },
+ "tt_pelmeni": {
+  "wiki": "Pelmeni",
+  "q": "pelmeni"
+ },
+ "tt_pirogge": {
+  "wiki": "Pirogge",
+  "q": "pirozhki"
+ },
+ "tt_pyzy": {
+  "wiki": "Pyzy",
+  "q": "pyzy Polish dumplings"
+ },
+ "tt_knedlik": {
+  "wiki": "Knödel",
+  "q": "Böhmische Knödel houskove knedliky"
+ },
+ "tt_powidl": {
+  "wiki": "Powidltascherl",
+  "q": "Powidltascherl"
+ },
+ "tt_nokedli": {
+  "wiki": "Nockerl",
+  "q": "Nokedli Ungarn"
+ },
+ "tt_germknoedel": {
+  "wiki": "Germknödel",
+  "q": "Germknödel Mohn"
+ },
+ "tt_topfenknoedel": {
+  "wiki": "Topfenknödel",
+  "q": "Topfenknödel"
+ },
+ "tt_kaspress": {
+  "wiki": "Kaspressknödel",
+  "q": "Kaspressknödel"
+ },
+ "tt_schupfnudeln": {
+  "wiki": "Schupfnudeln",
+  "q": "Schupfnudeln"
+ },
+ "tt_semmelknoedel": {
+  "wiki": "Semmelknödel",
+  "q": "Semmelknödel"
+ },
+ "tt_kaesespaetzle": {
+  "wiki": "Käsespätzle",
+  "q": "Käsespätzle"
+ }
+}

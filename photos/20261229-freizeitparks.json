@@ -1,0 +1,166 @@
+{
+ "fp_disneyland": {
+  "wiki": "Disneyland Paris",
+  "q": "Disneyland Paris castle"
+ },
+ "fp_asterix": {
+  "wiki": "Parc Astérix",
+  "q": "Parc Astérix"
+ },
+ "fp_futuroscope": {
+  "wiki": "Futuroscope",
+  "q": "Futuroscope"
+ },
+ "fp_portaventura": {
+  "wiki": "PortAventura World",
+  "q": "PortAventura Dragon Khan"
+ },
+ "fp_warnermadrid": {
+  "wiki": "Parque Warner Madrid",
+  "q": "Parque Warner Madrid"
+ },
+ "fp_mirabilandia": {
+  "wiki": "Mirabilandia",
+  "q": "Mirabilandia"
+ },
+ "fp_leolandia": {
+  "wiki": "Leolandia",
+  "q": "Leolandia"
+ },
+ "fp_cinecitta": {
+  "wiki": "Cinecittà World",
+  "q": "Cinecittà World"
+ },
+ "fp_walibibe": {
+  "wiki": "Walibi Belgium",
+  "q": "Walibi Belgium"
+ },
+ "fp_plopsa": {
+  "wiki": "Plopsaland De Panne",
+  "q": "Plopsaland De Panne"
+ },
+ "fp_efteling": {
+  "wiki": "Efteling",
+  "q": "Efteling"
+ },
+ "fp_walibinl": {
+  "wiki": "Walibi Holland",
+  "q": "Walibi Holland"
+ },
+ "fp_toverland": {
+  "wiki": "Toverland",
+  "q": "Toverland Sevenum"
+ },
+ "fp_altontowers": {
+  "wiki": "Alton Towers",
+  "q": "Alton Towers Nemesis"
+ },
+ "fp_thorpe": {
+  "wiki": "Thorpe Park",
+  "q": "Thorpe Park"
+ },
+ "fp_legolandwindsor": {
+  "wiki": "Legoland Windsor Resort",
+  "q": "Legoland Windsor"
+ },
+ "fp_chessington": {
+  "wiki": "Chessington World of Adventures",
+  "q": "Chessington World of Adventures"
+ },
+ "fp_tivoli": {
+  "wiki": "Tivoli (Kopenhagen)",
+  "q": "Tivoli Gardens Copenhagen"
+ },
+ "fp_legolandbillund": {
+  "wiki": "Legoland Billund",
+  "q": "Legoland Billund"
+ },
+ "fp_liseberg": {
+  "wiki": "Liseberg",
+  "q": "Liseberg"
+ },
+ "fp_astrid": {
+  "wiki": "Astrid Lindgrens Värld",
+  "q": "Astrid Lindgrens Värld Vimmerby"
+ },
+ "fp_gronalund": {
+  "wiki": "Gröna Lund",
+  "q": "Gröna Lund"
+ },
+ "fp_ferrariworld": {
+  "wiki": "Ferrari World Abu Dhabi",
+  "q": "Ferrari World Abu Dhabi"
+ },
+ "fp_warnerabudhabi": {
+  "wiki": "Warner Bros. World Abu Dhabi",
+  "q": "Warner Bros World Abu Dhabi"
+ },
+ "fp_lotteworld": {
+  "wiki": "Lotte World",
+  "q": "Lotte World Seoul"
+ },
+ "fp_everland": {
+  "wiki": "Everland",
+  "q": "Everland Yongin"
+ },
+ "fp_tokyodisney": {
+  "wiki": "Tokyo Disneyland",
+  "q": "Tokyo Disneyland"
+ },
+ "fp_fujiq": {
+  "wiki": "Fuji-Q Highland",
+  "q": "Fuji-Q Highland"
+ },
+ "fp_usj": {
+  "wiki": "Universal Studios Japan",
+  "q": "Universal Studios Japan"
+ },
+ "fp_puroland": {
+  "wiki": "Sanrio Puroland",
+  "q": "Sanrio Puroland"
+ },
+ "fp_waltdisneyworld": {
+  "wiki": "Walt Disney World Resort",
+  "q": "Walt Disney World Magic Kingdom"
+ },
+ "fp_universalorlando": {
+  "wiki": "Universal Orlando Resort",
+  "q": "Universal Studios Florida"
+ },
+ "fp_cedarpoint": {
+  "wiki": "Cedar Point",
+  "q": "Cedar Point roller coaster"
+ },
+ "fp_sixflags": {
+  "wiki": "Six Flags Magic Mountain",
+  "q": "Six Flags Magic Mountain"
+ },
+ "fp_europapark": {
+  "wiki": "Europa-Park",
+  "q": "Europa-Park Rust"
+ },
+ "fp_phantasialand": {
+  "wiki": "Phantasialand",
+  "q": "Phantasialand Brühl"
+ },
+ "fp_heidepark": {
+  "wiki": "Heide Park Resort",
+  "q": "Heide Park Soltau"
+ },
+ "fp_hansapark": {
+  "wiki": "Hansa-Park",
+  "q": "Hansa-Park Sierksdorf"
+ },
+ "fp_legolanddeutschland": {
+  "wiki": "Legoland Deutschland Resort",
+  "q": "Legoland Deutschland Günzburg"
+ },
+ "fp_movie": {
+  "wiki": "Movie Park Germany",
+  "q": "Movie Park Germany Bottrop"
+ },
+ "fp_holiday": {
+  "wiki": "Holiday Park (Haßloch)",
+  "q": "Holiday Park Haßloch"
+ }
+}
