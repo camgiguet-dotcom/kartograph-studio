@@ -1,0 +1,130 @@
+{
+ "tr_kimono": [
+  1,
+  "C"
+ ],
+ "tr_yukata": [
+  0,
+  "C"
+ ],
+ "tr_hakama": [
+  0,
+  "C"
+ ],
+ "tr_qipao": [
+  0,
+  "C"
+ ],
+ "tr_hanbok": [
+  0,
+  "C"
+ ],
+ "tr_sari": [
+  0,
+  "C"
+ ],
+ "tr_turban": [
+  0,
+  "C"
+ ],
+ "tr_sherwani": [
+  0,
+  "C"
+ ],
+ "tr_aodai": [
+  0,
+  "C"
+ ],
+ "tr_nonla": [
+  0,
+  "C"
+ ],
+ "tr_uschanka": [
+  0,
+  "C"
+ ],
+ "tr_walenki": [
+  0,
+  "C"
+ ],
+ "tr_fes": [
+  0,
+  "C"
+ ],
+ "tr_kaftan": [
+  0,
+  "C"
+ ],
+ "tr_evzonen": [
+  0,
+  "C"
+ ],
+ "tr_fustanella": [
+  1,
+  "C"
+ ],
+ "tr_tsarouchia": [
+  0,
+  "C"
+ ],
+ "tr_flamencokleid": [
+  0,
+  "C"
+ ],
+ "tr_mantilla": [
+  0,
+  "C"
+ ],
+ "tr_baskenmuetze": [
+  0,
+  "C"
+ ],
+ "tr_sombrero": [
+  0,
+  "C"
+ ],
+ "tr_charro": [
+  1,
+  "C"
+ ],
+ "tr_huipil": [
+  0,
+  "C"
+ ],
+ "tr_poncho": [
+  0,
+  "C"
+ ],
+ "tr_pollera": [
+  0,
+  "C"
+ ],
+ "tr_bowler": [
+  0,
+  "C"
+ ],
+ "tr_gamsbart": [
+  1,
+  "C"
+ ],
+ "tr_dirndl": [
+  0,
+  "C"
+ ],
+ "tr_lederhose": [
+  0,
+  "C"
+ ],
+ "tr_bollenhut": [
+  0,
+  "C"
+ ],
+ "tr_janker": [
+  0,
+  "C"
+ ],
+ "tr_schwaelmer": [
+  0,
+  "C"
+ ]
+}
