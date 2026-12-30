@@ -1,0 +1,157 @@
+{
+ "tr2_maoanzug": {
+  "wiki": "Zhongshan-Anzug",
+  "q": "Mao suit Zhongshan suit",
+  "card": "Mao-Anzug"
+ },
+ "tr2_kokoschnik": {
+  "wiki": "Kokoschnik",
+  "q": "Kokoshnik headdress Russian traditional",
+  "card": "Kokoschnik"
+ },
+ "tr2_batik": {
+  "wiki": "Batik",
+  "q": "Batik cloth Indonesia",
+  "card": "Batik"
+ },
+ "tr2_kebaya": {
+  "wiki": "Kebaya",
+  "q": "Kebaya Indonesia traditional dress",
+  "card": "Kebaya"
+ },
+ "tr2_barong": {
+  "wiki": "Barong Tagalog",
+  "q": "Barong Tagalog Philippines",
+  "card": "Barong Tagalog"
+ },
+ "tr2_wyschywanka": {
+  "wiki": "Wyschywanka",
+  "q": "Vyshyvanka embroidered shirt Ukraine",
+  "card": "Wyschywanka"
+ },
+ "tr2_djellaba": {
+  "wiki": "Dschellaba",
+  "q": "Djellaba Morocco",
+  "card": "Dschellaba"
+ },
+ "tr2_dashiki": {
+  "wiki": "Dashiki",
+  "q": "Dashiki shirt",
+  "card": "Dashiki"
+ },
+ "tr2_kente": {
+  "wiki": "Kente",
+  "q": "Kente cloth Ghana",
+  "card": "Kente"
+ },
+ "tr2_shuka": {
+  "wiki": "Shuka",
+  "q": "Maasai shuka Kenya",
+  "card": "Maasai-Shuka"
+ },
+ "tr2_cowboyhut": {
+  "wiki": "Cowboyhut",
+  "q": "Cowboy hat Stetson",
+  "card": "Cowboyhut"
+ },
+ "tr2_jeans": {
+  "wiki": "Jeans",
+  "q": "Blue jeans denim",
+  "card": "Blue Jeans"
+ },
+ "tr2_aloha": {
+  "wiki": "Hawaiihemd",
+  "q": "Aloha shirt Hawaii",
+  "card": "Aloha-Hemd"
+ },
+ "tr2_kilt": {
+  "wiki": "Kilt",
+  "q": "Kilt Scotland piper",
+  "card": "Kilt"
+ },
+ "tr2_beefeater": {
+  "wiki": "Yeoman Warders",
+  "q": "Beefeater Tower of London",
+  "card": "Beefeater"
+ },
+ "tr2_bunad": {
+  "wiki": "Bunad",
+  "q": "Bunad Norway traditional costume 17 May",
+  "card": "Bunad"
+ },
+ "tr2_setesdal": {
+  "wiki": "Setesdalsgenser",
+  "q": "Setesdal sweater Norwegian knit",
+  "card": "Norwegerpullover"
+ },
+ "tr2_klompen": {
+  "wiki": "Holzschuh",
+  "q": "Klompen Dutch wooden shoes",
+  "card": "Holzschuhe"
+ },
+ "tr2_volendam": {
+  "wiki": "Volendam",
+  "q": "Volendam traditional costume cap",
+  "card": "Volendamer Tracht"
+ },
+ "tr2_appenzeller": {
+  "wiki": "Appenzeller Tracht",
+  "q": "Appenzell Sennentracht",
+  "card": "Appenzeller Tracht"
+ },
+ "tr2_steirer": {
+  "wiki": "Steireranzug",
+  "q": "Steireranzug Steiermark Tracht",
+  "card": "Steireranzug"
+ },
+ "tr2_tirolerhut2": {
+  "wiki": "Tirolerhut",
+  "q": "Tyrolean hat Tirol Tracht",
+  "card": "Tirolerhut"
+ },
+ "tr2_spreewald": {
+  "wiki": "Spreewald",
+  "q": "Spreewald Tracht Sorben Frau",
+  "card": "Spreewälder Tracht"
+ },
+ "tr2_chullo": {
+  "wiki": "Chullo",
+  "q": "Chullo Peru hat Andes",
+  "card": "Chullo"
+ },
+ "tr2_gaucho": {
+  "wiki": "Gaucho",
+  "q": "Gaucho Argentina traditional clothes",
+  "card": "Gaucho-Tracht"
+ },
+ "tr2_kaftan2": {
+  "wiki": "Kaftan",
+  "q": "Kaftan Ottoman",
+  "card": "Kaftan"
+ },
+ "tr2_trenchcoat": {
+  "wiki": "Trenchcoat",
+  "q": "Trench coat Burberry",
+  "card": "Trenchcoat"
+ },
+ "tr2_mariniere": {
+  "wiki": "Bretonshirt",
+  "q": "Breton shirt marinière",
+  "card": "Marinière"
+ },
+ "tr2_baskenmuetze2": {
+  "wiki": "Baskenmütze",
+  "q": "Beret Basque",
+  "card": "Baskenmütze"
+ },
+ "tr2_dishdasha": {
+  "wiki": "Kandura",
+  "q": "Kandura thawb Gulf national dress",
+  "card": "Kandura"
+ },
+ "tr2_thobe": {
+  "wiki": "Thawb",
+  "q": "Thawb Saudi",
+  "card": "Thawb"
+ }
+}
