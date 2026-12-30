@@ -1,0 +1,277 @@
+{
+ "title": "Die berühmtesten Städte jedes Bundeslandes Teil 2",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Stadt fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Städte jedes Bundeslandes Teil 2 🏙️🇩🇪 Welche Stadt fehlt? Schreib es in die Kommentare 👇 #städte #bundesländer #deutschland #heimat #stadt",
+ "oubli": {
+  "lieu": "Mecklenburg-Vorpommern",
+  "manque": "Rostock"
+ },
+ "scenes": [
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Wolfsburg",
+     "s2_wolfsburg"
+    ],
+    [
+     "Hildesheim",
+     "s4_hildesheim"
+    ],
+    [
+     "Oldenburg",
+     "s2_oldenburg"
+    ],
+    [
+     "Cuxhaven",
+     "s4_cuxhaven"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Neumünster",
+     "s2_neumuenster"
+    ],
+    [
+     "Husum",
+     "s2_husum"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Greifswald",
+     "s2_greifswald"
+    ],
+    [
+     "Wismar",
+     "s2_wismar"
+    ],
+    [
+     "Stralsund",
+     "s4_stralsund"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Potsdam",
+     "s2_potsdam"
+    ],
+    [
+     "Oranienburg",
+     "s2_oranienburg"
+    ],
+    [
+     "Eberswalde",
+     "s4_eberswalde"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Wittenberg",
+     "s2_wittenberg"
+    ],
+    [
+     "Halberstadt",
+     "s4_halberstadt"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Görlitz",
+     "s2_goerlitz"
+    ],
+    [
+     "Meißen",
+     "s2_meissen"
+    ],
+    [
+     "Zwickau",
+     "s2_zwickau"
+    ],
+    [
+     "Plauen",
+     "s2_plauen"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Eisenach",
+     "s2_eisenach"
+    ],
+    [
+     "Gera",
+     "s2_gera"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Fulda",
+     "s2_fulda"
+    ],
+    [
+     "Hanau",
+     "s2_hanau"
+    ],
+    [
+     "Gießen",
+     "s4_giessen"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Bonn",
+     "s4_bonn"
+    ],
+    [
+     "Münster",
+     "s2_muenster"
+    ],
+    [
+     "Bielefeld",
+     "s2_bielefeld"
+    ],
+    [
+     "Wuppertal",
+     "s4_wuppertal"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Saarlouis",
+     "s4_saarlouis"
+    ],
+    [
+     "Neunkirchen",
+     "s2_neunkirchen"
+    ],
+    [
+     "Völklingen",
+     "s4_voelklingen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Speyer",
+     "s2_speyer"
+    ],
+    [
+     "Kaiserslautern",
+     "s2_kaiserslautern"
+    ],
+    [
+     "Landau",
+     "s4_landau"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Heilbronn",
+     "s4_heilbronn"
+    ],
+    [
+     "Mannheim",
+     "s2_mannheim"
+    ],
+    [
+     "Konstanz",
+     "s2_konstanz"
+    ],
+    [
+     "Baden-Baden",
+     "s4_badenbaden"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Würzburg",
+     "s2_wuerzburg"
+    ],
+    [
+     "Bamberg",
+     "s4_bamberg"
+    ],
+    [
+     "Bayreuth",
+     "s2_bayreuth"
+    ],
+    [
+     "Rothenburg",
+     "s4_rothenburg"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

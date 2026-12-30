@@ -1,0 +1,299 @@
+{
+ "title": "Die berühmtesten Wintersportler jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Wintersportler fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Wintersportler jedes Landes ⛷️🌍 Welcher Star fehlt? Schreib es in die Kommentare 👇 #wintersport #ski #olympia #biathlon #deutschland",
+ "oubli": {
+  "lieu": "Italien",
+  "manque": "Alberto Tomba"
+ },
+ "scenes": [
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Marcel Hirscher",
+     "ws_marcelhirscher"
+    ],
+    [
+     "Hermann Maier",
+     "ws_hermannmaier"
+    ],
+    [
+     "Anna Veith",
+     "ws3_veith"
+    ],
+    [
+     "Gregor Schlierenzauer",
+     "ws_gregorschlierenzauer"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Sofia Goggia",
+     "ws_sofiagoggia"
+    ],
+    [
+     "Dominik Paris",
+     "ws_dominikparis"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Slowenien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Peter Prevc",
+     "ws_peterprevc"
+    ],
+    [
+     "Tina Maze",
+     "ws_tinamaze"
+    ]
+   ],
+   "geo": "Slovenia"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Ester Ledecká",
+     "ws_esterledecka"
+    ],
+    [
+     "Lukáš Bauer",
+     "ws3_bauer"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Adam Małysz",
+     "ws_adammalysz"
+    ],
+    [
+     "Kamil Stoch",
+     "ws_kamilstoch"
+    ],
+    [
+     "Justyna Kowalczyk",
+     "ws_justynakowalczyk"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Finnland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Matti Nykänen",
+     "ws3_nykaenen"
+    ],
+    [
+     "Janne Ahonen",
+     "ws3_ahonen"
+    ],
+    [
+     "Kaisa Mäkäräinen",
+     "ws_kaisamakarainen"
+    ],
+    [
+     "Kalle Palander",
+     "ws4_palander"
+    ]
+   ],
+   "geo": "Finland"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Ingemar Stenmark",
+     "ws_ingemarstenmark"
+    ],
+    [
+     "Anja Pärson",
+     "ws_anjaparson"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Therese Johaug",
+     "ws_theresejohaug"
+    ],
+    [
+     "Aksel Lund Svindal",
+     "ws_aksellundsvindal"
+    ],
+    [
+     "Petter Northug",
+     "ws_petternorthug"
+    ],
+    [
+     "Johannes Thingnes Bø",
+     "ws_johannesthingnesbo"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Noriaki Kasai",
+     "ws_noriakikasai"
+    ],
+    [
+     "Ryōyū Kobayashi",
+     "ws_ryoyukobayashi"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Mikaël Kingsbury",
+     "ws3_kingsbury"
+    ],
+    [
+     "Alexandre Bilodeau",
+     "ws3_bilodeau"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Mikaela Shiffrin",
+     "ws_mikaelashiffrin"
+    ],
+    [
+     "Lindsey Vonn",
+     "ws_lindseyvonn"
+    ],
+    [
+     "Shaun White",
+     "ws_shaunwhite"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Martin Fourcade",
+     "ws_martinfourcade"
+    ],
+    [
+     "Alexis Pinturault",
+     "ws_alexispinturault"
+    ],
+    [
+     "Tessa Worley",
+     "ws4_worley"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Lara Gut-Behrami",
+     "ws_laragutbehrami"
+    ],
+    [
+     "Dario Cologna",
+     "ws4_cologna"
+    ],
+    [
+     "Wendy Holdener",
+     "ws4_holdener"
+    ],
+    [
+     "Carlo Janka",
+     "ws4_janka"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Magdalena Neuner",
+     "ws_magdalenaneuner"
+    ],
+    [
+     "Martin Schmitt",
+     "ws_martinschmitt"
+    ],
+    [
+     "Laura Dahlmeier",
+     "ws_lauradahlmeier"
+    ],
+    [
+     "Felix Neureuther",
+     "ws_felixneureuther"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}

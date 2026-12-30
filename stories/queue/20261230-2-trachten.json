@@ -1,0 +1,307 @@
+{
+ "title": "Die berühmtesten Trachten und Kleidungsstücke jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Land fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Trachten und Kleidungsstücke jedes Landes 👘🌍 Welches Kleidungsstück fehlt? Schreib es in die Kommentare 👇 #trachten #mode #kleidung #weltreise #deutschland",
+ "oubli": {
+  "lieu": "Indien",
+  "manque": "Sari"
+ },
+ "scenes": [
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Kimono",
+     "tr_kimono"
+    ],
+    [
+     "den Yukata",
+     "tr_yukata"
+    ],
+    [
+     "den Hakama",
+     "tr_hakama"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "China",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Qipao",
+     "tr_qipao"
+    ],
+    [
+     "den Mao Anzug",
+     "tr2_maoanzug"
+    ],
+    [
+     "das Hanfu",
+     "tr_hanfu"
+    ]
+   ],
+   "geo": "China"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Turban",
+     "tr_turban"
+    ],
+    [
+     "die Sherwani",
+     "tr_sherwani"
+    ],
+    [
+     "den Dhoti",
+     "tr_dhoti"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "Vietnam",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Ao Dai",
+     "tr_aodai"
+    ],
+    [
+     "den Non La",
+     "tr_nonla"
+    ]
+   ],
+   "geo": "Vietnam"
+  },
+  {
+   "land": "Indonesien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Batik",
+     "tr2_batik"
+    ],
+    [
+     "die Kebaya",
+     "tr2_kebaya"
+    ]
+   ],
+   "geo": "Indonesia"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Uschanka",
+     "tr_uschanka"
+    ],
+    [
+     "die Walenki",
+     "tr_walenki"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Fes",
+     "tr_fes"
+    ],
+    [
+     "den Kaftan",
+     "tr_kaftan"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Evzonen",
+     "tr_evzonen"
+    ],
+    [
+     "die Fustanella",
+     "tr_fustanella"
+    ],
+    [
+     "die Pomponschuhe",
+     "tr_tsarouchia"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Flamencokleid",
+     "tr_flamencokleid"
+    ],
+    [
+     "die Mantilla",
+     "tr_mantilla"
+    ],
+    [
+     "die Baskenmütze",
+     "tr_baskenmuetze"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Sombrero",
+     "tr_sombrero"
+    ],
+    [
+     "den Charro Anzug",
+     "tr_charro"
+    ],
+    [
+     "das Huipil",
+     "tr_huipil"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Poncho",
+     "tr_poncho"
+    ],
+    [
+     "die Gaucho Tracht",
+     "tr2_gaucho"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Cowboyhut",
+     "tr2_cowboyhut"
+    ],
+    [
+     "die Blue Jeans",
+     "tr2_jeans"
+    ],
+    [
+     "das Aloha Hemd",
+     "tr2_aloha"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Kilt",
+     "tr2_kilt"
+    ],
+    [
+     "den Trenchcoat",
+     "tr2_trenchcoat"
+    ],
+    [
+     "den Bowlerhut",
+     "tr_bowler"
+    ],
+    [
+     "die Beefeater Uniform",
+     "tr2_beefeater"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Steireranzug",
+     "tr2_steirer"
+    ],
+    [
+     "den Tirolerhut",
+     "tr_tirolerhut"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Dirndl",
+     "tr_dirndl"
+    ],
+    [
+     "die Lederhose",
+     "tr_lederhose"
+    ],
+    [
+     "den Bollenhut",
+     "tr_bollenhut"
+    ],
+    [
+     "den Gamsbarthut",
+     "tr_gamsbart"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}
