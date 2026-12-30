@@ -1,257 +1,206 @@
 {
  "tr_kimono": {
   "wiki": "Kimono",
-  "card": "Kimono",
-  "q": "kimono"
+  "card": "Kimono"
  },
  "tr_yukata": {
   "wiki": "Yukata",
-  "card": "Yukata",
-  "q": "yukata"
+  "card": "Yukata"
  },
  "tr_hakama": {
   "wiki": "Hakama",
-  "card": "Hakama",
-  "q": "hakama"
+  "card": "Hakama"
  },
  "tr_qipao": {
   "wiki": "Qipao",
-  "card": "Qipao",
-  "q": "qipao cheongsam dress"
+  "card": "Qipao"
  },
  "tr_hanfu": {
   "wiki": "Hanfu",
-  "card": "Hanfu",
-  "q": "hanfu"
+  "card": "Hanfu"
  },
  "tr_maoanzug": {
   "wiki": "Zhongshan-Anzug",
-  "card": "Mao-Anzug",
-  "q": "Mao suit Zhongshan"
+  "card": "Mao-Anzug"
  },
  "tr_tangzhuang": {
   "wiki": "Tangzhuang",
-  "card": "Tang-Jacke",
-  "q": "tangzhuang jacket"
+  "card": "Tang-Jacke"
  },
  "tr_turban": {
   "wiki": "Turban",
-  "card": "Turban",
-  "q": "turban"
+  "card": "Turban"
  },
  "tr_sherwani": {
   "wiki": "Sherwani",
-  "card": "Sherwani",
-  "q": "sherwani"
+  "card": "Sherwani"
  },
  "tr_dhoti": {
   "wiki": "Dhoti",
-  "card": "Dhoti",
-  "q": "dhoti"
+  "card": "Dhoti"
  },
  "tr_sari": {
   "wiki": "Sari",
-  "card": "Sari",
-  "q": "sari"
+  "card": "Sari"
  },
  "tr_aodai": {
   "wiki": "Áo dài",
-  "card": "Áo dài",
-  "q": "ao dai"
+  "card": "Áo dài"
  },
  "tr_nonla": {
   "wiki": "Nón lá",
-  "card": "Nón lá",
-  "q": "non la conical hat"
+  "card": "Nón lá"
  },
  "tr_uschanka": {
   "wiki": "Uschanka",
-  "card": "Uschanka",
-  "q": "ushanka"
+  "card": "Uschanka"
  },
  "tr_kokoschnik": {
   "wiki": "Kokoschnik",
-  "card": "Kokoschnik",
-  "q": "kokoshnik"
+  "card": "Kokoschnik"
  },
  "tr_walenki": {
   "wiki": "Walenki",
-  "card": "Walenki",
-  "q": "valenki felt boots"
+  "card": "Walenki"
  },
  "tr_fes": {
   "wiki": "Fes (Kopfbedeckung)",
-  "card": "Fes",
-  "q": "fez hat"
+  "card": "Fes"
  },
  "tr_kaftan": {
   "wiki": "Kaftan",
-  "card": "Kaftan",
-  "q": "kaftan"
+  "card": "Kaftan"
  },
  "tr_schalwar": {
   "wiki": "Schalwar",
-  "card": "Pluderhose",
-  "q": "shalwar pants"
+  "card": "Pluderhose"
  },
  "tr_fustanella": {
   "wiki": "Fustanella",
-  "card": "Fustanella",
-  "q": "fustanella"
+  "card": "Fustanella"
  },
  "tr_evzonen": {
   "wiki": "Evzonen",
-  "card": "Evzonen",
-  "q": "evzone"
+  "card": "Evzonen"
  },
  "tr_tsarouchia": {
   "wiki": "Tsarouchi",
-  "card": "Pomponschuhe",
-  "q": "tsarouchia shoes"
+  "card": "Pomponschuhe"
  },
  "tr_flamencokleid": {
   "wiki": "Flamencokleid",
-  "card": "Flamencokleid",
-  "q": "traje de flamenca dress"
+  "card": "Flamencokleid"
  },
  "tr_baskenmuetze": {
   "wiki": "Baskenmütze",
-  "card": "Baskenmütze",
-  "q": "beret basque"
+  "card": "Baskenmütze"
  },
  "tr_mantilla": {
   "wiki": "Mantilla",
-  "card": "Mantilla",
-  "q": "mantilla"
+  "card": "Mantilla"
  },
  "tr_sombrero": {
   "wiki": "Sombrero",
-  "card": "Sombrero",
-  "q": "sombrero hat"
+  "card": "Sombrero"
  },
  "tr_charro": {
   "wiki": "Charro",
-  "card": "Charro-Anzug",
-  "q": "charro suit mariachi"
+  "card": "Charro-Anzug"
  },
  "tr_huipil": {
   "wiki": "Huipil",
-  "card": "Huipil",
-  "q": "huipil"
+  "card": "Huipil"
  },
  "tr_chullo": {
   "wiki": "Chullo",
-  "card": "Chullo",
-  "q": "chullo hat"
+  "card": "Chullo"
  },
  "tr_poncho": {
   "wiki": "Poncho",
-  "card": "Poncho",
-  "q": "poncho"
+  "card": "Poncho"
  },
  "tr_pollera": {
   "wiki": "Pollera",
-  "card": "Pollera",
-  "q": "pollera"
+  "card": "Pollera"
  },
  "tr_bunad": {
   "wiki": "Bunad",
-  "card": "Bunad",
-  "q": "bunad"
+  "card": "Bunad"
  },
  "tr_norweger": {
   "wiki": "Norwegerpullover",
-  "card": "Norwegerpullover",
-  "q": "nordic sweater norwegian"
+  "card": "Norwegerpullover"
  },
  "tr_holzschuhe": {
   "wiki": "Holzschuh",
-  "card": "Holzschuhe",
-  "q": "clogs klompen"
+  "card": "Holzschuhe"
  },
  "tr_volendam": {
   "wiki": "Volendam",
-  "card": "Volendamer Tracht",
-  "q": "Volendam traditional costume"
+  "card": "Volendamer Tracht"
  },
  "tr_kilt": {
   "wiki": "Kilt",
-  "card": "Kilt",
-  "q": "kilt"
+  "card": "Kilt"
  },
  "tr_bowler": {
   "wiki": "Bowler (Hut)",
-  "card": "Bowlerhut",
-  "q": "bowler hat"
+  "card": "Bowlerhut"
  },
  "tr_baerenfell": {
   "wiki": "Bärenfellmütze",
-  "card": "Bärenfellmütze",
-  "q": "bearskin cap guard"
+  "card": "Bärenfellmütze"
  },
  "tr_edelweiss": {
   "wiki": "Edelweißhemd",
-  "card": "Edelweißhemd",
-  "q": "edelweiss shirt swiss"
+  "card": "Edelweißhemd"
  },
  "tr_appenzeller": {
   "wiki": "Appenzeller Tracht",
-  "card": "Appenzeller Tracht",
-  "q": "Appenzell costume"
+  "card": "Appenzeller Tracht"
  },
  "tr_dirndl": {
   "wiki": "Dirndl",
-  "card": "Dirndl",
-  "q": "dirndl"
+  "card": "Dirndl"
  },
  "tr_lederhose": {
   "wiki": "Lederhose",
-  "card": "Lederhose",
-  "q": "lederhosen"
+  "card": "Lederhose"
  },
  "tr_bollenhut": {
   "wiki": "Bollenhut",
-  "card": "Bollenhut",
-  "q": "Bollenhut"
+  "card": "Bollenhut"
  },
  "tr_janker": {
   "wiki": "Janker",
-  "card": "Janker",
-  "q": "Trachtenjanker"
+  "card": "Janker"
  },
  "tr_sorben": {
   "wiki": "Sorbische Tracht",
-  "card": "Sorbische Tracht",
-  "q": "Sorbian costume"
+  "card": "Sorbische Tracht"
  },
  "tr_spreewald": {
   "wiki": "Spreewälder Tracht",
-  "card": "Spreewälder Tracht",
-  "q": "Spreewald costume"
+  "card": "Spreewälder Tracht"
  },
  "tr_schwaelmer": {
   "wiki": "Schwälmer Tracht",
-  "card": "Schwälmer Tracht",
-  "q": "Schwalm costume"
+  "card": "Schwälmer Tracht"
  },
  "tr_hanbok": {
   "wiki": "Hanbok",
-  "card": "Hanbok",
-  "q": "hanbok"
+  "card": "Hanbok"
  },
  "tr_gamsbart": {
   "wiki": "Gamsbart",
-  "card": "Gamsbarthut",
-  "q": "Gamsbart hat"
+  "card": "Gamsbarthut"
  },
  "tr_kosoken": {
   "wiki": "Papacha",
-  "card": "Papacha",
-  "q": "papakha hat"
+  "card": "Papacha"
  },
  "tr_tirolerhut": {
   "wiki": "Tirolerhut",
-  "card": "Tirolerhut",
-  "q": "Tyrolean hat"
+  "card": "Tirolerhut"
  }
 }
