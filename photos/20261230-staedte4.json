@@ -1,197 +1,158 @@
 {
  "s4_hameln": {
   "wiki": "Hameln",
-  "q": "Hameln Altstadt Hochzeitshaus",
   "card": "Hameln"
  },
  "s4_bonn": {
   "wiki": "Bonn",
-  "q": "Bonn Münster Marktplatz",
   "card": "Bonn"
  },
  "s4_karlsruhe": {
   "wiki": "Karlsruhe",
-  "q": "Karlsruhe Schloss",
   "card": "Karlsruhe"
  },
  "s4_bamberg": {
   "wiki": "Bamberg",
-  "q": "Bamberg Altes Rathaus",
   "card": "Bamberg"
  },
  "s4_passau": {
   "wiki": "Passau",
-  "q": "Passau Dreiflüssestadt",
   "card": "Passau"
  },
  "s4_ingolstadt": {
   "wiki": "Ingolstadt",
-  "q": "Ingolstadt Neues Schloss",
   "card": "Ingolstadt"
  },
  "s4_quedlinburg": {
   "wiki": "Quedlinburg",
-  "q": "Quedlinburg Fachwerk Marktplatz",
   "card": "Quedlinburg"
  },
  "s4_dessau": {
   "wiki": "Dessau-Roßlau",
-  "q": "Bauhaus Dessau",
   "card": "Dessau"
  },
  "s4_worms": {
   "wiki": "Worms",
-  "q": "Worms Dom",
   "card": "Worms"
  },
  "s4_giessen": {
   "wiki": "Gießen",
-  "q": "Gießen Stadt",
   "card": "Gießen"
  },
  "s4_westerland": {
   "wiki": "Westerland (Sylt)",
-  "q": "Westerland Sylt Strand",
   "card": "Westerland"
  },
  "s4_neubrandenburg": {
   "wiki": "Neubrandenburg",
-  "q": "Neubrandenburg Stadtmauer Treptower Tor",
   "card": "Neubrandenburg"
  },
  "s4_gotha": {
   "wiki": "Gotha",
-  "q": "Gotha Schloss Friedenstein",
   "card": "Gotha"
  },
  "s4_voelklingen": {
   "wiki": "Völklingen",
-  "q": "Völklinger Hütte",
   "card": "Völklingen"
  },
  "s4_homburg": {
   "wiki": "Homburg (Saar)",
-  "q": "Homburg Saar Schlossberghöhlen",
   "card": "Homburg"
  },
  "s4_eisenhuettenstadt": {
   "wiki": "Eisenhüttenstadt",
-  "q": "Eisenhüttenstadt",
   "card": "Eisenhüttenstadt"
  },
  "s4_heidelberg": {
   "wiki": "Heidelberg",
-  "q": "Heidelberg Alte Brücke Schloss",
   "card": "Heidelberg"
  },
  "s4_ulm": {
   "wiki": "Ulm",
-  "q": "Ulm Münster",
   "card": "Ulm"
  },
  "s4_goettingen": {
   "wiki": "Göttingen",
-  "q": "Göttingen Gänseliesel",
   "card": "Göttingen"
  },
  "s4_aachen": {
   "wiki": "Aachen",
-  "q": "Aachen Dom",
   "card": "Aachen"
  },
  "s4_marburg": {
   "wiki": "Marburg",
-  "q": "Marburg Oberstadt",
   "card": "Marburg"
  },
  "s4_duisburg": {
   "wiki": "Duisburg",
-  "q": "Duisburg Innenhafen",
   "card": "Duisburg"
  },
  "s4_lueneburg": {
   "wiki": "Lüneburg",
-  "q": "Lüneburg Am Sande",
   "card": "Lüneburg"
  },
  "s4_hildesheim": {
   "wiki": "Hildesheim",
-  "q": "Hildesheim Marktplatz Knochenhauer-Amtshaus",
   "card": "Hildesheim"
  },
  "s4_tuebingen": {
   "wiki": "Tübingen",
-  "q": "Tübingen Neckarfront",
   "card": "Tübingen"
  },
  "s4_badenbaden": {
   "wiki": "Baden-Baden",
-  "q": "Baden-Baden Kurhaus",
   "card": "Baden-Baden"
  },
  "s4_heilbronn": {
   "wiki": "Heilbronn",
-  "q": "Heilbronn Rathaus",
   "card": "Heilbronn"
  },
  "s4_erlangen": {
   "wiki": "Erlangen",
-  "q": "Erlangen Schloss",
   "card": "Erlangen"
  },
  "s4_rothenburg": {
   "wiki": "Rothenburg ob der Tauber",
-  "q": "Rothenburg ob der Tauber Plönlein",
   "card": "Rothenburg"
  },
  "s4_naumburg": {
   "wiki": "Naumburg (Saale)",
-  "q": "Naumburger Dom",
   "card": "Naumburg"
  },
  "s4_wuppertal": {
   "wiki": "Wuppertal",
-  "q": "Wuppertaler Schwebebahn",
   "card": "Wuppertal"
  },
  "s4_cuxhaven": {
   "wiki": "Cuxhaven",
-  "q": "Cuxhaven Alte Liebe",
   "card": "Cuxhaven"
  },
  "s4_saarlouis": {
   "wiki": "Saarlouis",
-  "q": "Saarlouis Großer Markt",
   "card": "Saarlouis"
  },
  "s4_stralsund": {
   "wiki": "Stralsund",
-  "q": "Stralsund Rathaus",
   "card": "Stralsund"
  },
  "s4_halberstadt": {
   "wiki": "Halberstadt",
-  "q": "Halberstadt Dom",
   "card": "Halberstadt"
  },
  "s4_eberswalde": {
   "wiki": "Eberswalde",
-  "q": "Eberswalde",
   "card": "Eberswalde"
  },
  "s4_sassnitz": {
   "wiki": "Sassnitz",
-  "q": "Sassnitz Hafen",
   "card": "Sassnitz"
  },
  "s4_ludwigshafen": {
   "wiki": "Ludwigshafen am Rhein",
-  "q": "Ludwigshafen BASF Rhein",
   "card": "Ludwigshafen"
  },
  "s4_landau": {
   "wiki": "Landau in der Pfalz",
-  "q": "Landau Pfalz Rathaus",
   "card": "Landau"
  }
 }
