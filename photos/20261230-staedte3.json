@@ -1,0 +1,122 @@
+{
+ "s3_lueneburg": {
+  "wiki": "Lüneburg",
+  "card": "Lüneburg"
+ },
+ "s3_hildesheim": {
+  "wiki": "Hildesheim",
+  "card": "Hildesheim"
+ },
+ "s3_tuebingen": {
+  "wiki": "Tübingen",
+  "card": "Tübingen"
+ },
+ "s3_badenbaden": {
+  "wiki": "Baden-Baden",
+  "card": "Baden-Baden"
+ },
+ "s3_heilbronn": {
+  "wiki": "Heilbronn",
+  "card": "Heilbronn"
+ },
+ "s3_erlangen": {
+  "wiki": "Erlangen",
+  "card": "Erlangen"
+ },
+ "s3_fuerth": {
+  "wiki": "Fürth",
+  "card": "Fürth"
+ },
+ "s3_rothenburg": {
+  "wiki": "Rothenburg ob der Tauber",
+  "card": "Rothenburg"
+ },
+ "s3_landshut": {
+  "wiki": "Landshut",
+  "card": "Landshut"
+ },
+ "s3_regensburg2": {
+  "wiki": "Straubing",
+  "card": "Straubing"
+ },
+ "s3_naumburg": {
+  "wiki": "Naumburg (Saale)",
+  "card": "Naumburg"
+ },
+ "s3_halberstadt": {
+  "wiki": "Halberstadt",
+  "card": "Halberstadt"
+ },
+ "s3_merseburg": {
+  "wiki": "Merseburg",
+  "card": "Merseburg"
+ },
+ "s3_dessau2": {
+  "wiki": "Dessau",
+  "card": "Dessau"
+ },
+ "s3_quedlinburg2": {
+  "wiki": "Quedlinburg",
+  "card": "Quedlinburg"
+ },
+ "s3_hameln2": {
+  "wiki": "Hameln",
+  "card": "Hameln"
+ },
+ "s3_worms2": {
+  "wiki": "Worms",
+  "card": "Worms"
+ },
+ "s3_karlsruhe2": {
+  "wiki": "Karlsruhe",
+  "card": "Karlsruhe"
+ },
+ "s3_ludwigshafen": {
+  "wiki": "Ludwigshafen am Rhein",
+  "card": "Ludwigshafen"
+ },
+ "s3_landau": {
+  "wiki": "Landau in der Pfalz",
+  "card": "Landau"
+ },
+ "s3_muehlhausen": {
+  "wiki": "Mühlhausen/Thüringen",
+  "card": "Mühlhausen"
+ },
+ "s3_nordhausen": {
+  "wiki": "Nordhausen",
+  "card": "Nordhausen"
+ },
+ "s3_eberswalde": {
+  "wiki": "Eberswalde",
+  "card": "Eberswalde"
+ },
+ "s3_cuxhaven": {
+  "wiki": "Cuxhaven",
+  "card": "Cuxhaven"
+ },
+ "s3_flensburg2": {
+  "wiki": "Heide (Holstein)",
+  "card": "Heide"
+ },
+ "s3_wuppertal": {
+  "wiki": "Wuppertal",
+  "card": "Wuppertal"
+ },
+ "s3_wetzlar": {
+  "wiki": "Wetzlar",
+  "card": "Wetzlar"
+ },
+ "s3_ingolstadt2": {
+  "wiki": "Ingolstadt",
+  "card": "Ingolstadt"
+ },
+ "s3_stralsund2": {
+  "wiki": "Sassnitz",
+  "card": "Sassnitz"
+ },
+ "s3_saarlouis2": {
+  "wiki": "Saarlouis",
+  "card": "Saarlouis"
+ }
+}
