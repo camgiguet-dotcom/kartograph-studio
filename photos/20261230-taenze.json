@@ -1,0 +1,267 @@
+{
+ "tz_samba": {
+  "wiki": "Samba (Tanz)",
+  "card": "Samba",
+  "q": "samba carnival dancer Rio"
+ },
+ "tz_lambada": {
+  "wiki": "Lambada",
+  "card": "Lambada",
+  "q": "lambada dance"
+ },
+ "tz_capoeira": {
+  "wiki": "Capoeira",
+  "card": "Capoeira",
+  "q": "capoeira roda"
+ },
+ "tz_tango": {
+  "wiki": "Tango Argentino",
+  "card": "Tango",
+  "q": "tango argentino dancers"
+ },
+ "tz_milonga": {
+  "wiki": "Milonga",
+  "card": "Milonga",
+  "q": "milonga dance"
+ },
+ "tz_rumba": {
+  "wiki": "Rumba (Gesellschaftstanz)",
+  "card": "Rumba",
+  "q": "rumba dance cuba"
+ },
+ "tz_mambo": {
+  "wiki": "Mambo",
+  "card": "Mambo",
+  "q": "mambo dance"
+ },
+ "tz_chacha": {
+  "wiki": "Cha-Cha-Cha",
+  "card": "Cha-Cha-Cha",
+  "q": "cha-cha-cha dance"
+ },
+ "tz_conga": {
+  "wiki": "Conga (Tanz)",
+  "card": "Conga",
+  "q": "conga line dance"
+ },
+ "tz_salsa": {
+  "wiki": "Salsa (Tanz)",
+  "card": "Salsa",
+  "q": "salsa dance"
+ },
+ "tz_merengue": {
+  "wiki": "Merengue (Tanz)",
+  "card": "Merengue",
+  "q": "merengue dance dominican"
+ },
+ "tz_bachata": {
+  "wiki": "Bachata",
+  "card": "Bachata",
+  "q": "bachata dance"
+ },
+ "tz_foxtrott": {
+  "wiki": "Foxtrott",
+  "card": "Foxtrott",
+  "q": "foxtrot ballroom dance"
+ },
+ "tz_charleston": {
+  "wiki": "Charleston (Tanz)",
+  "card": "Charleston",
+  "q": "charleston dance"
+ },
+ "tz_breakdance": {
+  "wiki": "Breakdance",
+  "card": "Breakdance",
+  "q": "breakdance bboy"
+ },
+ "tz_moonwalk": {
+  "wiki": "Moonwalk (Tanz)",
+  "card": "Moonwalk",
+  "q": "moonwalk Michael Jackson dance"
+ },
+ "tz_stepptanz": {
+  "wiki": "Stepptanz",
+  "card": "Stepptanz",
+  "q": "tap dance"
+ },
+ "tz_riverdance": {
+  "wiki": "Riverdance",
+  "card": "Riverdance",
+  "q": "Riverdance"
+ },
+ "tz_irish": {
+  "wiki": "Irish Dance",
+  "card": "Irish Dance",
+  "q": "irish step dance"
+ },
+ "tz_quickstep": {
+  "wiki": "Quickstep",
+  "card": "Quickstep",
+  "q": "quickstep ballroom"
+ },
+ "tz_walzer_eng": {
+  "wiki": "Langsamer Walzer",
+  "card": "Langsamer Walzer",
+  "q": "english waltz ballroom"
+ },
+ "tz_highland": {
+  "wiki": "Highland Dance",
+  "card": "Highland Dance",
+  "q": "highland dance"
+ },
+ "tz_cancan": {
+  "wiki": "Cancan",
+  "card": "Cancan",
+  "q": "cancan dancers"
+ },
+ "tz_menuett": {
+  "wiki": "Menuett",
+  "card": "Menuett",
+  "q": "minuet dance"
+ },
+ "tz_quadrille": {
+  "wiki": "Quadrille",
+  "card": "Quadrille",
+  "q": "quadrille dance"
+ },
+ "tz_flamenco": {
+  "wiki": "Flamenco",
+  "card": "Flamenco",
+  "q": "flamenco dancer"
+ },
+ "tz_pasodoble": {
+  "wiki": "Paso doble",
+  "card": "Paso Doble",
+  "q": "paso doble dance"
+ },
+ "tz_macarena": {
+  "wiki": "Macarena",
+  "card": "Macarena",
+  "q": "macarena dance"
+ },
+ "tz_sevillanas": {
+  "wiki": "Sevillanas",
+  "card": "Sevillanas",
+  "q": "sevillanas dance"
+ },
+ "tz_bollywood": {
+  "wiki": "Bollywood",
+  "card": "Bollywood-Tanz",
+  "q": "bollywood dance"
+ },
+ "tz_bhangra": {
+  "wiki": "Bhangra",
+  "card": "Bhangra",
+  "q": "bhangra dance"
+ },
+ "tz_bharata": {
+  "wiki": "Bharatanatyam",
+  "card": "Bharatanatyam",
+  "q": "bharatanatyam"
+ },
+ "tz_kasatschok": {
+  "wiki": "Kasatschok",
+  "card": "Kasatschok",
+  "q": "kazachok russian dance"
+ },
+ "tz_schwanensee": {
+  "wiki": "Schwanensee",
+  "card": "Schwanensee",
+  "q": "Swan Lake ballet"
+ },
+ "tz_nussknacker": {
+  "wiki": "Der Nussknacker (Ballett)",
+  "card": "Nussknacker",
+  "q": "Nutcracker ballet"
+ },
+ "tz_polonaise": {
+  "wiki": "Polonaise",
+  "card": "Polonaise",
+  "q": "polonaise dance"
+ },
+ "tz_mazurka": {
+  "wiki": "Mazurka",
+  "card": "Mazurka",
+  "q": "mazurka dance"
+ },
+ "tz_wienerwalzer": {
+  "wiki": "Wiener Walzer",
+  "card": "Wiener Walzer",
+  "q": "viennese waltz"
+ },
+ "tz_laendler": {
+  "wiki": "Ländler",
+  "card": "Ländler",
+  "q": "Ländler dance"
+ },
+ "tz_schuhplattler": {
+  "wiki": "Schuhplattler",
+  "card": "Schuhplattler",
+  "q": "Schuhplattler"
+ },
+ "tz_tanzmariechen": {
+  "wiki": "Tanzmariechen",
+  "card": "Tanzmariechen",
+  "q": "Tanzmariechen Karneval"
+ },
+ "tz_tanztheater": {
+  "wiki": "Tanztheater",
+  "card": "Tanztheater",
+  "q": "Pina Bausch Tanztheater"
+ },
+ "tz_rheinlaender": {
+  "wiki": "Rheinländer (Tanz)",
+  "card": "Rheinländer",
+  "q": "Rheinländer folk dance"
+ },
+ "tz_hula": {
+  "wiki": "Hula",
+  "card": "Hula",
+  "q": "hula dancer"
+ },
+ "tz_haka": {
+  "wiki": "Haka",
+  "card": "Haka",
+  "q": "haka maori"
+ },
+ "tz_sirtaki": {
+  "wiki": "Sirtaki",
+  "card": "Sirtaki",
+  "q": "sirtaki dance"
+ },
+ "tz_ententanz": {
+  "wiki": "Ententanz",
+  "card": "Ententanz",
+  "q": "Ententanz"
+ },
+ "tz_baucht": {
+  "wiki": "Bauchtanz",
+  "card": "Bauchtanz",
+  "q": "belly dance"
+ },
+ "tz_csardas": {
+  "wiki": "Csárdás",
+  "card": "Csárdás",
+  "q": "csardas dance"
+ },
+ "tz_gangnam": {
+  "wiki": "Gangnam Style",
+  "card": "Gangnam Style",
+  "q": "Psy Gangnam Style"
+ },
+ "tz_tarantella": {
+  "wiki": "Tarantella",
+  "card": "Tarantella",
+  "q": "tarantella dance"
+ },
+ "tz_twist": {
+  "wiki": "Twist (Tanz)",
+  "card": "Twist",
+  "q": "twist dance"
+ },
+ "tz_jive": {
+  "wiki": "Jive (Tanz)",
+  "card": "Jive",
+  "q": "jive dance"
+ }
+}

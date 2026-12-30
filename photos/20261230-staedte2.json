@@ -1,0 +1,247 @@
+{
+ "s2_wolfsburg": {
+  "wiki": "Wolfsburg",
+  "card": "Wolfsburg",
+  "q": "Wolfsburg"
+ },
+ "s2_goettingen": {
+  "wiki": "Göttingen",
+  "card": "Göttingen",
+  "q": "Göttingen"
+ },
+ "s2_hameln": {
+  "wiki": "Hameln",
+  "card": "Hameln",
+  "q": "Hameln"
+ },
+ "s2_oldenburg": {
+  "wiki": "Oldenburg (Oldb)",
+  "card": "Oldenburg",
+  "q": "Oldenburg Lappan"
+ },
+ "s2_aachen": {
+  "wiki": "Aachen",
+  "card": "Aachen",
+  "q": "Aachen"
+ },
+ "s2_muenster": {
+  "wiki": "Münster",
+  "card": "Münster",
+  "q": "Münster Westfalen"
+ },
+ "s2_bielefeld": {
+  "wiki": "Bielefeld",
+  "card": "Bielefeld",
+  "q": "Bielefeld"
+ },
+ "s2_bonn": {
+  "wiki": "Bonn",
+  "card": "Bonn",
+  "q": "Bonn"
+ },
+ "s2_duisburg": {
+  "wiki": "Duisburg",
+  "card": "Duisburg",
+  "q": "Duisburg"
+ },
+ "s2_marburg": {
+  "wiki": "Marburg",
+  "card": "Marburg",
+  "q": "Marburg"
+ },
+ "s2_fulda": {
+  "wiki": "Fulda",
+  "card": "Fulda",
+  "q": "Fulda"
+ },
+ "s2_hanau": {
+  "wiki": "Hanau",
+  "card": "Hanau",
+  "q": "Hanau"
+ },
+ "s2_giessen": {
+  "wiki": "Gießen",
+  "card": "Gießen",
+  "q": "Gießen"
+ },
+ "s2_worms": {
+  "wiki": "Worms",
+  "card": "Worms",
+  "q": "Worms"
+ },
+ "s2_speyer": {
+  "wiki": "Speyer",
+  "card": "Speyer",
+  "q": "Speyer"
+ },
+ "s2_kaiserslautern": {
+  "wiki": "Kaiserslautern",
+  "card": "Kaiserslautern",
+  "q": "Kaiserslautern"
+ },
+ "s2_voelklingen": {
+  "wiki": "Völklingen",
+  "card": "Völklingen",
+  "q": "Völklingen"
+ },
+ "s2_neunkirchen": {
+  "wiki": "Neunkirchen (Saar)",
+  "card": "Neunkirchen",
+  "q": "Neunkirchen Saar"
+ },
+ "s2_homburg": {
+  "wiki": "Homburg (Saar)",
+  "card": "Homburg",
+  "q": "Homburg Saar"
+ },
+ "s2_heidelberg": {
+  "wiki": "Heidelberg",
+  "card": "Heidelberg",
+  "q": "Heidelberg"
+ },
+ "s2_karlsruhe": {
+  "wiki": "Karlsruhe",
+  "card": "Karlsruhe",
+  "q": "Karlsruhe"
+ },
+ "s2_mannheim": {
+  "wiki": "Mannheim",
+  "card": "Mannheim",
+  "q": "Mannheim"
+ },
+ "s2_ulm": {
+  "wiki": "Ulm",
+  "card": "Ulm",
+  "q": "Ulm"
+ },
+ "s2_konstanz": {
+  "wiki": "Konstanz",
+  "card": "Konstanz",
+  "q": "Konstanz"
+ },
+ "s2_wuerzburg": {
+  "wiki": "Würzburg",
+  "card": "Würzburg",
+  "q": "Würzburg"
+ },
+ "s2_bamberg": {
+  "wiki": "Bamberg",
+  "card": "Bamberg",
+  "q": "Bamberg"
+ },
+ "s2_bayreuth": {
+  "wiki": "Bayreuth",
+  "card": "Bayreuth",
+  "q": "Bayreuth"
+ },
+ "s2_passau": {
+  "wiki": "Passau",
+  "card": "Passau",
+  "q": "Passau"
+ },
+ "s2_ingolstadt": {
+  "wiki": "Ingolstadt",
+  "card": "Ingolstadt",
+  "q": "Ingolstadt"
+ },
+ "s2_eisenach": {
+  "wiki": "Eisenach",
+  "card": "Eisenach",
+  "q": "Eisenach"
+ },
+ "s2_gotha": {
+  "wiki": "Gotha",
+  "card": "Gotha",
+  "q": "Gotha"
+ },
+ "s2_gera": {
+  "wiki": "Gera",
+  "card": "Gera",
+  "q": "Gera"
+ },
+ "s2_goerlitz": {
+  "wiki": "Görlitz",
+  "card": "Görlitz",
+  "q": "Görlitz"
+ },
+ "s2_meissen": {
+  "wiki": "Meißen",
+  "card": "Meißen",
+  "q": "Meißen"
+ },
+ "s2_zwickau": {
+  "wiki": "Zwickau",
+  "card": "Zwickau",
+  "q": "Zwickau"
+ },
+ "s2_plauen": {
+  "wiki": "Plauen",
+  "card": "Plauen",
+  "q": "Plauen"
+ },
+ "s2_wittenberg": {
+  "wiki": "Lutherstadt Wittenberg",
+  "card": "Wittenberg",
+  "q": "Wittenberg"
+ },
+ "s2_quedlinburg": {
+  "wiki": "Quedlinburg",
+  "card": "Quedlinburg",
+  "q": "Quedlinburg"
+ },
+ "s2_dessau": {
+  "wiki": "Dessau-Roßlau",
+  "card": "Dessau",
+  "q": "Dessau Bauhaus"
+ },
+ "s2_potsdam": {
+  "wiki": "Potsdam",
+  "card": "Potsdam",
+  "q": "Potsdam"
+ },
+ "s2_oranienburg": {
+  "wiki": "Oranienburg",
+  "card": "Oranienburg",
+  "q": "Oranienburg"
+ },
+ "s2_eisenhuettenstadt": {
+  "wiki": "Eisenhüttenstadt",
+  "card": "Eisenhüttenstadt",
+  "q": "Eisenhüttenstadt"
+ },
+ "s2_wismar": {
+  "wiki": "Wismar",
+  "card": "Wismar",
+  "q": "Wismar"
+ },
+ "s2_greifswald": {
+  "wiki": "Greifswald",
+  "card": "Greifswald",
+  "q": "Greifswald"
+ },
+ "s2_neubrandenburg": {
+  "wiki": "Neubrandenburg",
+  "card": "Neubrandenburg",
+  "q": "Neubrandenburg"
+ },
+ "s2_husum": {
+  "wiki": "Husum",
+  "card": "Husum",
+  "q": "Husum"
+ },
+ "s2_westerland": {
+  "wiki": "Westerland",
+  "card": "Westerland",
+  "q": "Westerland Sylt"
+ },
+ "s2_eckernfoerde": {
+  "wiki": "Eckernförde",
+  "card": "Eckernförde",
+  "q": "Eckernförde"
+ },
+ "s2_neumuenster": {
+  "wiki": "Neumünster",
+  "card": "Neumünster",
+  "q": "Neumünster"
+ }
+}
