@@ -119,11 +119,15 @@
   0,
   "C"
  ],
- "tr_janker": [
+ "tr_hanfu": [
   0,
   "C"
  ],
- "tr_schwaelmer": [
+ "tr_dhoti": [
+  1,
+  "C"
+ ],
+ "tr_tirolerhut": [
   0,
   "C"
  ]
