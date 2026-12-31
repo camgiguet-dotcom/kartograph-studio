@@ -44,5 +44,48 @@
    "url": "https://commons.wikimedia.org/wiki/File:Tropical_Islands_Halbe_22.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tropical_Islands_Halbe_22.jpg/1280px-Tropical_Islands_Halbe_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "fp3_babelsberg": [
+  {
+   "title": "File:Filmstudio Babelsberg Eingang.jpg",
+   "lic": "Public domain",
+   "artist": "Unify",
+   "url": "https://commons.wikimedia.org/wiki/File:Filmstudio_Babelsberg_Eingang.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Filmstudio_Babelsberg_Eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "fp3_belantis": [
+  {
+   "title": "File:Belantis 008.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Wolkenkratzer",
+   "url": "https://commons.wikimedia.org/wiki/File:Belantis_008.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Belantis_008.jpg/1280px-Belantis_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Zwenkau - Belantis 11 ies.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Frank Vincentz",
+   "url": "https://commons.wikimedia.org/wiki/File:Zwenkau_-_Belantis_11_ies.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Zwenkau_-_Belantis_11_ies.jpg/1280px-Zwenkau_-_Belantis_11_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "fp3_plohn": [
+  {
+   "title": "File:Eingang des Freizeitparks Plohn.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Tobiasi0",
+   "url": "https://commons.wikimedia.org/wiki/File:Eingang_des_Freizeitparks_Plohn.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Eingang_des_Freizeitparks_Plohn.jpg/1280px-Eingang_des_Freizeitparks_Plohn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "fp3_elbauen": [
+  {
+   "title": "File:Blick über den Elbauenpark.JPG",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Husky22",
+   "url": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_den_Elbauenpark.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Blick_%C3%BCber_den_Elbauenpark.JPG/1280px-Blick_%C3%BCber_den_Elbauenpark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
