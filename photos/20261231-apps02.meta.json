@@ -1,0 +1,32 @@
+{
+ "ap_booking": [
+  {
+   "title": "File:Booking.com HQ.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Khaledattalla",
+   "url": "https://commons.wikimedia.org/wiki/File:Booking.com_HQ.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Booking.com_HQ.jpg/1280px-Booking.com_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "ap_lieferando": [
+  {
+   "title": "File:Ein Fahrrad von Lieferando.at (50831546387).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Ivan Radic",
+   "url": "https://commons.wikimedia.org/wiki/File:Ein_Fahrrad_von_Lieferando.at_(50831546387).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ein_Fahrrad_von_Lieferando.at_%2850831546387%29.jpg/1280px-Ein_Fahrrad_von_Lieferando.at_%2850831546387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "ap_shazam": [],
+ "ap_revolut": [
+  {
+   "title": "File:London Revolut.jpg",
+   "lic": "CC0",
+   "artist": "Boubloub",
+   "url": "https://commons.wikimedia.org/wiki/File:London_Revolut.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/London_Revolut.jpg/1280px-London_Revolut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "ap_skyscanner": [],
+ "ap_deliveroo": []
+}
