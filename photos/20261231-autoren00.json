@@ -1,0 +1,26 @@
+{
+ "au3_shakespeare": {
+  "wiki": "William Shakespeare",
+  "card": "William Shakespeare"
+ },
+ "au3_rowling": {
+  "wiki": "J. K. Rowling",
+  "card": "J. K. Rowling"
+ },
+ "au3_tolkien": {
+  "wiki": "J. R. R. Tolkien",
+  "card": "J. R. R. Tolkien"
+ },
+ "au3_christie": {
+  "wiki": "Agatha Christie",
+  "card": "Agatha Christie"
+ },
+ "au3_stoker": {
+  "wiki": "Bram Stoker",
+  "card": "Bram Stoker"
+ },
+ "au3_swift": {
+  "wiki": "Jonathan Swift",
+  "card": "Jonathan Swift"
+ }
+}

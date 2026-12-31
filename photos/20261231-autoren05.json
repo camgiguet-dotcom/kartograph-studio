@@ -1,0 +1,26 @@
+{
+ "au3_larsson": {
+  "wiki": "Stieg Larsson",
+  "card": "Stieg Larsson"
+ },
+ "au3_mankell": {
+  "wiki": "Henning Mankell",
+  "card": "Henning Mankell"
+ },
+ "au3_nesbo": {
+  "wiki": "Jo Nesbø",
+  "card": "Jo Nesbø"
+ },
+ "au3_ibsen": {
+  "wiki": "Henrik Ibsen",
+  "card": "Henrik Ibsen"
+ },
+ "au3_andersen": {
+  "wiki": "Hans Christian Andersen",
+  "card": "Hans Christian Andersen"
+ },
+ "au3_blixen": {
+  "wiki": "Karen Blixen",
+  "card": "Karen Blixen"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "au3_homer": {
+  "wiki": "Homer",
+  "card": "Homer"
+ },
+ "au3_sophokles": {
+  "wiki": "Sophokles",
+  "card": "Sophokles"
+ },
+ "au3_king": {
+  "wiki": "Stephen King",
+  "card": "Stephen King"
+ },
+ "au3_twain": {
+  "wiki": "Mark Twain",
+  "card": "Mark Twain"
+ },
+ "au3_hemingway": {
+  "wiki": "Ernest Hemingway",
+  "card": "Ernest Hemingway"
+ },
+ "au3_brown": {
+  "wiki": "Dan Brown",
+  "card": "Dan Brown"
+ }
+}
