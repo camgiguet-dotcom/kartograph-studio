@@ -44,5 +44,40 @@
    "url": "https://commons.wikimedia.org/wiki/File:UniversumBremen.JPG",
    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/UniversumBremen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
- ]
+ ],
+ "fp3_klimahaus": [
+  {
+   "title": "File:Bremerhaven - Havenwelten - 2010.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Till F. Teenck",
+   "url": "https://commons.wikimedia.org/wiki/File:Bremerhaven_-_Havenwelten_-_2010.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Bremerhaven_-_Havenwelten_-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "fp3_spacepark": [
+  {
+   "title": "File:Einkaufszentrum Waterfront, Bremen.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Olga Ernst",
+   "url": "https://commons.wikimedia.org/wiki/File:Einkaufszentrum_Waterfront,_Bremen.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Einkaufszentrum_Waterfront%2C_Bremen.jpg/1280px-Einkaufszentrum_Waterfront%2C_Bremen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "fp3_hansapark": [
+  {
+   "title": "File:HP entrance.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Trifonneke",
+   "url": "https://commons.wikimedia.org/wiki/File:HP_entrance.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/HP_entrance.jpg/1280px-HP_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Hansapark1.jpg",
+   "lic": "CC BY 2.5",
+   "artist": "Wolfgang Hägele",
+   "url": "https://commons.wikimedia.org/wiki/File:Hansapark1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hansapark1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "fp3_sealifetimm": []
 }
