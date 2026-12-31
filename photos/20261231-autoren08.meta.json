@@ -1,0 +1,52 @@
+{
+ "au3_dickens": [
+  {
+   "title": "File:Charlesdickens.jpg",
+   "lic": "Public domain",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Charlesdickens.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Charlesdickens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Dickens Gurney head.jpg",
+   "lic": "Public domain",
+   "artist": "Jeremiah Gurney",
+   "url": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dickens_Gurney_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "au3_orwell": [
+  {
+   "title": "File:George Orwell press photo.jpg",
+   "lic": "Public domain",
+   "artist": "Branch of the National Union of Journalists (BNUJ).",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/George_Orwell_press_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "au3_marquez": [
+  {
+   "title": "File:Gabriel Garcia Marquez.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Jose Lara",
+   "url": "https://commons.wikimedia.org/wiki/File:Gabriel_Garcia_Marquez.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Gabriel_Garcia_Marquez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "au3_coelho": [
+  {
+   "title": "File:Paulo Coelho 2013-10-01 001.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Marvin Zilm",
+   "url": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho_2013-10-01_001.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Paulo_Coelho_2013-10-01_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Paulo Coelho, June 2024.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Lula Oficial",
+   "url": "https://commons.wikimedia.org/wiki/File:Paulo_Coelho,_June_2024.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Paulo_Coelho%2C_June_2024.jpg/1280px-Paulo_Coelho%2C_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
+}
