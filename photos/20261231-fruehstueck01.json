@@ -1,0 +1,26 @@
+{
+ "fs_pantomaca": {
+  "wiki": "Pa amb tomàquet",
+  "q": "pan con tomate"
+ },
+ "fs_cornetto": {
+  "wiki": "Cornetto (Gebäck)",
+  "q": "cornetto italian croissant"
+ },
+ "fs_cappuccino": {
+  "wiki": "Cappuccino",
+  "q": "cappuccino"
+ },
+ "fs_bircher": {
+  "wiki": "Birchermüesli",
+  "q": "Birchermüesli"
+ },
+ "fs_melange": {
+  "wiki": "Wiener Melange",
+  "q": "Wiener Melange coffee"
+ },
+ "fs_pannenkoek": {
+  "wiki": "Pfannkuchen",
+  "q": "Pannenkoeken dutch pancake"
+ }
+}

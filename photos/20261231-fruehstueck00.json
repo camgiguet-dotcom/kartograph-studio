@@ -1,0 +1,26 @@
+{
+ "fs_englishbreakfast": {
+  "wiki": "Full English Breakfast",
+  "q": "full English breakfast"
+ },
+ "fs_porridge": {
+  "wiki": "Porridge",
+  "q": "porridge oats bowl"
+ },
+ "fs_beans": {
+  "wiki": "Baked Beans",
+  "q": "baked beans"
+ },
+ "fs_cornflakes": {
+  "wiki": "Cornflakes",
+  "q": "cornflakes bowl"
+ },
+ "fs_baconeggs": {
+  "wiki": "Bacon and Eggs",
+  "q": "bacon and eggs breakfast"
+ },
+ "fs_cafeaulait": {
+  "wiki": "Milchkaffee",
+  "q": "café au lait"
+ }
+}

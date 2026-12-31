@@ -1,0 +1,32 @@
+{
+ "sg_aurora": {
+  "wiki": "Aurora (Sängerin)",
+  "q": "Aurora Aksnes",
+  "card": "Aurora"
+ },
+ "sg_sigrid": {
+  "wiki": "Sigrid (Sängerin)",
+  "q": "Sigrid singer",
+  "card": "Sigrid"
+ },
+ "sg_caro": {
+  "wiki": "Caro Emerald",
+  "q": "Caro Emerald",
+  "card": "Caro Emerald"
+ },
+ "sg_anouk": {
+  "wiki": "Anouk (Sängerin)",
+  "q": "Anouk singer",
+  "card": "Anouk"
+ },
+ "sg_natalie": {
+  "wiki": "Natalie Imbruglia",
+  "q": "Natalie Imbruglia",
+  "card": "Natalie Imbruglia"
+ },
+ "sg_celia": {
+  "wiki": "Celia Cruz",
+  "q": "Celia Cruz",
+  "card": "Celia Cruz"
+ }
+}

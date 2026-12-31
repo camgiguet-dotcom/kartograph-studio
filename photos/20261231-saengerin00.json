@@ -1,0 +1,32 @@
+{
+ "sg_madonna": {
+  "wiki": "Madonna (Künstlerin)",
+  "q": "Madonna singer",
+  "card": "Madonna"
+ },
+ "sg_whitney": {
+  "wiki": "Whitney Houston",
+  "q": "Whitney Houston",
+  "card": "Whitney Houston"
+ },
+ "sg_avril": {
+  "wiki": "Avril Lavigne",
+  "q": "Avril Lavigne",
+  "card": "Avril Lavigne"
+ },
+ "sg_shania": {
+  "wiki": "Shania Twain",
+  "q": "Shania Twain",
+  "card": "Shania Twain"
+ },
+ "sg_amy": {
+  "wiki": "Amy Winehouse",
+  "q": "Amy Winehouse",
+  "card": "Amy Winehouse"
+ },
+ "sg_ellie": {
+  "wiki": "Ellie Goulding",
+  "q": "Ellie Goulding",
+  "card": "Ellie Goulding"
+ }
+}

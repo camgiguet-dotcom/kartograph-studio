@@ -1,0 +1,32 @@
+{
+ "sg_gloria": {
+  "wiki": "Gloria Estefan",
+  "q": "Gloria Estefan",
+  "card": "Gloria Estefan"
+ },
+ "sg_anitta": {
+  "wiki": "Anitta (Sängerin)",
+  "q": "Anitta singer",
+  "card": "Anitta"
+ },
+ "sg_astrud": {
+  "wiki": "Astrud Gilberto",
+  "q": "Astrud Gilberto",
+  "card": "Astrud Gilberto"
+ },
+ "sg_helenefischer": {
+  "wiki": "Helene Fischer",
+  "q": "Helene Fischer",
+  "card": "Helene Fischer"
+ },
+ "sg_lena": {
+  "wiki": "Lena Meyer-Landrut",
+  "q": "Lena Meyer-Landrut",
+  "card": "Lena Meyer-Landrut"
+ },
+ "sg_marlene": {
+  "wiki": "Marlene Dietrich",
+  "q": "Marlene Dietrich",
+  "card": "Marlene Dietrich"
+ }
+}
