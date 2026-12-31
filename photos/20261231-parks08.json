@@ -1,0 +1,117 @@
+{
+ "fp3_serengeti2": {
+  "wiki": "Serengeti-Park",
+  "q": "Serengeti-Park Hodenhagen",
+  "card": "Serengeti-Park"
+ },
+ "fp3_sealife2": {
+  "wiki": "Sea Life Timmendorfer Strand",
+  "q": "Sea Life Timmendorfer Strand",
+  "card": "Sea Life Timmendorf"
+ },
+ "fp3_legolandb": {
+  "wiki": "Legoland Discovery Centre",
+  "q": "Legoland Discovery Centre Berlin",
+  "card": "Legoland Berlin"
+ },
+ "fp3_tussauds2": {
+  "wiki": "Madame Tussauds Berlin",
+  "q": "Madame Tussauds Berlin",
+  "card": "Madame Tussauds"
+ },
+ "fp3_babelsberg2": {
+  "wiki": "Filmpark Babelsberg",
+  "q": "Filmpark Babelsberg",
+  "card": "Filmpark Babelsberg"
+ },
+ "fp3_meeresaq2": {
+  "wiki": "Meeresaquarium Zella-Mehlis",
+  "q": "Meeresaquarium Zella-Mehlis",
+  "card": "Meeresaquarium"
+ },
+ "fp3_taunus2": {
+  "wiki": "Taunus Wunderland",
+  "q": "Taunus Wunderland Schlangenbad",
+  "card": "Taunus Wunderland"
+ },
+ "fp3_holiday2": {
+  "wiki": "Holiday Park (Haßloch)",
+  "q": "Holiday Park Haßloch",
+  "card": "Holiday Park"
+ },
+ "fp3_playmobil2": {
+  "wiki": "Playmobil-FunPark",
+  "q": "Playmobil FunPark Zirndorf",
+  "card": "Playmobil-FunPark"
+ },
+ "fp3_bavaria2": {
+  "wiki": "Bavaria Filmstadt",
+  "q": "Bavaria Filmstadt Geiselgasteig",
+  "card": "Bavaria Filmstadt"
+ },
+ "fp3_nuerburg2": {
+  "wiki": "Nürburgring",
+  "q": "Nürburgring Nordschleife",
+  "card": "Nürburgring"
+ },
+ "fp3_europapark2": {
+  "wiki": "Europa-Park",
+  "q": "Europa-Park Rust Eingang",
+  "card": "Europa-Park"
+ },
+ "fp3_heidepark2": {
+  "wiki": "Heide Park Soltau",
+  "q": "Heide Park Soltau Colossos",
+  "card": "Heide Park"
+ },
+ "fp3_phantasia2": {
+  "wiki": "Phantasialand",
+  "q": "Phantasialand Brühl",
+  "card": "Phantasialand"
+ },
+ "fp3_legoland2": {
+  "wiki": "Legoland Deutschland",
+  "q": "Legoland Deutschland Günzburg",
+  "card": "Legoland"
+ },
+ "fp3_dom": {
+  "wiki": "Hamburger Dom",
+  "q": "Hamburger Dom",
+  "card": "Hamburger Dom"
+ },
+ "fp3_saurier": {
+  "wiki": "Saurierpark Kleinwelka",
+  "q": "Saurierpark Kleinwelka",
+  "card": "Saurierpark"
+ },
+ "fp3_seaberlin": {
+  "wiki": "Sea Life Berlin",
+  "q": "Sea Life Berlin Aquadom",
+  "card": "Sea Life Berlin"
+ },
+ "fp3_bayernpark": {
+  "wiki": "Bayern-Park",
+  "q": "Bayern-Park Reisbach",
+  "card": "Bayern-Park"
+ },
+ "fp3_irrland": {
+  "wiki": "Irrland",
+  "q": "Irrland Kevelaer",
+  "card": "Irrland"
+ },
+ "fp3_plohn2": {
+  "wiki": "Freizeitpark Plohn",
+  "q": "Freizeitpark Plohn",
+  "card": "Freizeitpark Plohn"
+ },
+ "fp3_hessen2": {
+  "wiki": "Hessenpark",
+  "q": "Hessenpark Neu-Anspach",
+  "card": "Hessenpark"
+ },
+ "fp3_holidayrp": {
+  "wiki": "Eifelpark Gondorf",
+  "q": "Eifelpark Gondorf",
+  "card": "Eifelpark"
+ }
+}
