@@ -1,0 +1,76 @@
+{
+ "au3_larsson": [],
+ "au3_mankell": [
+  {
+   "title": "File:Henning Mankell 3 2011 Shankbone.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "David Shankbone",
+   "url": "https://commons.wikimedia.org/wiki/File:Henning_Mankell_3_2011_Shankbone.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Henning_Mankell_3_2011_Shankbone.jpg/1280px-Henning_Mankell_3_2011_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_nesbo": [
+  {
+   "title": "File:Jo Nesbø1.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Elena Torre",
+   "url": "https://commons.wikimedia.org/wiki/File:Jo_Nesb%C3%B81.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jo_Nesb%C3%B81.jpg/1280px-Jo_Nesb%C3%B81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Jo Nesbo.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Elena Torre",
+   "url": "https://commons.wikimedia.org/wiki/File:Jo_Nesbo.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jo_Nesbo.jpg/1280px-Jo_Nesbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_ibsen": [
+  {
+   "title": "File:Schaarwächter Henrik Ibsen cropped.jpg",
+   "lic": "Public domain",
+   "artist": "Julius Cornelius Schaarwächter",
+   "url": "https://commons.wikimedia.org/wiki/File:Schaarw%C3%A4chter_Henrik_Ibsen_cropped.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Schaarw%C3%A4chter_Henrik_Ibsen_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Ibsen by Olrik.jpg",
+   "lic": "Public domain",
+   "artist": "Henrik Olrik",
+   "url": "https://commons.wikimedia.org/wiki/File:Ibsen_by_Olrik.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ibsen_by_Olrik.jpg/1280px-Ibsen_by_Olrik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_andersen": [
+  {
+   "title": "File:Hans Christian Andersen by Thora Hallager 1869.jpg",
+   "lic": "Public domain",
+   "artist": "Thora Hallager",
+   "url": "https://commons.wikimedia.org/wiki/File:Hans_Christian_Andersen_by_Thora_Hallager_1869.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hans_Christian_Andersen_by_Thora_Hallager_1869.jpg/1280px-Hans_Christian_Andersen_by_Thora_Hallager_1869.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:HCA by Thora Hallager 1869 crop.jpg",
+   "lic": "Public domain",
+   "artist": "Thora Hallager",
+   "url": "https://commons.wikimedia.org/wiki/File:HCA_by_Thora_Hallager_1869_crop.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/HCA_by_Thora_Hallager_1869_crop.jpg/1280px-HCA_by_Thora_Hallager_1869_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_blixen": [
+  {
+   "title": "File:Karen Blixen.jpg",
+   "lic": "Public domain",
+   "artist": "SAS Scandinavian Airlines",
+   "url": "https://commons.wikimedia.org/wiki/File:Karen_Blixen.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Karen_Blixen.jpg/1280px-Karen_Blixen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Karen Blixen cropped from larger original.jpg",
+   "lic": "Public domain",
+   "artist": "By SAS Scandinavian Airlines (http://images.flysas.com) [Public domain], via Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Karen_Blixen_cropped_from_larger_original.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Karen_Blixen_cropped_from_larger_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ]
+}
