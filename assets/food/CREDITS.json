@@ -24759,20 +24759,6 @@
   "https://commons.wikimedia.org/wiki/File:Phaeno_Suedseite_RB.jpg"
  ],
  [
-  "fp3_universum",
-  "File:Universum Bremen085.jpg",
-  "CC BY-SA 3.0",
-  "User:Matthias Süßen",
-  "https://commons.wikimedia.org/wiki/File:Universum_Bremen085.jpg"
- ],
- [
-  "fp3_spacepark",
-  "File:Einkaufszentrum Waterfront, Bremen.jpg",
-  "CC BY-SA 4.0",
-  "Olga Ernst",
-  "https://commons.wikimedia.org/wiki/File:Einkaufszentrum_Waterfront,_Bremen.jpg"
- ],
- [
   "fp3_multimar",
   "File:Multimar eingang.JPG",
   "CC BY-SA 2.0 de",
@@ -24967,5 +24953,33 @@
   "Public domain",
   "Nobel Foundation",
   "https://commons.wikimedia.org/wiki/File:Thomas_Mann_1929.jpg"
+ ],
+ [
+  "fp3_universum",
+  "File:Universum Bremen085.jpg",
+  "CC BY-SA 3.0",
+  "User:Matthias Süßen",
+  "https://commons.wikimedia.org/wiki/File:Universum_Bremen085.jpg"
+ ],
+ [
+  "fp3_klimahaus",
+  "File:Bremerhaven - Havenwelten - 2010.jpg",
+  "CC BY-SA 3.0",
+  "Till F. Teenck",
+  "https://commons.wikimedia.org/wiki/File:Bremerhaven_-_Havenwelten_-_2010.jpg"
+ ],
+ [
+  "fp3_spacepark",
+  "File:Einkaufszentrum Waterfront, Bremen.jpg",
+  "CC BY-SA 4.0",
+  "Olga Ernst",
+  "https://commons.wikimedia.org/wiki/File:Einkaufszentrum_Waterfront,_Bremen.jpg"
+ ],
+ [
+  "fp3_hansapark",
+  "File:Hansapark1.jpg",
+  "CC BY 2.5",
+  "Wolfgang Hägele",
+  "https://commons.wikimedia.org/wiki/File:Hansapark1.jpg"
  ]
 ]
