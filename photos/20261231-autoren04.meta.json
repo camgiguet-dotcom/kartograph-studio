@@ -1,0 +1,70 @@
+{
+ "au3_tokarczuk": [
+  {
+   "title": "File:Olga Tokarczuk (2018).jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Fryta 73 from Strzegom (Wikimedia Commons account: Fryta73)",
+   "url": "https://commons.wikimedia.org/wiki/File:Olga_Tokarczuk_(2018).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Olga_Tokarczuk_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Olga Tokarczuk-9739.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Harald Krichel",
+   "url": "https://commons.wikimedia.org/wiki/File:Olga_Tokarczuk-9739.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Olga_Tokarczuk-9739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "au3_lem": [
+  {
+   "title": "File:Stanisław Lem.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Lem.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Stanis%C5%82aw_Lem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Stanislaw Lem 2 manually dusted.jpg",
+   "lic": "GFDL",
+   "artist": "Courtesy of Lem's secretary, Wojciech Zemek. Resize and digital processing by Masur.",
+   "url": "https://commons.wikimedia.org/wiki/File:Stanislaw_Lem_2_manually_dusted.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Stanislaw_Lem_2_manually_dusted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "au3_tolstoi": [
+  {
+   "title": "File:L.N.Tolstoy Prokudin-Gorsky.jpg",
+   "lic": "Public domain",
+   "artist": "Sergei Prokudin-Gorskii",
+   "url": "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/L.N.Tolstoy_Prokudin-Gorsky.jpg/1280px-L.N.Tolstoy_Prokudin-Gorsky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_dostojewski": [
+  {
+   "title": "File:Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg",
+   "lic": "Public domain",
+   "artist": "Vasily Perov",
+   "url": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/1280px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_puschkin": [
+  {
+   "title": "File:Kiprensky Pushkin.jpg",
+   "lic": "Public domain",
+   "artist": "Orest Kiprensky",
+   "url": "https://commons.wikimedia.org/wiki/File:Kiprensky_Pushkin.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kiprensky_Pushkin.jpg/1280px-Kiprensky_Pushkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_lindgren": [
+  {
+   "title": "File:Astrid Lindgren SPA.jpg",
+   "lic": "Public domain",
+   "artist": "Tire Burnäs",
+   "url": "https://commons.wikimedia.org/wiki/File:Astrid_Lindgren_SPA.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Astrid_Lindgren_SPA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ]
+}
