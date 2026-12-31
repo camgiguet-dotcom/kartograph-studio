@@ -21,5 +21,56 @@
    "url": "https://commons.wikimedia.org/wiki/File:Wanda-3.jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Wanda-3.jpg/1280px-Wanda-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "bd_acdc": [
+  {
+   "title": "File:ACDC Tacoma.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Doctoracdc72",
+   "url": "https://commons.wikimedia.org/wiki/File:ACDC_Tacoma.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/ACDC_Tacoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:AC DC Black Ice Tour 2009 Buenos Aires 4 de Diciembre (4238680962).jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Ed Vill from Caracas, Venezuela",
+   "url": "https://commons.wikimedia.org/wiki/File:AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_(4238680962).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_%284238680962%29.jpg/1280px-AC_DC_Black_Ice_Tour_2009_Buenos_Aires_4_de_Diciembre_%284238680962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bd_inxs": [
+  {
+   "title": "File:INXS.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Alexis Moussine-Pouchkine from MEUDON, France",
+   "url": "https://commons.wikimedia.org/wiki/File:INXS.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/INXS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:INXS (1983 ATCO publicity photo).jpg",
+   "lic": "Public domain",
+   "artist": "Distributed by ATCO Records",
+   "url": "https://commons.wikimedia.org/wiki/File:INXS_(1983_ATCO_publicity_photo).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/INXS_%281983_ATCO_publicity_photo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "bd_menatwork": [
+  {
+   "title": "File:Men At Work 1983.jpg",
+   "lic": "Public domain",
+   "artist": "MTV",
+   "url": "https://commons.wikimedia.org/wiki/File:Men_At_Work_1983.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Men_At_Work_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "bd_nirvana": [],
+ "bd_metallica": [
+  {
+   "title": "File:Metallica March 2024.jpg",
+   "lic": "CC0",
+   "artist": "Library of Congress Life",
+   "url": "https://commons.wikimedia.org/wiki/File:Metallica_March_2024.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Metallica_March_2024.jpg/1280px-Metallica_March_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
