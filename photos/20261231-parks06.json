@@ -1,32 +1,26 @@
 {
  "fp3_tripsdrill": {
   "wiki": "Erlebnispark Tripsdrill",
-  "q": "Erlebnispark Tripsdrill",
   "card": "Tripsdrill"
  },
  "fp3_rulantica": {
   "wiki": "Rulantica",
-  "q": "Rulantica",
   "card": "Rulantica"
  },
  "fp3_legoland": {
   "wiki": "Legoland Deutschland",
-  "q": "Legoland Deutschland",
   "card": "Legoland Deutschland"
  },
  "fp3_skyline": {
   "wiki": "Skyline Park",
-  "q": "Skyline Park",
   "card": "Skyline Park"
  },
  "fp3_playmobil": {
   "wiki": "Playmobil-FunPark",
-  "q": "Playmobil-FunPark",
   "card": "Playmobil FunPark"
  },
  "fp3_erding": {
   "wiki": "Therme Erding",
-  "q": "Therme Erding",
   "card": "Therme Erding"
  }
 }

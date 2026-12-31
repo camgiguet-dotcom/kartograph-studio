@@ -1,42 +1,36 @@
 {
  "ap_proton": {
   "wiki": "Proton Mail",
-  "q": "Proton Mail",
   "card": "Proton Mail",
   "nonfree": true,
   "en": "Proton Mail"
  },
  "ap_runtastic": {
   "wiki": "Runtastic",
-  "q": "Runtastic",
   "card": "Runtastic",
   "nonfree": true,
   "en": "Runtastic"
  },
  "ap_shpock": {
   "wiki": "Shpock",
-  "q": "Shpock",
   "card": "Shpock",
   "nonfree": true,
   "en": "Shpock"
  },
  "ap_bitpanda": {
   "wiki": "Bitpanda",
-  "q": "Bitpanda",
   "card": "Bitpanda",
   "nonfree": true,
   "en": "Bitpanda"
  },
  "ap_trendyol": {
   "wiki": "Trendyol",
-  "q": "Trendyol",
   "card": "Trendyol",
   "nonfree": true,
   "en": "Trendyol"
  },
  "ap_getir": {
   "wiki": "Getir",
-  "q": "Getir",
   "card": "Getir",
   "nonfree": true,
   "en": "Getir"

@@ -1,42 +1,36 @@
 {
  "ap_deezer": {
   "wiki": "Deezer",
-  "q": "Deezer",
   "card": "Deezer",
   "nonfree": true,
   "en": "Deezer"
  },
  "ap_blablacar": {
   "wiki": "BlaBlaCar",
-  "q": "BlaBlaCar",
   "card": "BlaBlaCar",
   "nonfree": true,
   "en": "BlaBlaCar"
  },
  "ap_doctolib": {
   "wiki": "Doctolib",
-  "q": "Doctolib",
   "card": "Doctolib",
   "nonfree": true,
   "en": "Doctolib"
  },
  "ap_glovo": {
   "wiki": "Glovo",
-  "q": "Glovo",
   "card": "Glovo",
   "nonfree": true,
   "en": "Glovo"
  },
  "ap_wallapop": {
   "wiki": "Wallapop",
-  "q": "Wallapop",
   "card": "Wallapop",
   "nonfree": true,
   "en": "Wallapop"
  },
  "ap_threema": {
   "wiki": "Threema",
-  "q": "Threema",
   "card": "Threema",
   "nonfree": true,
   "en": "Threema"

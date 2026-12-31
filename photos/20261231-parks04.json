@@ -1,32 +1,26 @@
 {
  "fp3_hexentanz": {
   "wiki": "Hexentanzplatz",
-  "q": "Hexentanzplatz",
   "card": "Hexentanzplatz"
  },
  "fp3_egapark": {
   "wiki": "Egapark",
-  "q": "Egapark",
   "card": "egapark Erfurt"
  },
  "fp3_meeresaquarium": {
   "wiki": "Meeresaquarium Zella-Mehlis",
-  "q": "Meeresaquarium Zella-Mehlis",
   "card": "Meeresaquarium"
  },
  "fp3_taunuswunder": {
   "wiki": "Taunus Wunderland",
-  "q": "Taunus Wunderland",
   "card": "Taunus Wunderland"
  },
  "fp3_hessenpark": {
   "wiki": "Hessenpark",
-  "q": "Hessenpark",
   "card": "Hessenpark"
  },
  "fp3_phantasia": {
   "wiki": "Phantasialand",
-  "q": "Phantasialand",
   "card": "Phantasialand"
  }
 }

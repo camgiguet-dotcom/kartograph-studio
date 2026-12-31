@@ -1,32 +1,26 @@
 {
  "bd_focus": {
   "wiki": "Focus (Band)",
-  "q": "Focus (Band)",
   "card": "Focus"
  },
  "bd_aqua": {
   "wiki": "Aqua (Band)",
-  "q": "Aqua (Band)",
   "card": "Aqua"
  },
  "bd_volbeat": {
   "wiki": "Volbeat",
-  "q": "Volbeat",
   "card": "Volbeat"
  },
  "bd_lukasgraham": {
   "wiki": "Lukas Graham",
-  "q": "Lukas Graham",
   "card": "Lukas Graham"
  },
  "bd_abba": {
   "wiki": "ABBA",
-  "q": "ABBA",
   "card": "ABBA"
  },
  "bd_roxette": {
   "wiki": "Roxette",
-  "q": "Roxette",
   "card": "Roxette"
  }
 }

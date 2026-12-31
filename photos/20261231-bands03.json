@@ -1,32 +1,26 @@
 {
  "bd_europe": {
   "wiki": "Europe (Band)",
-  "q": "Europe (Band)",
   "card": "Europe"
  },
  "bd_aceofbase": {
   "wiki": "Ace of Base",
-  "q": "Ace of Base",
   "card": "Ace of Base"
  },
  "bd_aha": {
   "wiki": "A-ha",
-  "q": "A-ha",
   "card": "A-ha"
  },
  "bd_madcon": {
   "wiki": "Madcon",
-  "q": "Madcon",
   "card": "Madcon"
  },
  "bd_nightwish": {
   "wiki": "Nightwish",
-  "q": "Nightwish",
   "card": "Nightwish"
  },
  "bd_him": {
   "wiki": "HIM (Band)",
-  "q": "HIM (Band)",
   "card": "HIM"
  }
 }

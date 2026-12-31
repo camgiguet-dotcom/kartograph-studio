@@ -1,32 +1,26 @@
 {
  "fp3_heidepark": {
   "wiki": "Heide Park Soltau",
-  "q": "Heide Park Soltau",
   "card": "Heide Park"
  },
  "fp3_universum": {
   "wiki": "Universum Bremen",
-  "q": "Universum Bremen",
   "card": "Universum Bremen"
  },
  "fp3_klimahaus": {
   "wiki": "Klimahaus Bremerhaven 8° Ost",
-  "q": "Klimahaus Bremerhaven 8° Ost",
   "card": "Klimahaus"
  },
  "fp3_spacepark": {
   "wiki": "Space Park Bremen",
-  "q": "Space Park Bremen",
   "card": "Space Park"
  },
  "fp3_hansapark": {
   "wiki": "Hansa-Park",
-  "q": "Hansa-Park",
   "card": "Hansa-Park"
  },
  "fp3_sealifetimm": {
   "wiki": "Sea Life Timmendorfer Strand",
-  "q": "Sea Life Timmendorfer Strand",
   "card": "Sea Life Timmendorf"
  }
 }

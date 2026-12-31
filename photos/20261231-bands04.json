@@ -1,32 +1,26 @@
 {
  "bd_lordi": {
   "wiki": "Lordi",
-  "q": "Lordi",
   "card": "Lordi"
  },
  "bd_apocalyptica": {
   "wiki": "Apocalyptica",
-  "q": "Apocalyptica",
   "card": "Apocalyptica"
  },
  "bd_maneskin": {
   "wiki": "Måneskin",
-  "q": "Måneskin",
   "card": "Måneskin"
  },
  "bd_ricchi": {
   "wiki": "Ricchi e Poveri",
-  "q": "Ricchi e Poveri",
   "card": "Ricchi e Poveri"
  },
  "bd_ilvolo": {
   "wiki": "Il Volo",
-  "q": "Il Volo",
   "card": "Il Volo"
  },
  "bd_losdelrio": {
   "wiki": "Los del Río",
-  "q": "Los del Río",
   "card": "Los del Río"
  }
 }

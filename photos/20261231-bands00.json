@@ -1,32 +1,26 @@
 {
  "bd_beatles": {
   "wiki": "The Beatles",
-  "q": "The Beatles",
   "card": "The Beatles"
  },
  "bd_queen": {
   "wiki": "Queen (Band)",
-  "q": "Queen (Band)",
   "card": "Queen"
  },
  "bd_stones": {
   "wiki": "The Rolling Stones",
-  "q": "The Rolling Stones",
   "card": "The Rolling Stones"
  },
  "bd_floyd": {
   "wiki": "Pink Floyd",
-  "q": "Pink Floyd",
   "card": "Pink Floyd"
  },
  "bd_cranberries": {
   "wiki": "The Cranberries",
-  "q": "The Cranberries",
   "card": "The Cranberries"
  },
  "bd_westlife": {
   "wiki": "Westlife",
-  "q": "Westlife",
   "card": "Westlife"
  }
 }
