@@ -1,0 +1,84 @@
+{
+ "au3_shakespeare": [
+  {
+   "title": "File:First Folio (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "William Shakespeare",
+   "url": "https://commons.wikimedia.org/wiki/File:First_Folio_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/First_Folio_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:William Shakespeare by John Taylor, edited.jpg",
+   "lic": "Public domain",
+   "artist": "Attributed to John Taylor",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/1280px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_rowling": [
+  {
+   "title": "File:J. K. Rowling 2010.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Daniel Ogren",
+   "url": "https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/J._K._Rowling_2010.jpg/1280px-J._K._Rowling_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_tolkien": [
+  {
+   "title": "File:J. R. R. Tolkien, ca. 1925.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherine McIlwaine, Tolkien",
+   "url": "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/1280px-J._R._R._Tolkien%2C_ca._1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_christie": [
+  {
+   "title": "File:Agatha Christie in Nederland (detectiveschrijfster), bij aankomst op Schiphol me, Bestanddeelnr 916-8898 cropped.jpg",
+   "lic": "CC0",
+   "artist": "Joop van Bilsen for Anefo",
+   "url": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_cropped.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_cropped.jpg/1280px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Agatha Christie in Nederland (detectiveschrijfster), bij aankomst op Schiphol me, Bestanddeelnr 916-8898 (cropped).jpg",
+   "lic": "CC0",
+   "artist": "Joop van Bilsen for Anefo",
+   "url": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/1280px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_stoker": [
+  {
+   "title": "File:Bram Stoker1.jpg",
+   "lic": "Public domain",
+   "artist": "en:W. &amp; D. Downey[1], William Downey (1829-1915) and Daniel Downey (1831-1881)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bram_Stoker1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bram_Stoker1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Bram Stoker 1906.jpg",
+   "lic": "Public domain",
+   "artist": "unidentified photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Bram_Stoker_1906.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bram_Stoker_1906.jpg/1280px-Bram_Stoker_1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_swift": [
+  {
+   "title": "File:Jonathan Swift by Charles Jervas detail.jpg",
+   "lic": "Public domain",
+   "artist": "Charles Jervas",
+   "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas_detail.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Jonathan_Swift_by_Charles_Jervas_detail.jpg/1280px-Jonathan_Swift_by_Charles_Jervas_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Jonathan Swift by Charles Jervas.jpg",
+   "lic": "Public domain",
+   "artist": "Charles Jervas",
+   "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Swift_by_Charles_Jervas.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jonathan_Swift_by_Charles_Jervas.jpg/1280px-Jonathan_Swift_by_Charles_Jervas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
+}
