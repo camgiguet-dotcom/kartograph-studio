@@ -1,0 +1,32 @@
+{
+ "bd_oasis": {
+  "wiki": "Oasis (Band)",
+  "q": "Oasis band Gallagher",
+  "card": "Oasis"
+ },
+ "bd_depeche": {
+  "wiki": "Depeche Mode",
+  "q": "Depeche Mode live",
+  "card": "Depeche Mode"
+ },
+ "bd_ledzep": {
+  "wiki": "Led Zeppelin",
+  "q": "Led Zeppelin band",
+  "card": "Led Zeppelin"
+ },
+ "bd_maiden": {
+  "wiki": "Iron Maiden",
+  "q": "Iron Maiden live",
+  "card": "Iron Maiden"
+ },
+ "bd_greenday": {
+  "wiki": "Green Day",
+  "q": "Green Day live",
+  "card": "Green Day"
+ },
+ "bd_foo": {
+  "wiki": "Foo Fighters",
+  "q": "Foo Fighters live",
+  "card": "Foo Fighters"
+ }
+}

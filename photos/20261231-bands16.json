@@ -1,0 +1,22 @@
+{
+ "bd_westlife2": {
+  "wiki": "Westlife",
+  "q": "Westlife live",
+  "card": "Westlife"
+ },
+ "bd_nickelback2": {
+  "wiki": "Nickelback",
+  "q": "Nickelback live",
+  "card": "Nickelback"
+ },
+ "bd_rush2": {
+  "wiki": "Rush (Band)",
+  "q": "Rush band Geddy Lee",
+  "card": "Rush"
+ },
+ "bd_mecano2": {
+  "wiki": "Mecano",
+  "q": "Mecano Ana Torroja",
+  "card": "Mecano"
+ }
+}

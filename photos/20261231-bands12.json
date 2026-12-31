@@ -1,0 +1,32 @@
+{
+ "bd_bsb": {
+  "wiki": "Backstreet Boys",
+  "q": "Backstreet Boys",
+  "card": "Backstreet Boys"
+ },
+ "bd_aerosmith": {
+  "wiki": "Aerosmith",
+  "q": "Aerosmith live",
+  "card": "Aerosmith"
+ },
+ "bd_tokiohotel": {
+  "wiki": "Tokio Hotel",
+  "q": "Tokio Hotel",
+  "card": "Tokio Hotel"
+ },
+ "bd_fanta4": {
+  "wiki": "Die Fantastischen Vier",
+  "q": "Die Fantastischen Vier",
+  "card": "Die Fantastischen Vier"
+ },
+ "bd_silbermond": {
+  "wiki": "Silbermond",
+  "q": "Silbermond",
+  "card": "Silbermond"
+ },
+ "bd_modtalking": {
+  "wiki": "Modern Talking",
+  "q": "Modern Talking",
+  "card": "Modern Talking"
+ }
+}
