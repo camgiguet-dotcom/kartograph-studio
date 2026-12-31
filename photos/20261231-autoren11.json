@@ -1,0 +1,32 @@
+{
+ "au3_dante2": {
+  "wiki": "Dante Alighieri",
+  "q": "Dante Alighieri portrait",
+  "card": "Dante Alighieri"
+ },
+ "au3_spyri2": {
+  "wiki": "Johanna Spyri",
+  "q": "Johanna Spyri",
+  "card": "Johanna Spyri"
+ },
+ "au3_larsson2": {
+  "wiki": "Stieg Larsson",
+  "q": "Stieg Larsson",
+  "card": "Stieg Larsson"
+ },
+ "au3_noest2": {
+  "wiki": "Christine Nöstlinger",
+  "q": "Christine Nöstlinger",
+  "card": "Christine Nöstlinger"
+ },
+ "au3_calvino": {
+  "wiki": "Italo Calvino",
+  "q": "Italo Calvino",
+  "card": "Italo Calvino"
+ },
+ "au3_heine": {
+  "wiki": "Heinrich Heine",
+  "q": "Heinrich Heine",
+  "card": "Heinrich Heine"
+ }
+}
