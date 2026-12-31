@@ -90,5 +90,37 @@
    "url": "https://commons.wikimedia.org/wiki/File:Pink_Floyd_1967_with_Syd_Barrett.jpg",
    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pink_Floyd_1967_with_Syd_Barrett.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
+ ],
+ "bd_cranberries": [
+  {
+   "title": "File:The Cranberries en Barcelona 21.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Alterna2 http://www.alterna2.com",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Cranberries_en_Barcelona_21.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_Cranberries_en_Barcelona_21.jpg/1280px-The_Cranberries_en_Barcelona_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:The-Cramberries-Paris-31-mai-2010 IMG 7726.JPG",
+   "lic": "CC BY 3.0",
+   "artist": "Poudou99",
+   "url": "https://commons.wikimedia.org/wiki/File:The-Cramberries-Paris-31-mai-2010_IMG_7726.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/The-Cramberries-Paris-31-mai-2010_IMG_7726.JPG/1280px-The-Cramberries-Paris-31-mai-2010_IMG_7726.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bd_westlife": [
+  {
+   "title": "File:Westlifetour33.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Jack Bhan at English Wikipedia",
+   "url": "https://commons.wikimedia.org/wiki/File:Westlifetour33.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Westlifetour33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Westlife 2021 Warner Music New Zealand.png",
+   "lic": "CC BY 3.0",
+   "artist": "Warner Music New Zealand",
+   "url": "https://commons.wikimedia.org/wiki/File:Westlife_2021_Warner_Music_New_Zealand.png",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Westlife_2021_Warner_Music_New_Zealand.png/1280px-Westlife_2021_Warner_Music_New_Zealand.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
