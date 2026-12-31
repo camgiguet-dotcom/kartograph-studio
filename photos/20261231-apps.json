@@ -1,0 +1,289 @@
+{
+ "ap_instagram": {
+  "wiki": "Instagram",
+  "q": "Instagram",
+  "card": "Instagram",
+  "nonfree": true,
+  "en": "Instagram"
+ },
+ "ap_whatsapp": {
+  "wiki": "WhatsApp",
+  "q": "WhatsApp",
+  "card": "WhatsApp",
+  "nonfree": true,
+  "en": "WhatsApp"
+ },
+ "ap_snapchat": {
+  "wiki": "Snapchat",
+  "q": "Snapchat",
+  "card": "Snapchat",
+  "nonfree": true,
+  "en": "Snapchat"
+ },
+ "ap_uber": {
+  "wiki": "Uber",
+  "q": "Uber",
+  "card": "Uber",
+  "nonfree": true,
+  "en": "Uber"
+ },
+ "ap_klarna": {
+  "wiki": "Klarna",
+  "q": "Klarna",
+  "card": "Klarna",
+  "nonfree": true,
+  "en": "Klarna"
+ },
+ "ap_candycrush": {
+  "wiki": "Candy Crush Saga",
+  "q": "Candy Crush Saga",
+  "card": "Candy Crush",
+  "nonfree": true,
+  "en": "Candy Crush Saga"
+ },
+ "ap_brawl": {
+  "wiki": "Brawl Stars",
+  "q": "Brawl Stars",
+  "card": "Brawl Stars",
+  "nonfree": true,
+  "en": "Brawl Stars"
+ },
+ "ap_wolt": {
+  "wiki": "Wolt",
+  "q": "Wolt",
+  "card": "Wolt",
+  "nonfree": true,
+  "en": "Wolt"
+ },
+ "ap_skype": {
+  "wiki": "Skype",
+  "q": "Skype",
+  "card": "Skype",
+  "nonfree": true,
+  "en": "Skype"
+ },
+ "ap_bolt": {
+  "wiki": "Bolt (Unternehmen)",
+  "q": "Bolt (Unternehmen)",
+  "card": "Bolt",
+  "nonfree": true,
+  "en": "Bolt (company)"
+ },
+ "ap_vinted": {
+  "wiki": "Vinted",
+  "q": "Vinted",
+  "card": "Vinted",
+  "nonfree": true,
+  "en": "Vinted"
+ },
+ "ap_nordvpn": {
+  "wiki": "NordVPN",
+  "q": "NordVPN",
+  "card": "NordVPN",
+  "nonfree": true,
+  "en": "NordVPN"
+ },
+ "ap_booking": {
+  "wiki": "Booking.com",
+  "q": "Booking.com",
+  "card": "Booking.com",
+  "nonfree": true,
+  "en": "Booking.com"
+ },
+ "ap_lieferando": {
+  "wiki": "Lieferando",
+  "q": "Lieferando",
+  "card": "Lieferando",
+  "nonfree": true,
+  "en": "Just Eat Takeaway.com"
+ },
+ "ap_shazam": {
+  "wiki": "Shazam (Software)",
+  "q": "Shazam (Software)",
+  "card": "Shazam",
+  "nonfree": true,
+  "en": "Shazam (application)"
+ },
+ "ap_revolut": {
+  "wiki": "Revolut",
+  "q": "Revolut",
+  "card": "Revolut",
+  "nonfree": true,
+  "en": "Revolut"
+ },
+ "ap_skyscanner": {
+  "wiki": "Skyscanner",
+  "q": "Skyscanner",
+  "card": "Skyscanner",
+  "nonfree": true,
+  "en": "Skyscanner"
+ },
+ "ap_deliveroo": {
+  "wiki": "Deliveroo",
+  "q": "Deliveroo",
+  "card": "Deliveroo",
+  "nonfree": true,
+  "en": "Deliveroo"
+ },
+ "ap_deezer": {
+  "wiki": "Deezer",
+  "q": "Deezer",
+  "card": "Deezer",
+  "nonfree": true,
+  "en": "Deezer"
+ },
+ "ap_blablacar": {
+  "wiki": "BlaBlaCar",
+  "q": "BlaBlaCar",
+  "card": "BlaBlaCar",
+  "nonfree": true,
+  "en": "BlaBlaCar"
+ },
+ "ap_doctolib": {
+  "wiki": "Doctolib",
+  "q": "Doctolib",
+  "card": "Doctolib",
+  "nonfree": true,
+  "en": "Doctolib"
+ },
+ "ap_glovo": {
+  "wiki": "Glovo",
+  "q": "Glovo",
+  "card": "Glovo",
+  "nonfree": true,
+  "en": "Glovo"
+ },
+ "ap_wallapop": {
+  "wiki": "Wallapop",
+  "q": "Wallapop",
+  "card": "Wallapop",
+  "nonfree": true,
+  "en": "Wallapop"
+ },
+ "ap_threema": {
+  "wiki": "Threema",
+  "q": "Threema",
+  "card": "Threema",
+  "nonfree": true,
+  "en": "Threema"
+ },
+ "ap_proton": {
+  "wiki": "Proton Mail",
+  "q": "Proton Mail",
+  "card": "Proton Mail",
+  "nonfree": true,
+  "en": "Proton Mail"
+ },
+ "ap_runtastic": {
+  "wiki": "Runtastic",
+  "q": "Runtastic",
+  "card": "Runtastic",
+  "nonfree": true,
+  "en": "Runtastic"
+ },
+ "ap_shpock": {
+  "wiki": "Shpock",
+  "q": "Shpock",
+  "card": "Shpock",
+  "nonfree": true,
+  "en": "Shpock"
+ },
+ "ap_bitpanda": {
+  "wiki": "Bitpanda",
+  "q": "Bitpanda",
+  "card": "Bitpanda",
+  "nonfree": true,
+  "en": "Bitpanda"
+ },
+ "ap_trendyol": {
+  "wiki": "Trendyol",
+  "q": "Trendyol",
+  "card": "Trendyol",
+  "nonfree": true,
+  "en": "Trendyol"
+ },
+ "ap_getir": {
+  "wiki": "Getir",
+  "q": "Getir",
+  "card": "Getir",
+  "nonfree": true,
+  "en": "Getir"
+ },
+ "ap_waze": {
+  "wiki": "Waze",
+  "q": "Waze",
+  "card": "Waze",
+  "nonfree": true,
+  "en": "Waze"
+ },
+ "ap_moovit": {
+  "wiki": "Moovit",
+  "q": "Moovit",
+  "card": "Moovit",
+  "nonfree": true,
+  "en": "Moovit"
+ },
+ "ap_tiktok": {
+  "wiki": "TikTok",
+  "q": "TikTok",
+  "card": "TikTok",
+  "nonfree": true,
+  "en": "TikTok"
+ },
+ "ap_wechat": {
+  "wiki": "WeChat",
+  "q": "WeChat",
+  "card": "WeChat",
+  "nonfree": true,
+  "en": "WeChat"
+ },
+ "ap_aliexpress": {
+  "wiki": "AliExpress",
+  "q": "AliExpress",
+  "card": "AliExpress",
+  "nonfree": true,
+  "en": "AliExpress"
+ },
+ "ap_dbnavigator": {
+  "wiki": "DB Navigator",
+  "q": "DB Navigator",
+  "card": "DB Navigator",
+  "nonfree": true,
+  "en": "DB Navigator"
+ },
+ "ap_deepl": {
+  "wiki": "DeepL",
+  "q": "DeepL",
+  "card": "DeepL",
+  "nonfree": true,
+  "en": "DeepL"
+ },
+ "ap_flixbus": {
+  "wiki": "FlixBus",
+  "q": "FlixBus",
+  "card": "FlixBus",
+  "nonfree": true,
+  "en": "FlixBus"
+ },
+ "ap_spotify": {
+  "wiki": "Spotify",
+  "q": "Spotify",
+  "card": "Spotify",
+  "nonfree": true,
+  "en": "Spotify"
+ },
+ "ap_temu": {
+  "wiki": "Temu",
+  "q": "Temu",
+  "card": "Temu",
+  "nonfree": true,
+  "en": "Temu (marketplace)"
+ },
+ "ap_telegram": {
+  "wiki": "Telegram",
+  "q": "Telegram",
+  "card": "Telegram",
+  "nonfree": true,
+  "en": "Telegram (software)"
+ }
+}

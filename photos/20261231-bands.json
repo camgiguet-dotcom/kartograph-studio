@@ -1,0 +1,272 @@
+{
+ "bd_beatles": {
+  "wiki": "The Beatles",
+  "q": "The Beatles",
+  "card": "The Beatles"
+ },
+ "bd_queen": {
+  "wiki": "Queen (Band)",
+  "q": "Queen (Band)",
+  "card": "Queen"
+ },
+ "bd_stones": {
+  "wiki": "The Rolling Stones",
+  "q": "The Rolling Stones",
+  "card": "The Rolling Stones"
+ },
+ "bd_floyd": {
+  "wiki": "Pink Floyd",
+  "q": "Pink Floyd",
+  "card": "Pink Floyd"
+ },
+ "bd_cranberries": {
+  "wiki": "The Cranberries",
+  "q": "The Cranberries",
+  "card": "The Cranberries"
+ },
+ "bd_westlife": {
+  "wiki": "Westlife",
+  "q": "Westlife",
+  "card": "Westlife"
+ },
+ "bd_boyzone": {
+  "wiki": "Boyzone",
+  "q": "Boyzone",
+  "card": "Boyzone"
+ },
+ "bd_u2": {
+  "wiki": "U2",
+  "q": "U2",
+  "card": "U2"
+ },
+ "bd_daftpunk": {
+  "wiki": "Daft Punk",
+  "q": "Daft Punk",
+  "card": "Daft Punk"
+ },
+ "bd_air": {
+  "wiki": "Air (Band)",
+  "q": "Air (Band)",
+  "card": "Air"
+ },
+ "bd_phoenix": {
+  "wiki": "Phoenix (französische Band)",
+  "q": "Phoenix (französische Band)",
+  "card": "Phoenix"
+ },
+ "bd_goldenearring": {
+  "wiki": "Golden Earring",
+  "q": "Golden Earring",
+  "card": "Golden Earring"
+ },
+ "bd_focus": {
+  "wiki": "Focus (Band)",
+  "q": "Focus (Band)",
+  "card": "Focus"
+ },
+ "bd_aqua": {
+  "wiki": "Aqua (Band)",
+  "q": "Aqua (Band)",
+  "card": "Aqua"
+ },
+ "bd_volbeat": {
+  "wiki": "Volbeat",
+  "q": "Volbeat",
+  "card": "Volbeat"
+ },
+ "bd_lukasgraham": {
+  "wiki": "Lukas Graham",
+  "q": "Lukas Graham",
+  "card": "Lukas Graham"
+ },
+ "bd_abba": {
+  "wiki": "ABBA",
+  "q": "ABBA",
+  "card": "ABBA"
+ },
+ "bd_roxette": {
+  "wiki": "Roxette",
+  "q": "Roxette",
+  "card": "Roxette"
+ },
+ "bd_europe": {
+  "wiki": "Europe (Band)",
+  "q": "Europe (Band)",
+  "card": "Europe"
+ },
+ "bd_aceofbase": {
+  "wiki": "Ace of Base",
+  "q": "Ace of Base",
+  "card": "Ace of Base"
+ },
+ "bd_aha": {
+  "wiki": "A-ha",
+  "q": "A-ha",
+  "card": "A-ha"
+ },
+ "bd_madcon": {
+  "wiki": "Madcon",
+  "q": "Madcon",
+  "card": "Madcon"
+ },
+ "bd_nightwish": {
+  "wiki": "Nightwish",
+  "q": "Nightwish",
+  "card": "Nightwish"
+ },
+ "bd_him": {
+  "wiki": "HIM (Band)",
+  "q": "HIM (Band)",
+  "card": "HIM"
+ },
+ "bd_lordi": {
+  "wiki": "Lordi",
+  "q": "Lordi",
+  "card": "Lordi"
+ },
+ "bd_apocalyptica": {
+  "wiki": "Apocalyptica",
+  "q": "Apocalyptica",
+  "card": "Apocalyptica"
+ },
+ "bd_maneskin": {
+  "wiki": "Måneskin",
+  "q": "Måneskin",
+  "card": "Måneskin"
+ },
+ "bd_ricchi": {
+  "wiki": "Ricchi e Poveri",
+  "q": "Ricchi e Poveri",
+  "card": "Ricchi e Poveri"
+ },
+ "bd_ilvolo": {
+  "wiki": "Il Volo",
+  "q": "Il Volo",
+  "card": "Il Volo"
+ },
+ "bd_losdelrio": {
+  "wiki": "Los del Río",
+  "q": "Los del Río",
+  "card": "Los del Río"
+ },
+ "bd_mecano": {
+  "wiki": "Mecano",
+  "q": "Mecano",
+  "card": "Mecano"
+ },
+ "bd_heroes": {
+  "wiki": "Héroes del Silencio",
+  "q": "Héroes del Silencio",
+  "card": "Héroes del Silencio"
+ },
+ "bd_yello": {
+  "wiki": "Yello",
+  "q": "Yello",
+  "card": "Yello"
+ },
+ "bd_krokus": {
+  "wiki": "Krokus (Band)",
+  "q": "Krokus (Band)",
+  "card": "Krokus"
+ },
+ "bd_opus": {
+  "wiki": "Opus (Band)",
+  "q": "Opus (Band)",
+  "card": "Opus"
+ },
+ "bd_eav": {
+  "wiki": "Erste Allgemeine Verunsicherung",
+  "q": "Erste Allgemeine Verunsicherung",
+  "card": "Erste Allgemeine Verunsicherung"
+ },
+ "bd_wanda": {
+  "wiki": "Wanda (Band)",
+  "q": "Wanda (Band)",
+  "card": "Wanda"
+ },
+ "bd_acdc": {
+  "wiki": "AC/DC",
+  "q": "AC/DC",
+  "card": "AC/DC"
+ },
+ "bd_inxs": {
+  "wiki": "INXS",
+  "q": "INXS",
+  "card": "INXS"
+ },
+ "bd_menatwork": {
+  "wiki": "Men at Work",
+  "q": "Men at Work",
+  "card": "Men at Work"
+ },
+ "bd_nirvana": {
+  "wiki": "Nirvana (Band)",
+  "q": "Nirvana (Band)",
+  "card": "Nirvana"
+ },
+ "bd_metallica": {
+  "wiki": "Metallica",
+  "q": "Metallica",
+  "card": "Metallica"
+ },
+ "bd_gnr": {
+  "wiki": "Guns N’ Roses",
+  "q": "Guns N’ Roses",
+  "card": "Guns N’ Roses"
+ },
+ "bd_rhcp": {
+  "wiki": "Red Hot Chili Peppers",
+  "q": "Red Hot Chili Peppers",
+  "card": "Red Hot Chili Peppers"
+ },
+ "bd_linkinpark": {
+  "wiki": "Linkin Park",
+  "q": "Linkin Park",
+  "card": "Linkin Park"
+ },
+ "bd_nickelback": {
+  "wiki": "Nickelback",
+  "q": "Nickelback",
+  "card": "Nickelback"
+ },
+ "bd_rush": {
+  "wiki": "Rush (Band)",
+  "q": "Rush (Band)",
+  "card": "Rush"
+ },
+ "bd_bts": {
+  "wiki": "BTS (Band)",
+  "q": "BTS (Band)",
+  "card": "BTS"
+ },
+ "bd_blackpink": {
+  "wiki": "Blackpink",
+  "q": "Blackpink",
+  "card": "Blackpink"
+ },
+ "bd_rammstein": {
+  "wiki": "Rammstein",
+  "q": "Rammstein",
+  "card": "Rammstein"
+ },
+ "bd_hosen": {
+  "wiki": "Die Toten Hosen",
+  "q": "Die Toten Hosen",
+  "card": "Die Toten Hosen"
+ },
+ "bd_aerzte": {
+  "wiki": "Die Ärzte",
+  "q": "Die Ärzte",
+  "card": "Die Ärzte"
+ },
+ "bd_scorpions": {
+  "wiki": "Scorpions",
+  "q": "Scorpions",
+  "card": "Scorpions"
+ },
+ "bd_kraftwerk": {
+  "wiki": "Kraftwerk",
+  "q": "Kraftwerk",
+  "card": "Kraftwerk"
+ }
+}

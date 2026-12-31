@@ -1,0 +1,222 @@
+{
+ "fp3_wunderland": {
+  "wiki": "Miniatur Wunderland",
+  "q": "Miniatur Wunderland",
+  "card": "Miniatur Wunderland"
+ },
+ "fp3_panoptikum": {
+  "wiki": "Panoptikum Hamburg",
+  "q": "Panoptikum Hamburg",
+  "card": "Panoptikum"
+ },
+ "fp3_hhdungeon": {
+  "wiki": "Hamburg Dungeon",
+  "q": "Hamburg Dungeon",
+  "card": "Hamburg Dungeon"
+ },
+ "fp3_autostadt": {
+  "wiki": "Autostadt",
+  "q": "Autostadt",
+  "card": "Autostadt Wolfsburg"
+ },
+ "fp3_serengeti": {
+  "wiki": "Serengeti-Park Hodenhagen",
+  "q": "Serengeti-Park Hodenhagen",
+  "card": "Serengeti-Park"
+ },
+ "fp3_phaeno": {
+  "wiki": "Phaeno",
+  "q": "Phaeno",
+  "card": "Phaeno Wolfsburg"
+ },
+ "fp3_heidepark": {
+  "wiki": "Heide Park Soltau",
+  "q": "Heide Park Soltau",
+  "card": "Heide Park"
+ },
+ "fp3_universum": {
+  "wiki": "Universum Bremen",
+  "q": "Universum Bremen",
+  "card": "Universum Bremen"
+ },
+ "fp3_klimahaus": {
+  "wiki": "Klimahaus Bremerhaven 8° Ost",
+  "q": "Klimahaus Bremerhaven 8° Ost",
+  "card": "Klimahaus"
+ },
+ "fp3_spacepark": {
+  "wiki": "Space Park Bremen",
+  "q": "Space Park Bremen",
+  "card": "Space Park"
+ },
+ "fp3_hansapark": {
+  "wiki": "Hansa-Park",
+  "q": "Hansa-Park",
+  "card": "Hansa-Park"
+ },
+ "fp3_sealifetimm": {
+  "wiki": "Sea Life Timmendorfer Strand",
+  "q": "Sea Life Timmendorfer Strand",
+  "card": "Sea Life Timmendorf"
+ },
+ "fp3_multimar": {
+  "wiki": "Multimar Wattforum",
+  "q": "Multimar Wattforum",
+  "card": "Multimar Wattforum"
+ },
+ "fp3_karls": {
+  "wiki": "Karls Erlebnis-Dorf",
+  "q": "Karls Erlebnis-Dorf",
+  "card": "Karls Erlebnis-Dorf"
+ },
+ "fp3_ozeaneum": {
+  "wiki": "Ozeaneum",
+  "q": "Ozeaneum",
+  "card": "Ozeaneum"
+ },
+ "fp3_legolandberlin": {
+  "wiki": "Legoland Discovery Centre Berlin",
+  "q": "Legoland Discovery Centre Berlin",
+  "card": "Legoland Discovery Centre"
+ },
+ "fp3_tussauds": {
+  "wiki": "Madame Tussauds Berlin",
+  "q": "Madame Tussauds Berlin",
+  "card": "Madame Tussauds"
+ },
+ "fp3_bdungeon": {
+  "wiki": "Berlin Dungeon",
+  "q": "Berlin Dungeon",
+  "card": "Berlin Dungeon"
+ },
+ "fp3_spreepark": {
+  "wiki": "Spreepark",
+  "q": "Spreepark",
+  "card": "Spreepark"
+ },
+ "fp3_tropical": {
+  "wiki": "Tropical Islands",
+  "q": "Tropical Islands",
+  "card": "Tropical Islands"
+ },
+ "fp3_babelsberg": {
+  "wiki": "Filmpark Babelsberg",
+  "q": "Filmpark Babelsberg",
+  "card": "Filmpark Babelsberg"
+ },
+ "fp3_belantis": {
+  "wiki": "Belantis",
+  "q": "Belantis",
+  "card": "Belantis"
+ },
+ "fp3_plohn": {
+  "wiki": "Freizeitpark Plohn",
+  "q": "Freizeitpark Plohn",
+  "card": "Freizeitpark Plohn"
+ },
+ "fp3_elbauen": {
+  "wiki": "Elbauenpark",
+  "q": "Elbauenpark",
+  "card": "Elbauenpark"
+ },
+ "fp3_hexentanz": {
+  "wiki": "Hexentanzplatz",
+  "q": "Hexentanzplatz",
+  "card": "Hexentanzplatz"
+ },
+ "fp3_egapark": {
+  "wiki": "Egapark",
+  "q": "Egapark",
+  "card": "egapark Erfurt"
+ },
+ "fp3_meeresaquarium": {
+  "wiki": "Meeresaquarium Zella-Mehlis",
+  "q": "Meeresaquarium Zella-Mehlis",
+  "card": "Meeresaquarium"
+ },
+ "fp3_taunuswunder": {
+  "wiki": "Taunus Wunderland",
+  "q": "Taunus Wunderland",
+  "card": "Taunus Wunderland"
+ },
+ "fp3_hessenpark": {
+  "wiki": "Hessenpark",
+  "q": "Hessenpark",
+  "card": "Hessenpark"
+ },
+ "fp3_phantasia": {
+  "wiki": "Phantasialand",
+  "q": "Phantasialand",
+  "card": "Phantasialand"
+ },
+ "fp3_movie": {
+  "wiki": "Movie Park Germany",
+  "q": "Movie Park Germany",
+  "card": "Movie Park"
+ },
+ "fp3_fortfun": {
+  "wiki": "Fort Fun Abenteuerland",
+  "q": "Fort Fun Abenteuerland",
+  "card": "Fort Fun"
+ },
+ "fp3_kalkar": {
+  "wiki": "Wunderland Kalkar",
+  "q": "Wunderland Kalkar",
+  "card": "Wunderland Kalkar"
+ },
+ "fp3_holiday": {
+  "wiki": "Holiday Park (Haßloch)",
+  "q": "Holiday Park (Haßloch)",
+  "card": "Holiday Park"
+ },
+ "fp3_klotten": {
+  "wiki": "Wild- und Freizeitpark Klotten",
+  "q": "Wild- und Freizeitpark Klotten",
+  "card": "Freizeitpark Klotten"
+ },
+ "fp3_europapark": {
+  "wiki": "Europa-Park",
+  "q": "Europa-Park",
+  "card": "Europa-Park"
+ },
+ "fp3_tripsdrill": {
+  "wiki": "Erlebnispark Tripsdrill",
+  "q": "Erlebnispark Tripsdrill",
+  "card": "Tripsdrill"
+ },
+ "fp3_rulantica": {
+  "wiki": "Rulantica",
+  "q": "Rulantica",
+  "card": "Rulantica"
+ },
+ "fp3_legoland": {
+  "wiki": "Legoland Deutschland",
+  "q": "Legoland Deutschland",
+  "card": "Legoland Deutschland"
+ },
+ "fp3_skyline": {
+  "wiki": "Skyline Park",
+  "q": "Skyline Park",
+  "card": "Skyline Park"
+ },
+ "fp3_playmobil": {
+  "wiki": "Playmobil-FunPark",
+  "q": "Playmobil-FunPark",
+  "card": "Playmobil FunPark"
+ },
+ "fp3_erding": {
+  "wiki": "Therme Erding",
+  "q": "Therme Erding",
+  "card": "Therme Erding"
+ },
+ "fp3_nuerburgring": {
+  "wiki": "Nürburgring",
+  "q": "Nürburgring",
+  "card": "Nürburgring"
+ },
+ "fp3_bavariafilm": {
+  "wiki": "Bavaria Filmstadt",
+  "q": "Bavaria Filmstadt",
+  "card": "Bavaria Filmstadt"
+ }
+}
