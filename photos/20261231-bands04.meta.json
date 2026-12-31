@@ -44,5 +44,55 @@
    "url": "https://commons.wikimedia.org/wiki/File:Apocalyptica_at_Rockhal_2024_(12).jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Apocalyptica_at_Rockhal_2024_%2812%29.jpg/1280px-Apocalyptica_at_Rockhal_2024_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "bd_maneskin": [
+  {
+   "title": "File:Maneskin 2018.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Paolo Santambrogio",
+   "url": "https://commons.wikimedia.org/wiki/File:Maneskin_2018.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Maneskin_2018.jpg/1280px-Maneskin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bd_ricchi": [
+  {
+   "title": "File:Ricchi e Poveri Casalfiumanese.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Ricchi_e_Poveri_Casalfiumanese.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Ricchi_e_Poveri_Casalfiumanese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:RicchiePoveri4.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:RicchiePoveri4.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/RicchiePoveri4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "bd_ilvolo": [
+  {
+   "title": "File:20150520 ESC 2015 Il Volo 8866.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Ailura",
+   "url": "https://commons.wikimedia.org/wiki/File:20150520_ESC_2015_Il_Volo_8866.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/20150520_ESC_2015_Il_Volo_8866.jpg/1280px-20150520_ESC_2015_Il_Volo_8866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Il Volo 20181208 004-2 (cropped).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Jakub Janecki",
+   "url": "https://commons.wikimedia.org/wiki/File:Il_Volo_20181208_004-2_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Il_Volo_20181208_004-2_%28cropped%29.jpg/1280px-Il_Volo_20181208_004-2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "bd_losdelrio": [
+  {
+   "title": "File:Los del Río.jpg",
+   "lic": "CC BY 3.0",
+   "artist": "Paconi",
+   "url": "https://commons.wikimedia.org/wiki/File:Los_del_R%C3%ADo.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Los_del_R%C3%ADo.jpg/1280px-Los_del_R%C3%ADo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
