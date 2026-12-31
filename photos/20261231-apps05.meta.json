@@ -44,5 +44,33 @@
    "url": "https://commons.wikimedia.org/wiki/File:Moovit_Suggested_Routes_NYC.png",
    "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Moovit_Suggested_Routes_NYC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   }
+ ],
+ "ap_tiktok": [],
+ "ap_wechat": [
+  {
+   "title": "File:WeChat Logo.png",
+   "lic": "Public domain",
+   "artist": "Tencent",
+   "url": "https://commons.wikimedia.org/wiki/File:WeChat_Logo.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/WeChat_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "ap_aliexpress": [
+  {
+   "title": "File:Aliexpress in Katowice, Poland, 2020.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Piotrus",
+   "url": "https://commons.wikimedia.org/wiki/File:Aliexpress_in_Katowice,_Poland,_2020.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Aliexpress_in_Katowice%2C_Poland%2C_2020.jpg/1280px-Aliexpress_in_Katowice%2C_Poland%2C_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "ap_dbnavigator": [
+  {
+   "title": "File:DB Navigator Screenshot 2025.jpg",
+   "lic": "Public domain",
+   "artist": "MWO30",
+   "url": "https://commons.wikimedia.org/wiki/File:DB_Navigator_Screenshot_2025.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/DB_Navigator_Screenshot_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
  ]
 }
