@@ -1,0 +1,55 @@
+{
+ "au3_borges": [
+  {
+   "title": "File:Jorge Luis Borges 1951, by Grete Stern (full).jpg",
+   "lic": "Public domain",
+   "artist": "Grete Stern",
+   "url": "https://commons.wikimedia.org/wiki/File:Jorge_Luis_Borges_1951,_by_Grete_Stern_(full).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg/1280px-Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_cortazar": [
+  {
+   "title": "File:Cortázar.jpg",
+   "lic": "Public domain",
+   "artist": "Sara Facio",
+   "url": "https://commons.wikimedia.org/wiki/File:Cort%C3%A1zar.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Cort%C3%A1zar.jpg/1280px-Cort%C3%A1zar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_goethe": [
+  {
+   "title": "File:Goethe (Stieler 1828).jpg",
+   "lic": "Public domain",
+   "artist": "Joseph Karl Stieler",
+   "url": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Goethe_%28Stieler_1828%29.jpg/1280px-Goethe_%28Stieler_1828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_ende": [],
+ "au3_kaestner": [
+  {
+   "title": "File:Erich Kästner 1961.jpg",
+   "lic": "CC0",
+   "artist": "Basch, [...] / Opdracht Anefo",
+   "url": "https://commons.wikimedia.org/wiki/File:Erich_K%C3%A4stner_1961.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Erich_K%C3%A4stner_1961.jpg/1280px-Erich_K%C3%A4stner_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "au3_karlmay": [
+  {
+   "title": "File:Karl May edit (cropped).jpg",
+   "lic": "Public domain",
+   "artist": "Erwin Raupp",
+   "url": "https://commons.wikimedia.org/wiki/File:Karl_May_edit_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Karl_May_edit_%28cropped%29.jpg/1280px-Karl_May_edit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Karl May edit (no border).jpg",
+   "lic": "Public domain",
+   "artist": "Erwin Raupp",
+   "url": "https://commons.wikimedia.org/wiki/File:Karl_May_edit_(no_border).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Karl_May_edit_%28no_border%29.jpg/1280px-Karl_May_edit_%28no_border%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ]
+}
