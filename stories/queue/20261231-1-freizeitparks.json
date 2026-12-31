@@ -1,0 +1,280 @@
+{
+ "title": "Die berühmtesten Freizeitparks jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Freizeitpark fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Freizeitparks jedes Bundeslandes 🎢🏰 Welcher Park fehlt? Schreib es in die Kommentare 👇 #freizeitpark #europapark #phantasialand #ausflug #deutschland",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "Heide Park"
+ },
+ "scenes": [
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Miniatur Wunderland",
+     "fp3_wunderland"
+    ],
+    [
+     "den Hamburger Dom",
+     "fe_dom"
+    ],
+    [
+     "das Panoptikum",
+     "fp3_panoptikum"
+    ],
+    [
+     "den Hamburg Dungeon",
+     "fp3_hhdungeon"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die Autostadt",
+     "fp3_autostadt"
+    ],
+    [
+     "den Serengeti Park",
+     "fp3_serengetib"
+    ],
+    [
+     "das Phaeno",
+     "fp3_phaeno"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Universum",
+     "fp3_universum"
+    ],
+    [
+     "das Klimahaus",
+     "fp3_klimahaus"
+    ],
+    [
+     "den Bremer Freimarkt",
+     "fe_freimarkt"
+    ]
+   ]
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Hansa Park",
+     "fp3_hansapark"
+    ],
+    [
+     "das Sea Life Timmendorf",
+     "fp3_sealifetimmb"
+    ],
+    [
+     "das Multimar Wattforum",
+     "fp3_multimar"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Karls Erlebnis-Dorf",
+     "fp3_karls"
+    ],
+    [
+     "das Ozeaneum",
+     "fp3_ozeaneum"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Legoland Discovery Centre",
+     "fp3_legolandberlinb"
+    ],
+    [
+     "den Berlin Dungeon",
+     "fp3_bdungeon"
+    ],
+    [
+     "den Spreepark",
+     "fp3_spreepark"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Tropical Islands",
+     "fp3_tropical"
+    ],
+    [
+     "die Potsdamer Schlössernacht",
+     "fe_schloessernacht"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Belantis",
+     "fp3_belantis"
+    ],
+    [
+     "den Freizeitpark Plohn",
+     "fp3_plohn"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den egapark",
+     "fp3_egapark"
+    ],
+    [
+     "das Meeresaquarium",
+     "fp3_meeresaquariumb"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Taunus Wunderland",
+     "fp3_taunuswunderb"
+    ],
+    [
+     "den Hessenpark",
+     "fp3_hessenpark"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Phantasialand",
+     "fp3_phantasia"
+    ],
+    [
+     "den Movie Park",
+     "fp3_movie"
+    ],
+    [
+     "das Fort Fun",
+     "fp3_fortfun"
+    ],
+    [
+     "das Wunderland Kalkar",
+     "fp3_kalkar"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Holiday Park",
+     "fp3_holidayb"
+    ],
+    [
+     "den Freizeitpark Klotten",
+     "fp3_klotten"
+    ],
+    [
+     "den Dürkheimer Wurstmarkt",
+     "fe_wurstmarkt"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Europa-Park",
+     "fp3_europapark"
+    ],
+    [
+     "den Tripsdrill",
+     "fp3_tripsdrill"
+    ],
+    [
+     "die Rulantica",
+     "fp3_rulantica"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Legoland",
+     "fp3_legoland"
+    ],
+    [
+     "den Skyline Park",
+     "fp3_skyline"
+    ],
+    [
+     "den Playmobil Funpark",
+     "fp3_playmobilb"
+    ],
+    [
+     "die Therme Erding",
+     "fp3_erding"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

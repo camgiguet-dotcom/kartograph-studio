@@ -1,0 +1,320 @@
+{
+ "title": "Die berühmtesten Bands jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Deine Lieblingsband fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Bands jedes Landes 🎸🌍 Welche Band fehlt? Schreib es in die Kommentare 👇 #bands #rock #musik #rammstein #queen",
+ "oubli": {
+  "lieu": "Irland",
+  "manque": "U2"
+ },
+ "scenes": [
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Metallica",
+     "bd_metallica"
+    ],
+    [
+     "Guns N Roses",
+     "bd_gnr"
+    ],
+    [
+     "Red Hot Chili Peppers",
+     "bd_rhcp"
+    ],
+    [
+     "Linkin Park",
+     "bd_linkinpark"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Die Beatles",
+     "bd_beatles"
+    ],
+    [
+     "Queen",
+     "bd_queen"
+    ],
+    [
+     "Die Rolling Stones",
+     "bd_stones"
+    ],
+    [
+     "Pink Floyd",
+     "bd_floyd"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Die Cranberries",
+     "bd_cranberries"
+    ],
+    [
+     "Westlife",
+     "bd_westlife"
+    ],
+    [
+     "Boyzone",
+     "bd_boyzone"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Daft Punk",
+     "bd_daftpunk"
+    ],
+    [
+     "Phoenix",
+     "bd_phoenix"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Los del Río",
+     "bd_losdelrio"
+    ],
+    [
+     "Mecano",
+     "bd_mecano"
+    ],
+    [
+     "Héroes del Silencio",
+     "bd_heroes"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Måneskin",
+     "bd_maneskin"
+    ],
+    [
+     "Ricchi e Poveri",
+     "bd_ricchi"
+    ],
+    [
+     "Il Volo",
+     "bd_ilvolo"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "EAV",
+     "bd_eav"
+    ],
+    [
+     "Wanda",
+     "bd_wanda"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Golden Earring",
+     "bd_goldenearring"
+    ],
+    [
+     "Focus",
+     "bd_focus"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Aqua",
+     "bd_aqua"
+    ],
+    [
+     "Volbeat",
+     "bd_volbeat"
+    ],
+    [
+     "Lukas Graham",
+     "bd_lukasgraham"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "ABBA",
+     "bd_abba"
+    ],
+    [
+     "Roxette",
+     "bd_roxette"
+    ],
+    [
+     "Europe",
+     "bd_europe"
+    ],
+    [
+     "Ace of Base",
+     "bd_aceofbase"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "A-ha",
+     "bd_aha"
+    ],
+    [
+     "Madcon",
+     "bd_madcon"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Finnland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Nightwish",
+     "bd_nightwish"
+    ],
+    [
+     "Lordi",
+     "bd_lordi"
+    ],
+    [
+     "Apocalyptica",
+     "bd_apocalyptica"
+    ]
+   ],
+   "geo": "Finland"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "AC DC",
+     "bd_acdc"
+    ],
+    [
+     "INXS",
+     "bd_inxs"
+    ],
+    [
+     "Men at Work",
+     "bd_menatwork"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "BTS",
+     "bd_bts"
+    ],
+    [
+     "Blackpink",
+     "bd_blackpink"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Rammstein",
+     "bd_rammstein"
+    ],
+    [
+     "Die Toten Hosen",
+     "bd_hosen"
+    ],
+    [
+     "Die Ärzte",
+     "bd_aerzte"
+    ],
+    [
+     "Scorpions",
+     "bd_scorpions"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}

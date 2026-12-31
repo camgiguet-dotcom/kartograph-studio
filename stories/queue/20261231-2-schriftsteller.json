@@ -1,0 +1,339 @@
+{
+ "title": "Die berühmtesten Schriftsteller jedes Landes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsautor fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Schriftsteller jedes Landes 📚🌍 Welcher Autor fehlt? Schreib es in die Kommentare 👇 #bücher #lesen #literatur #schriftsteller #goethe",
+ "oubli": {
+  "lieu": "Irland",
+  "manque": "Oscar Wilde"
+ },
+ "scenes": [
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "William Shakespeare",
+     "au3_shakespeare"
+    ],
+    [
+     "J K Rowling",
+     "au3_rowling"
+    ],
+    [
+     "Tolkien",
+     "au3_tolkien"
+    ],
+    [
+     "Agatha Christie",
+     "au3_christie"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Bram Stoker",
+     "au3_stoker"
+    ],
+    [
+     "Jonathan Swift",
+     "au3_swift"
+    ],
+    [
+     "James Joyce",
+     "au3_joyce"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Victor Hugo",
+     "au3_hugo"
+    ],
+    [
+     "Jules Verne",
+     "au3_verne"
+    ],
+    [
+     "Antoine de Saint-Exupéry",
+     "au3_exupery"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Miguel de Cervantes",
+     "au3_cervantes"
+    ],
+    [
+     "Carlos Ruiz Zafón",
+     "au3_zafon"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Dante Alighieri",
+     "au3_danteb"
+    ],
+    [
+     "Umberto Eco",
+     "au3_eco"
+    ],
+    [
+     "Italo Calvino",
+     "au3_calvinob"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Schweiz",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Friedrich Dürrenmatt",
+     "au3_duerrenmatt"
+    ],
+    [
+     "Max Frisch",
+     "au3_frisch"
+    ]
+   ],
+   "geo": "Switzerland"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Stefan Zweig",
+     "au3_zweig"
+    ],
+    [
+     "Thomas Bernhard",
+     "au3_bernhard"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Franz Kafka",
+     "au3_kafka"
+    ],
+    [
+     "Otfried Preußler",
+     "au3_preussler"
+    ],
+    [
+     "Milan Kundera",
+     "au3_kundera"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Olga Tokarczuk",
+     "au3_tokarczuk"
+    ],
+    [
+     "Stanislaw Lem",
+     "au3_lem"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Leo Tolstoi",
+     "au3_tolstoi"
+    ],
+    [
+     "Fjodor Dostojewski",
+     "au3_dostojewski"
+    ],
+    [
+     "Alexander Puschkin",
+     "au3_puschkin"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Astrid Lindgren",
+     "au3_lindgren"
+    ],
+    [
+     "Henning Mankell",
+     "au3_mankell"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Jo Nesbø",
+     "au3_nesbo"
+    ],
+    [
+     "Henrik Ibsen",
+     "au3_ibsen"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Hans Christian Andersen",
+     "au3_andersen"
+    ],
+    [
+     "Karen Blixen",
+     "au3_blixen"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Homer",
+     "au3_homer"
+    ],
+    [
+     "Sophokles",
+     "au3_sophokles"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Jorge Luis Borges",
+     "au3_borges"
+    ],
+    [
+     "Julio Cortázar",
+     "au3_cortazar"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Stephen King",
+     "au3_king"
+    ],
+    [
+     "Mark Twain",
+     "au3_twain"
+    ],
+    [
+     "Ernest Hemingway",
+     "au3_hemingway"
+    ],
+    [
+     "Dan Brown",
+     "au3_brown"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Johann Wolfgang von Goethe",
+     "au3_goethe"
+    ],
+    [
+     "Thomas Mann",
+     "au3_thomasmannb"
+    ],
+    [
+     "Erich Kästner",
+     "au3_kaestner"
+    ],
+    [
+     "Karl May",
+     "au3_karlmay"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ],
+ "mode": "world"
+}
