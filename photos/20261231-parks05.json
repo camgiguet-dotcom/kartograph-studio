@@ -1,0 +1,32 @@
+{
+ "fp3_movie": {
+  "wiki": "Movie Park Germany",
+  "q": "Movie Park Germany",
+  "card": "Movie Park"
+ },
+ "fp3_fortfun": {
+  "wiki": "Fort Fun Abenteuerland",
+  "q": "Fort Fun Abenteuerland",
+  "card": "Fort Fun"
+ },
+ "fp3_kalkar": {
+  "wiki": "Wunderland Kalkar",
+  "q": "Wunderland Kalkar",
+  "card": "Wunderland Kalkar"
+ },
+ "fp3_holiday": {
+  "wiki": "Holiday Park (Haßloch)",
+  "q": "Holiday Park (Haßloch)",
+  "card": "Holiday Park"
+ },
+ "fp3_klotten": {
+  "wiki": "Wild- und Freizeitpark Klotten",
+  "q": "Wild- und Freizeitpark Klotten",
+  "card": "Freizeitpark Klotten"
+ },
+ "fp3_europapark": {
+  "wiki": "Europa-Park",
+  "q": "Europa-Park",
+  "card": "Europa-Park"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "ap_booking": {
+  "wiki": "Booking.com",
+  "q": "Booking.com",
+  "card": "Booking.com",
+  "nonfree": true,
+  "en": "Booking.com"
+ },
+ "ap_lieferando": {
+  "wiki": "Lieferando",
+  "q": "Lieferando",
+  "card": "Lieferando",
+  "nonfree": true,
+  "en": "Just Eat Takeaway.com"
+ },
+ "ap_shazam": {
+  "wiki": "Shazam (Software)",
+  "q": "Shazam (Software)",
+  "card": "Shazam",
+  "nonfree": true,
+  "en": "Shazam (application)"
+ },
+ "ap_revolut": {
+  "wiki": "Revolut",
+  "q": "Revolut",
+  "card": "Revolut",
+  "nonfree": true,
+  "en": "Revolut"
+ },
+ "ap_skyscanner": {
+  "wiki": "Skyscanner",
+  "q": "Skyscanner",
+  "card": "Skyscanner",
+  "nonfree": true,
+  "en": "Skyscanner"
+ },
+ "ap_deliveroo": {
+  "wiki": "Deliveroo",
+  "q": "Deliveroo",
+  "card": "Deliveroo",
+  "nonfree": true,
+  "en": "Deliveroo"
+ }
+}

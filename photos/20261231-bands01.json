@@ -1,0 +1,32 @@
+{
+ "bd_boyzone": {
+  "wiki": "Boyzone",
+  "q": "Boyzone",
+  "card": "Boyzone"
+ },
+ "bd_u2": {
+  "wiki": "U2",
+  "q": "U2",
+  "card": "U2"
+ },
+ "bd_daftpunk": {
+  "wiki": "Daft Punk",
+  "q": "Daft Punk",
+  "card": "Daft Punk"
+ },
+ "bd_air": {
+  "wiki": "Air (Band)",
+  "q": "Air (Band)",
+  "card": "Air"
+ },
+ "bd_phoenix": {
+  "wiki": "Phoenix (französische Band)",
+  "q": "Phoenix (französische Band)",
+  "card": "Phoenix"
+ },
+ "bd_goldenearring": {
+  "wiki": "Golden Earring",
+  "q": "Golden Earring",
+  "card": "Golden Earring"
+ }
+}

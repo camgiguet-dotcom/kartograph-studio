@@ -1,0 +1,44 @@
+{
+ "ap_instagram": {
+  "wiki": "Instagram",
+  "q": "Instagram",
+  "card": "Instagram",
+  "nonfree": true,
+  "en": "Instagram"
+ },
+ "ap_whatsapp": {
+  "wiki": "WhatsApp",
+  "q": "WhatsApp",
+  "card": "WhatsApp",
+  "nonfree": true,
+  "en": "WhatsApp"
+ },
+ "ap_snapchat": {
+  "wiki": "Snapchat",
+  "q": "Snapchat",
+  "card": "Snapchat",
+  "nonfree": true,
+  "en": "Snapchat"
+ },
+ "ap_uber": {
+  "wiki": "Uber",
+  "q": "Uber",
+  "card": "Uber",
+  "nonfree": true,
+  "en": "Uber"
+ },
+ "ap_klarna": {
+  "wiki": "Klarna",
+  "q": "Klarna",
+  "card": "Klarna",
+  "nonfree": true,
+  "en": "Klarna"
+ },
+ "ap_candycrush": {
+  "wiki": "Candy Crush Saga",
+  "q": "Candy Crush Saga",
+  "card": "Candy Crush",
+  "nonfree": true,
+  "en": "Candy Crush Saga"
+ }
+}

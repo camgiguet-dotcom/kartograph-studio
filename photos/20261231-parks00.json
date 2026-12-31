@@ -1,0 +1,32 @@
+{
+ "fp3_wunderland": {
+  "wiki": "Miniatur Wunderland",
+  "q": "Miniatur Wunderland",
+  "card": "Miniatur Wunderland"
+ },
+ "fp3_panoptikum": {
+  "wiki": "Panoptikum Hamburg",
+  "q": "Panoptikum Hamburg",
+  "card": "Panoptikum"
+ },
+ "fp3_hhdungeon": {
+  "wiki": "Hamburg Dungeon",
+  "q": "Hamburg Dungeon",
+  "card": "Hamburg Dungeon"
+ },
+ "fp3_autostadt": {
+  "wiki": "Autostadt",
+  "q": "Autostadt",
+  "card": "Autostadt Wolfsburg"
+ },
+ "fp3_serengeti": {
+  "wiki": "Serengeti-Park Hodenhagen",
+  "q": "Serengeti-Park Hodenhagen",
+  "card": "Serengeti-Park"
+ },
+ "fp3_phaeno": {
+  "wiki": "Phaeno",
+  "q": "Phaeno",
+  "card": "Phaeno Wolfsburg"
+ }
+}

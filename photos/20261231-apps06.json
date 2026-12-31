@@ -1,0 +1,37 @@
+{
+ "ap_deepl": {
+  "wiki": "DeepL",
+  "q": "DeepL",
+  "card": "DeepL",
+  "nonfree": true,
+  "en": "DeepL"
+ },
+ "ap_flixbus": {
+  "wiki": "FlixBus",
+  "q": "FlixBus",
+  "card": "FlixBus",
+  "nonfree": true,
+  "en": "FlixBus"
+ },
+ "ap_spotify": {
+  "wiki": "Spotify",
+  "q": "Spotify",
+  "card": "Spotify",
+  "nonfree": true,
+  "en": "Spotify"
+ },
+ "ap_temu": {
+  "wiki": "Temu",
+  "q": "Temu",
+  "card": "Temu",
+  "nonfree": true,
+  "en": "Temu (marketplace)"
+ },
+ "ap_telegram": {
+  "wiki": "Telegram",
+  "q": "Telegram",
+  "card": "Telegram",
+  "nonfree": true,
+  "en": "Telegram (software)"
+ }
+}

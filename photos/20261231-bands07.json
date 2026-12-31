@@ -1,0 +1,32 @@
+{
+ "bd_gnr": {
+  "wiki": "Guns N’ Roses",
+  "q": "Guns N’ Roses",
+  "card": "Guns N’ Roses"
+ },
+ "bd_rhcp": {
+  "wiki": "Red Hot Chili Peppers",
+  "q": "Red Hot Chili Peppers",
+  "card": "Red Hot Chili Peppers"
+ },
+ "bd_linkinpark": {
+  "wiki": "Linkin Park",
+  "q": "Linkin Park",
+  "card": "Linkin Park"
+ },
+ "bd_nickelback": {
+  "wiki": "Nickelback",
+  "q": "Nickelback",
+  "card": "Nickelback"
+ },
+ "bd_rush": {
+  "wiki": "Rush (Band)",
+  "q": "Rush (Band)",
+  "card": "Rush"
+ },
+ "bd_bts": {
+  "wiki": "BTS (Band)",
+  "q": "BTS (Band)",
+  "card": "BTS"
+ }
+}

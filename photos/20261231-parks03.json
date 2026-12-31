@@ -1,0 +1,32 @@
+{
+ "fp3_spreepark": {
+  "wiki": "Spreepark",
+  "q": "Spreepark",
+  "card": "Spreepark"
+ },
+ "fp3_tropical": {
+  "wiki": "Tropical Islands",
+  "q": "Tropical Islands",
+  "card": "Tropical Islands"
+ },
+ "fp3_babelsberg": {
+  "wiki": "Filmpark Babelsberg",
+  "q": "Filmpark Babelsberg",
+  "card": "Filmpark Babelsberg"
+ },
+ "fp3_belantis": {
+  "wiki": "Belantis",
+  "q": "Belantis",
+  "card": "Belantis"
+ },
+ "fp3_plohn": {
+  "wiki": "Freizeitpark Plohn",
+  "q": "Freizeitpark Plohn",
+  "card": "Freizeitpark Plohn"
+ },
+ "fp3_elbauen": {
+  "wiki": "Elbauenpark",
+  "q": "Elbauenpark",
+  "card": "Elbauenpark"
+ }
+}

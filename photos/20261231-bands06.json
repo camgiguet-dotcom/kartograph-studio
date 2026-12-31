@@ -1,0 +1,32 @@
+{
+ "bd_wanda": {
+  "wiki": "Wanda (Band)",
+  "q": "Wanda (Band)",
+  "card": "Wanda"
+ },
+ "bd_acdc": {
+  "wiki": "AC/DC",
+  "q": "AC/DC",
+  "card": "AC/DC"
+ },
+ "bd_inxs": {
+  "wiki": "INXS",
+  "q": "INXS",
+  "card": "INXS"
+ },
+ "bd_menatwork": {
+  "wiki": "Men at Work",
+  "q": "Men at Work",
+  "card": "Men at Work"
+ },
+ "bd_nirvana": {
+  "wiki": "Nirvana (Band)",
+  "q": "Nirvana (Band)",
+  "card": "Nirvana"
+ },
+ "bd_metallica": {
+  "wiki": "Metallica",
+  "q": "Metallica",
+  "card": "Metallica"
+ }
+}

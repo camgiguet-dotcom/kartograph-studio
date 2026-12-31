@@ -1,0 +1,44 @@
+{
+ "ap_brawl": {
+  "wiki": "Brawl Stars",
+  "q": "Brawl Stars",
+  "card": "Brawl Stars",
+  "nonfree": true,
+  "en": "Brawl Stars"
+ },
+ "ap_wolt": {
+  "wiki": "Wolt",
+  "q": "Wolt",
+  "card": "Wolt",
+  "nonfree": true,
+  "en": "Wolt"
+ },
+ "ap_skype": {
+  "wiki": "Skype",
+  "q": "Skype",
+  "card": "Skype",
+  "nonfree": true,
+  "en": "Skype"
+ },
+ "ap_bolt": {
+  "wiki": "Bolt (Unternehmen)",
+  "q": "Bolt (Unternehmen)",
+  "card": "Bolt",
+  "nonfree": true,
+  "en": "Bolt (company)"
+ },
+ "ap_vinted": {
+  "wiki": "Vinted",
+  "q": "Vinted",
+  "card": "Vinted",
+  "nonfree": true,
+  "en": "Vinted"
+ },
+ "ap_nordvpn": {
+  "wiki": "NordVPN",
+  "q": "NordVPN",
+  "card": "NordVPN",
+  "nonfree": true,
+  "en": "NordVPN"
+ }
+}

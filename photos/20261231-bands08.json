@@ -1,0 +1,32 @@
+{
+ "bd_blackpink": {
+  "wiki": "Blackpink",
+  "q": "Blackpink",
+  "card": "Blackpink"
+ },
+ "bd_rammstein": {
+  "wiki": "Rammstein",
+  "q": "Rammstein",
+  "card": "Rammstein"
+ },
+ "bd_hosen": {
+  "wiki": "Die Toten Hosen",
+  "q": "Die Toten Hosen",
+  "card": "Die Toten Hosen"
+ },
+ "bd_aerzte": {
+  "wiki": "Die Ärzte",
+  "q": "Die Ärzte",
+  "card": "Die Ärzte"
+ },
+ "bd_scorpions": {
+  "wiki": "Scorpions",
+  "q": "Scorpions",
+  "card": "Scorpions"
+ },
+ "bd_kraftwerk": {
+  "wiki": "Kraftwerk",
+  "q": "Kraftwerk",
+  "card": "Kraftwerk"
+ }
+}

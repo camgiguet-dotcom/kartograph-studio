@@ -1,0 +1,32 @@
+{
+ "bd_mecano": {
+  "wiki": "Mecano",
+  "q": "Mecano",
+  "card": "Mecano"
+ },
+ "bd_heroes": {
+  "wiki": "Héroes del Silencio",
+  "q": "Héroes del Silencio",
+  "card": "Héroes del Silencio"
+ },
+ "bd_yello": {
+  "wiki": "Yello",
+  "q": "Yello",
+  "card": "Yello"
+ },
+ "bd_krokus": {
+  "wiki": "Krokus (Band)",
+  "q": "Krokus (Band)",
+  "card": "Krokus"
+ },
+ "bd_opus": {
+  "wiki": "Opus (Band)",
+  "q": "Opus (Band)",
+  "card": "Opus"
+ },
+ "bd_eav": {
+  "wiki": "Erste Allgemeine Verunsicherung",
+  "q": "Erste Allgemeine Verunsicherung",
+  "card": "Erste Allgemeine Verunsicherung"
+ }
+}

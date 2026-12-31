@@ -1,0 +1,32 @@
+{
+ "fp3_multimar": {
+  "wiki": "Multimar Wattforum",
+  "q": "Multimar Wattforum",
+  "card": "Multimar Wattforum"
+ },
+ "fp3_karls": {
+  "wiki": "Karls Erlebnis-Dorf",
+  "q": "Karls Erlebnis-Dorf",
+  "card": "Karls Erlebnis-Dorf"
+ },
+ "fp3_ozeaneum": {
+  "wiki": "Ozeaneum",
+  "q": "Ozeaneum",
+  "card": "Ozeaneum"
+ },
+ "fp3_legolandberlin": {
+  "wiki": "Legoland Discovery Centre Berlin",
+  "q": "Legoland Discovery Centre Berlin",
+  "card": "Legoland Discovery Centre"
+ },
+ "fp3_tussauds": {
+  "wiki": "Madame Tussauds Berlin",
+  "q": "Madame Tussauds Berlin",
+  "card": "Madame Tussauds"
+ },
+ "fp3_bdungeon": {
+  "wiki": "Berlin Dungeon",
+  "q": "Berlin Dungeon",
+  "card": "Berlin Dungeon"
+ }
+}

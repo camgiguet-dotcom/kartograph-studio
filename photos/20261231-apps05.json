@@ -1,0 +1,44 @@
+{
+ "ap_waze": {
+  "wiki": "Waze",
+  "q": "Waze",
+  "card": "Waze",
+  "nonfree": true,
+  "en": "Waze"
+ },
+ "ap_moovit": {
+  "wiki": "Moovit",
+  "q": "Moovit",
+  "card": "Moovit",
+  "nonfree": true,
+  "en": "Moovit"
+ },
+ "ap_tiktok": {
+  "wiki": "TikTok",
+  "q": "TikTok",
+  "card": "TikTok",
+  "nonfree": true,
+  "en": "TikTok"
+ },
+ "ap_wechat": {
+  "wiki": "WeChat",
+  "q": "WeChat",
+  "card": "WeChat",
+  "nonfree": true,
+  "en": "WeChat"
+ },
+ "ap_aliexpress": {
+  "wiki": "AliExpress",
+  "q": "AliExpress",
+  "card": "AliExpress",
+  "nonfree": true,
+  "en": "AliExpress"
+ },
+ "ap_dbnavigator": {
+  "wiki": "DB Navigator",
+  "q": "DB Navigator",
+  "card": "DB Navigator",
+  "nonfree": true,
+  "en": "DB Navigator"
+ }
+}
