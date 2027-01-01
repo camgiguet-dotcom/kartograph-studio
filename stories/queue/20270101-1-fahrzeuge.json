@@ -1,0 +1,273 @@
+{
+ "title": "Die berühmtesten Fahrzeuge jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsauto fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Fahrzeuge jedes Bundeslandes 🚗🇩🇪 Welches Auto fehlt? Schreib es in die Kommentare 👇 #autos #fahrzeuge #bundesländer #trabant #deutschland",
+ "oubli": {
+  "lieu": "Niedersachsen",
+  "manque": "VW Golf"
+ },
+ "scenes": [
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Trabant",
+     "fz_trabant2"
+    ],
+    [
+     "den Porsche Macan",
+     "fz_macan"
+    ],
+    [
+     "den VW Phaeton",
+     "fz_phaeton"
+    ],
+    [
+     "den Porsche Panamera",
+     "fz_panamera"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Tesla Model Y",
+     "fz_modely"
+    ],
+    [
+     "den IFA W fünfzig",
+     "fz_w50"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den VW Käfer",
+     "a_kaefer"
+    ],
+    [
+     "den VW Bulli",
+     "fz_bulli"
+    ],
+    [
+     "den Karmann Ghia",
+     "fz_ghia"
+    ],
+    [
+     "den VW Scirocco",
+     "fz_scirocco"
+    ]
+   ]
+  },
+  {
+   "land": "Bremen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "die Borgward Isabella",
+     "fz_isabella"
+    ],
+    [
+     "den Mercedes GLC",
+     "fz_glc"
+    ],
+    [
+     "die Mercedes C-Klasse",
+     "fz_cklasse2"
+    ]
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Airbus Superjumbo",
+     "fz_a380"
+    ],
+    [
+     "den Airbus A drei zwanzig",
+     "fz_a321"
+    ]
+   ]
+  },
+  {
+   "land": "Berlin",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "die BMW GS",
+     "fz_r1250"
+    ],
+    [
+     "die BMW R achtzehn",
+     "fz_r18"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Wartburg",
+     "fz_wartburg353"
+    ],
+    [
+     "die Simson Schwalbe",
+     "fz_schwalbe"
+    ],
+    [
+     "die Simson S einundfünfzig",
+     "fz_s51"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "den Opel Manta",
+     "fz_manta"
+    ],
+    [
+     "den Opel Astra",
+     "fz_astra"
+    ],
+    [
+     "den Opel Insignia",
+     "fz_insignia"
+    ],
+    [
+     "den Opel Rekord",
+     "fz_rekord"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Ford Capri",
+     "fz_capri"
+    ],
+    [
+     "den Ford Fiesta",
+     "fz_fiesta"
+    ],
+    [
+     "den Mercedes Sprinter",
+     "fz_sprinter"
+    ],
+    [
+     "den Opel Kadett",
+     "fz_kadett"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Unimog",
+     "fz_unimog"
+    ],
+    [
+     "den Mercedes Actros",
+     "fz_actros"
+    ]
+   ]
+  },
+  {
+   "land": "Saarland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "den Ford Focus",
+     "fz_focus"
+    ],
+    [
+     "den Ford C-Max",
+     "fz_cmax"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Porsche Neunelf",
+     "fz_911"
+    ],
+    [
+     "die Mercedes S-Klasse",
+     "fz_sklasse"
+    ],
+    [
+     "den Mercedes Flügeltürer",
+     "fz_300sl"
+    ],
+    [
+     "den Audi R acht",
+     "fz_r8"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die BMW Isetta",
+     "fz_isetta"
+    ],
+    [
+     "den Audi Quattro",
+     "fz_quattro"
+    ],
+    [
+     "den BMW M drei",
+     "fz_m3"
+    ],
+    [
+     "den Audi A drei",
+     "fz_a3"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

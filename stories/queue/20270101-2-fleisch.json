@@ -1,0 +1,307 @@
+{
+ "title": "Die berühmtesten Fleischgerichte jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsgericht fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Fleischgerichte jedes Landes 🥩🌍 Welches Gericht fehlt? Schreib es in die Kommentare 👇 #fleisch #grillen #essen #länder #deutschland",
+ "oubli": {
+  "lieu": "USA",
+  "manque": "Hamburger"
+ },
+ "scenes": [
+  {
+   "land": "Argentinien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "das Asado",
+     "fl_asado"
+    ],
+    [
+     "den Choripán",
+     "fl_choripan"
+    ],
+    [
+     "die Milanesa",
+     "fl_milanesa"
+    ]
+   ],
+   "geo": "Argentina"
+  },
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Churrasco",
+     "fl_churrasco"
+    ],
+    [
+     "die Feijoada",
+     "fl_feijoada"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#87cefa",
+   "items": [
+    [
+     "den Hot Dog",
+     "fl_hotdog"
+    ],
+    [
+     "die Spareribs",
+     "fl_ribs"
+    ],
+    [
+     "das Steak",
+     "fl_steak"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Spanien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "den Jamón",
+     "fl_jamon"
+    ],
+    [
+     "die Chorizo",
+     "fl_chorizo"
+    ],
+    [
+     "die Paella",
+     "fl_paella"
+    ]
+   ],
+   "geo": "Spain"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "den Coq au Vin",
+     "fl_coqauvin"
+    ],
+    [
+     "das Boeuf Bourguignon",
+     "fl_bourguignon"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Ossobuco",
+     "fl_ossobuco"
+    ],
+    [
+     "die Saltimbocca",
+     "fl_saltimbocca"
+    ],
+    [
+     "das Carpaccio",
+     "fl_carpaccio"
+    ],
+    [
+     "die Bistecca Fiorentina",
+     "fl_fiorentina"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Souvlaki",
+     "fl_souvlaki"
+    ],
+    [
+     "die Moussaka",
+     "fl_moussaka"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "den Döner",
+     "fl_shawarma"
+    ],
+    [
+     "den Iskender Kebap",
+     "fl_iskender"
+    ],
+    [
+     "den Adana Kebap",
+     "fl_adana"
+    ],
+    [
+     "die Köfte",
+     "fl_koefte"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Österreich",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "das Wiener Schnitzel",
+     "fl_wienerschnitzel"
+    ],
+    [
+     "den Tafelspitz",
+     "fl_tafelspitz"
+    ]
+   ],
+   "geo": "Austria"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "das Bigos",
+     "fl_bigos"
+    ],
+    [
+     "das Schweinekotelett",
+     "fl_kotlet"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Indien",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "das Butter Chicken",
+     "fl_butterchicken"
+    ],
+    [
+     "das Tandoori Chicken",
+     "fl_tandoori"
+    ]
+   ],
+   "geo": "India"
+  },
+  {
+   "land": "Südkorea",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "das Bulgogi",
+     "fl_bulgogi"
+    ],
+    [
+     "das Samgyeopsal",
+     "fl_samgyeopsal"
+    ]
+   ],
+   "geo": "South Korea"
+  },
+  {
+   "land": "Japan",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "die Yakitori",
+     "fl_yakitori"
+    ],
+    [
+     "das Teriyaki",
+     "fl_teriyaki"
+    ],
+    [
+     "das Tonkatsu",
+     "fl_tonkatsu"
+    ],
+    [
+     "das Sukiyaki",
+     "fl_sukiyaki"
+    ]
+   ],
+   "geo": "Japan"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "das Roastbeef",
+     "fl_roastbeef"
+    ],
+    [
+     "das Sunday Roast",
+     "fl_sundayroast"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "die Currywurst",
+     "fl_currywurst"
+    ],
+    [
+     "die Rouladen",
+     "fl_rouladen"
+    ],
+    [
+     "den Sauerbraten",
+     "fl_sauerbraten"
+    ],
+    [
+     "das Eisbein",
+     "fl_eisbein"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
