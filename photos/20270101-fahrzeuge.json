@@ -170,5 +170,13 @@
 "fz_a3": {
 "wiki": "Audi A3",
 "q": "Audi A3"
+},
+"fz_trabant": {
+"wiki": "Trabant",
+"q": "Trabant 601"
+},
+"fz_trabant2": {
+"wiki": "Trabant 601",
+"q": "Trabant 601 car"
 }
 }
