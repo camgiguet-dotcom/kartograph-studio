@@ -1,0 +1,418 @@
+{
+ "cm_pokemon": [
+  {
+   "title": "File:International Pokémon logo.svg",
+   "lic": "Public domain",
+   "artist": "Pokémon, Nintendo/Creatures Inc./GAME FREAK Inc.",
+   "url": "https://commons.wikimedia.org/wiki/File:International_Pok%C3%A9mon_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/1280px-International_Pok%C3%A9mon_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_dragonball": [
+  {
+   "title": "File:Dragon Ball manga 1st Japanese edition logo.svg",
+   "lic": "Public domain",
+   "artist": "Bird Studio/Shueisha",
+   "url": "https://commons.wikimedia.org/wiki/File:Dragon_Ball_manga_1st_Japanese_edition_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dragon_Ball_manga_1st_Japanese_edition_logo.svg/1280px-Dragon_Ball_manga_1st_Japanese_edition_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_naruto": [
+  {
+   "title": "File:NarutoCoverTankobon1.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:NarutoCoverTankobon1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_onepiece": [
+  {
+   "title": "File:One Piece, Volume 61 Cover (Japanese).jpg",
+   "lic": "Fair use",
+   "artist": "Eiichiro Oda, copyright 1997",
+   "url": "https://en.wikipedia.org/wiki/File:One_Piece,_Volume_61_Cover_(Japanese).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Cover_%28Japanese%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_aot": [
+  {
+   "title": "File:Shingeki no Kyojin manga volume 1.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Shingeki_no_Kyojin_manga_volume_1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/d/d6/Shingeki_no_Kyojin_manga_volume_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_sailormoon": [
+  {
+   "title": "File:SMVolume1.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:SMVolume1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/e/e5/SMVolume1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_bluey": [
+  {
+   "title": "Datei:Bluey logo.svg",
+   "lic": "Logo",
+   "artist": "unbekannt",
+   "url": "https://de.wikipedia.org/wiki/Datei:Bluey_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/de/thumb/8/86/Bluey_logo.svg/1280px-Bluey_logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_blinky": [
+  {
+   "title": "File:Blinky Bill The Quaint Little Australian 1937 cover.jpg",
+   "lic": "Public domain",
+   "artist": "Dorothy Wall",
+   "url": "https://commons.wikimedia.org/wiki/File:Blinky_Bill_The_Quaint_Little_Australian_1937_cover.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Blinky_Bill_The_Quaint_Little_Australian_1937_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_micky": [
+  {
+   "title": "File:Mickey-Mouse.png",
+   "lic": "Public domain",
+   "artist": "Ub Iwerks",
+   "url": "https://commons.wikimedia.org/wiki/File:Mickey-Mouse.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mickey-Mouse.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_donald": [
+  {
+   "title": "File:Donald Duck angry transparent background.png",
+   "lic": "Fair use",
+   "artist": "Disney",
+   "url": "https://en.wikipedia.org/wiki/File:Donald_Duck_angry_transparent_background.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/a/a5/Donald_Duck_angry_transparent_background.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_spiderman": [
+  {
+   "title": "File:Web of Spider-Man Vol 1 129-1.png",
+   "lic": "Fair use",
+   "artist": "Mike McKone and Morry Hollowell / Marvel Comics",
+   "url": "https://en.wikipedia.org/wiki/File:Web_of_Spider-Man_Vol_1_129-1.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_batman": [
+  {
+   "title": "File:Batman Infobox.jpg",
+   "lic": "Fair use",
+   "artist": "DC Comics",
+   "url": "https://en.wikipedia.org/wiki/File:Batman_Infobox.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/c/c7/Batman_Infobox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_superman": [
+  {
+   "title": "File:Supermanflying.png",
+   "lic": "Fair use",
+   "artist": "Jason Fabok",
+   "url": "https://en.wikipedia.org/wiki/File:Supermanflying.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/3/35/Supermanflying.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_caillou": [
+  {
+   "title": "File:Caillou new logo.png",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Caillou_new_logo.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/8/86/Caillou_new_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_franklin": [
+  {
+   "title": "File:Franklin turtle.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Franklin_turtle.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/d/df/Franklin_turtle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_peppa": [
+  {
+   "title": "File:Peppa Pig logo.svg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Peppa_Pig_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/86/Peppa_Pig_logo.svg/1280px-Peppa_Pig_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_shaun": [
+  {
+   "title": "File:Shaun the Sheep.png",
+   "lic": "PD",
+   "artist": "Aardman Animations",
+   "url": "https://en.wikipedia.org/wiki/File:Shaun_the_Sheep.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/4a/Shaun_the_Sheep.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_wallace": [
+  {
+   "title": "File:Wallace and Gromit logo.svg",
+   "lic": "PD",
+   "artist": "Aardman Animations",
+   "url": "https://en.wikipedia.org/wiki/File:Wallace_and_Gromit_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Wallace_and_Gromit_logo.svg/1280px-Wallace_and_Gromit_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_bob": [
+  {
+   "title": "File:Bob the Builder logo.svg",
+   "lic": "PD",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Bob_the_Builder_logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c6/Bob_the_Builder_logo.svg/1280px-Bob_the_Builder_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_asterix": [
+  {
+   "title": "File:Asterix.svg",
+   "lic": "Public domain",
+   "artist": "Les Éditions Albert René/Goschinny, Uderzo",
+   "url": "https://commons.wikimedia.org/wiki/File:Asterix.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Asterix.svg/1280px-Asterix.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_nick": [
+  {
+   "title": "File:Le petit Nicolas.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Le_petit_Nicolas.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/b/b9/Le_petit_Nicolas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_barbapapa": [
+  {
+   "title": "File:Barbapapa.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Barbapapa.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/8/81/Barbapapa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_cleversmart": [
+  {
+   "title": "Datei:CleverSmart.png",
+   "lic": "Public domain",
+   "artist": "Carlsen Verlag",
+   "url": "https://commons.wikimedia.org/wiki/File:CleverSmart.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/CleverSmart.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_willyfog": [
+  {
+   "title": "File:Around the World with Willy Fog - title card.jpg",
+   "lic": "Fair use",
+   "artist": "BRB Internacional",
+   "url": "https://en.wikipedia.org/wiki/File:Around_the_World_with_Willy_Fog_-_title_card.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/b/b4/Around_the_World_with_Willy_Fog_-_title_card.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_calimero": [
+  {
+   "title": "File:Calimero.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Calimero.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/5/53/Calimero.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_winx": [
+  {
+   "title": "File:Winx Club Nickelodeon Logo.svg",
+   "lic": "Public domain",
+   "artist": "Viacom",
+   "url": "https://commons.wikimedia.org/wiki/File:Winx_Club_Nickelodeon_Logo.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Winx_Club_Nickelodeon_Logo.svg/1280px-Winx_Club_Nickelodeon_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_corto": [
+  {
+   "title": "File:Corto Maltese-comics series.png",
+   "lic": "Fair use",
+   "artist": "Hugo Pratt",
+   "url": "https://en.wikipedia.org/wiki/File:Corto_Maltese-comics_series.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/47/Corto_Maltese-comics_series.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_tim": [
+  {
+   "title": "File:Tintin-mainCast.png",
+   "lic": "Fair use",
+   "artist": "The Hergé Foundation",
+   "url": "https://en.wikipedia.org/wiki/File:Tintin-mainCast.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/b/b3/Tintin-mainCast.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_schlumpf": [
+  {
+   "title": "File:The Smurfs logo (2019).png",
+   "lic": "Public domain",
+   "artist": "Peyo Productions/I.M.P.S.",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Smurfs_logo_(2019).png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Smurfs_logo_%282019%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_luckyluke": [
+  {
+   "title": "File:LuckyLuke2.png",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:LuckyLuke2.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/0/0e/LuckyLuke2.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_spirou": [
+  {
+   "title": "File:Spirou-ensemble.png",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Spirou-ensemble.png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/2/29/Spirou-ensemble.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_miffy": [
+  {
+   "title": "File:Miffy, by Dick Bruna.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Miffy,_by_Dick_Bruna.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/3/30/Miffy%2C_by_Dick_Bruna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_kwak": [
+  {
+   "title": "File:Alfredjodocuskwak logo.jpg",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Alfredjodocuskwak_logo.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/en/d/d8/Alfredjodocuskwak_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_findus": [
+  {
+   "title": "File:Sven Nordqvist 03.JPG",
+   "lic": "CC BY 3.0",
+   "artist": "Boberger",
+   "url": "https://commons.wikimedia.org/wiki/File:Sven_Nordqvist_03.JPG",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sven_Nordqvist_03.JPG/1280px-Sven_Nordqvist_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_pippi": [
+  {
+   "title": "File:Inger Nilsson as Pippi Långstrump.jpg",
+   "lic": "Public domain",
+   "artist": "Unknown photographer",
+   "url": "https://commons.wikimedia.org/wiki/File:Inger_Nilsson_as_Pippi_L%C3%A5ngstrump.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Inger_Nilsson_as_Pippi_L%C3%A5ngstrump.jpg/1280px-Inger_Nilsson_as_Pippi_L%C3%A5ngstrump.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_mascha": [
+  {
+   "title": "File:Masha and the Bear.svg",
+   "lic": "Public domain",
+   "artist": "Oleg Kuzovkov",
+   "url": "https://commons.wikimedia.org/wiki/File:Masha_and_the_Bear.svg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Masha_and_the_Bear.svg/1280px-Masha_and_the_Bear.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_nupogodi": [
+  {
+   "title": "File:Nu, pogodi! logo.png",
+   "lic": "Public domain",
+   "artist": "Soyuzmultfilm",
+   "url": "https://commons.wikimedia.org/wiki/File:Nu,_pogodi!_logo.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nu%2C_pogodi%21_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_maulwurf": [
+  {
+   "title": "File:Krtek (The Little Mole).png",
+   "lic": "Fair use",
+   "artist": "Zdeněk Miler",
+   "url": "https://en.wikipedia.org/wiki/File:Krtek_(The_Little_Mole).png",
+   "src": "https://upload.wikimedia.org/wikipedia/en/4/4a/Krtek_%28The_Little_Mole%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_patmat": [
+  {
+   "title": "File:Pat&Mat (2015).png",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Patmat studio",
+   "url": "https://commons.wikimedia.org/wiki/File:Pat%26Mat_(2015).png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Pat%26Mat_%282015%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_maja": [],
+ "cm_werner": [
+  {
+   "title": "File:Festivalgelände - 2019241161730 2019-08-29 Werner Rennen - 0610 - AK8I7645.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Sven Mandel",
+   "url": "https://commons.wikimedia.org/wiki/File:Festivalgel%C3%A4nde_-_2019241161730_2019-08-29_Werner_Rennen_-_0610_-_AK8I7645.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Festivalgel%C3%A4nde_-_2019241161730_2019-08-29_Werner_Rennen_-_0610_-_AK8I7645.jpg/1280px-Festivalgel%C3%A4nde_-_2019241161730_2019-08-29_Werner_Rennen_-_0610_-_AK8I7645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_blaubaer": [
+  {
+   "title": "File:Blaubär und Blöd nah by Stepro.jpg",
+   "lic": "CC BY-SA 3.0 de",
+   "artist": "Steffen Prößdorf",
+   "url": "https://commons.wikimedia.org/wiki/File:Blaub%C3%A4r_und_Bl%C3%B6d_nah_by_Stepro.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Blaub%C3%A4r_und_Bl%C3%B6d_nah_by_Stepro.jpg/1280px-Blaub%C3%A4r_und_Bl%C3%B6d_nah_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_fixfoxi": [
+  {
+   "title": "File:Fix und Foxi 1979.png",
+   "lic": "Public domain",
+   "artist": "Fix-und-Foxi-Magazin / Rolf Kauka",
+   "url": "https://commons.wikimedia.org/wiki/File:Fix_und_Foxi_1979.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Fix_und_Foxi_1979.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_mosaik": [],
+ "cm_yps": [
+  {
+   "title": "File:YPS-Logo-2012-1024x732.png",
+   "lic": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "url": "https://commons.wikimedia.org/wiki/File:YPS-Logo-2012-1024x732.png",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/YPS-Logo-2012-1024x732.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_bibi": [
+  {
+   "title": "File:Book Fair 2026, Frankfurt (20261010-P1098478) (cropped).jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Matti Blume",
+   "url": "https://commons.wikimedia.org/wiki/File:Book_Fair_2026,_Frankfurt_(20261010-P1098478)_(cropped).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Book_Fair_2026%2C_Frankfurt_%2820261010-P1098478%29_%28cropped%29.jpg/1280px-Book_Fair_2026%2C_Frankfurt_%2820261010-P1098478%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "cm_pumuckl": [
+  {
+   "title": "File:Pumucklbrunnen ORA2.jpg",
+   "lic": "CC BY-SA 2.5",
+   "artist": "Oliver Raupach",
+   "url": "https://commons.wikimedia.org/wiki/File:Pumucklbrunnen_ORA2.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pumucklbrunnen_ORA2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ],
+ "cm_mumin": [
+  {
+   "title": "File:Moomin kuva.JPG",
+   "lic": "Fair use",
+   "artist": "",
+   "url": "https://en.wikipedia.org/wiki/File:Moomin_kuva.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/en/a/a9/Moomin_kuva.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  }
+ ]
+}
