@@ -1,0 +1,226 @@
+{
+"fl_asado": {
+"wiki": "Asado",
+"q": ""
+},
+"fl_choripan": {
+"wiki": "Choripán",
+"q": ""
+},
+"fl_milanesa": {
+"wiki": "Milanesa",
+"q": ""
+},
+"fl_bife": {
+"wiki": "Rumpsteak",
+"q": ""
+},
+"fl_churrasco": {
+"wiki": "Churrasco",
+"q": ""
+},
+"fl_feijoada": {
+"wiki": "Feijoada",
+"q": ""
+},
+"fl_hamburger": {
+"wiki": "Hamburger",
+"q": ""
+},
+"fl_hotdog": {
+"wiki": "Hot Dog",
+"q": ""
+},
+"fl_ribs": {
+"wiki": "Spareribs",
+"q": ""
+},
+"fl_steak": {
+"wiki": "Steak",
+"q": ""
+},
+"fl_doener": {
+"wiki": "Döner Kebab",
+"q": ""
+},
+"fl_adana": {
+"wiki": "Adana Kebap",
+"q": ""
+},
+"fl_iskender": {
+"wiki": "İskender Kebap",
+"q": ""
+},
+"fl_koefte": {
+"wiki": "Köfte",
+"q": ""
+},
+"fl_gyros": {
+"wiki": "Gyros",
+"q": ""
+},
+"fl_souvlaki": {
+"wiki": "Souvlaki",
+"q": ""
+},
+"fl_moussaka": {
+"wiki": "Moussaka",
+"q": ""
+},
+"fl_coqauvin": {
+"wiki": "Coq au vin",
+"q": ""
+},
+"fl_bourguignon": {
+"wiki": "Boeuf Bourguignon",
+"q": ""
+},
+"fl_entrecote": {
+"wiki": "Entrecôte",
+"q": ""
+},
+"fl_ossobuco": {
+"wiki": "Ossobuco",
+"q": ""
+},
+"fl_saltimbocca": {
+"wiki": "Saltimbocca",
+"q": ""
+},
+"fl_carpaccio": {
+"wiki": "Carpaccio",
+"q": ""
+},
+"fl_fiorentina": {
+"wiki": "Bistecca alla fiorentina",
+"q": ""
+},
+"fl_jamon": {
+"wiki": "Jamón ibérico",
+"q": ""
+},
+"fl_chorizo": {
+"wiki": "Chorizo",
+"q": ""
+},
+"fl_wienerschnitzel": {
+"wiki": "Wiener Schnitzel",
+"q": ""
+},
+"fl_tafelspitz": {
+"wiki": "Tafelspitz",
+"q": ""
+},
+"fl_yakitori": {
+"wiki": "Yakitori",
+"q": ""
+},
+"fl_wagyu": {
+"wiki": "Wagyū",
+"q": ""
+},
+"fl_teriyaki": {
+"wiki": "Teriyaki",
+"q": ""
+},
+"fl_bulgogi": {
+"wiki": "Bulgogi",
+"q": ""
+},
+"fl_galbi": {
+"wiki": "Galbi",
+"q": ""
+},
+"fl_pekingente": {
+"wiki": "Pekingente",
+"q": ""
+},
+"fl_suesssauer": {
+"wiki": "Süßsaure Sauce",
+"q": ""
+},
+"fl_butterchicken": {
+"wiki": "Butter Chicken",
+"q": ""
+},
+"fl_tandoori": {
+"wiki": "Tandoori Chicken",
+"q": ""
+},
+"fl_gulasch": {
+"wiki": "Gulasch",
+"q": ""
+},
+"fl_bigos": {
+"wiki": "Bigos",
+"q": ""
+},
+"fl_koettbullar": {
+"wiki": "Köttbullar",
+"q": ""
+},
+"fl_roastbeef": {
+"wiki": "Roastbeef",
+"q": ""
+},
+"fl_sundayroast": {
+"wiki": "Sunday Roast",
+"q": ""
+},
+"fl_tacopastor": {
+"wiki": "Tacos al pastor",
+"q": ""
+},
+"fl_carneasada": {
+"wiki": "Carne asada",
+"q": ""
+},
+"fl_tajine": {
+"wiki": "Tajine",
+"q": ""
+},
+"fl_sauerbraten": {
+"wiki": "Sauerbraten",
+"q": ""
+},
+"fl_rouladen": {
+"wiki": "Rinderroulade",
+"q": ""
+},
+"fl_schweinebraten": {
+"wiki": "Schweinebraten",
+"q": ""
+},
+"fl_eisbein": {
+"wiki": "Eisbein",
+"q": ""
+},
+"fl_schnitzel": {
+"wiki": "Schnitzel",
+"q": ""
+},
+"fl_currywurst": {
+"wiki": "Currywurst",
+"q": ""
+},
+"fl_kassler": {
+"wiki": "Kasseler",
+"q": ""
+},
+"fl_pastrami": {
+"wiki": "Pastrami",
+"q": ""
+},
+"fl_pulledpork": {
+"wiki": "Pulled Pork",
+"q": ""
+},
+"fl_shawarma": {
+"wiki": "Shawarma",
+"q": ""
+},
+"fl_kebab": {
+"wiki": "Schisch Kebab",
+"q": ""
+}
+}
