@@ -1,174 +1,174 @@
 {
-"kf_kroketten": {
-"wiki": "Kroketten",
-"q": "Kartoffelkroketten"
-},
-"kf_gratin": {
-"wiki": "Kartoffelgratin",
-"q": "Gratin dauphinois"
-},
-"kf_tartiflette": {
-"wiki": "Tartiflette",
-"q": ""
-},
-"kf_aligot": {
-"wiki": "Aligot",
-"q": ""
-},
-"kf_parmentier": {
-"wiki": "Hachis Parmentier",
-"q": ""
-},
-"kf_tortilla": {
-"wiki": "Tortilla española",
-"q": ""
-},
-"kf_arrugadas": {
-"wiki": "Papas arrugadas",
-"q": ""
-},
-"kf_rosti": {
-"wiki": "Rösti",
-"q": ""
-},
-"kf_raclette": {
-"wiki": "Raclette",
-"q": ""
-},
-"kf_alpler": {
-"wiki": "Älplermagronen",
-"q": ""
-},
-"kf_erdapfelsalat": {
-"wiki": "Erdäpfelsalat",
-"q": ""
-},
-"kf_groestl": {
-"wiki": "Tiroler Gröstl",
-"q": ""
-},
-"kf_erdknoedel": {
-"wiki": "Kartoffelknödel",
-"q": ""
-},
-"kf_bramborak": {
-"wiki": "Bramboráky",
-"q": ""
-},
-"kf_knedlik": {
-"wiki": "Böhmische Knödel",
-"q": ""
-},
-"kf_placki": {
-"wiki": "Placki ziemniaczane",
-"q": ""
-},
-"kf_jansson": {
-"wiki": "Janssons frestelse",
-"q": ""
-},
-"kf_raggmunk": {
-"wiki": "Raggmunk",
-"q": ""
-},
-"kf_jacket": {
-"wiki": "Ofenkartoffel",
-"q": ""
-},
-"kf_shepherd": {
-"wiki": "Shepherd’s Pie",
-"q": ""
-},
-"kf_bubble": {
-"wiki": "Bubble and Squeak",
-"q": ""
-},
-"kf_irishstew": {
-"wiki": "Irish Stew",
-"q": ""
-},
-"kf_colcannon": {
-"wiki": "Colcannon",
-"q": ""
-},
-"kf_boxty": {
-"wiki": "Boxty",
-"q": ""
-},
-"kf_chips": {
-"wiki": "Kartoffelchips",
-"q": ""
-},
-"kf_hashbrown": {
-"wiki": "Hash Browns",
-"q": ""
-},
-"kf_tater": {
-"wiki": "Tater Tots",
-"q": ""
-},
-"kf_loaded": {
-"wiki": "Loaded fries",
-"q": ""
-},
-"kf_huancaina": {
-"wiki": "Papa a la Huancaína",
-"q": ""
-},
-"kf_causa": {
-"wiki": "Causa limeña",
-"q": ""
-},
-"kf_stamppot": {
-"wiki": "Stamppot",
-"q": ""
-},
-"kf_oorlog": {
-"wiki": "Patatje oorlog",
-"q": ""
-},
-"kf_hutspot": {
-"wiki": "Hutspot",
-"q": ""
-},
-"kf_salat": {
-"wiki": "Kartoffelsalat",
-"q": ""
-},
-"kf_bratkartoffeln": {
-"wiki": "Bratkartoffeln",
-"q": ""
-},
-"kf_pellkartoffeln": {
-"wiki": "Pellkartoffeln",
-"q": ""
-},
-"kf_suppe": {
-"wiki": "Kartoffelsuppe",
-"q": ""
-},
-"kf_poutine": {
-"wiki": "Poutine",
-"q": ""
-},
-"kf_langos": {
-"wiki": "Lángos",
-"q": ""
-},
-"kf_kumpir": {
-"wiki": "Kumpir",
-"q": ""
-},
-"kf_gnocchi": {
-"wiki": "Gnocchi",
-"q": ""
-},
-"kf_latkes": {
-"wiki": "Latke",
-"q": ""
-},
-"kf_stoemp": {
-"wiki": "Stoemp",
-"q": ""
-}
+ "kf_kroketten": {
+  "wiki": "Kroketten",
+  "q": "Kartoffelkroketten"
+ },
+ "kf_gratin": {
+  "wiki": "Kartoffelgratin",
+  "q": "Gratin dauphinois"
+ },
+ "kf_tartiflette": {
+  "wiki": "Tartiflette",
+  "q": ""
+ },
+ "kf_aligot": {
+  "wiki": "Aligot",
+  "q": ""
+ },
+ "kf_parmentier": {
+  "wiki": "Hachis Parmentier",
+  "q": ""
+ },
+ "kf_tortilla": {
+  "wiki": "Tortilla española",
+  "q": ""
+ },
+ "kf_arrugadas": {
+  "wiki": "Papas arrugadas",
+  "q": ""
+ },
+ "kf_rosti": {
+  "wiki": "Rösti",
+  "q": ""
+ },
+ "kf_raclette": {
+  "wiki": "Raclette",
+  "q": ""
+ },
+ "kf_alpler": {
+  "wiki": "Älplermagronen",
+  "q": ""
+ },
+ "kf_erdapfelsalat": {
+  "wiki": "Erdäpfelsalat",
+  "q": ""
+ },
+ "kf_groestl": {
+  "wiki": "Tiroler Gröstl",
+  "q": ""
+ },
+ "kf_erdknoedel": {
+  "wiki": "Kartoffelknödel",
+  "q": ""
+ },
+ "kf_bramborak": {
+  "wiki": "Bramboráky",
+  "q": ""
+ },
+ "kf_knedlik": {
+  "wiki": "Böhmische Knödel",
+  "q": ""
+ },
+ "kf_placki": {
+  "wiki": "Placki ziemniaczane",
+  "q": ""
+ },
+ "kf_jansson": {
+  "wiki": "Janssons frestelse",
+  "q": ""
+ },
+ "kf_raggmunk": {
+  "wiki": "Raggmunk",
+  "q": ""
+ },
+ "kf_jacket": {
+  "wiki": "Ofenkartoffel",
+  "q": ""
+ },
+ "kf_shepherd": {
+  "wiki": "Shepherd’s Pie",
+  "q": ""
+ },
+ "kf_bubble": {
+  "wiki": "Bubble and Squeak",
+  "q": ""
+ },
+ "kf_irishstew": {
+  "wiki": "Irish Stew",
+  "q": ""
+ },
+ "kf_colcannon": {
+  "wiki": "Colcannon",
+  "q": ""
+ },
+ "kf_boxty": {
+  "wiki": "Boxty",
+  "q": ""
+ },
+ "kf_chips": {
+  "wiki": "Kartoffelchips",
+  "q": ""
+ },
+ "kf_hashbrown": {
+  "wiki": "Hash Browns",
+  "q": ""
+ },
+ "kf_tater": {
+  "wiki": "Tater Tots",
+  "q": ""
+ },
+ "kf_loaded": {
+  "wiki": "Loaded fries",
+  "q": ""
+ },
+ "kf_huancaina": {
+  "wiki": "Papa a la Huancaína",
+  "q": ""
+ },
+ "kf_causa": {
+  "wiki": "Causa limeña",
+  "q": ""
+ },
+ "kf_stamppot": {
+  "wiki": "Stamppot",
+  "q": ""
+ },
+ "kf_oorlog": {
+  "wiki": "Patatje oorlog",
+  "q": ""
+ },
+ "kf_hutspot": {
+  "wiki": "Hutspot",
+  "q": ""
+ },
+ "kf_salat": {
+  "wiki": "Kartoffelsalat",
+  "q": ""
+ },
+ "kf_bratkartoffeln": {
+  "wiki": "Bratkartoffeln",
+  "q": ""
+ },
+ "kf_pellkartoffeln": {
+  "wiki": "Pellkartoffeln",
+  "q": ""
+ },
+ "kf_suppe": {
+  "wiki": "Kartoffelsuppe",
+  "q": ""
+ },
+ "kf_langos": {
+  "wiki": "Lángos",
+  "q": ""
+ },
+ "kf_stoemp": {
+  "wiki": "Stoemp",
+  "q": ""
+ },
+ "kf_pierogi": {
+  "wiki": "Pirogge",
+  "q": "pierogi ruskie"
+ },
+ "kf_kopytka": {
+  "wiki": "Kopytka",
+  "q": "kopytka"
+ },
+ "kf_paprikas": {
+  "wiki": "Paprikás krumpli",
+  "q": "paprikás krumpli"
+ },
+ "kf_reibekuchen": {
+  "wiki": "Reibekuchen",
+  "q": "Reibekuchen"
+ }
 }
