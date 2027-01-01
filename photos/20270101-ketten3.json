@@ -1,0 +1,278 @@
+{
+ "kt_carrefour": {
+  "wiki": "Carrefour",
+  "en": "Carrefour",
+  "nonfree": true,
+  "card": "Carrefour"
+ },
+ "kt_decathlon": {
+  "wiki": "Decathlon",
+  "en": "Decathlon Group",
+  "nonfree": true,
+  "card": "Decathlon Group"
+ },
+ "kt_auchan": {
+  "wiki": "Auchan",
+  "en": "Auchan",
+  "nonfree": true,
+  "card": "Auchan"
+ },
+ "kt_leclerc": {
+  "wiki": "E.Leclerc",
+  "en": "E.Leclerc",
+  "nonfree": true,
+  "card": "E.Leclerc"
+ },
+ "kt_leroymerlin": {
+  "wiki": "Leroy Merlin",
+  "en": "Leroy Merlin",
+  "nonfree": true,
+  "card": "Leroy Merlin"
+ },
+ "kt_mercadona": {
+  "wiki": "Mercadona",
+  "en": "Mercadona",
+  "nonfree": true,
+  "card": "Mercadona"
+ },
+ "kt_corteingles": {
+  "wiki": "El Corte Inglés",
+  "en": "El Corte Inglés",
+  "nonfree": true,
+  "card": "El Corte Inglés"
+ },
+ "kt_mango": {
+  "wiki": "Mango (Unternehmen)",
+  "en": "Mango (retailer)",
+  "nonfree": true,
+  "card": "Mango"
+ },
+ "kt_eataly": {
+  "wiki": "Eataly",
+  "en": "Eataly",
+  "nonfree": true,
+  "card": "Eataly"
+ },
+ "kt_esselunga": {
+  "wiki": "Esselunga",
+  "en": "Esselunga",
+  "nonfree": true,
+  "card": "Esselunga"
+ },
+ "kt_migros": {
+  "wiki": "Migros",
+  "en": "Migros",
+  "nonfree": true,
+  "card": "Migros"
+ },
+ "kt_coop_ch": {
+  "wiki": "Coop (Schweiz)",
+  "en": "Coop (Switzerland)",
+  "nonfree": true,
+  "card": "Coop"
+ },
+ "kt_denner": {
+  "wiki": "Denner",
+  "en": "Denner",
+  "nonfree": true,
+  "card": "Denner"
+ },
+ "kt_billa": {
+  "wiki": "Billa",
+  "en": "Billa (supermarket)",
+  "nonfree": true,
+  "card": "Billa"
+ },
+ "kt_spar_at": {
+  "wiki": "Spar (Handelskette)",
+  "en": "Spar Austria",
+  "nonfree": true,
+  "card": "Spar Austria"
+ },
+ "kt_hofer": {
+  "wiki": "Hofer (Unternehmen)",
+  "en": "Hofer KG",
+  "nonfree": true,
+  "card": "Hofer KG"
+ },
+ "kt_xxxlutz": {
+  "wiki": "XXXLutz",
+  "en": "XXXLutz",
+  "nonfree": true,
+  "card": "XXXLutz"
+ },
+ "kt_delhaize": {
+  "wiki": "Delhaize",
+  "en": "Delhaize Group",
+  "nonfree": true,
+  "card": "Delhaize Group"
+ },
+ "kt_colruyt": {
+  "wiki": "Colruyt",
+  "en": "Colruyt Group",
+  "nonfree": true,
+  "card": "Colruyt Group"
+ },
+ "kt_ah": {
+  "wiki": "Albert Heijn",
+  "en": "Albert Heijn",
+  "nonfree": true,
+  "card": "Albert Heijn"
+ },
+ "kt_action": {
+  "wiki": "Action (Einzelhandelskette)",
+  "en": "Action (retailer)",
+  "nonfree": true,
+  "card": "Action"
+ },
+ "kt_hema": {
+  "wiki": "Hema",
+  "en": "HEMA (retailer)",
+  "nonfree": true,
+  "card": "HEMA"
+ },
+ "kt_jumbo": {
+  "wiki": "Jumbo Supermarkten",
+  "en": "Jumbo (supermarket)",
+  "nonfree": true,
+  "card": "Jumbo"
+ },
+ "kt_tesco": {
+  "wiki": "Tesco",
+  "en": "Tesco",
+  "nonfree": true,
+  "card": "Tesco"
+ },
+ "kt_sainsburys": {
+  "wiki": "Sainsbury’s",
+  "en": "Sainsbury's",
+  "nonfree": true,
+  "card": "Sainsbury's"
+ },
+ "kt_marks": {
+  "wiki": "Marks & Spencer",
+  "en": "Marks & Spencer",
+  "nonfree": true,
+  "card": "Marks & Spencer"
+ },
+ "kt_harrods": {
+  "wiki": "Harrods",
+  "en": "Harrods",
+  "nonfree": true,
+  "card": "Harrods"
+ },
+ "kt_costco": {
+  "wiki": "Costco",
+  "en": "Costco",
+  "nonfree": true,
+  "card": "Costco"
+ },
+ "kt_target": {
+  "wiki": "Target Corporation",
+  "en": "Target Corporation",
+  "nonfree": true,
+  "card": "Target Corporation"
+ },
+ "kt_wholefoods": {
+  "wiki": "Whole Foods Market",
+  "en": "Whole Foods Market",
+  "nonfree": true,
+  "card": "Whole Foods Market"
+ },
+ "kt_walmart": {
+  "wiki": "Walmart",
+  "en": "Walmart",
+  "nonfree": true,
+  "card": "Walmart"
+ },
+ "kt_uniqlo": {
+  "wiki": "Uniqlo",
+  "en": "Uniqlo",
+  "nonfree": true,
+  "card": "Uniqlo"
+ },
+ "kt_muji": {
+  "wiki": "Muji",
+  "en": "Muji",
+  "nonfree": true,
+  "card": "Muji"
+ },
+ "kt_daiso": {
+  "wiki": "Daiso",
+  "en": "Daiso",
+  "nonfree": true,
+  "card": "Daiso"
+ },
+ "kt_ikea": {
+  "wiki": "IKEA",
+  "en": "IKEA",
+  "nonfree": true,
+  "card": "IKEA"
+ },
+ "kt_hm": {
+  "wiki": "Hennes & Mauritz",
+  "en": "H&M",
+  "nonfree": true,
+  "card": "H&M"
+ },
+ "kt_jysk": {
+  "wiki": "Jysk",
+  "en": "Jysk",
+  "nonfree": true,
+  "card": "Jysk"
+ },
+ "kt_tiger": {
+  "wiki": "Flying Tiger Copenhagen",
+  "en": "Flying Tiger Copenhagen",
+  "nonfree": true,
+  "card": "Flying Tiger Copenhagen"
+ },
+ "kt_aldi": {
+  "wiki": "Aldi",
+  "en": "Aldi",
+  "nonfree": true,
+  "card": "Aldi"
+ },
+ "kt_lidl": {
+  "wiki": "Lidl",
+  "en": "Lidl",
+  "nonfree": true,
+  "card": "Lidl"
+ },
+ "kt_edeka": {
+  "wiki": "Edeka",
+  "en": "Edeka",
+  "nonfree": true,
+  "card": "Edeka"
+ },
+ "kt_rewe": {
+  "wiki": "Rewe Group",
+  "en": "Rewe Group",
+  "nonfree": true,
+  "card": "Rewe Group"
+ },
+ "kt_kaufland": {
+  "wiki": "Kaufland",
+  "en": "Kaufland",
+  "nonfree": true,
+  "card": "Kaufland"
+ },
+ "kt_penny": {
+  "wiki": "Penny (Supermarkt)",
+  "en": "Penny (supermarket)",
+  "nonfree": true,
+  "card": "Penny"
+ },
+ "kt_dm": {
+  "wiki": "Dm-drogerie markt",
+  "en": "Dm-drogerie markt",
+  "nonfree": true,
+  "card": "Dm-drogerie markt"
+ },
+ "kt_rossmann": {
+  "wiki": "Rossmann",
+  "en": "Rossmann (company)",
+  "nonfree": true,
+  "card": "Rossmann"
+ }
+}
