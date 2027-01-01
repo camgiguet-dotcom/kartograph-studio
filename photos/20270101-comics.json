@@ -1,0 +1,290 @@
+{
+ "cm_pokemon": {
+  "wiki": "Pokémon",
+  "en": "Pokémon",
+  "nonfree": true,
+  "card": "Pokémon"
+ },
+ "cm_dragonball": {
+  "wiki": "Dragon Ball",
+  "en": "Dragon Ball",
+  "nonfree": true,
+  "card": "Dragon Ball"
+ },
+ "cm_naruto": {
+  "wiki": "Naruto",
+  "en": "Naruto",
+  "nonfree": true,
+  "card": "Naruto"
+ },
+ "cm_onepiece": {
+  "wiki": "One Piece",
+  "en": "One Piece",
+  "nonfree": true,
+  "card": "One Piece"
+ },
+ "cm_aot": {
+  "wiki": "Attack on Titan",
+  "en": "Attack on Titan",
+  "nonfree": true,
+  "card": "Attack on Titan"
+ },
+ "cm_sailormoon": {
+  "wiki": "Sailor Moon",
+  "en": "Sailor Moon",
+  "nonfree": true,
+  "card": "Sailor Moon"
+ },
+ "cm_bluey": {
+  "wiki": "Bluey",
+  "en": "Bluey",
+  "nonfree": true,
+  "card": "Bluey"
+ },
+ "cm_blinky": {
+  "wiki": "Blinky Bill",
+  "en": "Blinky Bill",
+  "nonfree": true,
+  "card": "Blinky Bill"
+ },
+ "cm_micky": {
+  "wiki": "Micky Maus",
+  "en": "Mickey Mouse",
+  "nonfree": true,
+  "card": "Micky Maus"
+ },
+ "cm_donald": {
+  "wiki": "Donald Duck",
+  "en": "Donald Duck",
+  "nonfree": true,
+  "card": "Donald Duck"
+ },
+ "cm_spiderman": {
+  "wiki": "Spider-Man",
+  "en": "Spider-Man",
+  "nonfree": true,
+  "card": "Spider-Man"
+ },
+ "cm_batman": {
+  "wiki": "Batman",
+  "en": "Batman",
+  "nonfree": true,
+  "card": "Batman"
+ },
+ "cm_superman": {
+  "wiki": "Superman",
+  "en": "Superman",
+  "nonfree": true,
+  "card": "Superman"
+ },
+ "cm_caillou": {
+  "wiki": "Caillou",
+  "en": "Caillou",
+  "nonfree": true,
+  "card": "Caillou"
+ },
+ "cm_franklin": {
+  "wiki": "Franklin (Zeichentrickserie)",
+  "en": "Franklin (TV series)",
+  "nonfree": true,
+  "card": "Franklin"
+ },
+ "cm_peppa": {
+  "wiki": "Peppa Wutz",
+  "en": "Peppa Pig",
+  "nonfree": true,
+  "card": "Peppa Wutz"
+ },
+ "cm_shaun": {
+  "wiki": "Shaun das Schaf",
+  "en": "Shaun the Sheep",
+  "nonfree": true,
+  "card": "Shaun das Schaf"
+ },
+ "cm_wallace": {
+  "wiki": "Wallace & Gromit",
+  "en": "Wallace and Gromit",
+  "nonfree": true,
+  "card": "Wallace und Gromit"
+ },
+ "cm_bob": {
+  "wiki": "Bob der Baumeister",
+  "en": "Bob the Builder",
+  "nonfree": true,
+  "card": "Bob der Baumeister"
+ },
+ "cm_asterix": {
+  "wiki": "Asterix",
+  "en": "Asterix",
+  "nonfree": true,
+  "card": "Asterix"
+ },
+ "cm_nick": {
+  "wiki": "Der kleine Nick",
+  "en": "Le Petit Nicolas",
+  "nonfree": true,
+  "card": "Der kleine Nick"
+ },
+ "cm_barbapapa": {
+  "wiki": "Barbapapa",
+  "en": "Barbapapa",
+  "nonfree": true,
+  "card": "Barbapapa"
+ },
+ "cm_cleversmart": {
+  "wiki": "Clever & Smart",
+  "en": "Mortadelo and Filemon",
+  "nonfree": true,
+  "card": "Clever und Smart"
+ },
+ "cm_willyfog": {
+  "wiki": "Willy Fog",
+  "en": "Around the World with Willy Fog",
+  "nonfree": true,
+  "card": "Willy Fog"
+ },
+ "cm_calimero": {
+  "wiki": "Calimero",
+  "en": "Calimero",
+  "nonfree": true,
+  "card": "Calimero"
+ },
+ "cm_winx": {
+  "wiki": "Winx Club",
+  "en": "Winx Club",
+  "nonfree": true,
+  "card": "Winx Club"
+ },
+ "cm_corto": {
+  "wiki": "Corto Maltese",
+  "en": "Corto Maltese",
+  "nonfree": true,
+  "card": "Corto Maltese"
+ },
+ "cm_tim": {
+  "wiki": "Tim und Struppi",
+  "en": "The Adventures of Tintin",
+  "nonfree": true,
+  "card": "Tim und Struppi"
+ },
+ "cm_schlumpf": {
+  "wiki": "Die Schlümpfe",
+  "en": "The Smurfs",
+  "nonfree": true,
+  "card": "Die Schlümpfe"
+ },
+ "cm_luckyluke": {
+  "wiki": "Lucky Luke",
+  "en": "Lucky Luke",
+  "nonfree": true,
+  "card": "Lucky Luke"
+ },
+ "cm_spirou": {
+  "wiki": "Spirou und Fantasio",
+  "en": "Spirou & Fantasio",
+  "nonfree": true,
+  "card": "Spirou"
+ },
+ "cm_miffy": {
+  "wiki": "Miffy",
+  "en": "Miffy",
+  "nonfree": true,
+  "card": "Miffy"
+ },
+ "cm_kwak": {
+  "wiki": "Alfred J. Kwak",
+  "en": "Alfred J. Kwak",
+  "nonfree": true,
+  "card": "Alfred J Kwak"
+ },
+ "cm_findus": {
+  "wiki": "Pettersson und Findus",
+  "en": "Pettersson and Findus",
+  "nonfree": true,
+  "card": "Pettersson und Findus"
+ },
+ "cm_pippi": {
+  "wiki": "Pippi Langstrumpf",
+  "en": "Pippi Longstocking",
+  "nonfree": true,
+  "card": "Pippi Langstrumpf"
+ },
+ "cm_mascha": {
+  "wiki": "Mascha und der Bär",
+  "en": "Masha and the Bear",
+  "nonfree": true,
+  "card": "Mascha und der Bär"
+ },
+ "cm_nupogodi": {
+  "wiki": "Nu, pogodi!",
+  "en": "Nu, pogodi!",
+  "nonfree": true,
+  "card": "Nu pogodi"
+ },
+ "cm_maulwurf": {
+  "wiki": "Der kleine Maulwurf",
+  "en": "Krtek",
+  "nonfree": true,
+  "card": "Der kleine Maulwurf"
+ },
+ "cm_patmat": {
+  "wiki": "Pat & Mat",
+  "en": "Pat & Mat",
+  "nonfree": true,
+  "card": "Pat und Mat"
+ },
+ "cm_maja": {
+  "wiki": "Die Biene Maja",
+  "en": "Maya the Bee",
+  "nonfree": true,
+  "card": "Die Biene Maja"
+ },
+ "cm_werner": {
+  "wiki": "Werner (Comic)",
+  "en": "Werner (comics)",
+  "nonfree": true,
+  "card": "Werner"
+ },
+ "cm_blaubaer": {
+  "wiki": "Käpt’n Blaubär",
+  "en": "Captain Bluebear",
+  "nonfree": true,
+  "card": "Käpt'n Blaubär"
+ },
+ "cm_fixfoxi": {
+  "wiki": "Fix und Foxi",
+  "en": "Fix and Foxi",
+  "nonfree": true,
+  "card": "Fix und Foxi"
+ },
+ "cm_mosaik": {
+  "wiki": "Mosaik (Comic)",
+  "en": "Mosaik",
+  "nonfree": true,
+  "card": "Mosaik"
+ },
+ "cm_yps": {
+  "wiki": "Yps",
+  "en": "Yps",
+  "nonfree": true,
+  "card": "Yps"
+ },
+ "cm_bibi": {
+  "wiki": "Bibi Blocksberg",
+  "en": "Bibi Blocksberg",
+  "nonfree": true,
+  "card": "Bibi Blocksberg"
+ },
+ "cm_pumuckl": {
+  "wiki": "Meister Eder und sein Pumuckl",
+  "en": "Pumuckl",
+  "nonfree": true,
+  "card": "Pumuckl"
+ },
+ "cm_mumin": {
+  "wiki": "Mumins",
+  "en": "Moomins",
+  "nonfree": true,
+  "card": "Mumins"
+ }
+}
