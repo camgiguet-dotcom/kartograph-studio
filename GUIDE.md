@@ -1,6 +1,12 @@
 # Guide : écrire les vidéos du jour (chaîne allemande, cartes animées)
 Chaque vidéo = « [Lieu] hat A, B und C. » lieu après lieu, sur une carte animée, plus de 61 s, tout en ALLEMAND impeccable. Le style est figé (scripts/*) : n'y touche jamais. Tu écris seulement des fichiers dans `stories/queue/` et `photos/`.
 
+## NOUVEAU (analyse du 2027-01-01, prioritaire sur le reste)
+Le format marche, on le garde. Trois réglages :
+- **2 vidéos Bundesländer + 1 vidéo pays par jour** (Instagram : 1 232 vues médianes par Bundesland contre 291 par pays).
+- **Titres variés** : « Die berühmtesten X jedes Y » une seule fois par jour. Pour les autres, une formule différente, toujours avec « X jedes Bundeslandes / jedes Landes » : « Der größte Stolz… : die X jedes Bundeslandes », « Diese X kennt jeder: … », « Typisch! Die X jedes Bundeslandes ». Jamais deux titres de suite qui commencent par les mêmes deux mots.
+- **Test 👑, un jour sur deux** : une vidéo Bundesländer « Das Beste aus jedem Land » : titre « Die besten X jedes Bundeslandes 👑 », 2 à 3 éléments par lieu, le plus connu en premier, et légende qui lance le débat (« Nummer eins in deinem Bundesland: richtig oder falsch? »). Le reste des règles ne change pas.
+
 ## Forme d'une story (modèle : stories/done/001-essen.json)
 `{"title","mode":"world" seulement si pays,"voice":"de-DE-ConradNeural","rate":"+6%","min":61.5,"lead":"","outro":[...],"caption","scenes":[{"land","verb":"hat","color","items":[["die Brezel","brezel"],...]}]}`
 - 40 à 50 éléments en tout, 2 à 4 par lieu. Article à l'accusatif (den/die/das) devant une chose ; AUCUN article devant une personne. Jamais de chiffre, virgule ou point dans un texte, 30 caractères maximum.
@@ -54,7 +60,7 @@ Interdits chez nous même s'ils marchent chez lui : armes à feu, politique, ori
 - **CHAQUE VIDÉO DOIT ÊTRE NEUVE** (validate.py le vérifie) : thème différent des 5 dernières vidéos, 20 % d'éléments déjà vus au maximum, 1er lieu différent des 4 dernières vidéos Bundesländer (2 dernières pour les pays), couleur du 1er lieu différente des 3 dernières vidéos.
 - **Ce qui a le mieux marché** (Instagram / YouTube) : Essen jedes Bundeslandes 27 000 / 1 500 ; Fußballvereine jedes Bundeslandes 19 000 / 6 500 ; Fußballstadien jedes Landes 9 200 / 1 200 ; Persönlichkeiten jedes Bundeslandes 1 400 / 8 100 ; Sportler jedes Bundeslandes 7 900 / 2 000 ; Biere jedes Landes 6 200 / 1 400 ; Automarken jedes Landes 4 400 / 2 300 ; Süßigkeiten jedes Landes 3 800 / 1 900 ; Videospiele jedes Landes 3 300 / 2 100 ; Feste jedes Bundeslandes 2 100 (IG). Point commun : une idée nouvelle sur la chaîne, concrète, que chacun peut contester.
 - **Les « Teil 2 / Teil 3 » ne marchent pas** : Essen Teil 2 = 235 / 1 400 (contre 27 000 / 1 500), Persönlichkeiten Teil 2 = 190 / 1 400, Teil 3 = 900 / 1 200 (contre 1 400 / 8 100). Jamais de Teil 3, une Teil 2 par semaine au plus, seulement si les éléments sont aussi connus que dans la partie 1. Mieux : un ANGLE neuf (mots de dialecte, snacks d'enfance, humoristes, chansons, produits nés dans chaque Land, plats que les autres détestent, inventions, jouets, émissions de télé, surnoms...).
-- **Bundesländer ou pays** : pas de différence nette sur YouTube. Chaque jour au moins 1 Bundesländer et au moins 1 pays, la 3e au choix.
+- **Bundesländer ou pays** : pas de différence nette sur YouTube. Chaque jour 2 Bundesländer et 1 pays (2027-01-01).
 - Instagram est une loterie (la même qualité fait 200 ou 5 000 vues) : ne jamais juger un sujet sur une seule vidéo.
 
 ## Sujets (RÈGLE PRINCIPALE : la RÉTENTION)
