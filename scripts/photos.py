@@ -10,7 +10,13 @@ def get(u,**p):
     for t in range(6):
         try:
             r=S.get(u,params=p or None,timeout=40)
-            if r.ok:return r
+            if r.ok:
+                if p.get('format')=='json':   # Wikimedia répond parfois 200 avec une erreur : on réessaie au lieu de planter
+                    e=r.json().get('error')
+                    if e:
+                        if re.search('ratelimit|maxlag|readonly|internal|timeout|unavailable',str(e.get('code')),re.I):time.sleep(8*(t+1));continue
+                        return None
+                return r
             if r.status_code==404:return None
         except Exception:pass
         time.sleep(8*(t+1))
@@ -44,12 +50,12 @@ def cands(v):
     if v.get('wiki'):
         for lang in('de','en'):
             r=get(f'https://{lang}.wikipedia.org/w/api.php',action='query',format='json',titles=v['wiki'],prop='pageimages',piprop='name',redirects=1,pilicense='free')
-            for p in (r.json()['query']['pages'].values() if r else []):
+            for p in (r.json().get('query',{}).get('pages',{}).values() if r else []):
                 if p.get('pageimage'):T.append('File:'+p['pageimage'])
             time.sleep(.4)
     if v.get('q'):
         r=get(CO,action='query',format='json',list='search',srsearch='filetype:bitmap '+v['q'],srnamespace=6,srlimit=7)
-        T+=[x['title'] for x in (r.json()['query']['search'] if r else [])]
+        T+=[x['title'] for x in (r.json().get('query',{}).get('search',[]) if r else [])]
     T=list(dict.fromkeys(t.replace('_',' ') for t in T))[:8]
     if not T:return []
     d={p['title']:ok(p) for p in info(T)};return [d[t] for t in T if d.get(t)][:3]
@@ -93,11 +99,14 @@ def search(p):
     R=json.load(open(p));n=p[:-5];meta=json.load(open(n+'.meta.json')) if os.path.exists(n+'.meta.json') else {}
     rows=[]
     for k,v in R.items():
-        C=meta.get(k) or cands(v);meta[k]=C;row=[]
+        try:C=meta.get(k) or cands(v)
+        except Exception as e:print('ECHEC',k,repr(e)[:150],flush=True);C=[]   # un raté ne bloque plus les autres
+        meta[k]=C;row=[]
         for i,c in enumerate(C):
-            im=img(c)
-            if im is None:row.append((i,None));continue
-            row.append((i,[card(im,v['card'])] if v.get('card') else [im,cut(im,'A'),cut(im,'B')]));time.sleep(.6)
+            try:
+                im=img(c);L=None if im is None else [card(im,v['card'])] if v.get('card') else [im,cut(im,'A'),cut(im,'B')]
+            except Exception as e:print('ECHEC image',k,i,repr(e)[:150],flush=True);L=None
+            row.append((i,L));time.sleep(.6)
         rows.append((k,row));print(k,len(C),flush=True);json.dump(meta,open(n+'.meta.json','w'),ensure_ascii=False,indent=1)
         if len(rows)==6:sheet(rows,n);rows=[]
     if rows:sheet(rows,n)
