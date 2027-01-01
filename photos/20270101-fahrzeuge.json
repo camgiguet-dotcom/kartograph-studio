@@ -1,0 +1,174 @@
+{
+"fz_macan": {
+"wiki": "Porsche Macan",
+"q": "Porsche Macan"
+},
+"fz_phaeton": {
+"wiki": "VW Phaeton",
+"q": "VW Phaeton"
+},
+"fz_panamera": {
+"wiki": "Porsche Panamera",
+"q": "Porsche Panamera"
+},
+"fz_wartburg353": {
+"wiki": "Wartburg 353",
+"q": "Wartburg 353 car"
+},
+"fz_schwalbe": {
+"wiki": "Simson KR 51",
+"q": "Simson Schwalbe KR51"
+},
+"fz_s51": {
+"wiki": "Simson S 51",
+"q": "Simson S51 moped"
+},
+"fz_bulli": {
+"wiki": "VW T1",
+"q": "Volkswagen T1 Bus"
+},
+"fz_ghia": {
+"wiki": "VW Karmann Ghia",
+"q": "Karmann Ghia"
+},
+"fz_scirocco": {
+"wiki": "VW Scirocco",
+"q": "Volkswagen Scirocco"
+},
+"fz_passat": {
+"wiki": "VW Passat",
+"q": "VW Passat"
+},
+"fz_cklasse": {
+"wiki": "Mercedes-Benz C-Klasse",
+"q": "Mercedes C-Class"
+},
+"fz_isabella": {
+"wiki": "Borgward Isabella",
+"q": "Borgward Isabella"
+},
+"fz_glc": {
+"wiki": "Mercedes-Benz GLC",
+"q": "Mercedes-Benz GLC"
+},
+"fz_a380": {
+"wiki": "Airbus A380",
+"q": "Airbus A380"
+},
+"fz_a321": {
+"wiki": "Airbus A321",
+"q": "Airbus A321"
+},
+"fz_r1250": {
+"wiki": "BMW R 1250 GS",
+"q": "BMW R1250GS"
+},
+"fz_r18": {
+"wiki": "BMW R 18",
+"q": "BMW R18"
+},
+"fz_modely": {
+"wiki": "Tesla Model Y",
+"q": "Tesla Model Y"
+},
+"fz_w50": {
+"wiki": "IFA W50",
+"q": "IFA W50 truck"
+},
+"fz_manta": {
+"wiki": "Opel Manta",
+"q": "Opel Manta"
+},
+"fz_astra": {
+"wiki": "Opel Astra",
+"q": "Opel Astra"
+},
+"fz_insignia": {
+"wiki": "Opel Insignia",
+"q": "Opel Insignia"
+},
+"fz_rekord": {
+"wiki": "Opel Rekord",
+"q": "Opel Rekord"
+},
+"fz_kadett": {
+"wiki": "Opel Kadett",
+"q": "Opel Kadett"
+},
+"fz_capri": {
+"wiki": "Ford Capri",
+"q": "Ford Capri"
+},
+"fz_fiesta": {
+"wiki": "Ford Fiesta",
+"q": "Ford Fiesta"
+},
+"fz_sprinter": {
+"wiki": "Mercedes-Benz Sprinter",
+"q": "Mercedes-Benz Sprinter"
+},
+"fz_unimog": {
+"wiki": "Unimog",
+"q": "Unimog"
+},
+"fz_actros": {
+"wiki": "Mercedes-Benz Actros",
+"q": "Mercedes-Benz Actros"
+},
+"fz_focus": {
+"wiki": "Ford Focus",
+"q": "Ford Focus"
+},
+"fz_cmax": {
+"wiki": "Ford C-Max",
+"q": "Ford C-Max"
+},
+"fz_escort": {
+"wiki": "Ford Escort",
+"q": "Ford Escort"
+},
+"fz_911": {
+"wiki": "Porsche 911",
+"q": "Porsche 911"
+},
+"fz_sklasse": {
+"wiki": "Mercedes-Benz S-Klasse",
+"q": "Mercedes S-Class"
+},
+"fz_patent": {
+"wiki": "Benz Patent-Motorwagen",
+"q": "Benz Patent Motorwagen"
+},
+"fz_300sl": {
+"wiki": "Mercedes-Benz 300 SL",
+"q": "Mercedes 300 SL Gullwing"
+},
+"fz_taycan": {
+"wiki": "Porsche Taycan",
+"q": "Porsche Taycan"
+},
+"fz_r8": {
+"wiki": "Audi R8",
+"q": "Audi R8"
+},
+"fz_3er": {
+"wiki": "BMW 3er",
+"q": "BMW 3 series"
+},
+"fz_isetta": {
+"wiki": "BMW Isetta",
+"q": "BMW Isetta"
+},
+"fz_quattro": {
+"wiki": "Audi quattro",
+"q": "Audi Quattro"
+},
+"fz_m3": {
+"wiki": "BMW M3",
+"q": "BMW M3"
+},
+"fz_a3": {
+"wiki": "Audi A3",
+"q": "Audi A3"
+}
+}

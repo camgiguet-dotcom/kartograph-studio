@@ -1,0 +1,174 @@
+{
+"kf_kroketten": {
+"wiki": "Kroketten",
+"q": "Kartoffelkroketten"
+},
+"kf_gratin": {
+"wiki": "Kartoffelgratin",
+"q": "Gratin dauphinois"
+},
+"kf_tartiflette": {
+"wiki": "Tartiflette",
+"q": "Tartiflette"
+},
+"kf_aligot": {
+"wiki": "Aligot",
+"q": "Aligot"
+},
+"kf_parmentier": {
+"wiki": "Hachis Parmentier",
+"q": "Hachis Parmentier"
+},
+"kf_tortilla": {
+"wiki": "Tortilla española",
+"q": "Tortilla de patatas"
+},
+"kf_arrugadas": {
+"wiki": "Papas arrugadas",
+"q": "Papas arrugadas"
+},
+"kf_rosti": {
+"wiki": "Rösti",
+"q": "Rösti"
+},
+"kf_raclette": {
+"wiki": "Raclette",
+"q": "Raclette"
+},
+"kf_alpler": {
+"wiki": "Älplermagronen",
+"q": "Älplermagronen"
+},
+"kf_erdapfelsalat": {
+"wiki": "Erdäpfelsalat",
+"q": "Erdäpfelsalat"
+},
+"kf_groestl": {
+"wiki": "Tiroler Gröstl",
+"q": "Tiroler Gröstl"
+},
+"kf_erdknoedel": {
+"wiki": "Kartoffelknödel",
+"q": "Kartoffelknödel"
+},
+"kf_bramborak": {
+"wiki": "Bramboráky",
+"q": "Bramborák"
+},
+"kf_knedlik": {
+"wiki": "Böhmische Knödel",
+"q": "Houskové knedlíky"
+},
+"kf_placki": {
+"wiki": "Placki ziemniaczane",
+"q": "Placki ziemniaczane"
+},
+"kf_jansson": {
+"wiki": "Janssons frestelse",
+"q": "Janssons frestelse"
+},
+"kf_raggmunk": {
+"wiki": "Raggmunk",
+"q": "Raggmunk"
+},
+"kf_jacket": {
+"wiki": "Ofenkartoffel",
+"q": "Baked potato"
+},
+"kf_shepherd": {
+"wiki": "Shepherd’s Pie",
+"q": "Shepherd's pie"
+},
+"kf_bubble": {
+"wiki": "Bubble and Squeak",
+"q": "Bubble and Squeak"
+},
+"kf_irishstew": {
+"wiki": "Irish Stew",
+"q": "Irish Stew"
+},
+"kf_colcannon": {
+"wiki": "Colcannon",
+"q": "Colcannon"
+},
+"kf_boxty": {
+"wiki": "Boxty",
+"q": "Boxty"
+},
+"kf_chips": {
+"wiki": "Kartoffelchips",
+"q": "Potato chips"
+},
+"kf_hashbrown": {
+"wiki": "Hash Browns",
+"q": "Hash browns"
+},
+"kf_tater": {
+"wiki": "Tater Tots",
+"q": "Tater Tots"
+},
+"kf_loaded": {
+"wiki": "Loaded fries",
+"q": "loaded fries"
+},
+"kf_huancaina": {
+"wiki": "Papa a la Huancaína",
+"q": "Papa a la Huancaína"
+},
+"kf_causa": {
+"wiki": "Causa limeña",
+"q": "Causa rellena"
+},
+"kf_stamppot": {
+"wiki": "Stamppot",
+"q": "Stamppot"
+},
+"kf_oorlog": {
+"wiki": "Patatje oorlog",
+"q": "Patatje oorlog"
+},
+"kf_hutspot": {
+"wiki": "Hutspot",
+"q": "Hutspot"
+},
+"kf_salat": {
+"wiki": "Kartoffelsalat",
+"q": "Kartoffelsalat"
+},
+"kf_bratkartoffeln": {
+"wiki": "Bratkartoffeln",
+"q": "Bratkartoffeln"
+},
+"kf_pellkartoffeln": {
+"wiki": "Pellkartoffeln",
+"q": "Pellkartoffeln"
+},
+"kf_suppe": {
+"wiki": "Kartoffelsuppe",
+"q": "Kartoffelsuppe"
+},
+"kf_poutine": {
+"wiki": "Poutine",
+"q": "Poutine"
+},
+"kf_langos": {
+"wiki": "Lángos",
+"q": "Lángos"
+},
+"kf_kumpir": {
+"wiki": "Kumpir",
+"q": "Kumpir"
+},
+"kf_gnocchi": {
+"wiki": "Gnocchi",
+"q": "Gnocchi"
+},
+"kf_latkes": {
+"wiki": "Latke",
+"q": "Latke"
+},
+"kf_stoemp": {
+"wiki": "Stoemp",
+"q": "Stoemp"
+}
+}

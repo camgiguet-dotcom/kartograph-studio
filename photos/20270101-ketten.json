@@ -1,0 +1,178 @@
+{
+"sm_carrefour": {
+"wiki": "Carrefour",
+"q": "Carrefour supermarket"
+},
+"sm_auchan": {
+"wiki": "Auchan",
+"q": "Auchan"
+},
+"sm_decathlon": {
+"wiki": "Decathlon",
+"q": "Decathlon store"
+},
+"sm_leclerc": {
+"wiki": "E.Leclerc",
+"q": "Leclerc hypermarket"
+},
+"sm_sainsburys": {
+"wiki": "Sainsbury’s",
+"q": "Sainsbury's store"
+},
+"sm_marks": {
+"wiki": "Marks & Spencer",
+"q": "Marks and Spencer store"
+},
+"sm_harrods": {
+"wiki": "Harrods",
+"q": "Harrods"
+},
+"sm_boots": {
+"wiki": "Boots (Unternehmen)",
+"q": "Boots pharmacy store"
+},
+"sm_tesco": {
+"wiki": "Tesco",
+"q": "Tesco"
+},
+"sm_delhaize": {
+"wiki": "Delhaize",
+"q": "Delhaize"
+},
+"sm_colruyt": {
+"wiki": "Colruyt",
+"q": "Colruyt"
+},
+"sm_ah": {
+"wiki": "Albert Heijn",
+"q": "Albert Heijn"
+},
+"sm_action": {
+"wiki": "Action (Einzelhandelskette)",
+"q": "Action store"
+},
+"sm_hema": {
+"wiki": "Hema",
+"q": "Hema"
+},
+"sm_netto": {
+"wiki": "Netto (Dänemark)",
+"q": "Netto Denmark store"
+},
+"sm_tiger": {
+"wiki": "Flying Tiger Copenhagen",
+"q": "Flying Tiger Copenhagen"
+},
+"sm_jysk": {
+"wiki": "Jysk",
+"q": "Jysk"
+},
+"sm_ikea": {
+"wiki": "IKEA",
+"q": "IKEA store"
+},
+"sm_hm": {
+"wiki": "Hennes & Mauritz",
+"q": "H&M store"
+},
+"sm_mercadona": {
+"wiki": "Mercadona",
+"q": "Mercadona"
+},
+"sm_corteingles": {
+"wiki": "El Corte Inglés",
+"q": "El Corte Inglés"
+},
+"sm_zara": {
+"wiki": "Zara (Unternehmen)",
+"q": "Zara store"
+},
+"sm_mango": {
+"wiki": "Mango (Unternehmen)",
+"q": "Mango store"
+},
+"sm_migros": {
+"wiki": "Migros",
+"q": "Migros"
+},
+"sm_coop": {
+"wiki": "Coop (Schweiz)",
+"q": "Coop Switzerland"
+},
+"sm_spar": {
+"wiki": "Spar (Handelskette)",
+"q": "Spar Austria"
+},
+"sm_billa": {
+"wiki": "Billa",
+"q": "Billa"
+},
+"sm_hofer": {
+"wiki": "Hofer (Unternehmen)",
+"q": "Hofer Austria"
+},
+"sm_xxxlutz": {
+"wiki": "XXXLutz",
+"q": "XXXLutz"
+},
+"sm_walmart": {
+"wiki": "Walmart",
+"q": "Walmart"
+},
+"sm_costco": {
+"wiki": "Costco",
+"q": "Costco"
+},
+"sm_target": {
+"wiki": "Target Corporation",
+"q": "Target store"
+},
+"sm_wholefoods": {
+"wiki": "Whole Foods Market",
+"q": "Whole Foods Market"
+},
+"sm_uniqlo": {
+"wiki": "Uniqlo",
+"q": "Uniqlo store"
+},
+"sm_muji": {
+"wiki": "Muji",
+"q": "Muji store"
+},
+"sm_daiso": {
+"wiki": "Daiso",
+"q": "Daiso"
+},
+"sm_711": {
+"wiki": "7-Eleven",
+"q": "7-Eleven store"
+},
+"sm_lidl": {
+"wiki": "Lidl",
+"q": "Lidl"
+},
+"sm_edeka": {
+"wiki": "Edeka",
+"q": "Edeka"
+},
+"sm_rewe": {
+"wiki": "Rewe Group",
+"q": "Rewe supermarket"
+},
+"sm_aldi": {
+"wiki": "Aldi",
+"q": "Aldi Nord store"
+},
+"sm_kaufland": {
+"wiki": "Kaufland",
+"q": "Kaufland"
+},
+"sm_eataly": {
+"wiki": "Eataly",
+"q": "Eataly"
+},
+"sm_esselunga": {
+"wiki": "Esselunga",
+"q": "Esselunga"
+}
+}
