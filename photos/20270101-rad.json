@@ -1,0 +1,252 @@
+{
+ "rs_merckx": {
+  "wiki": "Eddy Merckx",
+  "q": "Eddy Merckx",
+  "card": "Eddy Merckx"
+ },
+ "rs_boonen": {
+  "wiki": "Tom Boonen",
+  "q": "Tom Boonen",
+  "card": "Tom Boonen"
+ },
+ "rs_evenepoel": {
+  "wiki": "Remco Evenepoel",
+  "q": "Remco Evenepoel",
+  "card": "Remco Evenepoel"
+ },
+ "rs_gilbert": {
+  "wiki": "Philippe Gilbert",
+  "q": "Philippe Gilbert",
+  "card": "Philippe Gilbert"
+ },
+ "rs_vanaert": {
+  "wiki": "Wout van Aert",
+  "q": "Wout van Aert",
+  "card": "Wout van Aert"
+ },
+ "rs_hinault": {
+  "wiki": "Bernard Hinault",
+  "q": "Bernard Hinault",
+  "card": "Bernard Hinault"
+ },
+ "rs_poulidor": {
+  "wiki": "Raymond Poulidor",
+  "q": "Raymond Poulidor",
+  "card": "Raymond Poulidor"
+ },
+ "rs_fignon": {
+  "wiki": "Laurent Fignon",
+  "q": "Laurent Fignon",
+  "card": "Laurent Fignon"
+ },
+ "rs_alaphilippe": {
+  "wiki": "Julian Alaphilippe",
+  "q": "Julian Alaphilippe",
+  "card": "Julian Alaphilippe"
+ },
+ "rs_pinot": {
+  "wiki": "Thibaut Pinot",
+  "q": "Thibaut Pinot",
+  "card": "Thibaut Pinot"
+ },
+ "rs_bardet": {
+  "wiki": "Romain Bardet",
+  "q": "Romain Bardet",
+  "card": "Romain Bardet"
+ },
+ "rs_indurain": {
+  "wiki": "Miguel Induráin",
+  "q": "Miguel Induráin",
+  "card": "Miguel Induráin"
+ },
+ "rs_valverde": {
+  "wiki": "Alejandro Valverde",
+  "q": "Alejandro Valverde",
+  "card": "Alejandro Valverde"
+ },
+ "rs_delgado": {
+  "wiki": "Pedro Delgado",
+  "q": "Pedro Delgado",
+  "card": "Pedro Delgado"
+ },
+ "rs_sastre": {
+  "wiki": "Carlos Sastre",
+  "q": "Carlos Sastre",
+  "card": "Carlos Sastre"
+ },
+ "rs_pantani": {
+  "wiki": "Marco Pantani",
+  "q": "Marco Pantani",
+  "card": "Marco Pantani"
+ },
+ "rs_coppi": {
+  "wiki": "Fausto Coppi",
+  "q": "Fausto Coppi",
+  "card": "Fausto Coppi"
+ },
+ "rs_bartali": {
+  "wiki": "Gino Bartali",
+  "q": "Gino Bartali",
+  "card": "Gino Bartali"
+ },
+ "rs_nibali": {
+  "wiki": "Vincenzo Nibali",
+  "q": "Vincenzo Nibali",
+  "card": "Vincenzo Nibali"
+ },
+ "rs_gimondi": {
+  "wiki": "Felice Gimondi",
+  "q": "Felice Gimondi",
+  "card": "Felice Gimondi"
+ },
+ "rs_cancellara": {
+  "wiki": "Fabian Cancellara",
+  "q": "Fabian Cancellara",
+  "card": "Fabian Cancellara"
+ },
+ "rs_camenzind": {
+  "wiki": "Oscar Camenzind",
+  "q": "Oscar Camenzind",
+  "card": "Oscar Camenzind"
+ },
+ "rs_pogacar": {
+  "wiki": "Tadej Pogačar",
+  "q": "Tadej Pogacar",
+  "card": "Tadej Pogačar"
+ },
+ "rs_roglic": {
+  "wiki": "Primož Roglič",
+  "q": "Primoz Roglic",
+  "card": "Primož Roglič"
+ },
+ "rs_vingegaard": {
+  "wiki": "Jonas Vingegaard",
+  "q": "Jonas Vingegaard",
+  "card": "Jonas Vingegaard"
+ },
+ "rs_riis": {
+  "wiki": "Bjarne Riis",
+  "q": "Bjarne Riis",
+  "card": "Bjarne Riis"
+ },
+ "rs_dumoulin": {
+  "wiki": "Tom Dumoulin",
+  "q": "Tom Dumoulin",
+  "card": "Tom Dumoulin"
+ },
+ "rs_zoetemelk": {
+  "wiki": "Joop Zoetemelk",
+  "q": "Joop Zoetemelk",
+  "card": "Joop Zoetemelk"
+ },
+ "rs_gthomas": {
+  "wiki": "Geraint Thomas",
+  "q": "Geraint Thomas",
+  "card": "Geraint Thomas"
+ },
+ "rs_simpson": {
+  "wiki": "Tom Simpson",
+  "q": "Tom Simpson cyclist",
+  "card": "Tom Simpson"
+ },
+ "rs_boardman": {
+  "wiki": "Chris Boardman",
+  "q": "Chris Boardman",
+  "card": "Chris Boardman"
+ },
+ "rs_armstrong": {
+  "wiki": "Lance Armstrong",
+  "q": "Lance Armstrong",
+  "card": "Lance Armstrong"
+ },
+ "rs_lemond": {
+  "wiki": "Greg LeMond",
+  "q": "Greg LeMond",
+  "card": "Greg LeMond"
+ },
+ "rs_quintana": {
+  "wiki": "Nairo Quintana",
+  "q": "Nairo Quintana",
+  "card": "Nairo Quintana"
+ },
+ "rs_bernal": {
+  "wiki": "Egan Bernal",
+  "q": "Egan Bernal",
+  "card": "Egan Bernal"
+ },
+ "rs_evans": {
+  "wiki": "Cadel Evans",
+  "q": "Cadel Evans",
+  "card": "Cadel Evans"
+ },
+ "rs_mcewen": {
+  "wiki": "Robbie McEwen",
+  "q": "Robbie McEwen",
+  "card": "Robbie McEwen"
+ },
+ "rs_andy": {
+  "wiki": "Andy Schleck",
+  "q": "Andy Schleck",
+  "card": "Andy Schleck"
+ },
+ "rs_frank": {
+  "wiki": "Fränk Schleck",
+  "q": "Frank Schleck",
+  "card": "Fränk Schleck"
+ },
+ "rs_kelly": {
+  "wiki": "Sean Kelly (Radsportler)",
+  "q": "Sean Kelly cyclist",
+  "card": "Sean Kelly"
+ },
+ "rs_roche": {
+  "wiki": "Stephen Roche",
+  "q": "Stephen Roche",
+  "card": "Stephen Roche"
+ },
+ "rs_hesjedal": {
+  "wiki": "Ryder Hesjedal",
+  "q": "Ryder Hesjedal",
+  "card": "Ryder Hesjedal"
+ },
+ "rs_bauer": {
+  "wiki": "Steve Bauer",
+  "q": "Steve Bauer cyclist",
+  "card": "Steve Bauer"
+ },
+ "rs_ullrich": {
+  "wiki": "Jan Ullrich",
+  "q": "Jan Ullrich",
+  "card": "Jan Ullrich"
+ },
+ "rs_zabel": {
+  "wiki": "Erik Zabel",
+  "q": "Erik Zabel",
+  "card": "Erik Zabel"
+ },
+ "rs_kittel": {
+  "wiki": "Marcel Kittel",
+  "q": "Marcel Kittel",
+  "card": "Marcel Kittel"
+ },
+ "rs_tmartin": {
+  "wiki": "Tony Martin (Radsportler)",
+  "q": "Tony Martin cyclist",
+  "card": "Tony Martin"
+ },
+ "rs_greipel": {
+  "wiki": "André Greipel",
+  "q": "Andre Greipel",
+  "card": "André Greipel"
+ },
+ "rs_altig": {
+  "wiki": "Rudi Altig",
+  "q": "Rudi Altig",
+  "card": "Rudi Altig"
+ },
+ "rs_sagan": {
+  "wiki": "Peter Sagan",
+  "q": "Peter Sagan",
+  "card": "Peter Sagan"
+ }
+}
