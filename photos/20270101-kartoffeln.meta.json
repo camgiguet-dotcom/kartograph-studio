@@ -71,5 +71,60 @@
    "url": "https://commons.wikimedia.org/wiki/File:Homerton_College_-_Shepherd%27s_pie_(cropped).jpg",
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg/1280px-Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
+ ],
+ "kf_tortilla": [
+  {
+   "title": "File:Tortilla de patata - San Sebastián.jpg",
+   "lic": "CC BY-SA 2.0",
+   "artist": "Kent Wang",
+   "url": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg/1280px-Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kf_arrugadas": [
+  {
+   "title": "File:Papasarrugadas.jpg",
+   "lic": "CC BY 2.0",
+   "artist": "Fer..",
+   "url": "https://commons.wikimedia.org/wiki/File:Papasarrugadas.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Papasarrugadas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Goat stew with papas arrugadas, Puntagorda, La Palma.jpg",
+   "lic": "CC0",
+   "artist": "Gerda Arendt",
+   "url": "https://commons.wikimedia.org/wiki/File:Goat_stew_with_papas_arrugadas,_Puntagorda,_La_Palma.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Goat_stew_with_papas_arrugadas%2C_Puntagorda%2C_La_Palma.jpg/1280px-Goat_stew_with_papas_arrugadas%2C_Puntagorda%2C_La_Palma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Papas arrugadas with leek and crispy onion.jpg",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Santamarcanda",
+   "url": "https://commons.wikimedia.org/wiki/File:Papas_arrugadas_with_leek_and_crispy_onion.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Papas_arrugadas_with_leek_and_crispy_onion.jpg/1280px-Papas_arrugadas_with_leek_and_crispy_onion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "kf_rosti": [
+  {
+   "title": "File:Roesti.jpg",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Benutzer:Mussklprozz",
+   "url": "https://commons.wikimedia.org/wiki/File:Roesti.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Roesti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "title": "File:Rösti in der Pfanne.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Poupou l'quourouce",
+   "url": "https://commons.wikimedia.org/wiki/File:R%C3%B6sti_in_der_Pfanne.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/R%C3%B6sti_in_der_Pfanne.jpg/1280px-R%C3%B6sti_in_der_Pfanne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "File:Rösti auf blauem Teller.jpg",
+   "lic": "CC BY 4.0",
+   "artist": "Poupou l'quourouce",
+   "url": "https://commons.wikimedia.org/wiki/File:R%C3%B6sti_auf_blauem_Teller.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/R%C3%B6sti_auf_blauem_Teller.jpg/1280px-R%C3%B6sti_auf_blauem_Teller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  ]
 }
