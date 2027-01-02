@@ -1,0 +1,62 @@
+{
+ "g8_anubis": {
+  "wiki": "Anubis",
+  "card": "Anubis",
+  "q": "Anubis jackal god statue"
+ },
+ "g8_horus": {
+  "wiki": "Horus",
+  "card": "Horus",
+  "q": "Horus falcon god relief"
+ },
+ "g8_isis": {
+  "wiki": "Isis",
+  "card": "Isis",
+  "q": "Isis goddess winged"
+ },
+ "g8_osiris": {
+  "wiki": "Osiris",
+  "card": "Osiris",
+  "q": "Osiris god green skin"
+ },
+ "g8_thor": {
+  "wiki": "Thor",
+  "card": "Thor",
+  "q": "Thor Mjölnir painting"
+ },
+ "g8_weles": {
+  "wiki": "Weles",
+  "card": "Weles",
+  "q": "Veles Slavic god"
+ },
+ "g8_dagda": {
+  "wiki": "Dagda",
+  "card": "Dagda",
+  "q": "Dagda Celtic"
+ },
+ "g8_tlaloc": {
+  "wiki": "Tlaloc",
+  "card": "Tlaloc",
+  "q": "Tlaloc Teotihuacan"
+ },
+ "g8_tyr": {
+  "wiki": "Týr",
+  "card": "Tyr",
+  "q": "Tyr Fenrir hand"
+ },
+ "g8_seth": {
+  "wiki": "Seth (Mythologie)",
+  "card": "Seth",
+  "q": "Set Egyptian god"
+ },
+ "g8_thoth": {
+  "wiki": "Thot",
+  "card": "Thot",
+  "q": "Thoth ibis god"
+ },
+ "g8_bastet": {
+  "wiki": "Bastet",
+  "card": "Bastet",
+  "q": "Bastet cat goddess"
+ }
+}
