@@ -1,0 +1,332 @@
+{
+ "u9_riegel": {
+  "wiki": "Hans Riegel senior",
+  "card": "Hans Riegel",
+  "q": "Hans Riegel Haribo Gründer portrait"
+ },
+ "u9_riegel2": {
+  "wiki": "Haribo",
+  "card": "Hans Riegel",
+  "q": "Hans Riegel junior Haribo"
+ },
+ "u9_kalbrecht": {
+  "wiki": "Karl Albrecht (Unternehmer)",
+  "card": "Karl Albrecht",
+  "q": "Karl Albrecht Aldi Süd Gründer"
+ },
+ "u9_oetker": {
+  "wiki": "August Oetker",
+  "card": "August Oetker",
+  "q": "August Oetker Unternehmer"
+ },
+ "u9_oetker2": {
+  "wiki": "Rudolf-August Oetker",
+  "card": "Rudolf August Oetker",
+  "q": "Rudolf-August Oetker"
+ },
+ "u9_bahlsen": {
+  "wiki": "Hermann Bahlsen",
+  "card": "Hermann Bahlsen",
+  "q": "Hermann Bahlsen Keks"
+ },
+ "u9_siemens": {
+  "wiki": "Werner von Siemens",
+  "card": "Werner von Siemens",
+  "q": "Werner von Siemens portrait"
+ },
+ "u9_karstadt": {
+  "wiki": "Rudolph Karstadt",
+  "card": "Rudolph Karstadt",
+  "q": "Rudolph Karstadt"
+ },
+ "u9_beiersdorf": {
+  "wiki": "Paul Carl Beiersdorf",
+  "card": "Paul Beiersdorf",
+  "q": "Paul Beiersdorf Nivea Gründer"
+ },
+ "u9_maybach": {
+  "wiki": "Wilhelm Maybach",
+  "card": "Wilhelm Maybach",
+  "q": "Wilhelm Maybach"
+ },
+ "u9_adidassler": {
+  "wiki": "Adolf Dassler",
+  "card": "Adi Dassler",
+  "q": "Adi Dassler Adidas Gründer"
+ },
+ "u9_rdassler": {
+  "wiki": "Rudolf Dassler",
+  "card": "Rudolf Dassler",
+  "q": "Rudolf Dassler Puma Gründer"
+ },
+ "u9_lingner": {
+  "wiki": "Karl August Lingner",
+  "card": "Karl August Lingner",
+  "q": "Karl August Lingner Odol"
+ },
+ "u9_lange": {
+  "wiki": "Ferdinand Adolph Lange",
+  "card": "Ferdinand Adolph Lange",
+  "q": "Ferdinand Adolph Lange Uhrmacher"
+ },
+ "u9_barnack": {
+  "wiki": "Oskar Barnack",
+  "card": "Oskar Barnack",
+  "q": "Oskar Barnack Leica"
+ },
+ "u9_krupp": {
+  "wiki": "Alfred Krupp",
+  "card": "Alfred Krupp",
+  "q": "Alfred Krupp"
+ },
+ "u9_bayer": {
+  "wiki": "Friedrich Bayer",
+  "card": "Friedrich Bayer",
+  "q": "Friedrich Bayer Unternehmer"
+ },
+ "u9_thyssen": {
+  "wiki": "August Thyssen",
+  "card": "August Thyssen",
+  "q": "August Thyssen"
+ },
+ "u9_schickedanz": {
+  "wiki": "Gustav Schickedanz",
+  "card": "Gustav Schickedanz",
+  "q": "Gustav Schickedanz Quelle"
+ },
+ "u9_hipp": {
+  "wiki": "Claus Hipp",
+  "card": "Claus Hipp",
+  "q": "Claus Hipp"
+ },
+ "u9_rossmann": {
+  "wiki": "Dirk Roßmann",
+  "card": "Dirk Roßmann",
+  "q": "Dirk Rossmann"
+ },
+ "u9_hopp": {
+  "wiki": "Dietmar Hopp",
+  "card": "Dietmar Hopp",
+  "q": "Dietmar Hopp SAP"
+ },
+ "u9_wuerth": {
+  "wiki": "Reinhold Würth",
+  "card": "Reinhold Würth",
+  "q": "Reinhold Würth"
+ },
+ "u9_borgward": {
+  "wiki": "Carl F. W. Borgward",
+  "card": "Carl Borgward",
+  "q": "Carl Borgward"
+ },
+ "u9_karmann": {
+  "wiki": "Wilhelm Karmann",
+  "card": "Wilhelm Karmann",
+  "q": "Wilhelm Karmann"
+ },
+ "u9_zuse": {
+  "wiki": "Konrad Zuse",
+  "card": "Konrad Zuse",
+  "q": "Konrad Zuse"
+ },
+ "u9_diesel": {
+  "wiki": "Rudolf Diesel",
+  "card": "Rudolf Diesel",
+  "q": "Rudolf Diesel"
+ },
+ "u9_porsche": {
+  "wiki": "Ferdinand Porsche",
+  "card": "Ferdinand Porsche",
+  "q": "Ferdinand Porsche"
+ },
+ "u9_boss": {
+  "wiki": "Hugo Boss (Unternehmer)",
+  "card": "Hugo Boss",
+  "q": "Hugo Ferdinand Boss"
+ },
+ "u9_junkers": {
+  "wiki": "Hugo Junkers",
+  "card": "Hugo Junkers",
+  "q": "Hugo Junkers"
+ },
+ "u9_drs": {
+  "wiki": "Heinrich Dräger",
+  "card": "Heinrich Dräger",
+  "q": "Heinrich Dräger Lübeck"
+ },
+ "u9_villeroy": {
+  "wiki": "Eugen von Boch",
+  "card": "Eugen von Boch",
+  "q": "Eugen von Boch Villeroy"
+ },
+ "u9_roechling": {
+  "wiki": "Carl Röchling",
+  "card": "Carl Röchling",
+  "q": "Carl Röchling Völklingen"
+ },
+ "u9_kuehne": {
+  "wiki": "Klaus-Michael Kühne",
+  "card": "Klaus-Michael Kühne",
+  "q": "Klaus-Michael Kühne"
+ },
+ "u9_zeppelin": {
+  "wiki": "Ferdinand von Zeppelin",
+  "card": "Ferdinand von Zeppelin",
+  "q": "Ferdinand von Zeppelin"
+ },
+ "u9_tchibo": {
+  "wiki": "Max Herz",
+  "card": "Max Herz",
+  "q": "Max Herz Tchibo"
+ },
+ "u9_kaufhof": {
+  "wiki": "Leonhard Tietz",
+  "card": "Leonhard Tietz",
+  "q": "Leonhard Tietz"
+ },
+ "u9_dm": {
+  "wiki": "Götz Werner",
+  "card": "Götz Werner",
+  "q": "Götz Werner dm"
+ },
+ "u9_bertelsmann": {
+  "wiki": "Carl Bertelsmann",
+  "card": "Carl Bertelsmann",
+  "q": "Carl Bertelsmann"
+ },
+ "u9_ullstein": {
+  "wiki": "Leopold Ullstein",
+  "card": "Leopold Ullstein",
+  "q": "Leopold Ullstein"
+ },
+ "u9_springer": {
+  "wiki": "Axel Springer",
+  "card": "Axel Springer",
+  "q": "Axel Springer Verleger"
+ },
+ "u9_grundig2": {
+  "wiki": "Max Grundig",
+  "card": "Max Grundig",
+  "q": "Max Grundig"
+ },
+ "g11_hera": {
+  "wiki": "Hera",
+  "card": "Hera",
+  "q": "Hera Juno statue"
+ },
+ "g11_hermes": {
+  "wiki": "Hermes",
+  "card": "Hermes",
+  "q": "Hermes god statue"
+ },
+ "g11_aphrodite": {
+  "wiki": "Aphrodite",
+  "card": "Aphrodite",
+  "q": "Aphrodite statue"
+ },
+ "g11_ares": {
+  "wiki": "Ares",
+  "card": "Ares",
+  "q": "Ares Mars Ludovisi"
+ },
+ "g11_dionysos": {
+  "wiki": "Dionysos",
+  "card": "Dionysos",
+  "q": "Dionysus statue"
+ },
+ "g11_amaterasu": {
+  "wiki": "Amaterasu",
+  "card": "Amaterasu",
+  "q": "Amaterasu"
+ },
+ "g11_susanoo": {
+  "wiki": "Susanoo",
+  "card": "Susanoo",
+  "q": "Susanoo"
+ },
+ "g11_sobek": {
+  "wiki": "Sobek",
+  "card": "Sobek",
+  "q": "Sobek crocodile god"
+ },
+ "g11_sekhmet": {
+  "wiki": "Sachmet",
+  "card": "Sachmet",
+  "q": "Sekhmet statue"
+ },
+ "g11_heimdall": {
+  "wiki": "Heimdall",
+  "card": "Heimdall",
+  "q": "Heimdall"
+ },
+ "g11_baldur": {
+  "wiki": "Baldr",
+  "card": "Baldur",
+  "q": "Baldr Norse god"
+ },
+ "g11_tyr": {
+  "wiki": "Tyr (Mythologie)",
+  "card": "Tyr",
+  "q": "Týr Norse god Fenrir"
+ },
+ "g11_hel": {
+  "wiki": "Hel (Mythologie)",
+  "card": "Hel",
+  "q": "Hel goddess Norse"
+ },
+ "g11_weles": {
+  "wiki": "Weles",
+  "card": "Weles",
+  "q": "Veles Slavic god"
+ },
+ "g11_svarog": {
+  "wiki": "Swarog",
+  "card": "Swarog",
+  "q": "Svarog Slavic god"
+ },
+ "g11_dagda": {
+  "wiki": "Dagda",
+  "card": "Dagda",
+  "q": "Dagda Celtic god"
+ },
+ "g11_tlaloc": {
+  "wiki": "Tlaloc",
+  "card": "Tlaloc",
+  "q": "Tlaloc Aztec rain god"
+ },
+ "g11_ra": {
+  "wiki": "Ra (Mythologie)",
+  "card": "Ra",
+  "q": "Ra sun god Egypt"
+ },
+ "g11_amun": {
+  "wiki": "Amun",
+  "card": "Amun",
+  "q": "Amun Egyptian god"
+ },
+ "g11_ptah": {
+  "wiki": "Ptah",
+  "card": "Ptah",
+  "q": "Ptah god"
+ },
+ "g11_ahura": {
+  "wiki": "Ahura Mazda",
+  "card": "Ahura Mazda",
+  "q": "Ahura Mazda Faravahar"
+ },
+ "g11_mithras": {
+  "wiki": "Mithras",
+  "card": "Mithras",
+  "q": "Mithras tauroctony"
+ },
+ "g11_enlil": {
+  "wiki": "Enlil",
+  "card": "Enlil",
+  "q": "Enlil"
+ },
+ "g11_shamash": {
+  "wiki": "Schamasch",
+  "card": "Schamasch",
+  "q": "Shamash sun god"
+ }
+}
