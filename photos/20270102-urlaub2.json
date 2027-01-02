@@ -1,0 +1,127 @@
+{
+ "u9_quedlinburg": {
+  "wiki": "Quedlinburg",
+  "card": "Quedlinburg",
+  "q": "Quedlinburg Altstadt Fachwerk Stiftsberg"
+ },
+ "u9_thale": {
+  "wiki": "Thale",
+  "card": "Thale",
+  "q": "Thale Harz Hexentanzplatz Seilbahn"
+ },
+ "u9_warnemuende": {
+  "wiki": "Warnemünde",
+  "card": "Warnemünde",
+  "q": "Warnemünde Leuchtturm Teepott Strand"
+ },
+ "u9_heringsdorf": {
+  "wiki": "Heringsdorf (Usedom)",
+  "card": "Heringsdorf",
+  "q": "Heringsdorf Seebrücke Usedom"
+ },
+ "u9_ahlbeck": {
+  "wiki": "Ahlbeck (Usedom)",
+  "card": "Ahlbeck",
+  "q": "Ahlbeck Seebrücke"
+ },
+ "u9_oberhof": {
+  "wiki": "Oberhof (Thüringen)",
+  "card": "Oberhof",
+  "q": "Oberhof Thüringen Skisprungschanze Biathlon"
+ },
+ "u9_willingen": {
+  "wiki": "Willingen (Upland)",
+  "card": "Willingen",
+  "q": "Willingen Mühlenkopfschanze Skisprung"
+ },
+ "u9_winterberg": {
+  "wiki": "Winterberg",
+  "card": "Winterberg",
+  "q": "Winterberg Kahler Asten Skigebiet Sauerland"
+ },
+ "u9_meersburg": {
+  "wiki": "Meersburg",
+  "card": "Meersburg",
+  "q": "Meersburg Altes Schloss Bodensee Unterstadt"
+ },
+ "u9_saarow": {
+  "wiki": "Bad Saarow",
+  "card": "Bad Saarow",
+  "q": "Bad Saarow Scharmützelsee"
+ },
+ "u9_spreewald": {
+  "wiki": "Spreewald",
+  "card": "Spreewald",
+  "q": "Spreewald Lübbenau Kahnfahrt"
+ },
+ "u9_potsdam": {
+  "wiki": "Potsdam",
+  "card": "Potsdam",
+  "q": "Potsdam Sanssouci Schloss Park"
+ },
+ "u9_meissen": {
+  "wiki": "Meißen",
+  "card": "Meißen",
+  "q": "Meißen Albrechtsburg Elbe Altstadt"
+ },
+ "u9_kissingen": {
+  "wiki": "Bad Kissingen",
+  "card": "Bad Kissingen",
+  "q": "Bad Kissingen Regentenbau Kurgarten"
+ },
+ "u9_kreuznach": {
+  "wiki": "Bad Kreuznach",
+  "card": "Bad Kreuznach",
+  "q": "Bad Kreuznach Brückenhäuser Nahe"
+ },
+ "u9_wiesbaden": {
+  "wiki": "Wiesbaden",
+  "card": "Wiesbaden",
+  "q": "Wiesbaden Kurhaus Kolonnaden"
+ },
+ "u9_rothenburg": {
+  "wiki": "Rothenburg ob der Tauber",
+  "card": "Rothenburg",
+  "q": "Rothenburg ob der Tauber Plönlein"
+ },
+ "u9_tegernsee": {
+  "wiki": "Tegernsee (Stadt)",
+  "card": "Tegernsee",
+  "q": "Tegernsee Schloss See Bergpanorama"
+ },
+ "u9_schluchsee": {
+  "wiki": "Schluchsee",
+  "card": "Schluchsee",
+  "q": "Schluchsee Schwarzwald See"
+ },
+ "u9_sylt2": {
+  "wiki": "Westerland (Sylt)",
+  "card": "Sylt",
+  "q": "Westerland Sylt Strand Strandkorb"
+ },
+ "u9_norderney2": {
+  "wiki": "Norderney",
+  "card": "Norderney",
+  "q": "Norderney Strand Kurhaus Nordsee"
+ },
+ "u9_borkum2": {
+  "wiki": "Borkum",
+  "card": "Borkum",
+  "q": "Borkum Strand Leuchtturm"
+ },
+ "u9_binz2": {
+  "wiki": "Binz",
+  "card": "Binz",
+  "q": "Binz Seebrücke Strandpromenade Bäderarchitektur"
+ },
+ "u9_juist2": {
+  "wiki": "Juist",
+  "card": "Juist",
+  "q": "Juist Strand Dünen Pferdekutsche"
+ },
+ "u9_ruedesheim2": {
+  "wiki": "Rüdesheim am Rhein",
+  "card": "Rüdesheim",
+  "q": "Rüdesheim Drosselgasse Weinberge Rhein"
+ }
+}
