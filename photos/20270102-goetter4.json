@@ -1,0 +1,62 @@
+{
+ "g10_anubis": {
+  "wiki": "Anubis",
+  "card": "Anubis",
+  "q": "Anubis statue Tutankhamun treasure"
+ },
+ "g10_anubis2": {
+  "wiki": "Anubis",
+  "card": "Anubis",
+  "q": "Anubis Egyptian jackal god painting tomb"
+ },
+ "g10_horus": {
+  "wiki": "Horus",
+  "card": "Horus",
+  "q": "Horus statue Edfu temple falcon"
+ },
+ "g10_horus2": {
+  "wiki": "Horus",
+  "card": "Horus",
+  "q": "Horus Egyptian falcon god"
+ },
+ "g10_isis": {
+  "wiki": "Isis (Mythologie)",
+  "card": "Isis",
+  "q": "Isis statue Louvre"
+ },
+ "g10_isis2": {
+  "wiki": "Isis",
+  "card": "Isis",
+  "q": "Isis winged goddess Egypt painting"
+ },
+ "g10_ra": {
+  "wiki": "Re (Mythologie)",
+  "card": "Ra",
+  "q": "Ra Egyptian sun god painting"
+ },
+ "g10_dagda": {
+  "wiki": "Dagda",
+  "card": "Dagda",
+  "q": "Dagda Irish god club cauldron"
+ },
+ "g10_tlaloc": {
+  "wiki": "Tlaloc",
+  "card": "Tlaloc",
+  "q": "Tlaloc Aztec rain god"
+ },
+ "g10_tlaloc2": {
+  "wiki": "Tlaloc",
+  "card": "Tlaloc",
+  "q": "Tlaloc vessel Templo Mayor"
+ },
+ "g10_weles": {
+  "wiki": "Weles",
+  "card": "Weles",
+  "q": "Veles Slavic god"
+ },
+ "g10_mamaquilla": {
+  "wiki": "Mama Quilla",
+  "card": "Mama Quilla",
+  "q": "Inca moon goddess"
+ }
+}
