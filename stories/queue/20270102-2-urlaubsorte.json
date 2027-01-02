@@ -1,0 +1,270 @@
+{
+ "title": "Die berühmtesten Urlaubsorte jedes Bundeslandes",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Urlaubsort fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Urlaubsorte jedes Bundeslandes 🏖️🏔️ Welcher Urlaubsort fehlt? Schreib es in die Kommentare 👇 #urlaub #reisen #deutschland #bundesländer #ausflug",
+ "oubli": {
+  "lieu": "Mecklenburg-Vorpommern",
+  "manque": "Rügen"
+ },
+ "scenes": [
+  {
+   "land": "Schleswig-Holstein",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Sylt",
+     "u8_sylt"
+    ],
+    [
+     "Timmendorfer Strand",
+     "u8_timmendorf"
+    ],
+    [
+     "Travemünde",
+     "u8_travemuende"
+    ],
+    [
+     "Sankt Peter-Ording",
+     "u8_spo"
+    ]
+   ]
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Binz",
+     "u8_binz"
+    ],
+    [
+     "Kühlungsborn",
+     "u8_kuehlungsborn"
+    ],
+    [
+     "Zingst",
+     "u8_zingst"
+    ],
+    [
+     "Ahlbeck",
+     "u9_ahlbeck"
+    ]
+   ]
+  },
+  {
+   "land": "Brandenburg",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Spreewald",
+     "u9_spreewald"
+    ],
+    [
+     "Potsdam",
+     "u9_potsdam"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Meißen",
+     "u9_meissen"
+    ],
+    [
+     "Bad Schandau",
+     "u8_schandau"
+    ],
+    [
+     "Radebeul",
+     "u8_radebeul"
+    ],
+    [
+     "Bad Elster",
+     "u8_elster"
+    ]
+   ]
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Wernigerode",
+     "u8_wernigerode"
+    ],
+    [
+     "Thale",
+     "u9_thale"
+    ]
+   ]
+  },
+  {
+   "land": "Thüringen",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Eisenach",
+     "u8_eisenach"
+    ],
+    [
+     "Bad Frankenhausen",
+     "u8_frankenhausen"
+    ]
+   ]
+  },
+  {
+   "land": "Niedersachsen",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Norderney",
+     "u8_norderney"
+    ],
+    [
+     "Borkum",
+     "u8_borkum"
+    ],
+    [
+     "Braunlage",
+     "u8_braunlage"
+    ],
+    [
+     "Bad Harzburg",
+     "u8_harzburg"
+    ]
+   ]
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Monschau",
+     "u8_monschau"
+    ],
+    [
+     "Xanten",
+     "u8_xanten"
+    ],
+    [
+     "Bad Salzuflen",
+     "u8_salzuflen"
+    ]
+   ]
+  },
+  {
+   "land": "Hessen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Wiesbaden",
+     "u9_wiesbaden"
+    ],
+    [
+     "Rüdesheim",
+     "u8_ruedesheim"
+    ],
+    [
+     "Bad Homburg",
+     "u8_homburg"
+    ],
+    [
+     "Willingen",
+     "u9_willingen"
+    ]
+   ]
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Cochem",
+     "u8_cochem"
+    ],
+    [
+     "Bernkastel-Kues",
+     "u8_bernkastel"
+    ],
+    [
+     "Boppard",
+     "u8_boppard"
+    ],
+    [
+     "Traben-Trarbach",
+     "u8_trarbach"
+    ]
+   ]
+  },
+  {
+   "land": "Baden-Württemberg",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Baden-Baden",
+     "u8_badenbaden"
+    ],
+    [
+     "Titisee-Neustadt",
+     "u8_titisee"
+    ],
+    [
+     "Konstanz",
+     "u8_konstanz"
+    ],
+    [
+     "Triberg",
+     "u8_triberg"
+    ]
+   ]
+  },
+  {
+   "land": "Bayern",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Garmisch-Partenkirchen",
+     "u8_garmisch"
+    ],
+    [
+     "Berchtesgaden",
+     "u8_berchtesgaden"
+    ],
+    [
+     "Oberstdorf",
+     "u8_oberstdorf"
+    ],
+    [
+     "Füssen",
+     "u8_fuessen"
+    ]
+   ],
+   "say": "Bayern,"
+  }
+ ]
+}

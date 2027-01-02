@@ -1,0 +1,294 @@
+{
+ "title": "Die berühmtesten Götter jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsgott fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Götter jedes Landes ⚡🌍 Welcher Gott fehlt? Schreib es in die Kommentare 👇 #götter #mythologie #antike #länder #deutschland",
+ "oubli": {
+  "lieu": "Ägypten",
+  "manque": "Ra"
+ },
+ "scenes": [
+  {
+   "land": "Griechenland",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Zeus",
+     "g7_zeus"
+    ],
+    [
+     "Poseidon",
+     "g7_poseidon"
+    ],
+    [
+     "Hades",
+     "g7_hades"
+    ],
+    [
+     "Athene",
+     "g7_athene"
+    ]
+   ],
+   "geo": "Greece"
+  },
+  {
+   "land": "Ägypten",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Anubis",
+     "g10_anubis"
+    ],
+    [
+     "Horus",
+     "g10_horus2"
+    ],
+    [
+     "Isis",
+     "g10_isis"
+    ],
+    [
+     "Osiris",
+     "g8_osiris"
+    ]
+   ],
+   "geo": "Egypt"
+  },
+  {
+   "land": "Irak",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Marduk",
+     "g7_marduk"
+    ],
+    [
+     "Ischtar",
+     "g7_ischtar"
+    ]
+   ],
+   "geo": "Iraq"
+  },
+  {
+   "land": "Türkei",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Kybele",
+     "g9_kybele"
+    ],
+    [
+     "Artemis",
+     "g9_artemis"
+    ]
+   ],
+   "geo": "Turkey"
+  },
+  {
+   "land": "Finnland",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Ukko",
+     "g9_ukko"
+    ],
+    [
+     "Väinämöinen",
+     "g12_vaeinae"
+    ]
+   ],
+   "geo": "Finland"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Freyr",
+     "g9_freyr"
+    ],
+    [
+     "Njörd",
+     "g9_njoerd"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Norwegen",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Odin",
+     "g7_odin"
+    ],
+    [
+     "Thor",
+     "g8_thor"
+    ],
+    [
+     "Loki",
+     "g7_loki"
+    ],
+    [
+     "Freya",
+     "g7_freya"
+    ]
+   ],
+   "geo": "Norway"
+  },
+  {
+   "land": "Island",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Baldur",
+     "g7_baldur"
+    ],
+    [
+     "Hel",
+     "g7_hel"
+    ]
+   ],
+   "geo": "Iceland"
+  },
+  {
+   "land": "Irland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Lugh",
+     "g7_lugh"
+    ],
+    [
+     "Morrigan",
+     "g7_morrigan"
+    ]
+   ],
+   "geo": "Ireland"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Cernunnos",
+     "g7_cernunnos"
+    ],
+    [
+     "Teutates",
+     "g7_teutates"
+    ],
+    [
+     "Taranis",
+     "g7_taranis"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Jupiter",
+     "g7_jupiter"
+    ],
+    [
+     "Mars",
+     "g7_mars"
+    ],
+    [
+     "Venus",
+     "g7_venus"
+    ],
+    [
+     "Neptun",
+     "g7_neptun"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Mexiko",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Quetzalcoatl",
+     "g7_quetzalcoatl"
+    ],
+    [
+     "Huitzilopochtli",
+     "g7_huitzilopochtli"
+    ],
+    [
+     "Tezcatlipoca",
+     "g7_tezcatlipoca"
+    ]
+   ],
+   "geo": "Mexico"
+  },
+  {
+   "land": "Peru",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Inti",
+     "g7_inti"
+    ],
+    [
+     "Viracocha",
+     "g7_viracocha"
+    ]
+   ],
+   "geo": "Peru"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Wotan",
+     "g7_wotan"
+    ],
+    [
+     "Donar",
+     "g7_donar"
+    ],
+    [
+     "Frigg",
+     "g7_frigg"
+    ],
+    [
+     "Ostara",
+     "g12_ostara"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}

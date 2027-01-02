@@ -1,0 +1,324 @@
+{
+ "title": "Die berühmtesten Models jedes Landes",
+ "mode": "world",
+ "voice": "de-DE-ConradNeural",
+ "rate": "+6%",
+ "min": 61.5,
+ "lead": "",
+ "pause": 0,
+ "outro": [
+  "Dein Lieblingsmodel fehlt?",
+  "Schreib es in die Kommentare",
+  "und folge mir",
+  "für Teil zwei!"
+ ],
+ "caption": "Die berühmtesten Models jedes Landes 👠🌍 Welches Model fehlt? Schreib es in die Kommentare 👇 #models #topmodel #mode #länder #deutschland",
+ "oubli": {
+  "lieu": "USA",
+  "manque": "Cindy Crawford"
+ },
+ "scenes": [
+  {
+   "land": "Brasilien",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Gisele Bündchen",
+     "m7_gisele"
+    ],
+    [
+     "Adriana Lima",
+     "m7_adrianalima"
+    ],
+    [
+     "Alessandra Ambrosio",
+     "m7_ambrosio"
+    ],
+    [
+     "Izabel Goulart",
+     "m7_goulart"
+    ]
+   ],
+   "geo": "Brazil"
+  },
+  {
+   "land": "USA",
+   "verb": "haben",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Gigi Hadid",
+     "m7_gigi"
+    ],
+    [
+     "Kendall Jenner",
+     "m7_kendall"
+    ],
+    [
+     "Bella Hadid",
+     "m7_bella"
+    ],
+    [
+     "Tyra Banks",
+     "m7_tyra"
+    ]
+   ],
+   "geo": "United States of America",
+   "text": "Die USA"
+  },
+  {
+   "land": "Kanada",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Winnie Harlow",
+     "m7_harlow"
+    ],
+    [
+     "Coco Rocha",
+     "m7_rocha"
+    ],
+    [
+     "Shalom Harlow",
+     "m8_harlow2"
+    ]
+   ],
+   "geo": "Canada"
+  },
+  {
+   "land": "Großbritannien",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Kate Moss",
+     "m7_moss"
+    ],
+    [
+     "Naomi Campbell",
+     "m7_naomi"
+    ],
+    [
+     "Cara Delevingne",
+     "m7_cara"
+    ],
+    [
+     "Twiggy",
+     "m7_twiggy"
+    ]
+   ],
+   "geo": "United Kingdom"
+  },
+  {
+   "land": "Frankreich",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Laetitia Casta",
+     "m7_casta"
+    ],
+    [
+     "Inès de la Fressange",
+     "m7_fressange"
+    ],
+    [
+     "Constance Jablonski",
+     "m7_jablonski"
+    ]
+   ],
+   "geo": "France"
+  },
+  {
+   "land": "Italien",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Monica Bellucci",
+     "a_monicabellucci"
+    ],
+    [
+     "Carla Bruni",
+     "m8_bruni"
+    ]
+   ],
+   "geo": "Italy"
+  },
+  {
+   "land": "Niederlande",
+   "verb": "haben",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Doutzen Kroes",
+     "m7_kroes"
+    ],
+    [
+     "Lara Stone",
+     "m7_stone"
+    ]
+   ],
+   "geo": "Netherlands",
+   "text": "Die Niederlande"
+  },
+  {
+   "land": "Dänemark",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Helena Christensen",
+     "m7_christensen"
+    ],
+    [
+     "Freja Beha Erichsen",
+     "m8_erichsen"
+    ]
+   ],
+   "geo": "Denmark"
+  },
+  {
+   "land": "Schweden",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Elsa Hosk",
+     "m7_hosk"
+    ],
+    [
+     "Frida Gustavsson",
+     "m8_gustavsson"
+    ]
+   ],
+   "geo": "Sweden"
+  },
+  {
+   "land": "Polen",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Joanna Krupa",
+     "m7_krupa"
+    ],
+    [
+     "Anja Rubik",
+     "m8_rubik"
+    ]
+   ],
+   "geo": "Poland"
+  },
+  {
+   "land": "Tschechien",
+   "verb": "hat",
+   "color": "#f0c83c",
+   "items": [
+    [
+     "Karolína Kurková",
+     "m7_kurkova"
+    ],
+    [
+     "Eva Herzigová",
+     "m7_herzigova"
+    ],
+    [
+     "Petra Němcová",
+     "m8_nemcova"
+    ]
+   ],
+   "geo": "Czechia"
+  },
+  {
+   "land": "Ukraine",
+   "verb": "hat",
+   "color": "#f06a5a",
+   "items": [
+    [
+     "Milla Jovovich",
+     "m8_jovovich"
+    ],
+    [
+     "Olga Kurylenko",
+     "m8_kurylenko"
+    ]
+   ],
+   "geo": "Ukraine"
+  },
+  {
+   "land": "Russland",
+   "verb": "hat",
+   "color": "#95dd76",
+   "items": [
+    [
+     "Irina Shayk",
+     "m7_shayk"
+    ],
+    [
+     "Natalia Vodianova",
+     "m7_vodianova"
+    ]
+   ],
+   "geo": "Russia"
+  },
+  {
+   "land": "Israel",
+   "verb": "hat",
+   "color": "#f2bdba",
+   "items": [
+    [
+     "Bar Refaeli",
+     "m7_refaeli"
+    ],
+    [
+     "Gal Gadot",
+     "m8_gadot"
+    ]
+   ],
+   "geo": "Israel"
+  },
+  {
+   "land": "Australien",
+   "verb": "hat",
+   "color": "#87cefa",
+   "items": [
+    [
+     "Miranda Kerr",
+     "m7_kerr"
+    ],
+    [
+     "Elle Macpherson",
+     "m7_macpherson"
+    ]
+   ],
+   "geo": "Australia"
+  },
+  {
+   "land": "Deutschland",
+   "verb": "hat",
+   "color": "#f5a05a",
+   "items": [
+    [
+     "Heidi Klum",
+     "fr_klum"
+    ],
+    [
+     "Claudia Schiffer",
+     "fr_schiffer"
+    ],
+    [
+     "Lena Gercke",
+     "fr_gercke"
+    ],
+    [
+     "Toni Garrn",
+     "fr_garrn"
+    ]
+   ],
+   "geo": "Germany"
+  }
+ ]
+}
