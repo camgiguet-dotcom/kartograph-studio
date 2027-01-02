@@ -1,0 +1,102 @@
+{
+ "f8_timewarp": {
+  "wiki": "Time Warp (Festival)",
+  "card": "Time Warp",
+  "q": "Time Warp Mannheim Maimarkthalle techno"
+ },
+ "f8_rockimpark": {
+  "wiki": "Rock am Ring und Rock im Park",
+  "card": "Rock im Park",
+  "q": "Rock im Park Nürnberg Festival"
+ },
+ "f8_chiemsee": {
+  "wiki": "Chiemsee Reggae Summer",
+  "card": "Chiemsee Reggae Summer",
+  "q": "Chiemsee Reggae Summer Festival Übersee"
+ },
+ "f8_sms": {
+  "wiki": "Sonne Mond Sterne",
+  "card": "Sonne Mond Sterne",
+  "q": "Sonne Mond Sterne Festival Saalburg Bleilochtalsperre"
+ },
+ "f8_kosmonaut": {
+  "wiki": "Kosmonaut Festival",
+  "card": "Kosmonaut Festival",
+  "q": "Kosmonaut Festival Chemnitz Stausee"
+ },
+ "f8_haendel": {
+  "wiki": "Händel-Festspiele Halle",
+  "card": "Händel-Festspiele",
+  "q": "Händel-Festspiele Halle Saale"
+ },
+ "f8_lolla": {
+  "wiki": "Lollapalooza Berlin",
+  "card": "Lollapalooza Berlin",
+  "q": "Lollapalooza Berlin Olympiapark"
+ },
+ "f8_loveparade": {
+  "wiki": "Loveparade",
+  "card": "Loveparade",
+  "q": "Love Parade Berlin Straße des 17. Juni"
+ },
+ "f8_musikfest": {
+  "wiki": "Musikfest Bremen",
+  "card": "Musikfest Bremen",
+  "q": "Musikfest Bremen Konzert"
+ },
+ "f8_saarmusik": {
+  "wiki": "Musikfestspiele Saar",
+  "card": "Musikfestspiele Saar",
+  "q": "Musikfestspiele Saar Konzert"
+ },
+ "f8_hurricane": {
+  "wiki": "Hurricane Festival",
+  "card": "Hurricane Festival",
+  "q": "Hurricane Festival Scheeßel Bühne"
+ },
+ "f8_haldern": {
+  "wiki": "Haldern Pop",
+  "card": "Haldern Pop",
+  "q": "Haldern Pop Festival Rees"
+ },
+ "f8_rockhard": {
+  "wiki": "Rock Hard Festival",
+  "card": "Rock Hard Festival",
+  "q": "Rock Hard Festival Gelsenkirchen Amphitheater"
+ },
+ "f8_juicy": {
+  "wiki": "Juicy Beats",
+  "card": "Juicy Beats",
+  "q": "Juicy Beats Festival Dortmund Westfalenpark"
+ },
+ "f8_taubertal": {
+  "wiki": "Taubertal-Festival",
+  "card": "Taubertal Festival",
+  "q": "Taubertal Festival Rothenburg"
+ },
+ "f8_appletree": {
+  "wiki": "Appletree Garden",
+  "card": "Appletree Garden",
+  "q": "Appletree Garden Festival Diepholz"
+ },
+ "f8_summerjam2": {
+  "wiki": "Summerjam",
+  "card": "Summerjam",
+  "q": "Summerjam Fühlinger See Bühne"
+ },
+ "f8_rockamring2": {
+  "wiki": "Rock am Ring und Rock im Park",
+  "card": "Rock am Ring",
+  "q": "Rock am Ring Nürburgring Bühne Publikum"
+ },
+ "f8_kieler": {
+  "wiki": "Kieler Woche",
+  "card": "Kieler Woche",
+  "q": "Kieler Woche Windjammerparade"
+ },
+ "f8_elbjazz": {
+  "wiki": "Elbjazz",
+  "card": "Elbjazz",
+  "q": "Elbjazz Festival Hamburg"
+ }
+}
