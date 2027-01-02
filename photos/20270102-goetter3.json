@@ -1,0 +1,32 @@
+{
+ "g9_artemis": {
+  "wiki": "Artemis",
+  "card": "Artemis",
+  "q": "Artemis statue Ephesus"
+ },
+ "g9_kybele": {
+  "wiki": "Kybele",
+  "card": "Kybele",
+  "q": "Cybele goddess statue"
+ },
+ "g9_freyr": {
+  "wiki": "Freyr",
+  "card": "Freyr",
+  "q": "Freyr Norse god"
+ },
+ "g9_njoerd": {
+  "wiki": "Njörðr",
+  "card": "Njörd",
+  "q": "Njord god"
+ },
+ "g9_ukko": {
+  "wiki": "Ukko",
+  "card": "Ukko",
+  "q": "Ukko Finnish thunder god"
+ },
+ "g9_ra": {
+  "wiki": "Re (Mythologie)",
+  "card": "Ra",
+  "q": "Ra sun god Egyptian"
+ }
+}
