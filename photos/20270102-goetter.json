@@ -1,0 +1,227 @@
+{
+ "g7_zeus": {
+  "wiki": "Zeus",
+  "card": "Zeus",
+  "q": "Zeus statue"
+ },
+ "g7_poseidon": {
+  "wiki": "Poseidon",
+  "card": "Poseidon",
+  "q": "Poseidon statue"
+ },
+ "g7_hades": {
+  "wiki": "Hades",
+  "card": "Hades",
+  "q": "Hades god"
+ },
+ "g7_athene": {
+  "wiki": "Athene",
+  "card": "Athene",
+  "q": "Athena statue"
+ },
+ "g7_apollon": {
+  "wiki": "Apollon",
+  "card": "Apollon",
+  "q": "Apollo statue"
+ },
+ "g7_aphrodite": {
+  "wiki": "Aphrodite",
+  "card": "Aphrodite",
+  "q": "Aphrodite statue"
+ },
+ "g7_ares": {
+  "wiki": "Ares",
+  "card": "Ares",
+  "q": "Ares statue"
+ },
+ "g7_hermes": {
+  "wiki": "Hermes",
+  "card": "Hermes",
+  "q": "Hermes statue"
+ },
+ "g7_anubis": {
+  "wiki": "Anubis",
+  "card": "Anubis",
+  "q": "Anubis statue"
+ },
+ "g7_horus": {
+  "wiki": "Horus",
+  "card": "Horus",
+  "q": "Horus falcon god"
+ },
+ "g7_isis": {
+  "wiki": "Isis (Mythologie)",
+  "card": "Isis",
+  "q": "Isis goddess statue"
+ },
+ "g7_osiris": {
+  "wiki": "Osiris",
+  "card": "Osiris",
+  "q": "Osiris statue"
+ },
+ "g7_marduk": {
+  "wiki": "Marduk",
+  "card": "Marduk",
+  "q": "Marduk Babylon"
+ },
+ "g7_ischtar": {
+  "wiki": "Ištar",
+  "card": "Ischtar",
+  "q": "Ishtar goddess relief"
+ },
+ "g7_tiamat": {
+  "wiki": "Tiamat",
+  "card": "Tiamat",
+  "q": "Tiamat"
+ },
+ "g7_perun": {
+  "wiki": "Perun",
+  "card": "Perun",
+  "q": "Perun Slavic god"
+ },
+ "g7_weles": {
+  "wiki": "Weles",
+  "card": "Weles",
+  "q": "Veles Slavic god"
+ },
+ "g7_odin": {
+  "wiki": "Odin",
+  "card": "Odin",
+  "q": "Odin Norse god"
+ },
+ "g7_thor": {
+  "wiki": "Thor (Mythologie)",
+  "card": "Thor",
+  "q": "Thor Norse god"
+ },
+ "g7_loki": {
+  "wiki": "Loki",
+  "card": "Loki",
+  "q": "Loki Norse god"
+ },
+ "g7_freya": {
+  "wiki": "Freyja",
+  "card": "Freya",
+  "q": "Freyja goddess"
+ },
+ "g7_baldur": {
+  "wiki": "Baldr",
+  "card": "Baldur",
+  "q": "Baldr god"
+ },
+ "g7_hel": {
+  "wiki": "Hel (Mythologie)",
+  "card": "Hel",
+  "q": "Hel Norse goddess"
+ },
+ "g7_dagda": {
+  "wiki": "Dagda",
+  "card": "Dagda",
+  "q": "Dagda Celtic god"
+ },
+ "g7_lugh": {
+  "wiki": "Lugh",
+  "card": "Lugh",
+  "q": "Lugh Celtic god"
+ },
+ "g7_morrigan": {
+  "wiki": "Morrígan",
+  "card": "Morrigan",
+  "q": "Morrigan goddess"
+ },
+ "g7_cernunnos": {
+  "wiki": "Cernunnos",
+  "card": "Cernunnos",
+  "q": "Cernunnos Gundestrup"
+ },
+ "g7_teutates": {
+  "wiki": "Teutates",
+  "card": "Teutates",
+  "q": "Teutates"
+ },
+ "g7_taranis": {
+  "wiki": "Taranis",
+  "card": "Taranis",
+  "q": "Taranis Gaulish god"
+ },
+ "g7_jupiter": {
+  "wiki": "Jupiter (Mythologie)",
+  "card": "Jupiter",
+  "q": "Jupiter Roman god statue"
+ },
+ "g7_mars": {
+  "wiki": "Mars (Mythologie)",
+  "card": "Mars",
+  "q": "Mars Roman god statue"
+ },
+ "g7_venus": {
+  "wiki": "Venus (Mythologie)",
+  "card": "Venus",
+  "q": "Venus goddess statue"
+ },
+ "g7_neptun": {
+  "wiki": "Neptun (Mythologie)",
+  "card": "Neptun",
+  "q": "Neptune Roman god statue"
+ },
+ "g7_minerva": {
+  "wiki": "Minerva",
+  "card": "Minerva",
+  "q": "Minerva statue"
+ },
+ "g7_quetzalcoatl": {
+  "wiki": "Quetzalcoatl",
+  "card": "Quetzalcoatl",
+  "q": "Quetzalcoatl"
+ },
+ "g7_huitzilopochtli": {
+  "wiki": "Huitzilopochtli",
+  "card": "Huitzilopochtli",
+  "q": "Huitzilopochtli"
+ },
+ "g7_tlaloc": {
+  "wiki": "Tlaloc",
+  "card": "Tlaloc",
+  "q": "Tlaloc Aztec god"
+ },
+ "g7_tezcatlipoca": {
+  "wiki": "Tezcatlipoca",
+  "card": "Tezcatlipoca",
+  "q": "Tezcatlipoca"
+ },
+ "g7_inti": {
+  "wiki": "Inti",
+  "card": "Inti",
+  "q": "Inti Inca sun god"
+ },
+ "g7_viracocha": {
+  "wiki": "Viracocha",
+  "card": "Viracocha",
+  "q": "Viracocha Inca"
+ },
+ "g7_mamaquilla": {
+  "wiki": "Mama Quilla",
+  "card": "Mama Quilla",
+  "q": "Mama Quilla moon goddess"
+ },
+ "g7_wotan": {
+  "wiki": "Wodan",
+  "card": "Wotan",
+  "q": "Wotan Odin Germanic god"
+ },
+ "g7_donar": {
+  "wiki": "Donar",
+  "card": "Donar",
+  "q": "Donar Thor Germanic god"
+ },
+ "g7_tyr": {
+  "wiki": "Tyr",
+  "card": "Tyr",
+  "q": "Tyr god"
+ },
+ "g7_frigg": {
+  "wiki": "Frigg",
+  "card": "Frigg",
+  "q": "Frigg goddess"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "f7_parookaville": {
+  "wiki": "Parookaville",
+  "card": "Parookaville",
+  "q": "Parookaville festival Weeze"
+ },
+ "f7_bochumtotal": {
+  "wiki": "Bochum Total",
+  "card": "Bochum Total",
+  "q": "Bochum Total festival"
+ },
+ "f7_summerjam": {
+  "wiki": "Summerjam",
+  "card": "Summerjam",
+  "q": "Summerjam Festival Köln"
+ },
+ "f7_mayday": {
+  "wiki": "Mayday (Veranstaltung)",
+  "card": "Mayday",
+  "q": "Mayday Dortmund Westfalenhalle"
+ },
+ "f7_rockamring": {
+  "wiki": "Rock am Ring und Rock im Park",
+  "card": "Rock am Ring",
+  "q": "Rock am Ring Nürburgring festival"
+ },
+ "f7_natureone": {
+  "wiki": "Nature One",
+  "card": "Nature One",
+  "q": "Nature One festival Kastellaun"
+ },
+ "f7_southside": {
+  "wiki": "Southside Festival",
+  "card": "Southside",
+  "q": "Southside Festival Neuhausen"
+ },
+ "f7_timewarp": {
+  "wiki": "Time Warp (Festival)",
+  "card": "Time Warp",
+  "q": "Time Warp Mannheim"
+ },
+ "f7_hiphopopen": {
+  "wiki": "Hip Hop Open",
+  "card": "Hip Hop Open",
+  "q": "Hip Hop Open Stuttgart"
+ },
+ "f7_rockimpark": {
+  "wiki": "Rock am Ring und Rock im Park",
+  "card": "Rock im Park",
+  "q": "Rock im Park Nürnberg Zeppelinfeld"
+ },
+ "f7_summerbreeze": {
+  "wiki": "Summer Breeze",
+  "card": "Summer Breeze",
+  "q": "Summer Breeze Dinkelsbühl"
+ },
+ "f7_bayreuth": {
+  "wiki": "Bayreuther Festspiele",
+  "card": "Bayreuther Festspiele",
+  "q": "Bayreuther Festspiele Festspielhaus"
+ },
+ "f7_tollwood": {
+  "wiki": "Tollwood",
+  "card": "Tollwood",
+  "q": "Tollwood Festival München"
+ },
+ "f7_chiemsee": {
+  "wiki": "Chiemsee Reggae Summer",
+  "card": "Chiemsee Reggae Summer",
+  "q": "Chiemsee Reggae Summer"
+ },
+ "f7_openflair": {
+  "wiki": "Open Flair",
+  "card": "Open Flair",
+  "q": "Open Flair Eschwege"
+ },
+ "f7_rheingau": {
+  "wiki": "Rheingau Musik Festival",
+  "card": "Rheingau Musik Festival",
+  "q": "Rheingau Musik Festival"
+ },
+ "f7_schlossgraben": {
+  "wiki": "Schlossgrabenfest",
+  "card": "Schlossgrabenfest",
+  "q": "Schlossgrabenfest Darmstadt"
+ },
+ "f7_highfield": {
+  "wiki": "Highfield Festival",
+  "card": "Highfield Festival",
+  "q": "Highfield Festival Hohenfelden"
+ },
+ "f7_sms": {
+  "wiki": "Sonne Mond Sterne",
+  "card": "Sonne Mond Sterne",
+  "q": "Sonne Mond Sterne Festival Saalburg"
+ },
+ "f7_rudolstadt": {
+  "wiki": "Tanz- und Folkfest Rudolstadt",
+  "card": "Rudolstadt Festival",
+  "q": "Rudolstadt Festival Heidecksburg"
+ },
+ "f7_wgt": {
+  "wiki": "Wave-Gotik-Treffen",
+  "card": "Wave Gotik Treffen",
+  "q": "Wave-Gotik-Treffen Leipzig"
+ },
+ "f7_kosmonaut": {
+  "wiki": "Kosmonaut Festival",
+  "card": "Kosmonaut Festival",
+  "q": "Kosmonaut Festival Chemnitz"
+ },
+ "f7_dresdner": {
+  "wiki": "Dresdner Musikfestspiele",
+  "card": "Dresdner Musikfestspiele",
+  "q": "Dresdner Musikfestspiele Dresden"
+ },
+ "f7_melt": {
+  "wiki": "Melt! Festival",
+  "card": "Melt Festival",
+  "q": "Melt Festival Ferropolis"
+ },
+ "f7_rockharz": {
+  "wiki": "Rockharz Open Air",
+  "card": "Rockharz",
+  "q": "Rockharz Open Air Ballenstedt"
+ },
+ "f7_haendel": {
+  "wiki": "Händel-Festspiele Halle",
+  "card": "Händel-Festspiele",
+  "q": "Händel-Festspiele Halle"
+ },
+ "f7_lolla": {
+  "wiki": "Lollapalooza Berlin",
+  "card": "Lollapalooza Berlin",
+  "q": "Lollapalooza Berlin Olympiastadion"
+ },
+ "f7_loveparade": {
+  "wiki": "Loveparade",
+  "card": "Loveparade",
+  "q": "Loveparade Berlin Tiergarten"
+ },
+ "f7_fusion": {
+  "wiki": "Fusion Festival",
+  "card": "Fusion Festival",
+  "q": "Fusion Festival Lärz"
+ },
+ "f7_airbeat": {
+  "wiki": "Airbeat One",
+  "card": "Airbeat One",
+  "q": "Airbeat One Neustadt-Glewe"
+ },
+ "f7_immergut": {
+  "wiki": "Immergut Festival",
+  "card": "Immergut Festival",
+  "q": "Immergut Festival Neustrelitz"
+ },
+ "f7_reeperbahn": {
+  "wiki": "Reeperbahn Festival",
+  "card": "Reeperbahn Festival",
+  "q": "Reeperbahn Festival Hamburg"
+ },
+ "f7_schlagermove": {
+  "wiki": "Schlagermove",
+  "card": "Schlagermove",
+  "q": "Schlagermove Hamburg"
+ },
+ "f7_dockville": {
+  "wiki": "MS Dockville",
+  "card": "MS Dockville",
+  "q": "MS Dockville Hamburg"
+ },
+ "f7_breminale": {
+  "wiki": "Breminale",
+  "card": "Breminale",
+  "q": "Breminale Bremen"
+ },
+ "f7_musikfest": {
+  "wiki": "Musikfest Bremen",
+  "card": "Musikfest Bremen",
+  "q": "Musikfest Bremen"
+ },
+ "f7_hurricane": {
+  "wiki": "Hurricane Festival",
+  "card": "Hurricane Festival",
+  "q": "Hurricane Festival Scheeßel"
+ },
+ "f7_deichbrand": {
+  "wiki": "Deichbrand Festival",
+  "card": "Deichbrand Festival",
+  "q": "Deichbrand Festival Cuxhaven"
+ },
+ "f7_wacken": {
+  "wiki": "Wacken Open Air",
+  "card": "Wacken Open Air",
+  "q": "Wacken Open Air"
+ },
+ "f7_shmf": {
+  "wiki": "Schleswig-Holstein Musik Festival",
+  "card": "Schleswig-Holstein Musik Festival",
+  "q": "Schleswig-Holstein Musik Festival"
+ },
+ "f7_rocco": {
+  "wiki": "Rocco del Schlacko",
+  "card": "Rocco del Schlacko",
+  "q": "Rocco del Schlacko Püttlingen"
+ },
+ "f7_saarmusik": {
+  "wiki": "Musikfestspiele Saar",
+  "card": "Musikfestspiele Saar",
+  "q": "Musikfestspiele Saar"
+ }
+}
